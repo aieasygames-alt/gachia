@@ -1,0 +1,73 @@
+[
+  {
+    "id": "vermillion-liuli",
+    "name": "琉璃朱燧",
+    "rank": "4-star",
+    "nameEn": "Vermillion Liuli",
+    "nameJa": "琉璃朱燧（中国版名称）",
+    "status": "available",
+    "weaponType": "拳套",
+    "description": "国服9.0新增拳套神之键，官方名称「琉璃朱燧」，Global英文名Vermillion Liuli；旧中文名「朱华」已更正，原URL保留。超限形态为「琉璃朱燧·开」。浮生·渡尘之羽装备对应神之键后可激活星之环分野·命运之轮并改变部分技能招式。国服独立装备补给公告167237明确本体为4★：15级开放，每10次必得4★武器或圣痕，至多60次获得本体，获得后重新计数；这些规则不能解释为超限或指定圣痕保底，也不证明当前仍有该补给。完整技能、面板、当前获取与锻造要求以客户端为准。",
+    "weaponTypeEn": "Fists",
+    "descriptionEn": "A fist Divine Key introduced in CN v9.0: 琉璃朱燧, called Vermillion Liuli in Global English. The old Chinese label 朱华 is corrected; the URL stays. Its PRI-ARM is Vermillion Liuli: Full Burn (琉璃朱燧·开). Equipping the corresponding Divine Key on Fenghuang of Vicissitude activates Astral Ring Specialization: Wheel of Destiny and changes some moves. CN Equipment Supply notice 167237 identifies the base weapon as 4-star: level 15, one 4-star weapon or stigma per 10 drops, and the base Divine Key within 60 drops with the counter reset on obtaining it. Those rules do not guarantee the PRI-ARM or a chosen stigma and do not establish a current banner. Check full skills, stats, live acquisition and forging requirements in the client; CN rules are not a Global/JP schedule.",
+    "descriptionJa": "中国版9.0追加の拳套神の鍵「琉璃朱燧」。Global英語名はVermillion Liuli、日本語正式名は未確認です。旧中国語名「朱华」を修正しURLを維持。超限形態は「琉璃朱燧·开」です。浮生·渡尘之羽が対応する神の鍵を装備すると星の環分野・命运之轮を有効化し、一部の技が変化。中国版装備補給告知167237は本体を4★と明記し、Lv.15以上、10回ごとに4★武器か聖痕、最大60回で本体、入手時にカウントをリセットと説明します。超限や指定聖痕の保証ではなく、現在の補給開催も示しません。全スキル・ステータス・入手・鍛造条件はゲーム内で確認。日本版日程は未確認です。",
+    "releaseVersion": "9.0"
+  },
+  {
+    "id": "vermillion-liuli-full-burn",
+    "name": "琉璃朱燧·开",
+    "rank": "unverified",
+    "nameEn": "Vermillion Liuli: Full Burn",
+    "nameJa": "琉璃朱燧·开（中国版名称）",
+    "status": "available",
+    "weaponType": "超限拳套",
+    "description": "国服9.0公告确认的超限拳套神之键「琉璃朱燧·开」，对应本体「琉璃朱燧」；Global英文名Vermillion Liuli: Full Burn。本站旧名「朱华·全燃」已更正，原URL保留。浮生·渡尘之羽装备对应神之键后可激活星之环分野·命运之轮并改变部分技能招式。已核文本没有确认该超限形态的星级，本站显示为未核验。装备补给公告中的4★与60次保护针对本体，不能套用于此超限形态。解锁、锻造、升级所需材料和数量及完整技能面板仍须查客户端；圣痕单件2根源棱镜＋600以太燃素也不是该武器的成本。",
+    "weaponTypeEn": "PRI-ARM Fists",
+    "descriptionEn": "The PRI-ARM fist Divine Key 琉璃朱燧·开, corresponding to the base 琉璃朱燧, is confirmed in CN v9.0 and named Vermillion Liuli: Full Burn in Global English. The old Chinese label 朱华·全燃 is corrected; the URL stays. Equipping the corresponding Divine Key on Fenghuang of Vicissitude activates Astral Ring Specialization: Wheel of Destiny and changes some moves. The reviewed text does not verify this PRI-ARM’s star count, so it is marked unverified. The Equipment Supply notice’s 4-star label and 60-drop protection concern the base weapon. Check PRI-ARM unlock, forging and upgrade materials, quantities and full stats in the client; the 2 Source Prisms plus 600 Ether Fuel per stigma is not this weapon’s cost.",
+    "descriptionJa": "中国版9.0告知の超限拳套神の鍵「琉璃朱燧·开」。本体は「琉璃朱燧」、Global英語名はVermillion Liuli: Full Burnです。旧中国語名「朱华·全燃」を修正し、URLを維持。日本語正式名は未確認です。浮生·渡尘之羽が対応する神の鍵を装備すると星の環分野・命运之轮を有効化し、一部の技が変化します。確認済み本文では超限形態の星数を確定できず、未確認と表示。補給の4★表記と60回保護は本体の規則です。超限の解放・鍛造・強化素材と数量・全性能はゲーム内で確認。聖痕1部位の根源棱镜2個＋以太燃素600個はこの武器の費用ではありません。",
+    "releaseVersion": "9.0"
+  },
+  {
+    "id": "volatile-sparkler",
+    "name": "飞游星",
+    "rank": "4-star",
+    "nameEn": "Volatile Sparkler",
+    "nameJa": "ヴォラタイル・スパークラー",
+    "status": "available",
+    "weaponType": "驱动核心",
+    "description": "4★驱动核心武器飞游星（Volatile Sparkler）。9.0 回归支援记录仅作历史来源。Global 9.1 将其列入需 Knight BP / Paladin BP 的战备物资兑换；国服9.1需进阶/精英凭证，并使用恒质纯晶兑换，公告注明兑换持续至9.3版本结束前。国服9.1凭证期已于2026年11月26日06:00结束，不能据此认定现在仍可购买该期凭证。兑换资格、材料数量与当前库存请在对应区服客户端确认，解锁凭证不等于自动领取武器。",
+    "weaponTypeEn": "Drive Core",
+    "descriptionEn": "Volatile Sparkler is a 4-star Drive Core. Its v9.0 Returnee Support listing is historical. Global v9.1 lists it in BP Materials requiring Knight BP / Paladin BP. CN v9.1 requires the advanced/elite BP and Constant Pure Crystals for exchange, with exchanges listed until the end of v9.3. The CN v9.1 BP period ended November 26, 2026 at 06:00; this does not prove that pass is still purchasable. Check your server’s eligibility, currency costs and live stock. Unlocking a pass does not automatically grant the weapon.",
+    "descriptionJa": "Volatile Sparklerは4★Drive Coreです。Ver.9.0の復帰支援は過去の記録です。Global 9.1ではKnight BP / Paladin BPが必要なBP Materials交換に掲載。中国9.1は進階／精英憑証と恒質純晶による交換で、交換期間は9.3終了前までと告知されています。中国9.1憑証期間は2026年11月26日06:00に終了しており、現在の購入可否は証明しません。対象サーバーで資格・必要数・在庫を確認してください。憑証解放だけで武器が自動配布されるわけではありません。日本語公式名称は未確認です。",
+    "releaseVersion": "9.0"
+  },
+  {
+    "id": "fuyu-terminal",
+    "name": "覆羽终端",
+    "nameEn": "覆羽终端 (CN name)",
+    "nameJa": "覆羽终端（中国版名称）",
+    "rank": "4-star",
+    "status": "officially-announced",
+    "weaponType": "驱动核心",
+    "weaponTypeEn": "Drive Core",
+    "description": "国服9.2新增4★驱动核心神之键「覆羽终端」，为既有角色「孑遗千星」的推荐装备，并有超限形态「覆羽终端·掌中度星」。装备后拥有新技能招式，但此处未收录完整技能倍率。国服装备主题补给15级开放，官方排期图为9.2更新后至2027年1月8日12:00；至多60次必得本体，取得后重置计数。可用本体锻造对应超限形态；养成任务50级开放，部分81级解锁，80级及以下超限神之键最高50级。具体锻造材料、账号解锁与库存以客户端为准；星空的谱乐师圣痕单件2根源棱镜+600以太燃素不属于本武器的锻造成本。",
+    "descriptionEn": "CN v9.2 introduces the 4-star Drive Core Divine Key 覆羽终端, recommended for the existing battlesuit 孑遗千星, with PRI-ARM form 覆羽终端·掌中度星. Equipping it adds moves; full skill multipliers are not recorded here. The CN level-15 equipment Supply schedule image runs from v9.2 to January 8, 2027 at 12:00; the base weapon is guaranteed within 60 pulls, resetting on acquisition. The base weapon can forge its PRI-ARM. Growth tasks start at level 50, some require 81; level-80-or-lower captains can raise this PRI-ARM to level 50. Check actual forging materials and eligibility in the client. The stigma’s 2 Source Prisms and 600 Ether Fuel per piece are not this weapon’s forging cost. Chinese equipment and battlesuit names are retained; official English labels were not checked.",
+    "descriptionJa": "中国版9.2の4★Drive Core神の鍵「覆羽终端」は、既存キャラ「孑遗千星」の推奨装備で、超限形態「覆羽终端·掌中度星」があります。装備時に新動作が加わりますが全倍率は未収録です。中国版Lv.15の装備補給は公式画像で9.2更新後から2027年1月8日12:00まで。最大60回で本体が確定し、獲得時に回数がリセットされます。本体から対応超限を鍛造可能。育成任務はLv.50、一部Lv.81で開放。Lv.80以下はこの超限をLv.50まで強化できます。鍛造素材・本人の資格はゲーム内で確認。聖痕1部位の根源稜鏡2個・Ether Fuel600個は本武器の鍛造費ではありません。中国語原名を保持し、日本語正式名は未確認です。",
+    "releaseVersion": "9.2",
+    "sourceImage": "/images/hi3/weapons/fuyu-terminal-cn-9-2-schedule.png"
+  },
+  {
+    "id": "fuyu-terminal-pri-arm",
+    "name": "覆羽终端·掌中度星",
+    "nameEn": "覆羽终端·掌中度星 (CN name)",
+    "nameJa": "覆羽终端·掌中度星（中国版名称）",
+    "rank": "unverified",
+    "weaponType": "超限驱动核心",
+    "weaponTypeEn": "Drive Core",
+    "description": "国服9.2公开的超限驱动核心神之键「覆羽终端·掌中度星」，为「孑遗千星」的推荐装备。使用本体神之键「覆羽终端」可锻造对应超限形态；装备补给至多60次的保护对象是本体，不是直接获得本超限武器。公告说明装备后拥有新的技能招式，但本条未收录完整技能倍率、面板、星级与锻造材料数量。国服「终端验收测试」活动窗口为9.2更新后至2027年1月8日12:00：首次锻造、首次强化至50级、首次进化和首次强化至55级等节点有条件返还资源；超限养成任务50级及以上开放，部分81级解锁，80级及以下超限最高提升至50级。教学关卡另有水晶与逆熵·虚数核心奖励，不能将所有返还节点视作低等级均可完成。活动期限不等于锻造功能关闭时间，实际解锁与成本请在国服客户端核对。",
+    "descriptionEn": "CN v9.2 announces the PRI-ARM Drive Core Divine Key 覆羽终端·掌中度星 for 孑遗千星. Forge it using the base Divine Key 覆羽终端; the equipment Supply’s 60-pull protection guarantees the base weapon, not a direct PRI-ARM drop. New moves are announced, but full multipliers, stats, star count and material quantities are not recorded here. The CN 终端验收测试 event runs from the v9.2 update to January 8, 2027 at 12:00. Conditional resource returns cover first forging, first level-50 enhancement, first evolution and first level-55 enhancement. PRI-ARM growth tasks require level 50, with some unlocking at 81; captains at level 80 or lower can raise this PRI-ARM only to level 50. Tutorial rewards include Crystals and AE Imaginons. Not every milestone is available at low captain levels. The event deadline does not establish an end to forging. Check CN client eligibility and costs; official English names were not verified.",
+    "descriptionJa": "中国版9.2で告知された超限Drive Core神の鍵「覆羽终端·掌中度星」は「孑遗千星」の推奨装備です。本体「覆羽终端」から対応超限を鍛造できます。装備補給の最大60回保証は本体が対象で、超限の直接入手保証ではありません。新動作は告知されていますが、全倍率・ステータス・星数・鍛造素材数は未収録です。中国版「终端验收测试」は9.2更新後から2027年1月8日12:00まで。初回鍛造、初回Lv.50強化、初回進化、初回Lv.55強化などに条件付き資源返還があります。超限育成任務は艦長Lv.50以上、一部Lv.81で開放。艦長Lv.80以下の超限は最高Lv.50です。体験には水晶・逆熵·虚数核心の報酬もあります。低レベルで全段階を達成できるわけではなく、活動期限を鍛造機能の終了日とは扱いません。条件・費用は中国版ゲーム内で確認。正式日本語名は未確認のため中国語原名を保持します。",
+    "releaseVersion": "9.2",
+    "status": "officially-announced"
+  }
+]

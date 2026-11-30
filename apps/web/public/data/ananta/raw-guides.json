@@ -1,0 +1,772 @@
+[
+  {
+    "id": "preregistration-no-gacha-guide",
+    "title": "无限大预注册与无抽卡 FAQ：2027年1月15日上线、PS5/PC/移动端和角色获取",
+    "titleEn": "Ananta Preregistration and No-Gacha FAQ: January 15 2027 Launch, PS5, PC, Mobile, and Characters",
+    "category": "beginner",
+    "categoryZh": "新手指南",
+    "categoryEn": "Beginner",
+    "summary": "更新无限大预注册、2027年1月15日全球上线、PS5/PC/Android/iOS 平台与 no-gacha 角色获取信息边界。",
+    "summaryEn": "Updated Ananta preregistration, January 15 2027 global launch, PS5/PC/Android/iOS platforms, and no-gacha character acquisition boundaries.",
+    "content": "## 无限大预注册与无抽卡机制说明\n\n信息更新：2026-08-26。无限大 / Ananta 官网与 gamescom 2026 公开信息显示，游戏计划于 2027年1月15日全球上线，平台为 PlayStation 5、PC、Android 和 iOS。\n\n### 先看结论\n\n- **全球上线日期**：2027年1月15日。\n- **当前确认平台**：PS5、PC、Android、iOS。\n- **当前最稳入口**：官网、预注册页、平台商店与官方社区。\n- **商业模式关注点**：官方 no-gacha 方向是核心卖点，但角色获取细则、外观付费和通行证等仍以正式公告为准。\n- **玩法对比**：可以用城市开放世界、载具、跑酷和街区事件帮助理解，不写成任何单一游戏的替代品。\n\n### 预注册玩家该做什么\n\n- 先完成官网预注册或愿望单。\n- 关注 PS5、PC、Android、iOS 的商店页面是否开放预约/预下载。\n- 等官方公布准确开服时间、预下载容量、PC 配置和账号互通规则。\n- 不下载第三方 APK、网盘客户端或未经验证的测试包。\n\n### 无抽卡怎么解释\n\n“无抽卡”最好写成玩家关注的商业模式问题，而不是直接承诺所有内容都免费：\n\n1. 角色如何获得，要按官方最终说明更新。\n2. 外观、通行证、载具或装饰是否付费，需要等正式上线前公告。\n3. 玩家最关心的是是否影响战力、是否有 PvP 压力、是否会卖便利性。\n\n### 站点路线\n\n- 上线日期：/ananta/guides/release-date-beta-pc-faq。\n- 下载准备：/ananta/download。\n- 玩法判断：战斗系统、重霄城市探索、角色页。\n- 商业模式：无抽卡 FAQ、付费说明、测试动态。",
+    "contentEn": "## Ananta Preregistration and No-Gacha FAQ\n\nUpdated on 2026-08-26. The official site and gamescom 2026 information list Ananta for a global launch on January 15, 2027, on PlayStation 5, PC, Android, and iOS.\n\n### Quick take\n\n- **Global release date**: January 15, 2027.\n- **Confirmed platforms**: PS5, PC, Android, and iOS.\n- **Safest entry**: official site, preregistration page, platform stores, and official communities.\n- **Monetization focus**: no-gacha is the key positioning, but character acquisition rules, cosmetics, passes, and other paid details should follow final official notices.\n- **Comparison intent**: use urban open world, vehicles, traversal, and street events as context, not as proof that Ananta replaces another game.\n\n### What preregistered players should do\n\n- Complete official preregistration or wishlist actions.\n- Watch PS5, PC, Android, and iOS store pages for reservation and preload.\n- Wait for exact server time, preload size, PC specs, and cross-save rules.\n- Avoid third-party APKs, file-sharing clients, and unverified test packages.\n\n### How to explain no gacha\n\nFrame no-gacha as a monetization question, not a promise that everything is free:\n\n1. Character acquisition should follow final official wording.\n2. Cosmetics, passes, vehicles, or decorations need official confirmation.\n3. Players care most about paid power, PvP pressure, and convenience sales.\n\n### Internal path\n\n- Release date: /ananta/guides/release-date-beta-pc-faq.\n- Download prep: /ananta/download.\n- Gameplay judgment: combat, Chongxiao city exploration, and character pages.\n- Monetization: no-gacha FAQ, payment notes, and test updates.",
+    "tags": [
+      "无限大官网",
+      "预注册",
+      "无抽卡",
+      "网易",
+      "塔菲",
+      "测试资格",
+      "公测时间",
+      "Ananta"
+    ],
+    "faq": [
+      {
+        "question": "When will Ananta release?",
+        "questionZh": "无限大什么时候上线？",
+        "answer": "The current official-site wording lists Ananta for global release on January 15, 2027.",
+        "answerZh": "当前官网信息显示无限大计划于 2027年1月15日全球上线。"
+      },
+      {
+        "question": "Which platforms are confirmed for Ananta?",
+        "questionZh": "无限大支持哪些平台？",
+        "answer": "PS5, PC, Android, and iOS are the currently listed platforms. Treat any other platform as unconfirmed until official updates.",
+        "answerZh": "当前列出的平台是 PS5、PC、Android 和 iOS；其他平台需等待官方后续确认。"
+      },
+      {
+        "question": "Does Ananta have no gacha?",
+        "questionZh": "无限大真的无抽卡吗？",
+        "answer": "No-gacha remains the key official positioning, but exact character acquisition and paid-system details should follow final launch notices.",
+        "answerZh": "无抽卡仍是官方核心卖点，但角色获取与付费系统细节应以正式上线前公告为准。"
+      }
+    ]
+  },
+  {
+    "id": "beginner-guide",
+    "title": "《无限大》新手入门完全指南",
+    "titleEn": "Ananta Complete Beginner Guide",
+    "category": "beginner",
+    "categoryZh": "新手指南",
+    "categoryEn": "Beginner",
+    "summary": "《无限大》新手入门指南：对策局队长系统、异能者搭配、新都市探索、最新玩法预告（团队重建系统）。从零开始了解《无限大》的世界观、战斗系统、异能养成和新都市探索技巧，帮助新触发者快速上手。",
+    "summaryEn": "Learn everything about Ananta's world, combat system, Esper raising, and Nova City exploration tips from scratch.",
+    "content": "## 欢迎，触发者\n\n你被选为A.C.D.特遣队的「无限触发者」，进入新都市，对抗不断侵蚀城市的混沌异常。\n\n### 基础操作\n\n- **城市穿越**: 使用跑酷、蛛丝摆荡和载具在新都市中高速移动\n- **4人小队**: 战斗中可随时切换4名异能者，每人拥有独特的异能\n- **异常调查**: 追踪并消灭城市中出现的混沌异常\n\n### 异能流派系统\n\n每个异能者拥有独特的异能类型和战斗风格：\n\n1. **进攻型** — 高伤害输出\n2. **追击型** — 连锁追击\n3. **灵愈型** — 治疗和护盾\n4. **控制型** — 束缚和减益\n5. **增益型** — 团队增益\n\n### 养成优先级\n\n1. 先提升主C角色等级和技能\n2. 获取适配的武器\n3. 完成调查任务获取材料\n4. 最后考虑副C和辅助的养成\n\n### 最新玩法预告（2026年6月更新）\n\n#### 对策局系统\n\n- **玩家身份**: 扮演对策局新任队长\n- **核心玩法**: 重建属于你自己的团队，结识各具魅力的成员\n- **团队成员**: 每个成员有独特的性格和战斗能力，部分角色设计独特（奇形怪状的朋友）\n- **策略性**: 根据任务需求搭配不同团队成员\n\n#### 最新情报\n- 官方持续放出玩法预告\n- 巨大娘内容引发社区讨论\n- 社区关注度持续上升\n- 测试/上线时间待官方确认",
+    "contentEn": "## Welcome, Trigger\n\nYou've been chosen as the 'Infinite Trigger' of the A.C.D. Task Force, entering Nova City to combat the Chaos anomalies threatening the city.\n\n### Basic Controls\n\n- **Urban Traversal**: Use parkour, web-swinging, and vehicles for high-speed movement across Nova City\n- **4-Person Party**: Switch between 4 Espers freely in combat, each with unique abilities\n- **Anomaly Investigation**: Track and eliminate Chaos anomalies appearing throughout the city\n\n### Esper Style System\n\nEach Esper has a unique ability type and combat style:\n\n1. **Attack** — High damage output\n2. **Follow-up** — Chain attacks\n3. **Support** — Healing and shields\n4. **Control** — Binding and debuffs\n5. **Buffer** — Team buffs\n\n### Progression Priority\n\n1. Level up your main DPS and skills first\n2. Obtain suitable weapons\n3. Complete investigation tasks for materials\n4. Then invest in sub-DPS and supports",
+    "tags": [
+      "新手",
+      "入门",
+      "基础",
+      "Beginner",
+      "Basics",
+      "指南"
+    ],
+    "faq": [
+      {
+        "question": "What should I do first in Ananta?",
+        "questionZh": "无限大开局应该做什么？",
+        "answer": "Follow the main story to unlock all features and districts, then focus on leveling your main DPS Esper.",
+        "answerZh": "跟随主线剧情解锁所有功能和区域，然后集中资源提升主C异能者的等级。"
+      },
+      {
+        "question": "Is there gacha in Ananta?",
+        "questionZh": "无限大有抽卡系统吗？",
+        "answer": "Ananta has confirmed no character gacha. Characters are obtained through story progression and events. Monetization is cosmetic-only.",
+        "answerZh": "无限大已确认角色不通过抽卡获取，角色通过剧情推进和活动获得。付费内容仅限外观。"
+      }
+    ]
+  },
+  {
+    "id": "download-install-guide",
+    "faq": [
+      {
+        "answer": "Ananta is planned for global release on January 15, 2027. Preload and final download timing should follow the official site and platform stores.",
+        "answerZh": "无限大计划于 2027年1月15日全球上线。预下载和正式下载时间请以官网和平台商店为准。",
+        "question": "When can I download Ananta?",
+        "questionZh": "无限大什么时候可以下载？"
+      },
+      {
+        "answer": "The currently listed platforms are PS5, PC, Android, and iOS. Treat other platforms as unconfirmed until official updates.",
+        "answerZh": "当前列出的平台为 PS5、PC、Android 和 iOS；其他平台需等待官方后续确认。",
+        "question": "Which platforms support Ananta?",
+        "questionZh": "无限大支持哪些平台？"
+      },
+      {
+        "answer": "Final PC requirements have not been confirmed in this content set. Check the official download page before installing.",
+        "answerZh": "当前内容集不确认最终 PC 配置，请在安装前查看官方下载页。",
+        "question": "What are the PC requirements for Ananta?",
+        "questionZh": "无限大PC配置要求是什么？"
+      },
+      {
+        "answer": "The final install size and preload package size should follow official store or launcher information.",
+        "answerZh": "最终安装容量和预下载包体大小应以官方商店或启动器信息为准。",
+        "question": "How much storage does Ananta need?",
+        "questionZh": "无限大需要多少存储空间？"
+      }
+    ],
+    "tags": [
+      "下载",
+      "安装",
+      "平台",
+      "Download",
+      "Install",
+      "新手"
+    ],
+    "title": "无限大下载与配置指南：PS5、PC、Android、iOS、预下载和安装准备",
+    "content": "## 无限大下载与配置准备\n\n信息更新：2026-08-26。无限大 / Ananta 计划于 2027年1月15日全球上线，平台为 PlayStation 5、PC、Android 和 iOS。\n\n### 下载方式\n\n上线前请优先关注这些入口：\n\n1. **PC**：官网启动器、官方下载页、预下载公告。\n2. **Android**：官方站、Google Play 或官方确认的商店入口。\n3. **iOS**：App Store 预约和下载页面。\n4. **PS5**：PlayStation Store 页面、预载和地区开放状态。\n\n### 配置与容量\n\n官方最终 PC 配置、移动端机型要求、PS5 包体和资源包大小仍需以后续公告为准。开放世界动作游戏通常需要较大存储空间，建议提前预留 SSD/手机空间，但不要把社区猜测写成最低配置。\n\n### 安全安装原则\n\n- 只从官网、官方商店或官方测试资格入口下载。\n- 不安装第三方网盘、提前流出的 APK 或未知启动器。\n- 预下载开放后再确认包体、服务器、账号和地区。\n- 切换平台前先确认跨平台存档和账号绑定规则。\n\n### 安装前检查清单\n\n开始下载前，可以先完成以下检查，减少安装中断后反复排查的时间：\n\n1. 确认下载页面的游戏名称、发行方和所选平台，避免把预约、测试报名或社区帖子当成正式安装入口。\n2. 查看设备可用存储空间，并在下载页或启动器给出容量要求后再次核对；不要只按下载包大小判断安装空间是否足够。\n3. 确认网络连接和设备供电稳定，再开始较大的资源下载。使用移动网络前，先检查自己的流量安排。\n4. 如需登录或绑定账号，先阅读当前平台的账号说明，记录自己选择的登录方式；不要把验证码或密码交给代下载服务。\n5. 遇到下载失败或校验错误时，先记录报错信息，再查看启动器或商店的修复说明；不要为了绕过提示而关闭设备安全防护。\n\n完成这些检查后，再按对应平台的下载说明操作。尚未公布的开放时间、配置、容量和账号互通规则继续以当前下载页及游戏内说明为准。",
+    "summary": "围绕无限大 2027年1月15日全球上线，整理 PS5、PC、Android、iOS 下载、预下载、配置、容量和安全安装入口。",
+    "titleEn": "Ananta Download and Specs Guide: PS5, PC, Android, iOS, Preload and Install Prep",
+    "category": "beginner",
+    "contentEn": "## Ananta Download and Specs Prep\n\nUpdated on 2026-08-26. Ananta is planned for global release on January 15, 2027, on PlayStation 5, PC, Android, and iOS.\n\n### Download routes\n\nBefore launch, prioritize these entries:\n\n1. **PC**: official launcher, official download page, and preload notices.\n2. **Android**: official site, Google Play, or officially confirmed store routes.\n3. **iOS**: App Store reservation and download page.\n4. **PS5**: PlayStation Store page, preload, and regional access.\n\n### Specs and storage\n\nFinal PC specs, mobile device requirements, PS5 package size, and resource downloads still need official confirmation. Prepare storage for an open-world action game, but do not publish community guesses as minimum requirements.\n\n### Safe install rules\n\n- Download only from the official site, official stores, or official test access.\n- Avoid third-party file shares, leaked APKs, and unknown launchers.\n- After preload opens, confirm package size, servers, accounts, and region.\n- Before switching platforms, confirm cross-save and account-linking rules.",
+    "summaryEn": "Download preparation for Ananta global launch on January 15, 2027, covering PS5, PC, Android, iOS, preload, specs, storage, and safe install routes.",
+    "categoryEn": "Beginner",
+    "categoryZh": "新手指南"
+  },
+  {
+    "id": "combat-system-guide",
+    "title": "《无限大》战斗系统详解 — 异能、切换与连携",
+    "titleEn": "Ananta Combat System Guide — Abilities, Switching & Combos",
+    "category": "combat",
+    "categoryZh": "战斗攻略",
+    "categoryEn": "Combat",
+    "summary": "深入了解《无限大》的4人小队切换战斗、异能系统、连携攻击和完美闪避机制。",
+    "summaryEn": "Deep dive into Ananta's 4-person party combat, Esper abilities, combo attacks, and perfect dodge mechanics.",
+    "content": "## 战斗系统概览\n\n《无限大》采用4人小队动作战斗系统，玩家可以在4名异能者之间自由切换。\n\n### 核心机制\n\n1. **异能切换**: 战斗中可随时切换角色，切换时触发入场效果\n2. **完美闪避**: 在敌人攻击瞬间闪避，触发完美闪避获得增益\n3. **连携攻击**: 部分角色的技能可以与队友形成连携\n4. **异能爆发**: 消耗异能释放强力终极技能\n\n### 元素反应\n\n- 混沌 + 涌流 = 湮灭\n- 火花 + 涌流 = 超载\n- 精神 + 混沌 = 共鸣\n- 绽放 + 火花 = 燃烧\n- 虚空 + 任意 = 侵蚀",
+    "contentEn": "## Combat Overview\n\nAnanta features a 4-person action combat system with free character switching.\n\n### Core Mechanics\n\n1. **Esper Switch**: Switch characters freely in combat, triggering entry effects\n2. **Perfect Dodge**: Dodge at the moment of enemy attack to trigger buffs\n3. **Combo Attacks**: Some characters' skills can chain with teammates\n4. **Esper Burst**: Consume Trigger Energy for powerful ultimate skills\n\n### Elemental Reactions\n\n- Chaos + Surge = Annihilation\n- Spark + Surge = Overload\n- Psyche + Chaos = Resonance\n- Bloom + Spark = Combustion\n- Void + Any = Erosion",
+    "tags": [
+      "战斗",
+      "连携",
+      "元素反应",
+      "Combat",
+      "Combo",
+      "Elements"
+    ],
+    "faq": [
+      {
+        "question": "How does the party switching work in combat?",
+        "questionZh": "战斗中小队切换是怎么运作的？",
+        "answer": "You can switch between 4 Espers freely with no cooldown. Switching triggers an entry effect unique to each character.",
+        "answerZh": "可以自由切换4名异能者，没有冷却时间。切换时会触发每个角色独特的入场效果。"
+      },
+      {
+        "question": "What's the best chain combo in the game?",
+        "questionZh": "游戏中最佳的连锁连招是什么？",
+        "answer": "The strongest chain combo involves applying a debuff with your sub-DPS first, then switching to your main DPS during the debuff window for maximum damage. Chaos + Surge (Annihilation) chains are currently the highest damage option.",
+        "answerZh": "最强连锁连招是先用副C施加减益效果，然后在减益窗口期切换主C打出最大伤害。混沌+涌流（湮灭）连锁是当前伤害最高的选择。"
+      },
+      {
+        "question": "How do I trigger a perfect dodge?",
+        "questionZh": "如何触发完美闪避？",
+        "answer": "Dodge at the exact moment an enemy attack is about to hit you — you'll see a brief visual flash as the timing window. Successful perfect dodges grant a temporary damage buff and slow enemies, making it a core mechanic for high-level play.",
+        "answerZh": "在敌人攻击即将命中的瞬间闪避即可触发，成功时会出现短暂视觉闪光提示。完美闪避会获得临时伤害增益并减速敌人，是高级战斗的核心机制。"
+      }
+    ]
+  },
+  {
+    "id": "nova-city-exploration-guide",
+    "title": "新都市探索指南 — 区域、传送与收集",
+    "titleEn": "Nova City Exploration Guide — Districts, Teleport & Collectibles",
+    "category": "exploration",
+    "categoryZh": "探索攻略",
+    "categoryEn": "Exploration",
+    "summary": "全面介绍新都市的各个区域、传送点系统、收集品和隐藏任务。",
+    "summaryEn": "Complete guide to Nova City's districts, teleport system, collectibles, and hidden quests.",
+    "content": "## 新都市概览\n\n新都市是《无限大》的主要探索区域，是一座充满活力的现代都市。城市分为多个风格各异的区域，从繁华的商业中心到废弃的工业区，每个角落都隐藏着等待发现的秘密。\n\n### 移动方式\n\n- **跑酷**: 攀爬墙壁、翻越障碍，自由穿越城市建筑\n- **蛛丝摆荡**: 在高楼间快速摆荡穿梭，是最帅气的移动方式\n- **载具**: 驾驶多种载具在街道穿行，包括摩托车和汽车\n- **滑翔**: 使用滑翔翼从高处起飞，在空中俯瞰城市全景\n\n### 区域系统\n\n新都市分为多个风格各异的区域，每个区域有独特的异常事件和收集品。\n\n#### 核心区域\n- **中央商务区**: 起始区域，高楼林立，适合新手熟悉操作\n- **旧城区**: 街道狭窄，隐藏大量暗巷和秘密通道\n- **科技园区**: 充满未来感，有大量垂直探索内容\n- **港口区**: 海边区域，有独特的天气系统和水面探索\n\n### 探索技巧\n\n1. 优先解锁每个区域的传送点，方便后续快速移动\n2. 夜间会出现白天看不到的特殊NPC和事件\n3. 使用涌流异能可以探测周围的隐藏物品\n4. 每个区域达到100%探索度会获得丰厚额外奖励\n5. 善用地图标记系统规划收集路线，提高效率",
+    "contentEn": "## Nova City Overview\n\nNova City is Ananta's main exploration area — a vibrant modern metropolis divided into multiple themed districts. From bustling commercial centers to abandoned industrial zones, every corner hides secrets waiting to be discovered.\n\n### Movement Options\n\n- **Parkour**: Climb walls, vault obstacles, freely traverse urban architecture\n- **Web-swinging**: Swing between skyscrapers — the most stylish way to travel\n- **Vehicles**: Drive various vehicles through streets, including motorcycles and cars\n- **Gliding**: Launch from heights with glider wings for aerial city views\n\n### District System\n\nNova City is divided into multiple districts with unique styles, each featuring distinct anomaly events and collectibles.\n\n#### Core Districts\n- **Central Business District**: Starting area, skyscrapers everywhere, great for beginners\n- **Old Town**: Narrow streets with hidden alleys and secret passages\n- **Tech Park**: Futuristic feel with extensive vertical exploration\n- **Harbor Zone**: Coastal area with unique weather systems and water exploration\n\n### Exploration Tips\n\n1. Prioritize unlocking teleport points in each district for fast travel\n2. Special NPCs and events appear only at night\n3. Use Surge ability to detect nearby hidden items\n4. 100% exploration completion in each area grants generous bonus rewards\n5. Use the map marker system to plan efficient collection routes",
+    "tags": [
+      "探索",
+      "新都市",
+      "收集",
+      "Exploration",
+      "Nova City"
+    ],
+    "faq": [
+      {
+        "question": "How big is the open world?",
+        "questionZh": "开放世界有多大？",
+        "answer": "Nova City is a dense urban open world with multiple districts, underground areas, and vertical exploration.",
+        "answerZh": "新都市是一个密集的城市开放世界，包含多个区域、地下空间和垂直探索内容。"
+      },
+      {
+        "question": "How do I unlock hidden areas in Nova City?",
+        "questionZh": "如何解锁新都市中的隐藏区域？",
+        "answer": "Most hidden areas unlock through main story progression. Some require collecting specific key items scattered across districts. Using the Surge ability near suspicious walls or objects can reveal invisible entrances.",
+        "answerZh": "大部分隐藏区域通过主线剧情推进解锁。部分需要收集分散在各区域的特定钥匙道具。在可疑墙壁或物体附近使用涌流异能可以发现隐形入口。"
+      },
+      {
+        "question": "What's the best exploration order for new players?",
+        "questionZh": "新手最佳的探索顺序是什么？",
+        "answer": "Start with the Central Business District to learn mechanics, then Old Town for collectibles. Progress the main story to unlock districts naturally — don't rush into higher-level areas. Unlock all teleport points as your first priority in each new zone.",
+        "answerZh": "先从中央商务区开始学习基本机制，然后去旧城区收集物品。跟随主线自然解锁各区域——不要急于进入高等级区域。每个新区域的首要任务是解锁所有传送点。"
+      }
+    ]
+  },
+  {
+    "id": "esper-tier-list-guide",
+    "title": "《无限大》异能者节奏榜 — 全角色强度分析",
+    "titleEn": "Ananta Esper Tier List — Full Character Analysis",
+    "category": "tier-list",
+    "categoryZh": "节奏榜",
+    "categoryEn": "Tier List",
+    "summary": "当前版本所有异能者的强度评级和详细分析，帮助你决定培养优先级。",
+    "summaryEn": "Current version ratings and detailed analysis for all Espers, helping you decide build priority.",
+    "content": "## SS 级 — 必练角色\n\n- **队长** — 混沌主C，灵活多变\n- **艾琳** — 最强治疗，护盾续航\n- **凛果** — 最强增益，全队提升\n\n## S 级 — 强力角色\n\n- **西摩** — 涌流副C，后台减益\n- **泰菲** — 火花主C，独特武器\n- **班西** — 虚空主C，减益爆发\n\n## A 级 — 优秀角色\n\n- **吕凯亚** — 涌流控制，聚怪优秀\n- **迪拉** — 火花追击，连锁高效\n- **机械卡** — 混沌副C，后台减防",
+    "contentEn": "## SS Tier — Must-Build\n\n- **Captain** — Chaos DPS, versatile\n- **Aileen** — Best healer, shield sustain\n- **Ringo** — Best buffer, team-wide boost\n\n## S Tier — Strong\n\n- **Seymour** — Surge sub-DPS, off-field debuffs\n- **Taffy** — Spark DPS, unique weapon\n- **Bansy** — Void DPS, debuff burst\n\n## A Tier — Good\n\n- **Lykaia** — Surge control, excellent grouping\n- **Dila** — Spark follow-up, chain efficiency\n- **Mechanika** — Chaos sub-DPS, off-field DEF shred",
+    "tags": [
+      "节奏榜",
+      "强度",
+      "角色",
+      "Tier List",
+      "Rating"
+    ],
+    "faq": [
+      {
+        "question": "Who should I build first?",
+        "questionZh": "应该先培养谁？",
+        "answer": "Build Captain as your main DPS first, then Aileen for healing. Ringo is the best support to build next.",
+        "answerZh": "优先培养队长作为主C，然后培养艾琳进行治疗。凛果是下一个最值得培养的辅助。"
+      },
+      {
+        "question": "How often does the tier list change?",
+        "questionZh": "节奏榜多久更新一次？",
+        "answer": "The tier list typically shifts with each major version update (every 6-8 weeks). New characters, balance patches, and gear changes can all shake up the rankings. However, SS-tier characters tend to remain strong across multiple patches.",
+        "answerZh": "节奏榜通常在每个大版本更新时变动（约6-8周）。新角色、平衡性调整和装备改动都可能影响排名。不过SS级角色通常在多个版本中保持强势。"
+      },
+      {
+        "question": "Should I only build top-tier Espers?",
+        "questionZh": "我应该只练T0角色吗？",
+        "answer": "Not necessarily. A-tier and even B-tier Espers can be excellent in specific team compositions or against certain bosses. Focus on building a core team first, then expand your roster based on content needs and personal playstyle preference.",
+        "answerZh": "不一定。A级甚至B级异能者在特定队伍搭配或面对特定Boss时也表现出色。先集中练好一支核心队伍，再根据内容需求和个人玩法偏好扩展角色池。"
+      }
+    ]
+  },
+  {
+    "id": "team-building-guide",
+    "title": "《无限大》配队攻略 — 最佳队伍搭配推荐",
+    "titleEn": "Ananta Team Building Guide — Best Party Compositions",
+    "category": "team",
+    "categoryZh": "配队攻略",
+    "categoryEn": "Teams",
+    "summary": "推荐《无限大》各流派最佳配队方案，包含核心输出、辅助和治疗的搭配思路。",
+    "summaryEn": "Recommended best team compositions for all playstyles, including core DPS, support, and healer pairings.",
+    "content": "## 配队原则\n\n《无限大》的队伍由4名异能者组成，合理的阵容搭配是通关高难度内容的关键。通常搭配为：\n\n- 1名主C — 负责主要输出伤害\n- 1名副C/控制 — 补充伤害或控制敌人\n- 1名增益辅助 — 为全队提供增益效果\n- 1名治疗/护盾 — 维持队伍生存能力\n\n### 属性搭配要点\n\n- 队伍中至少包含两种不同属性以触发属性反应\n- 避免重复定位（如两个纯治疗角色）\n- 根据敌人属性灵活调整阵容克制关系\n- 注意角色间的技能协同和连携效果\n\n## 推荐队伍\n\n### 混沌核心队\n队长 + 西摩 + 凛果 + 艾琳\n\n- 队长作为混沌主C提供稳定输出\n- 西摩在后台提供涌流减益\n- 凛果全队增益大幅提升整体伤害\n- 艾琳保证队伍续航\n\n### 火花冲能队\n泰菲 + 迪拉 + 凛果 + 艾琳\n\n- 泰菲和迪拉的火花属性形成强力连锁\n- 凛果提升全队伤害上限\n- 艾琳提供治疗和护盾\n\n### 虚空暗杀队\n班西 + 西摩 + 凛果 + 艾琳\n\n- 班西虚空属性造成强力减益后爆发\n- 西摩补充涌流减益效果\n- 双减益叠加让敌人攻防大幅下降\n\n## 通用配队思路\n\n1. 确定队伍核心属性方向（如超载、控制、召唤）\n2. 选择对应属性的主C角色\n3. 搭配能触发属性反应的副C\n4. 补充增益辅助和治疗位\n5. 根据具体关卡调整控制或防御需求",
+    "contentEn": "## Team Building Principles\n\nAnanta teams consist of 4 Espers, and smart composition is key to clearing high-difficulty content. The typical setup is:\n\n- 1 Main DPS — Responsible for primary damage output\n- 1 Sub-DPS / Control — Supplemental damage or crowd control\n- 1 Buffer — Provides team-wide buffs\n- 1 Healer / Shield — Maintains team survivability\n\n### Attribute Synergy Tips\n\n- Include at least two different attributes to trigger reactions\n- Avoid role overlap (e.g., two pure healers)\n- Adjust your lineup based on enemy attribute weaknesses\n- Pay attention to skill synergy and combo effects between characters\n\n## Recommended Teams\n\n### Chaos Core\nCaptain + Seymour + Ringo + Aileen\n\n- Captain as Chaos DPS provides consistent damage\n- Seymour contributes Surge debuffs from off-field\n- Ringo dramatically boosts overall team damage\n- Aileen ensures team sustain\n\n### Spark Overcharge\nTaffy + Dila + Ringo + Aileen\n\n- Taffy and Dila's Spark attribute creates powerful chains\n- Ringo raises the team's damage ceiling\n- Aileen provides healing and shields\n\n### Void Assassin\nBansy + Seymour + Ringo + Aileen\n\n- Bansy applies Void debuffs before bursting\n- Seymour adds Surge debuffs on top\n- Dual debuffs massively reduce enemy offense and defense\n\n## General Team-Building Approach\n\n1. Decide your core attribute direction (Overload, Control, Summon, etc.)\n2. Pick a main DPS matching that attribute\n3. Add a sub-DPS that triggers attribute reactions\n4. Fill in buffer and healer slots\n5. Adjust for specific stage needs (more control or defense)",
+    "tags": [
+      "配队",
+      "队伍",
+      "搭配",
+      "Teams",
+      "Party"
+    ],
+    "faq": [
+      {
+        "question": "What is the best team composition?",
+        "questionZh": "最佳配队是什么？",
+        "answer": "The most versatile team is Captain + Seymour + Ringo + Aileen, covering all roles effectively.",
+        "answerZh": "最通用的队伍是队长 + 西摩 + 凛果 + 艾琳，能覆盖所有职能。"
+      },
+      {
+        "question": "What's the minimum needed for a viable team?",
+        "questionZh": "组建一个能用的队伍最低需要什么？",
+        "answer": "You need at least one DPS, one healer, and two flex picks. Even a simple setup of DPS + off-attribute sub-DPS + free healer + any buffer can clear most mid-game content. Focus on attribute synergy over individual character rarity.",
+        "answerZh": "至少需要一个主C、一个治疗和两个灵活位。即使简单的搭配如主C+不同属性副C+免费治疗+任意增益辅助也能通关大部分中期内容。注重属性协同比追求单角色稀有度更重要。"
+      },
+      {
+        "question": "How do I counter specific elements?",
+        "questionZh": "如何克制特定属性？",
+        "answer": "Use the attribute reaction chart to your advantage — for example, Void weakens enemy ATK and DEF, making it strong against aggressive bosses. Build a diverse roster with at least two attribute types so you can swap team members to exploit enemy weaknesses in different encounters.",
+        "answerZh": "善用属性反应表——例如虚空能削弱敌人攻防，对付攻击型Boss特别有效。培养至少两种属性的角色，这样可以根据不同敌人的弱点灵活调整队伍成员。"
+      }
+    ]
+  },
+  {
+    "id": "esper-progression-guide",
+    "title": "异能者养成完全指南",
+    "titleEn": "Complete Esper Progression Guide",
+    "category": "progression",
+    "categoryZh": "进阶攻略",
+    "categoryEn": "Progression",
+    "summary": "异能者从零到毕业的养成路线，包括等级、技能、异能强化和装备优先级。",
+    "summaryEn": "Complete Esper building roadmap from zero to endgame, including level, skills, ability upgrades, and gear priorities.",
+    "content": "## 异能者养成完全指南\n\n### 一、养成优先级\n\n1. **等级** → 2. **异能觉醒** → 3. **核心技能** → 4. **装备** → 5. **词条优化**\n\n### 二、等级与突破\n\n- 异能者最高等级随账号等级解锁\n- 突破需要「共鸣碎片」（日常副本）+ 属性材料（异象讨伐）\n- 优先将主C升满，辅助次之\n- 突破不仅提升属性，还解锁技能等级上限\n\n### 三、异能觉醒\n\n- 每个异能者有独特的觉醒路线\n- 觉醒材料通过「异象研究」获取\n- **核心觉醒**优先解锁（大幅提升角色机制）\n- 觉醒分3阶段，每阶段有分支选择\n\n### 四、技能升级优先级\n\n**输出异能者**\n1. 异能技（核心输出技能）\n2. 终结技（爆发大招）\n3. 被动技能\n4. 普通攻击\n\n**辅助异能者**\n1. 增益/减益技能\n2. 治疗技能\n3. 被动技能\n4. 普通攻击\n\n### 五、资源规划\n\n| 阶段 | 体力分配 | 重点 |\n|------|----------|------|\n| 前期 | 突破材料70% + 金币30% | 快速提升等级 |\n| 中期 | 觉醒材料50% + 装备50% | 核心机制成型 |\n| 后期 | 装备优化80% + 其他20% | 追求毕业词条 |",
+    "contentEn": "## Complete Esper Progression Guide\n\n### 1. Priority Order\n\n1. **Level** → 2. **Ability Awakening** → 3. **Core Skills** → 4. **Equipment** → 5. **Stat Optimization**\n\n### 2. Level & Ascension\n\n- Max Esper level unlocks with account level\n- Ascension needs Resonance Shards (daily dungeons) + attribute materials (Anomaly Hunts)\n- Prioritize maxing your DPS, supports second\n- Ascension boosts stats AND raises skill level caps\n\n### 3. Ability Awakening\n\n- Each Esper has a unique awakening tree\n- Awakening materials from Anomaly Research\n- **Core awakening** first (massively improves mechanics)\n- 3 stages per awakening, each with branching choices\n\n### 4. Skill Upgrade Priority\n\n**DPS Espers**\n1. Ability Skill (core damage)\n2. Ultimate (burst)\n3. Passive\n4. Normal Attack\n\n**Support Espers**\n1. Buff/Debuff skill\n2. Healing skill\n3. Passive\n4. Normal Attack\n\n### 5. Resource Planning\n\n| Phase | Stamina Split | Focus |\n|-------|--------------|-------|\n| Early | Ascension 70% + Gold 30% | Fast leveling |\n| Mid | Awakening 50% + Gear 50% | Core mechanics |\n| Late | Gear optimization 80% + Other 20% | Perfect stats |",
+    "tags": [
+      "养成",
+      "异能者",
+      "规划",
+      "Progression",
+      "Esper",
+      "Building"
+    ],
+    "faq": [
+      {
+        "question": "Which Esper should I max first?",
+        "questionZh": "先满练哪个异能者？",
+        "answer": "Always max your main DPS Esper first — level, awakening, and core skills. Then build your primary support. A fully built DPS carries all content.",
+        "answerZh": "优先满练主C异能者——等级、觉醒和核心技能。然后练主力支援。一个完全成型的输出角色能打通所有内容。"
+      },
+      {
+        "question": "What should I prioritize first: level, skills, or gear?",
+        "questionZh": "等级、技能和装备哪个优先？",
+        "answer": "Follow this order: Level > Ability Awakening > Core Skills > Gear. Levels provide the biggest raw stat boost and unlock content. Skills and awakening define your playstyle. Gear optimization is the final polish for endgame content.",
+        "answerZh": "按这个顺序：等级 > 异能觉醒 > 核心技能 > 装备。等级提供最大的基础属性提升并解锁内容。技能和觉醒决定玩法风格。装备优化是毕业前的最后打磨。"
+      },
+      {
+        "question": "Should I spread resources across multiple Espers?",
+        "questionZh": "应该把资源分散给多个异能者吗？",
+        "answer": "No — concentrate resources on one core team of 4 Espers first. Spreading resources too thin leaves your entire roster underpowered. Only start building additional characters after your main team is fully built and you have surplus materials.",
+        "answerZh": "不建议——先集中资源培养一支4人核心队伍。资源分散会导致整体实力不足。只有当核心队伍完全成型且有剩余材料后，再开始培养额外角色。"
+      }
+    ]
+  },
+  {
+    "id": "anomaly-attribute-guide",
+    "title": "异能属性与搭配攻略",
+    "titleEn": "Anomaly Attributes & Combination Guide",
+    "category": "combat",
+    "categoryZh": "战斗攻略",
+    "categoryEn": "Combat",
+    "summary": "详解无限大的6种异能属性，包括属性反应、最佳搭配和实战运用。",
+    "summaryEn": "Complete guide to Ananta's 6 anomaly attributes including reactions, best combos, and combat applications.",
+    "content": "## 异能属性与搭配攻略\n\n### 一、6种异能属性\n\n| 属性 | 特点 | 代表效果 |\n|------|------|----------|\n| 混沌 | 高爆发 | 侵蚀debuff |\n| 精神 | 控制 | 精神干扰 |\n| 火花 | 持续伤害 | 点燃效果 |\n| 涌流 | 治疗/增益 | 回复+净化 |\n| 绽放 | 召唤/辅助 | 生成造物 |\n| 虚空 | 减益 | 虚弱debuff |\n\n### 二、属性反应\n\n**超载反应**\n- 混沌 + 火花 → 超载爆发，高额范围伤害\n- 适合清理密集敌人\n\n**干扰反应**\n- 精神 + 涌流 → 精神共鸣，全队增益\n- 适合长时间Boss战\n\n**绽放反应**\n- 绽放 + 任意属性 → 根据搭配产生不同效果\n- 最灵活的反应类型\n\n**虚蚀反应**\n- 虚空 + 混沌 → 虚蚀，同时削弱敌人攻防\n- 适合高难度内容\n\n### 三、推荐搭配\n\n1. **超载队**：混沌主C + 火花副C + 涌流治疗\n2. **控制队**：精神控制 + 虚空减益 + 任意输出\n3. **召唤队**：绽放召唤 + 涌流治疗 + 混沌输出\n4. **全能队**：涌流 + 绽放 + 混沌，攻守兼备",
+    "contentEn": "## Anomaly Attributes & Combination Guide\n\n### 1. Six Anomaly Attributes\n\n| Attribute | Trait | Key Effect |\n|-----------|-------|------------|\n| Chaos | Burst damage | Erosion debuff |\n| Psyche | Control | Mental disruption |\n| Spark | Sustained DMG | Ignite effect |\n| Surge | Heal/Buff | Recovery + cleanse |\n| Bloom | Summon/Support | Create constructs |\n| Void | Debuff | Weakness debuff |\n\n### 2. Attribute Reactions\n\n**Overload**\n- Chaos + Spark → Overload burst, high AoE damage\n- Great for dense enemy groups\n\n**Resonance**\n- Psyche + Surge → Mental resonance, team-wide buff\n- Ideal for prolonged boss fights\n\n**Bloom**\n- Bloom + any → Different effects based on combination\n- Most flexible reaction type\n\n**Void Erosion**\n- Void + Chaos → Void erosion, reduces enemy ATK and DEF\n- Best for high-difficulty content\n\n### 3. Recommended Combinations\n\n1. **Overload**: Chaos DPS + Spark sub-DPS + Surge healer\n2. **Control**: Psyche control + Void debuff + any DPS\n3. **Summon**: Bloom summoner + Surge healer + Chaos DPS\n4. **All-rounder**: Surge + Bloom + Chaos, balanced offense/defense",
+    "tags": [
+      "异能",
+      "属性",
+      "搭配",
+      "Anomaly",
+      "Attribute",
+      "Combo"
+    ],
+    "faq": [
+      {
+        "question": "Which attribute is strongest?",
+        "questionZh": "哪种异能属性最强？",
+        "answer": "Chaos has the highest raw damage for PvE. Psyche is strongest for PvP control. For balanced play, Surge + Bloom offers the most flexibility.",
+        "answerZh": "混沌在PvE中伤害最高。精神在PvP控制中最强。综合来看，涌流+绽放灵活性最高。"
+      },
+      {
+        "question": "Which attribute reaction deals the most damage?",
+        "questionZh": "哪种属性反应伤害最高？",
+        "answer": "Overload (Chaos + Spark) currently deals the highest burst AoE damage, making it ideal for clearing waves. For single-target boss fights, Void Erosion (Void + Chaos) provides the best sustained damage amplification by shredding enemy DEF.",
+        "answerZh": "超载（混沌+火花）目前拥有最高的爆发范围伤害，非常适合清怪。对于单体Boss战，虚蚀（虚空+混沌）通过削减防御提供最佳的持续伤害增幅。"
+      },
+      {
+        "question": "Can one Esper use two different attributes?",
+        "questionZh": "一个异能者能使用两种属性吗？",
+        "answer": "Each Esper has one primary attribute that defines their core abilities. However, some Espers have secondary effects that interact with other attributes through their passive skills or awakening tree. You still need team composition to trigger most attribute reactions.",
+        "answerZh": "每个异能者有一个主要属性决定核心技能。但部分异能者通过被动技能或觉醒路线能产生与其他属性的交互效果。大部分属性反应仍需要通过队伍搭配来触发。"
+      }
+    ]
+  },
+  {
+    "id": "gear-system-guide",
+    "title": "装备系统完全指南",
+    "titleEn": "Complete Gear System Guide",
+    "category": "equipment",
+    "categoryZh": "装备攻略",
+    "categoryEn": "Equipment",
+    "summary": "无限大装备系统详解，包括装备类型、词条选择和刷取策略。",
+    "summaryEn": "Complete Ananta gear guide covering equipment types, stat selection, and farming strategy.",
+    "content": "## 装备系统完全指南\n\n### 一、装备类型\n\n| 部位 | 主属性范围 | 核心作用 |\n|------|-----------|----------|\n| 异能核心 | 攻击%/异能伤害% | 主C核心装备 |\n| 防护外壳 | 防御%/伤害减免 | 坦克位关键 |\n| 感知模块 | 暴击率/暴击伤害 | 输出必备 |\n| 动力单元 | 速度/能量回复 | 决定行动顺序 |\n| 增幅芯片 | 属性精通/效果命中 | 反应队核心 |\n\n### 二、词条优先级\n\n**输出型**：暴击率 > 暴击伤害 > 攻击力% > 异能伤害\n**辅助型**：速度 > 能量回复 > 生命% > 效果命中\n**坦克型**：防御% > 伤害减免 > 生命% > 效果抵抗\n\n### 三、套装效果\n\n- 2件套：基础属性加成\n- 4件套：强力特殊效果（通常比2+2强10-15%）\n- 推荐先用2+2过渡，再替换为4件套\n\n### 四、刷取路线\n\n1. **前期**：散件凑主属性正确即可\n2. **中期**：刷2+2过渡套装（约2周可成型）\n3. **后期**：追求4件套+极品副词条\n\n### 五、强化策略\n\n- 只强化4副词条起步的装备\n- +6测试：歪2次以上就弃\n- 暴击比例保持1:2（暴击率:暴击伤害）\n- 集中资源强化主C装备",
+    "contentEn": "## Complete Gear System Guide\n\n### 1. Equipment Types\n\n| Slot | Main Stat Range | Core Role |\n|------|----------------|----------|\n| Anomaly Core | ATK%/Anomaly DMG% | DPS core |\n| Protection Shell | DEF%/DMG Reduction | Tank key |\n| Perception Module | CRIT Rate/CRIT DMG | DPS essential |\n| Power Unit | SPD/Energy Regen | Determines turn order |\n| Amplifier Chip | Attribute Mastery/Effect Hit | Reaction team core |\n\n### 2. Stat Priority\n\n**DPS**: CRIT Rate > CRIT DMG > ATK% > Anomaly DMG\n**Support**: SPD > Energy Regen > HP% > Effect Hit\n**Tank**: DEF% > DMG Reduction > HP% > Effect Resist\n\n### 3. Set Bonuses\n\n- 2pc: Base stat bonus\n- 4pc: Powerful special effect (usually 10-15% stronger than 2+2)\n- Start with 2+2 transition, then upgrade to 4pc\n\n### 4. Farming Route\n\n1. **Early**: Use random pieces with correct main stats\n2. **Mid**: Farm 2+2 sets (~2 weeks to build)\n3. **Late**: Pursue 4pc + perfect substats\n\n### 5. Enhancement Strategy\n\n- Only enhance gear with 4 starting substats\n- Test at +6: Scrap if 2+ bad rolls\n- Maintain 1:2 CRIT ratio\n- Concentrate resources on DPS gear",
+    "tags": [
+      "装备",
+      "词条",
+      "强化",
+      "Gear",
+      "Stats",
+      "Enhancement"
+    ],
+    "faq": [
+      {
+        "question": "When should I start farming gear?",
+        "questionZh": "什么时候开始刷装备？",
+        "answer": "Start farming seriously after your main DPS is max level with abilities unlocked. Before that, use quest/event gear as placeholders.",
+        "answerZh": "主C满级且觉醒后再开始集中刷装备。之前用任务和活动送的散件过渡。"
+      },
+      {
+        "question": "Is 4pc set always better than 2+2?",
+        "questionZh": "4件套一定比2+2好吗？",
+        "answer": "Not always. 4pc sets offer stronger effects but can be harder to farm with good substats. A well-rolled 2+2 combination with excellent substats can outperform a mediocre 4pc. Use 2+2 during mid-game and transition to 4pc once you have pieces with strong substats.",
+        "answerZh": "不一定。4件套效果更强但更难刷到好副词条。副词条优秀的2+2组合可能超过副词条一般的4件套。中期用2+2过渡，等刷到副词条好的散件再转为4件套。"
+      }
+    ]
+  },
+  {
+    "id": "nova-city-advanced-guide",
+    "title": "新都市进阶探索攻略",
+    "titleEn": "Advanced Nova City Exploration Guide",
+    "category": "exploration",
+    "categoryZh": "探索攻略",
+    "categoryEn": "Exploration",
+    "summary": "新都市进阶探索指南，包括隐藏区域、秘密任务和收集品全攻略。",
+    "summaryEn": "Advanced Nova City exploration with hidden areas, secret missions, and full collectible guide.",
+    "content": "## 新都市进阶探索攻略\n\n### 一、隐藏区域解锁\n\n新都市有多个隐藏区域，需要特定条件解锁：\n\n- **地下管网**：完成主线第三章后自动解锁\n- **废弃实验室**：收集3把钥匙（分散在不同区域）\n- **天空花园**：完成所有悬赏任务后开启\n- **时空裂缝**：异能等级达到要求后出现\n\n### 二、收集品类型\n\n| 收集品 | 用途 | 数量 |\n|--------|------|------|\n| 异能碎片 | 提升账号属性 | 120+\n| 记忆胶囊 | 解锁角色背景故事 | 50+\n| 共鸣水晶 | 兑换稀有材料 | 每周刷新 |\n| 暗号碎片 | 解锁隐藏任务 | 20+\n\n### 三、秘密任务\n\n1. **暗巷传闻**：在特定时间段访问NPC触发\n2. **异象残响**：使用特定异能感知隐藏线索\n3. **都市传说**：收集5个相关物品后触发\n4. **时空悖论**：需要回到特定时间节点完成\n\n### 四、探索效率技巧\n\n- 优先解锁所有传送点\n- 使用涌流异能探测隐藏物品\n- 夜间部分NPC和事件才会出现\n- 每个区域100%探索度有额外奖励\n- 使用地图标记系统规划路线",
+    "contentEn": "## Advanced Nova City Exploration Guide\n\n### 1. Hidden Area Unlocks\n\nNova City has multiple hidden areas requiring specific conditions:\n\n- **Underground Network**: Auto-unlocks after Chapter 3 main story\n- **Abandoned Lab**: Collect 3 keys scattered across areas\n- **Sky Garden**: Opens after completing all bounty missions\n- **Space-Time Rifts**: Appear when Anomaly level requirement is met\n\n### 2. Collectible Types\n\n| Collectible | Purpose | Count |\n|-------------|---------|-------|\n| Anomaly Shards | Boost account stats | 120+ |\n| Memory Capsules | Unlock character backstories | 50+ |\n| Resonance Crystals | Exchange for rare materials | Weekly reset |\n| Cipher Fragments | Unlock hidden missions | 20+ |\n\n### 3. Secret Missions\n\n1. **Alley Rumors**: Visit NPCs at specific times\n2. **Anomaly Echoes**: Use specific abilities to detect hidden clues\n3. **Urban Legends**: Triggered after collecting 5 related items\n4. **Temporal Paradox**: Requires returning to specific time nodes\n\n### 4. Exploration Efficiency Tips\n\n- Unlock all teleport points first\n- Use Surge ability to detect hidden items\n- Some NPCs and events only appear at night\n- 100% exploration in each area gives bonus rewards\n- Use the map marker system to plan routes",
+    "tags": [
+      "探索",
+      "收集",
+      "隐藏",
+      "Exploration",
+      "Collection",
+      "Hidden"
+    ],
+    "faq": [
+      {
+        "question": "How to find all hidden areas?",
+        "questionZh": "怎么找到所有隐藏区域？",
+        "answer": "Progress the main story first — most areas unlock naturally. Use Surge ability to detect invisible entrances. Look for environmental hints like cracks in walls or unusual lighting.",
+        "answerZh": "先推进主线——大部分区域会自然解锁。用涌流异能探测隐形入口。注意环境提示如墙壁裂缝或异常光线。"
+      },
+      {
+        "question": "How to find all collectibles efficiently?",
+        "questionZh": "如何高效找到所有收集品？",
+        "answer": "Use the map marker system to tag collectibles as you find them. Prioritize Anomaly Shards first since they permanently boost account stats. Visit each district at both day and night to catch time-sensitive items. The Surge detection ability reveals hidden collectibles within a radius.",
+        "answerZh": "善用地图标记系统标记已发现的收集品。优先收集异能碎片，因为它们永久提升账号属性。白天和晚上都去每个区域看看，部分收集品有时间限制。涌流探测能力可以发现一定范围内的隐藏收集品。"
+      },
+      {
+        "question": "Do hidden areas and collectibles reset?",
+        "questionZh": "隐藏区域和收集品会重置吗？",
+        "answer": "One-time collectibles like Anomaly Shards and Memory Capsules do not reset. However, Resonance Crystals in each area respawn weekly. Hidden areas remain unlocked once discovered, so you can revisit them anytime.",
+        "answerZh": "异能碎片和记忆胶囊等一次性收集品不会重置。但每个区域的共鸣水晶每周刷新。隐藏区域一旦发现后永久解锁，可以随时再次进入。"
+      }
+    ]
+  },
+  {
+    "id": "pvp-arena-guide",
+    "title": "竞技场PVP攻略",
+    "titleEn": "PvP Arena Guide",
+    "category": "combat",
+    "categoryZh": "战斗攻略",
+    "categoryEn": "Combat",
+    "summary": "无限大PVP竞技场攻略，包括阵容策略、Ban/Pick思路和排名技巧。",
+    "summaryEn": "Ananta PvP arena guide with team strategy, ban/pick thinking, and ranking tips.",
+    "content": "## 竞技场PVP攻略\n\n### 一、竞技场基础\n\n- 每赛季持续4周\n- 积分制：胜利+分，失败-分\n- 段位奖励：青铜→白银→黄金→铂金→钻石\n- 每场Ban 2个角色，Pick 4v4\n\n### 二、Ban/Pick策略\n\n**优先Ban**\n1. 当前版本T0角色（影响平衡的角色）\n2. 你队伍最怕的克制角色\n3. 高出场率的万金油角色\n\n**Pick思路**\n1. 先选核心角色（确定队伍方向）\n2. 补充控制或治疗\n3. 最后选反制角色\n4. 保持队伍元素多样性\n\n### 三、PVP阵容推荐\n\n**控制流**\n- 精神控制 + 虚空减益 + 涌流治疗 + 混沌输出\n- 通过控制链限制对手行动\n\n**速攻流**\n- 混沌爆发 + 火花点燃 + 高速辅助\n- 争取前2回合结束战斗\n\n**消耗流**\n- 绽放召唤 + 涌流治疗 + 虚空减益\n- 通过召唤物和持续恢复消耗对手\n\n### 四、排名技巧\n\n1. 赛季初段位波动大，中旬再冲分\n2. 观察对手阵容选择克制策略\n3. 速度属性在PVP中极为重要\n4. 保留大招给关键时刻翻盘",
+    "contentEn": "## PvP Arena Guide\n\n### 1. Arena Basics\n\n- Each season lasts 4 weeks\n- Point system: Win +points, Lose -points\n- Rank rewards: Bronze → Silver → Gold → Platinum → Diamond\n- Each match: Ban 2 characters, Pick 4v4\n\n### 2. Ban/Pick Strategy\n\n**Priority Bans**\n1. Current T0 meta characters\n2. Characters that counter your team hardest\n3. High-pick-rate universal characters\n\n**Pick Thinking**\n1. Pick core character first (determines team direction)\n2. Add control or healing\n3. Last pick for counter\n4. Maintain attribute diversity\n\n### 3. PvP Team Recommendations\n\n**Control Team**\n- Psyche control + Void debuff + Surge healer + Chaos DPS\n- Lock down opponents with control chains\n\n**Speed Rush**\n- Chaos burst + Spark ignite + High-speed support\n- Try to end fights in first 2 turns\n\n**Attrition Team**\n- Bloom summon + Surge heal + Void debuff\n- Wear down opponents with summons and sustain\n\n### 4. Ranking Tips\n\n1. Early season has high volatility, push rank mid-season\n2. Observe opponent lineup and pick counters\n3. Speed stat is extremely important in PvP\n4. Save ultimate for clutch moments",
+    "tags": [
+      "PVP",
+      "竞技场",
+      "阵容",
+      "Arena",
+      "PvP",
+      "Teams"
+    ],
+    "faq": [
+      {
+        "question": "Is PvP necessary for progression?",
+        "questionZh": "PVP是必须的吗？",
+        "answer": "PvP is optional but offers unique rewards including exclusive titles and gear. You can enjoy the full PvE experience without PvP, but it's worth trying for the additional resources.",
+        "answerZh": "PVP是可选的但提供独特奖励包括限定称号和装备。不PVP也能享受完整PVE体验，但值得尝试获取额外资源。"
+      },
+      {
+        "question": "What's the best PvP strategy for beginners?",
+        "questionZh": "新手最佳的PVP策略是什么？",
+        "answer": "Start with a control-focused team (Psyche + Void) to slow the pace and give yourself time to learn opponent patterns. Focus on survival first — bring a strong healer like Aileen. Avoid aggressive speed comps until you understand the meta and common strategies.",
+        "answerZh": "从控制流队伍（精神+虚空）开始，放慢节奏给自己学习对手模式的时间。先注重生存——带一个强力治疗如艾琳。在了解环境和常见策略之前，避免使用速攻流阵容。"
+      }
+    ]
+  },
+  {
+    "id": "gacha-strategy-guide",
+    "title": "无限大无抽卡与商业模式 FAQ：角色获取、外观付费、通行证和 2027 上线前事实核查",
+    "titleEn": "Ananta No-Gacha and Monetization FAQ: Character Acquisition, Cosmetics, Passes, and 2027 Launch Checks",
+    "category": "system",
+    "categoryZh": "系统攻略",
+    "categoryEn": "System",
+    "summary": "把旧的抽卡疑问改成无抽卡事实核查：角色获取、外观付费、通行证、付费是否影响强度和上线前仍待确认事项。",
+    "summaryEn": "A no-gacha fact-check FAQ for character acquisition, cosmetics, passes, paid power, and pre-launch items still pending confirmation.",
+    "content": "## 先看结论\n\n无限大 / Ananta 当前不应再按传统抽卡游戏写。2026-08-31 这一轮内容应围绕 no-gacha、角色获取、外观付费、通行证、付费是否影响强度和 2027年1月15日上线准备做事实核查。\n\n## 现在可以怎么写\n\n| 用户问题 | 安全回答 |\n|---|---|\n| 有抽卡吗 | 按官方 no-gacha / 非抽卡角色获取方向说明 |\n| 角色怎么获得 | 等官方最终角色获取规则，不补写卡池和保底 |\n| 会卖什么 | 可以关注 cosmetics、外观、通行证等方向，但细节等公告 |\n| 付费影响强度吗 | 不能提前下结论，等正式商业化说明 |\n| Steam / Xbox 有吗 | 当前不作为确认平台，除非官方补充 |\n\n## 不再使用的旧口径\n\n以下内容不要继续出现在 Ananta 页面里：SSR 概率、限定祈愿、常驻祈愿、武器池、软保底、硬保底、大保底、80-90 抽规划。这些属于旧模板或其他游戏逻辑，会误导用户。\n\n## 上线前继续跟踪\n\n1. 角色获取是否完全来自剧情、活动或其他玩法。\n2. 外观、载具、家具、通行证是否付费。\n3. 付费内容是否影响战斗强度或 PvP。\n4. PS5、PC、Android、iOS 的账号互通。\n5. 预下载、容量、配置和地区开服时间。\n\n## 推荐阅读\n\n- /ananta/version：2027年1月15日上线准备。\n- /ananta/download：PS5、PC、Android、iOS 下载和预下载。\n- /ananta/guides/release-date-beta-pc-faq：上线日期、平台和测试资格。\n- /ananta/guides/gameplay-city-no-gacha-comparison-faq：重霄、城市开放世界和 no-gacha 理解。",
+    "contentEn": "## Quick answer\n\nAnanta should not be written as a traditional gacha game. The August 31 content pass should frame it around no-gacha positioning, character acquisition, cosmetics, passes, paid-power questions, and January 15, 2027 launch preparation.\n\n## Safe wording\n\n| User question | Safe answer |\n|---|---|\n| Is there gacha? | Use official no-gacha / non-gacha character-acquisition wording |\n| How are characters obtained? | Wait for final official acquisition rules; do not invent banners or pity |\n| What is monetized? | Watch cosmetics, appearances, passes, or similar systems, but wait for official details |\n| Does payment affect power? | Do not conclude before official monetization details |\n| Steam / Xbox? | Do not treat them as confirmed unless official updates add them |\n\n## Retire this old wording\n\nDo not use SSR rates, limited wishes, standard banners, weapon banners, soft pity, hard pity, 50/50 guarantees, or 80-90 pull planning for Ananta. Those are old template assumptions and can mislead users.\n\n## Track before launch\n\nCharacter acquisition, cosmetics, vehicles, housing, passes, paid power, cross-save, preload, file size, specs, and regional launch times still need official confirmation.",
+    "tags": [
+      "no gacha",
+      "monetization",
+      "character acquisition",
+      "cosmetics",
+      "battle pass",
+      "release date",
+      "2027"
+    ],
+    "faq": [
+      {
+        "question": "Is Ananta a gacha game?",
+        "questionZh": "无限大是抽卡游戏吗？",
+        "questionJa": "Anantaはガチャゲームですか？",
+        "answer": "Current positioning should be handled as no-gacha / non-gacha character acquisition, with final monetization details pending official notices.",
+        "answerZh": "当前应按 no-gacha / 非抽卡角色获取方向处理，最终商业化细节等官方公告。",
+        "answerJa": "現在はガチャなし / 非ガチャのキャラ入手として扱い、収益モデルの詳細は公式告知を待ちます。"
+      },
+      {
+        "question": "Should Ananta pages mention pity or SSR rates?",
+        "questionZh": "无限大页面要写保底或 SSR 概率吗？",
+        "questionJa": "Anantaページに天井やSSR確率を書くべきですか？",
+        "answer": "No. Do not publish pity, banner, or SSR-rate assumptions unless official systems introduce them.",
+        "answerZh": "不要。除非官方系统明确引入，否则不写保底、卡池或 SSR 概率假设。",
+        "answerJa": "いいえ。公式システムが明示しない限り、天井、バナー、SSR確率の仮定は掲載しません。"
+      }
+    ],
+    "titleJa": "Ananta ガチャなし・収益モデルFAQ：キャラ入手、外観課金、パス、2027配信前確認",
+    "summaryJa": "ガチャなし、キャラ入手、外観課金、パス、課金影響、配信前の未確認事項を整理します。",
+    "contentJa": "## 先に結論\n\nAnanta は従来型のガチャゲームとして書かないでください。2026年8月31日の更新では、ガチャなし、キャラ入手、外観課金、パス、課金が強さに影響するか、2027年1月15日の配信準備を事実確認として扱います。\n\n## 安全な書き方\n\nキャラ入手、収益モデル、外観、パス、Steam/Xbox対応は公式の最終告知を基準にします。SSR確率、限定祈願、武器バナー、天井、80-90連計画は公式発表がない限り使いません。",
+    "date": "2026-08-31"
+  },
+  {
+    "id": "version-roadmap-guide",
+    "title": "无限大版本路线图：2027年1月15日全球上线与后续更新观察",
+    "titleEn": "Ananta Version Roadmap: January 15 2027 Global Launch and Update Watch",
+    "category": "version",
+    "categoryZh": "版本攻略",
+    "categoryEn": "Version Guide",
+    "summary": "无限大版本路线图更新为 2027年1月15日全球上线准备，覆盖已确认平台、上线前关注点和后续版本观察。",
+    "summaryEn": "Ananta roadmap refreshed for the January 15, 2027 global launch, confirmed platforms, pre-launch checks, and future update watch.",
+    "content": "## 无限大版本路线图与上线前瞻\n\n信息更新：2026-08-26。官方站与 gamescom 2026 期间公开信息显示，Ananta / 无限大计划于 2027-01-15 全球上线，平台为 PlayStation 5、PC、Android 和 iOS。\n\n### 一、当前阶段\n\n- 全球上线日期：2027年1月15日。\n- 已确认平台：PlayStation 5、PC、Android、iOS。\n- 重点城市识别：重霄 / Chongxiao。\n- 搜索重点：release date、download、PS5、PC、mobile、no gacha、gameplay、beta。\n\n### 二、上线前优先关注\n\n| 节点 | 需要确认什么 | 优先级 |\n|------|------|------|\n| 预下载 | PC/移动端/PS5 是否开放预载、包体大小 | 最高 |\n| 平台商店 | PS5、iOS、Android 页面与地区开放情况 | 最高 |\n| PC 配置 | 最低/推荐配置、启动器和账号登录 | 高 |\n| beta | 是否还有测试资格或最终测试 | 中 |\n| 商业模式 | no-gacha 角色获取、皮肤/通行证等付费细节 | 高 |\n\n### 三、内容更新建议\n\n1. /ananta/version 放置 2027年1月15日的版本状态。\n2. /ananta/download 承接 PS5、PC、Android、iOS 和预下载搜索。\n3. /ananta/guides/release-date-beta-pc-faq 统一回答 release date、beta 和平台边界。\n4. /ananta/guides/gameplay-city-no-gacha-comparison-faq 承接 gameplay、城市开放世界和 no-gacha 搜索。\n\n### 四、仍待官方确认的信息\n\n- 各地区准确开服时间。\n- 预下载开启时间和完整包体大小。\n- PC 最低/推荐配置。\n- 账号互通、跨平台存档和服务器规则。\n- no-gacha 下的长期商业化细节。",
+    "contentEn": "## Ananta Version Roadmap and Launch Preview\n\nUpdated on 2026-08-26. Official site and gamescom 2026 coverage list Ananta for a global launch on January 15, 2027, on PlayStation 5, PC, Android, and iOS.\n\n### 1. Current stage\n\n- Global launch date: January 15, 2027.\n- Confirmed platforms: PlayStation 5, PC, Android, and iOS.\n- Key city signal: Chongxiao.\n- Search focus: release date, download, PS5, PC, mobile, no gacha, gameplay, and beta.\n\n### 2. Pre-launch priorities\n\n| Topic | What to confirm | Priority |\n|------|------|------|\n| Preload | Whether PC/mobile/PS5 preload opens, and package size | Highest |\n| Stores | PS5, iOS, Android store pages and regional access | Highest |\n| PC specs | Minimum/recommended specs, launcher, and login method | High |\n| Beta | Any final test access or eligibility | Medium |\n| Monetization | No-gacha character acquisition, cosmetics, passes, and paid details | High |\n\n### 3. Content update plan\n\n1. /ananta/version should show the January 15, 2027 status.\n2. /ananta/download should target PS5, PC, Android, iOS, and preload searches.\n3. /ananta/guides/release-date-beta-pc-faq should answer release date, beta, and platform boundaries.\n4. /ananta/guides/gameplay-city-no-gacha-comparison-faq should cover gameplay, urban open world, and no-gacha intent.\n\n### 4. Still pending official confirmation\n\n- Exact regional launch time.\n- Preload window and package size.\n- PC minimum/recommended specs.\n- Account linking, cross-save, and server rules.\n- Long-term monetization details under the no-gacha model.",
+    "tags": [
+      "版本",
+      "路线图",
+      "更新",
+      "Version",
+      "Roadmap",
+      "Update"
+    ],
+    "faq": [
+      {
+        "question": "How often does Ananta get updates?",
+        "questionZh": "无限大多久更新一次？",
+        "answer": "Ananta follows a 6-8 week major update cycle with smaller patches in between. Events and quality-of-life updates may come more frequently.",
+        "answerZh": "无限大遵循6-8周的大版本更新周期，中间有小更新。活动和优化更新可能更频繁。"
+      },
+      {
+        "question": "Will there be new playable areas?",
+        "questionZh": "会有新的可玩区域吗？",
+        "answer": "Yes. The roadmap includes expanding Nova City with new districts (Port, Underground) and potentially entirely new city areas in future major updates.",
+        "answerZh": "会的。路线图包括新都市新区域（港口、地下区域）以及未来大版本中可能出现的全新城市区域。"
+      },
+      {
+        "question": "How many new Espers are expected?",
+        "questionZh": "预计会有多少新异能者？",
+        "answer": "Based on the current pace, expect 2-3 new Espers per major update. The team has indicated plans to significantly expand the roster to support more team-building variety.",
+        "answerZh": "按照目前的节奏，每个大版本预计2-3名新异能者。开发团队已表示计划大幅扩展角色池以支持更多配队变化。"
+      }
+    ]
+  },
+  {
+    "id": "esper-tier-advanced-guide",
+    "title": "异能者强度排行与培养优先级",
+    "titleEn": "Esper Tier List & Build Priority Guide",
+    "category": "tier-list",
+    "categoryZh": "排行榜",
+    "categoryEn": "Tier List",
+    "summary": "按角色定位分类的异能者强度排行，配合培养优先级和投资建议。",
+    "summaryEn": "Esper tier rankings organized by role with build priority and investment recommendations.",
+    "content": "## 异能者强度排行与培养优先级\n\n### 一、主C输出排行\n\n| 排名 | 异能者 | 属性 | 评价 | 培养优先级 |\n|------|--------|------|------|------------|\n| SS | 队长 | 混沌 | 伤害天花板，灵活多变 | ★★★★★ |\n| S | 泰菲 | 火花 | 独特武器机制，持续输出 | ★★★★☆ |\n| S | 班西 | 虚空 | 减益后爆发，单体极强 | ★★★★☆ |\n| A | 迪拉 | 火花 | 追击连锁效率高 | ★★★☆☆ |\n\n### 二、辅助增益排行\n\n| 排名 | 异能者 | 属性 | 评价 | 培养优先级 |\n|------|--------|------|------|------------|\n| SS | 凛果 | 涌流 | 全队增伤最全面 | ★★★★★ |\n| S | 西摩 | 涌流 | 后台减益+副C | ★★★★☆ |\n| A | 吕凯亚 | 涌流 | 聚怪+控制 | ★★★☆☆ |\n\n### 三、治疗防御排行\n\n| 排名 | 异能者 | 属性 | 评价 | 培养优先级 |\n|------|--------|------|------|------------|\n| SS | 艾琳 | 绽放 | 最强治疗+护盾 | ★★★★★ |\n| A | 机械卡 | 混沌 | 后台减防副C | ★★★☆☆ |\n\n### 四、培养优先级建议\n\n**新手玩家**\n1. 队长（主C）→ 必练\n2. 艾琳（治疗）→ 必练\n3. 凛果（增益）→ 高优先\n4. 第四人根据队伍需求选择\n\n**进阶玩家**\n1. 确定核心队伍方向\n2. 按属性需求补充角色\n3. 每个角色投入前评估ROI\n4. 保留资源给未来强力角色",
+    "contentEn": "## Esper Tier List & Build Priority Guide\n\n### 1. Main DPS Rankings\n\n| Rank | Esper | Attribute | Assessment | Build Priority |\n|------|-------|-----------|------------|---------------|\n| SS | Captain | Chaos | Damage ceiling, versatile | ★★★★★ |\n| S | Taffy | Spark | Unique weapon mechanic, sustained DPS | ★★★★☆ |\n| S | Bansy | Void | Post-debuff burst, exceptional ST | ★★★★☆ |\n| A | Dila | Spark | Efficient follow-up chains | ★★★☆☆ |\n\n### 2. Support/Buffer Rankings\n\n| Rank | Esper | Attribute | Assessment | Build Priority |\n|------|-------|-----------|------------|---------------|\n| SS | Ringo | Surge | Most comprehensive team buff | ★★★★★ |\n| S | Seymour | Surge | Off-field debuff + sub-DPS | ★★★★☆ |\n| A | Lykaia | Surge | Grouping + control | ★★★☆☆ |\n\n### 3. Healer/Defense Rankings\n\n| Rank | Esper | Attribute | Assessment | Build Priority |\n|------|-------|-----------|------------|---------------|\n| SS | Aileen | Bloom | Best healer + shield | ★★★★★ |\n| A | Mechanika | Chaos | Off-field DEF shred sub-DPS | ★★★☆☆ |\n\n### 4. Build Priority Recommendations\n\n**New Players**\n1. Captain (DPS) → Must-build\n2. Aileen (Healer) → Must-build\n3. Ringo (Buffer) → High priority\n4. Fourth slot based on team needs\n\n**Advanced Players**\n1. Determine core team direction\n2. Fill roster gaps by attribute\n3. Evaluate ROI before investing in each character\n4. Reserve resources for future strong characters",
+    "tags": [
+      "排行榜",
+      "强度",
+      "培养",
+      "Tier List",
+      "Build",
+      "Priority"
+    ],
+    "faq": [
+      {
+        "question": "Who should I build first as a new player?",
+        "questionZh": "新手应该先练谁？",
+        "answer": "Build Captain first (your main DPS), then Aileen for healing. These two form the core of any team. Add Ringo as your third priority for team-wide buffs.",
+        "answerZh": "先练队长（主C），然后练艾琳（治疗）。这两个人是任何队伍的核心。第三个优先练凛果提供全队增益。"
+      },
+      {
+        "question": "Are lower-tier Espers worth building?",
+        "questionZh": "低排名异能者值得练吗？",
+        "answer": "Yes, in specific contexts. Some A-tier Espers excel against certain bosses or in PvP. Build them after your core team is established and you have surplus resources.",
+        "answerZh": "值得，在特定场景中。部分A级异能者对付特定Boss或在PVP中表现出色。核心队伍成型且有剩余资源后再培养。"
+      },
+      {
+        "question": "How often do tier rankings shift?",
+        "questionZh": "强度排名多久变动一次？",
+        "answer": "Major balance patches and new Esper releases can shift rankings every 6-8 weeks. However, SS-tier Espers like Captain and Aileen are likely to remain strong due to their fundamental role coverage.",
+        "answerZh": "大型平衡性调整和新异能者发布可能每6-8周改变排名。但队长和艾琳等SS级角色因为基础定位覆盖全面，大概率持续强势。"
+      }
+    ]
+  },
+  {
+    "id": "advanced-combat-guide",
+    "title": "高阶战斗技巧与连招进阶",
+    "titleEn": "Advanced Combat Techniques & Combo Guide",
+    "category": "combat",
+    "categoryZh": "战斗攻略",
+    "categoryEn": "Combat",
+    "summary": "无限大高阶战斗技巧，包括属性连招、时机把控和队伍协作的高级操作。",
+    "summaryEn": "Advanced combat techniques for Ananta including attribute combos, timing mastery, and team coordination.",
+    "content": "## 高阶战斗技巧与连招进阶\n\n### 一、属性连招核心\n\n掌握属性反应的触发顺序是提高伤害的关键：\n\n**超载连招（混沌+火花）**\n1. 先用火花角色施放点燃效果\n2. 切换混沌角色触发超载\n3. 超载伤害=基础伤害×反应倍率\n4. 连续触发可叠加超载层数\n\n**虚蚀连招（虚空+混沌）**\n1. 虚空角色施放虚弱debuff\n2. 切换混沌角色在debuff期间输出\n3. 敌人攻防同时降低，输出窗口扩大\n4. 注意debuff持续时间，在结束前完成输出\n\n### 二、时机把控\n\n**异能技释放时机**\n- 不要CD好就用，等debuff叠加后再释放\n- 终结技留给Boss虚弱阶段\n- 异能技之间留间隔触发更多反应\n\n**换人时机**\n- 前台角色技能CD时切人\n- 属性反应需要时立刻切人\n- 队友增益效果激活时切C位吃buff\n\n### 三、高级操作\n\n1. **双反应链**：A属性→B属性→A属性，连续触发两种反应\n2. **预判切换**：在敌人动作前切换角色，利用无敌帧躲避\n3. **能量管理**：合理分配4个角色的技能使用，确保关键时刻有大招\n4. **走位拉怪**：利用走位聚怪后AOE效率最大化\n\n### 四、Boss战进阶\n\n- 学习Boss攻击模式，预判安全窗口\n- 在Boss蓄力时全力输出\n- 保留终结技给Boss转阶段时的虚弱期\n- 控制角色在Boss狂暴前施加debuff降低难度",
+    "contentEn": "## Advanced Combat Techniques & Combo Guide\n\n### 1. Attribute Combo Core\n\nMastering reaction trigger order is key to maximizing damage:\n\n**Overload Combo (Chaos + Spark)**\n1. Use Spark character to apply Ignite first\n2. Switch to Chaos character to trigger Overload\n3. Overload DMG = Base DMG × Reaction multiplier\n4. Consecutive triggers stack Overload layers\n\n**Void Erosion Combo (Void + Chaos)**\n1. Void character applies Weakness debuff\n2. Switch to Chaos character to attack during debuff\n3. Enemy ATK and DEF both reduced, maximizing damage window\n4. Watch debuff duration — finish your burst before it expires\n\n### 2. Timing Mastery\n\n**Ability Skill Timing**\n- Don't use skills on cooldown — wait for debuff stacks\n- Save Ultimates for boss vulnerable phases\n- Space ability uses to trigger more reactions\n\n**Switch Timing**\n- Switch when on-field character's skills are on cooldown\n- Switch immediately when attribute reactions are needed\n- Switch to DPS when teammate buffs are active\n\n### 3. Advanced Techniques\n\n1. **Double Reaction Chain**: Attribute A → B → A for consecutive reactions\n2. **Predictive Switching**: Switch before enemy attacks to use invincibility frames\n3. **Energy Management**: Distribute skill usage across all 4 members for key ultimates\n4. **Positioning & Grouping**: Use movement to group enemies for maximum AoE efficiency\n\n### 4. Advanced Boss Strategies\n\n- Learn boss attack patterns to predict safe windows\n- Unload during boss charge-up phases\n- Save ultimates for boss phase-transition vulnerability\n- Apply debuffs before boss enrage phases to reduce difficulty",
+    "tags": [
+      "战斗",
+      "连招",
+      "进阶",
+      "Combat",
+      "Combo",
+      "Advanced"
+    ],
+    "faq": [
+      {
+        "question": "What is the most important combat technique?",
+        "questionZh": "最重要的战斗技巧是什么？",
+        "answer": "Attribute reaction timing. Triggering the right reaction at the right time (e.g., Overload when enemies are grouped, Void Erosion before a burst window) dramatically increases your damage output compared to random skill usage.",
+        "answerZh": "属性反应时机。在正确的时间触发正确的反应（如敌人聚集时触发超载，爆发窗口前触发虚蚀）比随机使用技能能大幅提高伤害输出。"
+      },
+      {
+        "question": "How do I improve my combat timing?",
+        "questionZh": "如何提高战斗时机把控？",
+        "answer": "Practice in the Arena against different team compositions. Pay attention to debuff timers and learn to switch characters fluidly. Start with simple two-character combos before attempting full four-character chains.",
+        "answerZh": "在竞技场中对抗不同阵容练习。注意debuff计时器，学习流畅地切换角色。先从简单的双人组合开始，再尝试完整的四人连锁。"
+      },
+      {
+        "question": "Are there animation cancel techniques?",
+        "questionZh": "有动画取消技巧吗？",
+        "answer": "Yes. Switching characters during ability animations cancels the recovery animation, allowing faster combos. This is especially useful for chaining reactions — cancel into a switch immediately after triggering an attribute effect.",
+        "answerZh": "有。在技能动画期间切换角色可以取消后摇动画，实现更快的连招。这对连锁反应特别有用——在触发属性效果后立刻切换取消后摇。"
+      }
+    ]
+  },
+  {
+    "id": "farming-efficiency-guide",
+    "title": "材料刷取与资源规划效率指南",
+    "titleEn": "Material Farming & Resource Planning Guide",
+    "category": "farming",
+    "categoryZh": "刷取攻略",
+    "categoryEn": "Farming",
+    "summary": "无限大材料刷取效率最大化指南，包括体力规划、刷取路线和资源分配。",
+    "summaryEn": "Maximize farming efficiency with stamina planning, optimal routes, and resource allocation for Ananta.",
+    "content": "## 材料刷取与资源规划效率指南\n\n### 一、体力(Stamina)规划\n\n每日体力有限，合理分配是效率的关键：\n\n| 优先级 | 内容 | 体力分配 |\n|--------|------|----------|\n| 1 | 异能者突破材料 | 40% |\n| 2 | 觉醒材料 | 30% |\n| 3 | 装备刷取 | 20% |\n| 4 | 金币副本 | 10% |\n\n### 二、各阶段刷取重点\n\n**前期（1-30级）**\n- 集中体力刷突破材料，保证主C等级跟上\n- 觉醒材料适度刷取（核心觉醒即可）\n- 不刷装备，用任务奖励散件\n\n**中期（30-50级）**\n- 平衡突破材料和觉醒材料\n- 开始刷主C的2+2装备套装\n- 金币需求增加，每天刷1-2次金币本\n\n**后期（50级+）**\n- 装备优化为主要消耗\n- 追求4件套+极品副词条\n- 突破材料需求减少\n\n### 三、刷取效率技巧\n\n1. **优先级排序**：先保证等级和觉醒，再刷装备\n2. **集中刷取**：一次集中刷一个副本直到毕业\n3. **使用加成道具**：活动送的加成道具留给高价值副本\n4. **每日任务必做**：稳定的资源来源\n5. **异象讨伐每日清**：Boss材料掉落有上限，别浪费\n\n### 四、资源分配原则\n\n- 主C优先投入（等级>觉醒>装备）\n- 辅助次要投入（等级和核心技能即可）\n- 保留20%资源给未来新角色\n- 不要同时培养超过2个角色\n\n### 五、免费资源获取\n\n| 来源 | 频率 | 价值 |\n|------|------|------|\n| 每日任务 | 每天 | 稳定基础收入 |\n| 周常任务 | 每周 | 中等资源 |\n| 活动奖励 | 每版本 | 大量资源 |\n| 探索收集 | 一次性 | 大量资源 |\n| 成就奖励 | 一次性 | 中等资源 |",
+    "contentEn": "## Material Farming & Resource Planning Guide\n\n### 1. Stamina Planning\n\nDaily stamina is limited — smart allocation is key:\n\n| Priority | Content | Stamina Allocation |\n|-----------|---------|-------------------|\n| 1 | Ascension materials | 40% |\n| 2 | Awakening materials | 30% |\n| 3 | Gear farming | 20% |\n| 4 | Gold dungeon | 10% |\n\n### 2. Phase-Specific Farming Focus\n\n**Early (Lv.1-30)**\n- Focus stamina on ascension materials, keep main DPS leveled\n- Moderate awakening material farming (core awakening only)\n- Skip gear farming, use quest reward pieces\n\n**Mid (Lv.30-50)**\n- Balance ascension and awakening materials\n- Start farming 2+2 gear sets for main DPS\n- Gold needs increase — run gold dungeon 1-2 times daily\n\n**Late (Lv.50+)**\n- Gear optimization becomes primary stamina sink\n- Pursue 4pc sets with perfect substats\n- Ascension material needs decrease\n\n### 3. Farming Efficiency Tips\n\n1. **Priority order**: Levels and awakening first, then gear\n2. **Concentrated farming**: Farm one dungeon until complete before moving on\n3. **Use boost items**: Save event boost items for high-value dungeons\n4. **Daily tasks are mandatory**: Stable resource income\n5. **Clear Anomaly Hunts daily**: Boss drops have caps — don't waste them\n\n### 4. Resource Allocation Principles\n\n- Main DPS gets priority (Level > Awakening > Gear)\n- Supports get secondary investment (Level and core skills)\n- Reserve 20% resources for future new characters\n- Don't build more than 2 characters simultaneously\n\n### 5. Free Resource Sources\n\n| Source | Frequency | Value |\n|--------|-----------|-------|\n| Daily tasks | Daily | Stable baseline |\n| Weekly tasks | Weekly | Moderate |\n| Event rewards | Per patch | Large |\n| Exploration | One-time | Large |\n| Achievements | One-time | Moderate |",
+    "tags": [
+      "刷取",
+      "资源",
+      "效率",
+      "Farming",
+      "Resource",
+      "Efficiency"
+    ],
+    "faq": [
+      {
+        "question": "What should I spend stamina on first?",
+        "questionZh": "体力优先刷什么？",
+        "answer": "Ascension materials for your main DPS first. A max-level DPS with basic gear outperforms a low-level DPS with great gear. Only start gear farming after your core team is max level with abilities unlocked.",
+        "answerZh": "优先刷主C的突破材料。一个满级配基础装备的主C比低级配极品装备的主C更强。核心队伍满级且觉醒后再开始集中刷装备。"
+      },
+      {
+        "question": "When should I start optimizing gear?",
+        "questionZh": "什么时候开始优化装备？",
+        "answer": "Start serious gear farming in the late game (Lv.50+) after your main DPS is max level and awakened. Before that, use 2+2 sets with correct main stats as placeholders.",
+        "answerZh": "后期（50级+）主C满级且觉醒后再开始集中刷装备。之前用主属性正确的2+2套装过渡即可。"
+      },
+      {
+        "question": "How to manage resources for new characters?",
+        "questionZh": "如何为新角色留资源？",
+        "answer": "Always reserve about 20% of your weekly resources for new releases. Don't invest in more than 2 characters at a time. Save event rewards and one-time bonuses specifically for upcoming characters you want to build.",
+        "answerZh": "始终保留约20%的周常资源给新角色。同时不要培养超过2个角色。把活动奖励和一次性奖励专门留给即将发布且你想培养的角色。"
+      }
+    ]
+  },
+  {
+    "id": "release-date-beta-pc-faq",
+    "title": "无限大上线日期 / beta / PC FAQ：2027年1月15日、PS5、PC、Android、iOS 与已确认信息",
+    "titleEn": "Ananta Release Date FAQ: January 15, 2027, PS5, PC, Android, iOS, Beta and Confirmed Info",
+    "titleJa": "Ananta release date / beta / PC FAQ：2027年1月15日、PS5、PC、モバイル",
+    "category": "basics",
+    "categoryZh": "入门必读",
+    "categoryEn": "Basics",
+    "categoryJa": "基本情報",
+    "summary": "整理无限大 2027年1月15日全球上线、PS5/PC/Android/iOS 平台、beta 与下载入口，区分官方确认信息和未公开细节。",
+    "summaryEn": "Tracks Ananta global release on January 15, 2027, PS5/PC/Android/iOS platforms, beta/download questions, and confirmed-vs-unconfirmed details.",
+    "summaryJa": "Anantaの2027年1月15日配信、PS5、PC、Android、iOS、beta、DL情報を整理します。",
+    "content": "## 先看结论\n\n信息更新：2026-08-26。官方站与 gamescom 2026 期间公开信息显示，Ananta / 无限大计划于 2027-01-15 全球上线，平台为 PlayStation 5、PC、Android 和 iOS。\n\n如果你只想确认上线时间：当前应按 2027年1月15日 作为全球上线日期准备。游戏下载、预下载、区服、账号绑定、PC 配置、移动端容量和测试资格仍要以官网、平台商店和官方公告为最终准绳。\n\n## 快速 FAQ\n\n| 问题 | 当前答案 |\n| --- | --- |\n| release date 是什么时候？ | 官方站已更新为 2027年1月15日全球上线。 |\n| 有哪些平台？ | PS5、PC、Android、iOS 已在官方/媒体报道中列出。 |\n| 有 beta download 吗？ | 只信官网测试资格、官方邮件、平台商店或官方社区公告。 |\n| Steam / Xbox 有吗？ | 本轮明确平台不包含 Steam/Xbox，除非后续官方补充。 |\n| 是无抽卡吗？ | 已知宣传重点仍是 no-gacha / 角色非抽卡获取，但付费细节看后续公告。 |\n\n## 2027年1月15日意味着什么\n\n这个日期让页面从“预注册观察”进入“上线准备”阶段。内容应该开始回答玩家会马上搜索的问题：\n\n- 哪个平台能玩。\n- PC 和移动端是否同步。\n- 是否有预下载或愿望单。\n- 测试资格是否还会开放。\n- 无抽卡模式下角色如何获得。\n- PS5、PC、Android、iOS 的账号和数据是否互通。\n\n## 平台状态\n\n| 平台 | 当前处理方式 |\n| --- | --- |\n| PlayStation 5 | 关注 PlayStation Store 页面、预载、账号区域和奖杯/版本信息。 |\n| PC | 关注官网启动器、配置要求、预下载包体和账号登录方式。 |\n| Android | 关注商店/官网 APK、机型要求、资源包大小和地区开放。 |\n| iOS | 关注 App Store 预约、设备要求、下载容量和上线时间。 |\n\n## beta 和下载怎么判断真假\n\n真正值得信任的入口通常来自官网、官方邮件、平台商店测试客户端或官方社媒公告。不要把第三方网盘、来路不明安装包、提前流出的 APK 或“国际服包”写成下载入口。\n\n## no-gacha 还需要继续跟踪什么\n\n用户搜 no gacha 时，本质上是在问角色是否靠抽卡、付费是否影响强度、皮肤/通行证是否是主要商业化方式、免费玩家能否完整体验城市探索和主线。页面可以承接这个意图，但商业模式细节必须等官方最终说明。\n\n## 推荐下一步\n\n- /ananta/download：平台下载、预下载和配置要求。\n- /ananta/version：2027 上线节点与版本状态。\n- /ananta/guides/gameplay-city-no-gacha-comparison-faq：城市开放世界、载具和无抽卡理解。\n- /ananta/guides/preregistration-no-gacha-guide：预注册与角色获取口径。",
+    "contentEn": "## Quick answer\n\nUpdated on 2026-08-26. Official site and gamescom 2026 coverage list Ananta for a global launch on January 15, 2027, on PlayStation 5, PC, Android, and iOS.\n\nUse January 15, 2027 as the current global launch date. Downloads, preload timing, servers, account linking, PC specs, mobile storage, and beta eligibility still need final confirmation from the official site, platform stores, and official notices.\n\n## Fast FAQ\n\n| Question | Current answer |\n| --- | --- |\n| When is the release date? | The official site now lists global release on January 15, 2027. |\n| Which platforms are confirmed? | PS5, PC, Android, and iOS. |\n| Is there a beta download? | Trust only official test access, email, store clients, or official community posts. |\n| Steam / Xbox? | They are not part of the currently listed platform set unless a later official update adds them. |\n| Is Ananta no gacha? | No-gacha / non-gacha character acquisition remains the key positioning, with monetization details pending. |\n\n## What January 15, 2027 changes\n\nAnanta content should move from pure preregistration watch to launch preparation. Players now need answers about supported platforms, PC/mobile parity, preload, beta access, no-gacha character acquisition, and whether PS5/PC/mobile accounts share progress.\n\n## Platform status\n\n| Platform | What to check |\n| --- | --- |\n| PlayStation 5 | Store page, preload, account region, trophies, and version details. |\n| PC | Official launcher, specs, preload package, and login method. |\n| Android | Store or official APK route, device requirements, asset size, and regional access. |\n| iOS | App Store reservation, device requirements, download size, and launch timing. |\n\n## Beta and download trust checks\n\nTrust official recruitment, official email/account notices, platform test clients, and official social posts. Avoid third-party packages, unknown APKs, and unofficial global-version installers.\n\n## No-gacha tracking\n\nNo-gacha searchers want to know how characters are obtained, whether paid systems affect power, whether cosmetics or passes are the focus, and whether free players can enjoy story, exploration, and events. Keep confirmed facts separate from pending details.\n\n## Next steps\n\n- /ananta/download: Platform download, preload, and specs.\n- /ananta/version: 2027 launch status and version hub.\n- /ananta/guides/gameplay-city-no-gacha-comparison-faq: Urban open world, vehicles, and no-gacha context.\n- /ananta/guides/preregistration-no-gacha-guide: Preregistration and character acquisition wording.",
+    "tags": [
+      "release date",
+      "beta",
+      "PC",
+      "Steam",
+      "Xbox",
+      "no gacha",
+      "preregistration",
+      "gameplay"
+    ],
+    "faq": [
+      {
+        "question": "When is Ananta release date?",
+        "questionZh": "无限大什么时候上线？",
+        "answer": "If the official release date has not been finalized, use the official site, preregistration page, and official notices as the source of truth.",
+        "answerZh": "如果官方尚未最终公布正式上线日期，请以官网、预注册页和官方公告为准。"
+      },
+      {
+        "question": "Is there an Ananta beta download?",
+        "questionZh": "无限大有 beta 下载吗？",
+        "answer": "Only trust official recruitment, account/email notices, platform test clients, and official social posts.",
+        "answerZh": "只信任官网招募、账号/邮件通知、平台测试客户端和官方社媒公告。"
+      },
+      {
+        "question": "Is Ananta a no-gacha game?",
+        "questionZh": "无限大是无抽卡吗？",
+        "answer": "No-gacha is a key positioning point, but final character unlock and monetization details should follow official explanations.",
+        "answerZh": "无抽卡是核心定位之一，但角色获取和商业化细节仍应以官方最终说明为准。"
+      }
+    ],
+    "date": "2026-07-21"
+  },
+  {
+    "id": "gameplay-city-no-gacha-comparison-faq",
+    "title": "Ananta gameplay / no gacha / city FAQ：无限大城市开放世界、载具、战斗和商业模式怎么理解",
+    "titleEn": "Ananta Gameplay / No-Gacha / City FAQ: Open World, Vehicles, Combat, and Monetization",
+    "titleJa": "Ananta gameplay / ガチャなし / 都市FAQ：OW、乗り物、戦闘、収益モデル",
+    "category": "beginner",
+    "categoryZh": "新手指南",
+    "categoryEn": "Beginner",
+    "categoryJa": "初心者ガイド",
+    "summary": "整理 Ananta gameplay、2027年1月15日上线、no gacha、城市开放世界、载具、战斗和 PS5/PC/Android/iOS 平台问题。",
+    "summaryEn": "A safe FAQ for Ananta gameplay, January 15 2027 launch, no gacha, urban open world, vehicles, combat, and PS5/PC/Android/iOS platforms.",
+    "summaryJa": "Ananta gameplay、2027年1月15日配信、ガチャなし、都市OW、乗り物、PS5/PC/モバイルを整理します。",
+    "content": "## 先看结论\n\n信息更新：2026-08-26。官方站与 gamescom 2026 期间公开信息显示，Ananta / 无限大计划于 2027-01-15 全球上线，平台为 PlayStation 5、PC、Android 和 iOS。\n\n现在的重点不再只是“有没有公测日期”，而是上线前如何理解 gameplay、城市开放世界、载具、战斗、no gacha 和多平台准备。可以把官方演示、gamescom 2026 新预告和官网日期作为事实基础，再把未公布系统细节清楚标注为待确认。\n\n## Gameplay 快速 FAQ\n\n| 问题 | 建议回答 |\n|---|---|\n| 是开放世界吗？ | 是城市开放世界方向，本轮新信息继续强调重霄都市与自由探索。 |\n| 什么时候上线？ | 当前官方站显示 2027年1月15日全球上线。 |\n| 哪些平台？ | PS5、PC、Android、iOS。 |\n| 像 GTA 吗？ | 可以用城市、载具、自由行动帮助理解，不写成同类替代。 |\n| 像 Spider-Man 吗？ | 可以对比移动、跑酷、城市穿梭感，不等同于授权玩法。 |\n| 没有抽卡吗？ | 以官方 no-gacha / 角色获取说明为准，付费细节等后续公告。 |\n\n## 城市开放世界看什么\n\n重霄 / Chongxiao 是这轮内容更新里的核心识别点。文章应围绕玩家真实会搜的问题写：能不能开车、是否有高机动移动、城市事件密度、NPC 互动、战斗和探索如何衔接、手机端是否能顺畅承载开放世界体验。\n\n## 无抽卡应该怎么理解\n\n“无抽卡”需要拆成几个可验证问题：角色获取路径、是否存在限时角色压力、付费是否直接影响强度、外观和通行证是否是主要付费点、免费玩家是否能稳定体验主线与探索。没有最终商业化细节时，不要补写猜测。\n\n## 对比内容怎么写才安全\n\nAnanta 经常被拿来和 GTA、Spider-Man、Yakuza 对比。安全写法是：玩家会借这些作品理解城市自由度、载具、移动和街区事件，但 Ananta 仍应按自己的官方演示和公告定义。不要写成“某某游戏的二次元版”。\n\n## 推荐下一步\n\n- /ananta/guides/release-date-beta-pc-faq：上线日期、平台与 beta 边界。\n- /ananta/download：PS5/PC/Android/iOS 下载准备。\n- /ananta/version：上线节点与后续版本观察。\n- /ananta/guides/nova-city-advanced-guide：城市探索。",
+    "contentEn": "## Quick answer\n\nUpdated on 2026-08-26. Official site and gamescom 2026 coverage list Ananta for a global launch on January 15, 2027, on PlayStation 5, PC, Android, and iOS.\n\nThe search focus has moved beyond “is there a release date” into launch preparation: gameplay, urban open world design, vehicles, combat, no gacha, and platform readiness. Use the official trailer/site information as confirmed context and label unreleased system details carefully.\n\n## Gameplay FAQ\n\n| Question | Safe answer |\n|---|---|\n| Is it open world? | Yes, it is positioned around an urban open world, with Chongxiao now a key city signal. |\n| When does it release? | The official site lists global release on January 15, 2027. |\n| Which platforms? | PS5, PC, Android, and iOS. |\n| Is it like GTA? | Compare city, vehicles, and free-roam expectations only; do not call it a replacement. |\n| Is it like Spider-Man? | Compare traversal and city movement feel, not licensed mechanics. |\n| Is there no gacha? | Use official no-gacha / character-acquisition wording and wait for final monetization details. |\n\n## Urban open-world checks\n\nChongxiao is the clearest new recognition point. Content should answer whether players can drive, how traversal works, how dense city events are, how NPC interaction works, how combat links to exploration, and whether mobile platforms can support the experience smoothly.\n\n## How to understand no gacha\n\nNo-gacha needs concrete checks: character acquisition, time-limited pressure, paid power, cosmetics or passes, and whether free players can consistently enjoy story and exploration. Do not invent monetization details before official publication.\n\n## Safe comparison wording\n\nPlayers often compare Ananta with GTA, Spider-Man, and Yakuza to understand city freedom, vehicles, traversal, and street-life expectations. The article should use those as search-intent bridges, not as factual labels.\n\n## Next steps\n\n- /ananta/guides/release-date-beta-pc-faq: Release date, platforms, and beta boundaries.\n- /ananta/download: PS5/PC/Android/iOS download preparation.\n- /ananta/version: Launch timing and version watch.\n- /ananta/guides/nova-city-advanced-guide: City exploration.",
+    "contentJa": "## 先に結論\n\n2026年8月26日更新。公式サイトとgamescom 2026情報では、Anantaは2027年1月15日にPS5、PC、Android、iOS向けグローバル配信予定です。gameplay、ガチャなし、都市オープンワールド、乗り物、戦闘、beta、DL情報は公式サイトと各ストア告知を基準にしてください。",
+    "tags": [
+      "gameplay",
+      "no gacha",
+      "open world",
+      "vehicles",
+      "PC",
+      "Steam",
+      "Xbox",
+      "PS5",
+      "preregistration"
+    ],
+    "faq": [
+      {
+        "question": "Is Ananta really no gacha?",
+        "questionZh": "无限大真的没有抽卡吗？",
+        "questionJa": "Anantaは本当にガチャなしですか？",
+        "answer": "Use official no-gacha and character-acquisition wording as the source of truth. Monetization details should remain tied to official announcements.",
+        "answerZh": "以官方无抽卡和角色获取说明为准；商业模式细节应继续以官方公告为准。",
+        "answerJa": "公式のガチャなし/キャラ獲得説明を基準にし、収益モデル詳細は公式告知を待ってください。"
+      },
+      {
+        "question": "Is Ananta like GTA or Spider-Man?",
+        "questionZh": "无限大像 GTA 或 Spider-Man 吗？",
+        "questionJa": "AnantaはGTAやSpider-Manに似ていますか？",
+        "answer": "Use those comparisons only to explain city freedom, vehicles, and traversal expectations. Do not treat them as identical gameplay definitions.",
+        "answerZh": "这些对比只适合帮助理解城市自由度、载具和移动体验，不应当作完全相同的玩法定义。",
+        "answerJa": "都市自由度、乗り物、移動感の説明として使い、同一玩法とは扱わないでください。"
+      },
+      {
+        "question": "When is the release date?",
+        "questionZh": "无限大什么时候上线？",
+        "questionJa": "Anantaのリリース日はいつですか？",
+        "answer": "If the final date has not been officially announced, follow the official site, store pages, and official notices.",
+        "answerZh": "如果官方暂未公布正式上线日期，请以官网、商店页和官方公告为准。",
+        "answerJa": "正式日程が未発表の場合、公式サイト、ストア、公式告知を基準にしてください。"
+      }
+    ],
+    "date": "2026-07-21"
+  }
+]

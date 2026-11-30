@@ -1,0 +1,35 @@
+[
+  {
+    "id": "weeping-philosopher",
+    "name": "赫拉克利特（泣之哲人）",
+    "nameEn": "Weeping Philosopher",
+    "nameJa": "赫拉克利特／泣之哲人（中国版名称）",
+    "status": "available",
+    "description": "国服装备补给独立公告167237称「泣之哲人」圣痕套装「赫拉克利特」，推荐搭配浮生·渡尘之羽；Global英文9.0使用Weeping Philosopher主题名。本站旧中文名「忧郁哲人」已更正，原URL保留。国服9.0列出装备补给、登录自选箱和锻造三种途径：锻造每件需根源棱镜×2、以太燃素×600。15级及以上「承辉之星」首日领自选箱×1，只选一件；该期活动于2026年9月24日04:00结束，不代表已领取箱子的失效时间。国服9.2「旧日来客」发放的是另一套「星空的谱乐师」箱，不能混用。独立补给公告的每10次4★武器或圣痕规则不保证指定圣痕，60次保护对象为琉璃朱燧本体；不据此推断当前补给。各部位属性、二件/三件套效果与完整倍率尚未收录。",
+    "descriptionEn": "CN Equipment Supply notice 167237 names the 泣之哲人 theme and 赫拉克利特 stigma set, recommended for Fenghuang of Vicissitude. Global English v9.0 uses Weeping Philosopher. The old Chinese label 忧郁哲人 is corrected; the URL stays. CN v9.0 lists equipment Supply, a login option and forging: each forged piece costs 2 Source Prisms and 600 Ether Fuel. CN level-15 captains received one box on day 1 of 承辉之星 for one chosen piece; that event ended September 24, 2026 at 04:00, which does not establish expiry of owned boxes. CN v9.2 旧日来客 offers a different 星空的谱乐师 box. The separate Supply notice guarantees a 4-star weapon or stigma every 10 drops, not a chosen stigma; its 60-drop protection targets the base Vermillion Liuli. These historical notices do not establish a current Supply. Individual-piece stats, two/three-piece effects and full multipliers are not recorded. JP official names require separate checks.",
+    "descriptionJa": "中国版独立装備補給告知167237は「泣之哲人」聖痕セット「赫拉克利特」と記載し、浮生·渡尘之羽向けに推奨。Global英語9.0のテーマ名はWeeping Philosopherです。旧中国語名「忧郁哲人」を修正しURLを維持。日本版正式名は未確認です。中国9.0の入手経路は装備補給・ログイン選択箱・鍛造で、鍛造は1部位ごとに根源棱镜2個と以太燃素600個。「承辉之星」はLv.15以上、初日に箱1個で1部位を選択。2026年9月24日04:00終了ですが、所持箱の失効時刻は未確認です。中国9.2「旧日来客」は別セット「星空的谱乐师」の箱です。10回ごとの4★武器または聖痕保証は指定聖痕の保証ではなく、60回保護は琉璃朱燧本体が対象。現在の補給開催は推定しません。各部位性能・2件/3件効果・全倍率は未収録です。",
+    "releaseVersion": "9.0"
+  },
+  {
+    "id": "inimitable-stage-director",
+    "name": "稀世的名导演",
+    "nameEn": "Inimitable Stage Director",
+    "nameJa": "稀世的名导演（中国版名称）",
+    "status": "available",
+    "description": "国服9.0全文「回归增援」的装备增援列出4★「稀世的名导演」圣痕套装，Global英文9.0对应Inimitable Stage Director。本站旧中文译名「无可替代的导演」已更正，原URL保留。这是9.0的历史回归名单，不等于全体玩家登录领取，也未确认一次可领整套。国服9.2全文已将装备增援圣痕更新为4★「来日亦然」，因此不能把9.0名单写成当前国服回归奖励。账号是否满足回归条件、增援进度、部位选择和实际库存应查客户端。本条不补造角色适配、部位效果、套装倍率或领取数量；Global、日本服当前名单及日本语正式名称另核。",
+    "descriptionEn": "The CN v9.0 Returnee Support equipment list includes the 4-star 稀世的名导演 stigma set, corresponding to Inimitable Stage Director in Global English v9.0. The old Chinese translation 无可替代的导演 is corrected; the URL stays. This is a historical v9.0 returnee list, not an all-player login grant or confirmation that a full set is awarded at once. The CN v9.2 notice changes the equipment-support stigma to 4-star 来日亦然, so the v9.0 list must not be presented as the current CN returnee reward. Check account returnee eligibility, progress, piece choices and stock in the client. Character recommendations, piece effects, set multipliers and grant quantities are not recorded. Current Global/JP lists and the official JP name require separate checks.",
+    "descriptionJa": "中国版9.0全文の復帰支援・装備増援には4★「稀世的名导演」聖痕セットが掲載され、Global英語9.0ではInimitable Stage Directorです。旧中国語訳「无可替代的导演」を修正し、URLを維持。日本版正式名は未確認です。9.0の過去の復帰リストであり、全員ログイン配布でも、一度に全セットを受け取れるという確認でもありません。中国9.2全文では装備増援の聖痕が4★「来日亦然」に更新されているため、9.0のリストを現在の中国版復帰報酬として扱いません。復帰資格・進行度・部位選択・在庫はゲーム内で確認。推奨キャラ・部位効果・セット倍率・受取数量は未収録です。Global・日本版の現在の対象は別途確認が必要です。",
+    "releaseVersion": "9.0"
+  },
+  {
+    "id": "william-herschel",
+    "name": "威廉·赫歇尔（星空的谱乐师）",
+    "nameEn": "威廉·赫歇尔 / 星空的谱乐师 (CN names)",
+    "nameJa": "威廉·赫歇尔／星空的谱乐师（中国版名称）",
+    "description": "国服9.2「孑遗千星」推荐圣痕，装备主题补给公告称「星空的谱乐师」圣痕套装「威廉·赫歇尔」。获取途径分为装备补给、登录自选箱和直接锻造。国服15级及以上可参加「旧日来客」：9.2更新后至2027年1月28日04:00，第一天登录领取自选箱×1，开启后在推荐套装中任选一件，不是领取整套。直接锻造每件需根源棱镜×2、以太燃素×600，此成本只指圣痕单件，不是覆羽终端或其超限武器成本。装备补给窗口至2027年1月8日12:00，每10次必得4★武器或圣痕不代表指定圣痕保底；60次保护对象为覆羽终端本体。本条未收录各部位属性、二件/三件套效果或完整倍率；应先核对自选与已有部位，再决定是否锻造缺件，Global与日本服适用情况需另核。",
+    "descriptionEn": "CN v9.2 recommends the stigma set 威廉·赫歇尔, described in the equipment notice as 星空的谱乐师, for 孑遗千星. Acquisition routes are equipment Supply, a login option box and direct forging. CN level-15 captains can join 旧日来客 from the v9.2 update to January 28, 2027 at 04:00: day 1 grants one option box for one chosen piece, not a full set. Each forged piece costs 2 Source Prisms and 600 Ether Fuel; this is a per-piece stigma cost, not the base or PRI-ARM weapon’s cost. The equipment Supply window ends January 8, 2027 at 12:00. A 4-star weapon or stigma within every 10 pulls does not guarantee a chosen stigma; the 60-pull protection targets the base 覆羽终端. Individual-piece stats, two/three-piece effects and full multipliers are not recorded. Check the selector and owned pieces before forging gaps. Global/JP applicability and official English names were not verified; Chinese originals are retained.",
+    "descriptionJa": "中国版9.2の「孑遗千星」推奨聖痕。装備補給告知では「星空的谱乐师」聖痕セット「威廉·赫歇尔」と記載されています。入手は装備補給、ログイン選択箱、直接鍛造に分かれます。中国版Lv.15以上の「旧日来客」は9.2更新後から2027年1月28日04:00まで。初日に選択箱1個を受け取り、推奨セットから1部位を選びます。全セットの配布ではありません。鍛造は1部位ごとに根源棱镜2個・Ether Fuel600個で、本体や超限武器の鍛造費ではありません。装備補給は2027年1月8日12:00まで。10回ごとの4★武器または聖痕保証は指定聖痕の保証ではなく、60回保護の対象は本体「覆羽终端」です。各部位の属性、2件・3件効果、全倍率は未収録です。自選箱と所持部位を先に確認し、不足分の鍛造を判断してください。Global・日本版への適用と正式訳名は未確認のため、中国語原名を使用します。",
+    "releaseVersion": "9.2",
+    "status": "officially-announced"
+  }
+]

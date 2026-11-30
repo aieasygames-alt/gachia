@@ -1,0 +1,81 @@
+{
+  "name": "gachia-router",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-07-08",
+  "workers_dev": true,
+  "vars": {
+    "PETIT_PLANET_ENABLED": "true",
+    "AZUR_PROMILIA_ENABLED": "true",
+    "AZUR_PROMILIA_CANARY_COOKIE": "",
+    "GENSHIN_ENABLED": "true",
+    "GENSHIN_FULL_CUTOVER": "true",
+    "GENSHIN_CANARY_COOKIE": "",
+    "LVMENG_ENABLED": "true",
+    "LVMENG_CANARY_COOKIE": "enabled"
+  },
+  "services": [
+    {
+      "binding": "PETIT_PLANET_SITE",
+      "service": "gachia-game-petit-planet"
+    },
+    {
+      "binding": "MAIN_SITE",
+      "service": "gachia"
+    },
+    {
+      "binding": "NTE_SITE",
+      "service": "gachia-game-nte"
+    },
+    {
+      "binding": "AZUR_PROMILIA_SITE",
+      "service": "gachia-game-azur-promilia"
+    },
+    {
+      "binding": "GENSHIN_SITE",
+      "service": "gachia-game-genshin"
+    },
+    {
+      "binding": "LVMENG_SITE",
+      "service": "gachia-game-lvmeng"
+    }
+  ],
+  "env": {
+    "staging": {
+      "name": "gachia-router-staging",
+		"workers_dev": false,
+      "vars": {
+        "PETIT_PLANET_ENABLED": "false",
+        "AZUR_PROMILIA_ENABLED": "false",
+        "AZUR_PROMILIA_CANARY_COOKIE": "enabled",
+        "GENSHIN_ENABLED": "false",
+        "GENSHIN_FULL_CUTOVER": "false",
+        "GENSHIN_CANARY_COOKIE": "enabled",
+        "LVMENG_ENABLED": "false",
+        "LVMENG_CANARY_COOKIE": "enabled",
+        "PREVIEW_MODE": "true"
+      },
+      "services": [
+        {
+          "binding": "PETIT_PLANET_SITE",
+          "service": "gachia-game-petit-planet"
+        },
+        {
+          "binding": "MAIN_SITE",
+          "service": "gachia-staging"
+        },
+        {
+          "binding": "AZUR_PROMILIA_SITE",
+          "service": "gachia-game-azur-promilia"
+        },
+        {
+          "binding": "GENSHIN_SITE",
+          "service": "gachia-game-genshin"
+        },
+        {
+          "binding": "LVMENG_SITE",
+          "service": "gachia-game-lvmeng"
+        }
+      ]
+    }
+  }
+}

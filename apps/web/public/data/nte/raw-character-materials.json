@@ -1,0 +1,170 @@
+[
+  {
+    "characterId": "nanally",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "sakiri",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "fadia",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "lacrimosa",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "baicang",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "zero",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "hotori",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "daffodil",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "jiuyuan",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "haniel",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "adler",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "skia",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "edgar",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "mint",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "nelly",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "merula",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "alphard",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "taygedo",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "hathor",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "chiz",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  },
+  {
+    "characterId": "lilina",
+    "levelingMaterials": [
+      { "levelRange": "41-50", "materials": [{ "id": "elite-hunter-guide", "quantity": 4 }] },
+      { "levelRange": "51-60", "materials": [{ "id": "elite-hunter-guide", "quantity": 8 }] }
+    ],
+    "skillMaterials": []
+  }
+]

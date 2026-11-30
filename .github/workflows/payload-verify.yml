@@ -1,0 +1,98 @@
+name: Payload Verification Only
+
+on:
+  push:
+    branches: [codex/payload-unified-maintenance]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: payload-verify-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/codex/payload-unified-maintenance'
+    # Keep Playwright dependencies on its supported image during runner rollouts.
+    runs-on: ubuntu-24.04
+    # Serial publication-history checks can exceed 30 minutes on slower runners.
+    timeout-minutes: 45
+    env:
+      PLAYWRIGHT_CI_IMAGE: mcr.microsoft.com/playwright:v1.63.0-noble@sha256:eff16c30e6f3f4af0a03fa4b706120d5e9b0891c344a27d64559aff5900a4a27
+    steps:
+      - uses: actions/checkout@v7.0.0
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v6.4.0
+        with:
+          node-version: 22.23.4
+      - name: Classify bounded verification scope
+        id: scope
+        env:
+          PAYLOAD_BEFORE: ${{ github.event.before }}
+        run: node scripts/payload-verification-scope.mjs
+      - name: Install pinned pnpm
+        if: steps.scope.outputs.consumers == 'true'
+        run: npm install --global pnpm@10.10.0
+      - name: Reclaim unused hosted Android SDK
+        if: steps.scope.outputs.consumers == 'true'
+        run: |
+          # This verification has no Android build; only reclaim the ephemeral runner's SDK.
+          if test -d /usr/local/lib/android; then
+            du -sh /usr/local/lib/android
+            sudo rm -rf -- /usr/local/lib/android
+          fi
+      - name: Install public workspace and isolated CMS dependencies
+        if: steps.scope.outputs.consumers == 'true'
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm --dir services/content-cms install --frozen-lockfile
+      - name: Prepare pinned browser environment
+        if: steps.scope.outputs.consumers == 'true'
+        run: |
+          docker pull "$PLAYWRIGHT_CI_IMAGE"
+          node --input-type=module -e 'import { assertDiskBudget, GiB } from "./scripts/desktop-disk-preflight.mjs"; assertDiskBudget({ path: process.cwd(), operation: "full CI with pinned browser image", estimatedBytes: 6 * GiB });'
+      - name: Verify CMS types without deployment credentials
+        if: steps.scope.outputs.consumers == 'true'
+        run: |
+          pnpm --dir services/content-cms exec next typegen
+          pnpm --dir services/content-cms typecheck
+      - name: Test isolated CMS
+        if: steps.scope.outputs.consumers == 'true'
+        run: pnpm --dir services/content-cms test
+      - name: Verify current content inventory and Router contracts
+        if: steps.scope.outputs.consumers == 'true'
+        run: |
+          pnpm --dir services/content-cms inventory:check
+          pnpm --filter @gachia/router check:generated
+          pnpm validate:game-deployments
+          pnpm --filter @gachia/router type-check
+          pnpm --filter @gachia/router test
+      - name: Test release tooling without deployment credentials
+        if: steps.scope.outputs.consumers == 'true'
+        run: |
+          pnpm test:genshin-content
+          pnpm test:nte-content
+          pnpm test:release
+      - name: Test public Web and Data consumers
+        if: steps.scope.outputs.consumers == 'true'
+        run: |
+          pnpm --filter @gachia/web test
+          pnpm --filter @gachia/data test
+          # Keep the same pinned Node/pnpm and locked dependencies; browsers and OS libraries are preinstalled.
+          node_root="$(dirname "$(dirname "$(command -v node)")")"
+          docker run --rm --init --ipc=host \
+            --volume "$PWD:/work" --volume "$node_root:/ci-node:ro" --workdir /work \
+            --env CI=true --env PATH=/ci-node/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin \
+            "$PLAYWRIGHT_CI_IMAGE" /bin/bash -e -c '
+              pnpm --filter @gachia/web test:guides
+              pnpm --filter @gachia/web test:characters
+            '
+      - name: Typecheck public consumers without builds
+        if: steps.scope.outputs.consumers == 'true'
+        run: pnpm --filter './apps/game-*' --filter @gachia/web --filter './packages/*' type-check --incremental false
+      - name: Test documentation and verification scope gates
+        run: node --test scripts/desktop-runbook.test.mjs scripts/payload-verification-scope.test.mjs

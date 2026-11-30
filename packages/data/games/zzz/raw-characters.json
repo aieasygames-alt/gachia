@@ -1,0 +1,5874 @@
+[
+  {
+    "id": "anby",
+    "name": "安比",
+    "nameEn": "Anby Demara",
+    "nameJa": "アンビー",
+    "attribute": "electric",
+    "specialty": "击破",
+    "specialtyEn": "Stun",
+    "rank": "A",
+    "faction": "狡兔屋",
+    "factionEn": "Cunning Hares",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "狡兔屋的成员之一，沉默寡言但实力不凡的少女。使用电属性斩击武器进行战斗。",
+    "descriptionEn": "A member of the Cunning Hares. A quiet but skilled girl who fights with Electric Slash weapons.",
+    "faq": [
+      {
+        "question": "Is Anby good in Zenless Zone Zero?",
+        "questionZh": "安比值得培养吗？",
+        "answer": "Anby is a solid A-rank Stun character in ZZZ. She provides reliable Daze and is great for free-to-play teams.",
+        "answerZh": "安比是绝区零中优秀的A级击破角色。她提供稳定的眩晕积累，非常适合免费队伍。"
+      },
+      {
+        "question": "What is the best build for Anby?",
+        "questionZh": "安比最佳配装是什么？",
+        "answer": "Anby benefits from Impact and Energy Regen stats. Use Shockstar Disco drive disc set for maximum Daze output.",
+        "answerZh": "安比适合冲击力和能量回复属性。使用震撼巨星驱动盘套装最大化眩晕输出。"
+      }
+    ],
+    "relatedCharacters": [
+      "nicole",
+      "billy"
+    ],
+    "tierRank": "A",
+    "tierReason": "Solid free Stun unit, good Daze application",
+    "tierReasonZh": "优秀的免费击破角色，眩晕积累稳定",
+    "skills": {
+      "normalAttack": {
+        "name": "电光斩",
+        "nameEn": "Voltage Slash",
+        "description": "进行连续的电属性斩击。",
+        "descriptionEn": "Perform consecutive Electric slash attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "快速闪避敌人的攻击。",
+        "descriptionEn": "Quickly dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assault",
+        "description": "在适当时机切换入场，发动电属性斩击。",
+        "descriptionEn": "Switch in at the right timing to deliver an Electric slash."
+      },
+      "special": {
+        "name": "电磁脉冲",
+        "nameEn": "Flash Slash",
+        "description": "蓄力后释放强力的电属性斩击。",
+        "descriptionEn": "Charge up and release a powerful Electric slash."
+      },
+      "ultimate": {
+        "name": "雷光一闪",
+        "nameEn": "Lightning Flash",
+        "description": "释放全部能量，发动超强的电属性连续斩击。",
+        "descriptionEn": "Unleash full energy for a super powerful consecutive Electric slash combo."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动电属性范围斩击。",
+        "descriptionEn": "Execute an Electric AoE slash during a Chain Attack."
+      },
+      "corePassive": {
+        "name": "静电充能",
+        "nameEn": "Static Charge",
+        "description": "命中敌人时积累额外眩晕值。",
+        "descriptionEn": "Accumulate extra Daze when hitting enemies."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "星光引路",
+      "bestWeaponEn": "Starlight Engine",
+      "alternativeWeapons": [
+        "和平捍卫者"
+      ],
+      "bestDriveDisc": "震撼巨星",
+      "bestDriveDiscEn": "Shockstar Disco",
+      "mainStats": {
+        "4": "Impact",
+        "5": "Electric DMG",
+        "6": "Energy Regen"
+      },
+      "mainStatsEn": {
+        "4": "Impact",
+        "5": "Electric DMG",
+        "6": "Energy Regen"
+      },
+      "subStatPriority": [
+        "Impact",
+        "Energy Regen",
+        "ATK%",
+        "Crit Rate"
+      ],
+      "subStatPriorityEn": [
+        "Impact",
+        "Energy Regen",
+        "ATK%",
+        "Crit Rate"
+      ]
+    },
+    "teamComps": [
+      {
+        "name": "狡兔屋标配",
+        "nameEn": "Cunning Hares Standard",
+        "members": [
+          "anby",
+          "nicole",
+          "billy"
+        ],
+        "description": "狡兔屋三人组，免费且搭配良好。",
+        "descriptionEn": "The Cunning Hares trio, free and well-synergized."
+      }
+    ],
+    "image": "",
+    "availableAtLaunch": true,
+    "acquisitionMethod": "故事模式免费获得",
+    "status": "available",
+    "cvZh": "宴宁",
+    "cvJp": "高橋花林",
+    "cvEn": "Emi Lo"
+  },
+  {
+    "id": "nicole",
+    "name": "妮可",
+    "nameEn": "Nicole Demara",
+    "nameJa": "ニコ",
+    "attribute": "ether",
+    "specialty": "支援",
+    "specialtyEn": "Support",
+    "rank": "A",
+    "faction": "狡兔屋",
+    "factionEn": "Cunning Hares",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "狡兔屋的老板，精明能干的少女。使用以太属性武器进行战斗，擅长削弱敌人防御。",
+    "descriptionEn": "The boss of the Cunning Hares. A clever girl who fights with Ether weapons, excelling at reducing enemy DEF.",
+    "faq": [
+      {
+        "question": "Is Nicole good in Zenless Zone Zero?",
+        "questionZh": "妮可值得培养吗？",
+        "answer": "Nicole is one of the best Support characters in ZZZ. Her DEF shred makes her valuable in many teams.",
+        "answerZh": "妮可是绝区零中最好的支援角色之一。她的减防效果使她在许多队伍中都很有价值。"
+      }
+    ],
+    "relatedCharacters": [
+      "anby",
+      "billy"
+    ],
+    "tierRank": "S",
+    "tierReason": "Best free Support, universal DEF shred",
+    "tierReasonZh": "最佳免费支援，通用减防",
+    "skills": {
+      "normalAttack": {
+        "name": "以太弹",
+        "nameEn": "Ether Shot",
+        "description": "发射以太能量弹。",
+        "descriptionEn": "Fire Ether energy shots."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "快速闪避敌人的攻击。",
+        "descriptionEn": "Quickly dodge enemy attacks."
+      },
+      "assist": {
+        "name": "能量护盾",
+        "nameEn": "Energy Field",
+        "description": "切换入场时创造以太能量场，降低敌人防御。",
+        "descriptionEn": "Create an Ether energy field when switching in, reducing enemy DEF."
+      },
+      "special": {
+        "name": "引力黑洞",
+        "nameEn": "Gravity Well",
+        "description": "创造一个引力黑洞，吸引并伤害敌人。",
+        "descriptionEn": "Create a gravity well that pulls in and damages enemies."
+      },
+      "ultimate": {
+        "name": "以太爆破",
+        "nameEn": "Ether Burst",
+        "description": "释放强大的以太能量爆破。",
+        "descriptionEn": "Unleash a powerful Ether energy blast."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动以太范围攻击。",
+        "descriptionEn": "Execute an Ether AoE attack during a Chain Attack."
+      },
+      "corePassive": {
+        "name": "能量削弱",
+        "nameEn": "Energy Weaken",
+        "description": "技能命中敌人时降低其防御力。",
+        "descriptionEn": "Reduce enemy DEF when skills hit."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "虚数怪兽",
+      "bestWeaponEn": "Virtual Monster",
+      "alternativeWeapons": [
+        "共鸣音箱"
+      ],
+      "bestDriveDisc": "自由布鲁斯",
+      "bestDriveDiscEn": "Freedom Blues",
+      "mainStats": {
+        "4": "Anomaly Mastery",
+        "5": "Ether DMG",
+        "6": "Energy Regen"
+      },
+      "mainStatsEn": {
+        "4": "Anomaly Mastery",
+        "5": "Ether DMG",
+        "6": "Energy Regen"
+      },
+      "subStatPriority": [
+        "Anomaly Mastery",
+        "Energy Regen",
+        "ATK%",
+        "PEN Ratio"
+      ],
+      "subStatPriorityEn": [
+        "Anomaly Mastery",
+        "Energy Regen",
+        "ATK%",
+        "PEN Ratio"
+      ]
+    },
+    "teamComps": [
+      {
+        "name": "狡兔屋标配",
+        "nameEn": "Cunning Hares Standard",
+        "members": [
+          "nicole",
+          "anby",
+          "billy"
+        ],
+        "description": "狡兔屋三人组，免费且搭配良好。",
+        "descriptionEn": "The Cunning Hares trio, free and well-synergized."
+      },
+      {
+        "name": "以太强化队",
+        "nameEn": "Ether Amplify",
+        "members": [
+          "nicole",
+          "zhu-yuan",
+          "anby"
+        ],
+        "description": "妮可减防配合朱鸢输出。",
+        "descriptionEn": "Nicole's DEF shred combined with Zhu Yuan's damage."
+      }
+    ],
+    "image": "",
+    "availableAtLaunch": true,
+    "acquisitionMethod": "故事模式免费获得",
+    "status": "available",
+    "cvZh": "陈婷婷",
+    "cvJp": "市ノ瀬加那",
+    "cvEn": "Megan Shipman"
+  },
+  {
+    "id": "billy",
+    "name": "比利",
+    "nameEn": "Billy Kid",
+    "nameJa": "ビリー",
+    "attribute": "physical",
+    "specialty": "强攻",
+    "specialtyEn": "Attack",
+    "rank": "A",
+    "faction": "狡兔屋",
+    "factionEn": "Cunning Hares",
+    "attackType": "穿刺",
+    "attackTypeEn": "Pierce",
+    "description": "狡兔屋的成员之一，自称「超级巨星」的机器人。使用双枪进行远程物理攻击。",
+    "descriptionEn": "A member of the Cunning Hares, a robot who calls himself a 'superstar'. Fights with dual pistols for ranged Physical attacks.",
+    "faq": [
+      {
+        "question": "Is Billy good in Zenless Zone Zero?",
+        "questionZh": "比利值得培养吗？",
+        "answer": "Billy is a decent free Physical Attack agent. Good for early game but gets outclassed later.",
+        "answerZh": "比利是不错的免费物理强攻角色。前期很好用但后期会被替代。"
+      }
+    ],
+    "relatedCharacters": [
+      "nicole",
+      "anby"
+    ],
+    "tierRank": "B",
+    "tierReason": "Decent free DPS, outclassed by limited units",
+    "tierReasonZh": "不错的免费主C，但不如限定角色",
+    "skills": {
+      "normalAttack": {
+        "name": "双枪连射",
+        "nameEn": "Double Shot",
+        "description": "使用双枪进行连续射击。",
+        "descriptionEn": "Fire consecutive shots with dual pistols."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "快速闪避敌人的攻击。",
+        "descriptionEn": "Quickly dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援射击",
+        "nameEn": "Assist Shot",
+        "description": "切换入场时发动双枪扫射。",
+        "descriptionEn": "Unleash dual pistol sweep when switching in."
+      },
+      "special": {
+        "name": "星光扫射",
+        "nameEn": "Starlight Sweep",
+        "description": "蓄力后释放全方位双枪扫射。",
+        "descriptionEn": "Charge up and release an omnidirectional dual pistol sweep."
+      },
+      "ultimate": {
+        "name": "超级巨星时间",
+        "nameEn": "Superstar Time",
+        "description": "进入超级巨星模式，释放全力射击。",
+        "descriptionEn": "Enter Superstar mode and unleash full-power shots."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动双枪乱射。",
+        "descriptionEn": "Execute dual pistol barrage during a Chain Attack."
+      },
+      "corePassive": {
+        "name": "能量弹",
+        "nameEn": "Power Shot",
+        "description": "命中弱点时造成额外物理伤害。",
+        "descriptionEn": "Deal extra Physical damage when hitting weak points."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "星光引路",
+      "bestWeaponEn": "Starlight Engine",
+      "alternativeWeapons": [
+        "和平捍卫者"
+      ],
+      "bestDriveDisc": "木偶师电音",
+      "bestDriveDiscEn": "Woodpecker Electro",
+      "mainStats": {
+        "4": "ATK%",
+        "5": "Physical DMG",
+        "6": "Crit Rate"
+      },
+      "mainStatsEn": {
+        "4": "ATK%",
+        "5": "Physical DMG",
+        "6": "Crit Rate"
+      },
+      "subStatPriority": [
+        "Crit Rate",
+        "Crit DMG",
+        "ATK%",
+        "PEN"
+      ],
+      "subStatPriorityEn": [
+        "Crit Rate",
+        "Crit DMG",
+        "ATK%",
+        "PEN"
+      ]
+    },
+    "teamComps": [
+      {
+        "name": "狡兔屋标配",
+        "nameEn": "Cunning Hares Standard",
+        "members": [
+          "billy",
+          "nicole",
+          "anby"
+        ],
+        "description": "狡兔屋三人组，免费且搭配良好。",
+        "descriptionEn": "The Cunning Hares trio, free and well-synergized."
+      }
+    ],
+    "image": "",
+    "availableAtLaunch": true,
+    "acquisitionMethod": "故事模式免费获得",
+    "status": "available",
+    "cvZh": "陈润秋",
+    "cvJp": "林勇",
+    "cvEn": "Kellen Goff"
+  },
+  {
+    "id": "ellen",
+    "name": "艾莲",
+    "nameEn": "Ellen Joe",
+    "nameJa": "エレン",
+    "attribute": "ice",
+    "specialty": "强攻",
+    "specialtyEn": "Attack",
+    "rank": "S",
+    "faction": "维多利亚家政",
+    "factionEn": "Victoria Housekeeping Co.",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "维多利亚家政的成员，外表冷淡内心温柔的少女。使用冰属性大剑进行高速斩击。",
+    "descriptionEn": "A member of Victoria Housekeeping Co. A seemingly cold but kind girl who wields an Ice greatsword for high-speed slashes.",
+    "faq": [
+      {
+        "question": "Is Ellen good in Zenless Zone Zero?",
+        "questionZh": "艾莲值得培养吗？",
+        "answer": "Ellen is one of the strongest DPS in ZZZ. Her Ice attacks deal massive damage with excellent burst windows.",
+        "answerZh": "艾莲是绝区零中最强的主C之一。她的冰属性攻击在爆发期间造成巨大伤害。"
+      }
+    ],
+    "relatedCharacters": [
+      "lycaon",
+      "soukaku"
+    ],
+    "tierRank": "SS",
+    "tierReason": "Top-tier Ice DPS, excellent burst damage",
+    "tierReasonZh": "顶级冰系主C，爆发伤害极高",
+    "skills": {
+      "normalAttack": {
+        "name": "寒冰斩",
+        "nameEn": "Frost Slash",
+        "description": "使用大剑进行冰属性连续斩击。",
+        "descriptionEn": "Perform consecutive Ice slashes with greatsword."
+      },
+      "dodge": {
+        "name": "冲刺闪避",
+        "nameEn": "Dash",
+        "description": "快速冲刺闪避，可以获得强化状态。",
+        "descriptionEn": "Quick dash dodge that grants a buff state."
+      },
+      "assist": {
+        "name": "冰牙突袭",
+        "nameEn": "Frost Bite",
+        "description": "切换入场时发动冰属性突进斩。",
+        "descriptionEn": "Execute an Ice rushing slash when switching in."
+      },
+      "special": {
+        "name": "极寒风暴",
+        "nameEn": "Blizzard",
+        "description": "蓄力后释放极寒斩击，造成大范围冰属性伤害。",
+        "descriptionEn": "Charge and release a freezing slash dealing wide Ice damage."
+      },
+      "ultimate": {
+        "name": "永恒冻土",
+        "nameEn": "Permafrost",
+        "description": "释放全部力量，发动超强的冰属性连续斩击。",
+        "descriptionEn": "Unleash full power for devastating consecutive Ice slashes."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动冰属性大范围斩击。",
+        "descriptionEn": "Execute a wide Ice slash during a Chain Attack."
+      },
+      "corePassive": {
+        "name": "冻结之心",
+        "nameEn": "Frozen Heart",
+        "description": "冲刺攻击后获得强化状态，提升下一次攻击伤害。",
+        "descriptionEn": "Gain buff state after dash attack, boosting next attack damage."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "深海访客",
+      "bestWeaponEn": "Deep Sea Visitor",
+      "alternativeWeapons": [
+        "星光引路"
+      ],
+      "bestDriveDisc": "极地金属",
+      "bestDriveDiscEn": "Polar Metal",
+      "mainStats": {
+        "4": "Crit Rate",
+        "5": "Ice DMG",
+        "6": "Crit DMG"
+      },
+      "mainStatsEn": {
+        "4": "Crit Rate",
+        "5": "Ice DMG",
+        "6": "Crit DMG"
+      },
+      "subStatPriority": [
+        "Crit Rate",
+        "Crit DMG",
+        "ATK%",
+        "PEN"
+      ],
+      "subStatPriorityEn": [
+        "Crit Rate",
+        "Crit DMG",
+        "ATK%",
+        "PEN"
+      ]
+    },
+    "teamComps": [
+      {
+        "name": "维多利亚冰队",
+        "nameEn": "Victoria Ice Team",
+        "members": [
+          "ellen",
+          "lycaon",
+          "soukaku"
+        ],
+        "description": "维多利亚家政冰属性队伍，输出与辅助完美配合。",
+        "descriptionEn": "Victoria Housekeeping Ice team with perfect DPS and support synergy."
+      }
+    ],
+    "image": "",
+    "availableAtLaunch": true,
+    "acquisitionMethod": "限定信号检索（卡池）",
+    "status": "available",
+    "cvZh": "鬼月",
+    "cvJp": "種﨑敦美",
+    "cvEn": "Crystina L. Frye"
+  },
+  {
+    "id": "zhu-yuan",
+    "name": "朱鸢",
+    "nameEn": "Zhu Yuan",
+    "nameJa": "朱鳶",
+    "attribute": "ether",
+    "specialty": "强攻",
+    "specialtyEn": "Attack",
+    "rank": "S",
+    "faction": "刑侦特勤组",
+    "factionEn": "Criminal Investigation Special Response Team",
+    "attackType": "穿刺",
+    "attackTypeEn": "Pierce",
+    "description": "新艾利都刑侦特勤组的精英成员，冷静沉稳的神枪手。使用以太属性枪械进行精准射击。",
+    "descriptionEn": "An elite member of the Criminal Investigation Special Response Team. A calm and precise sharpshooter who uses Ether firearms.",
+    "faq": [
+      {
+        "question": "Is Zhu Yuan good in Zenless Zone Zero?",
+        "questionZh": "朱鸢值得培养吗？",
+        "answer": "Zhu Yuan is one of the top DPS characters in ZZZ. Her Ether damage and precision shots are devastating.",
+        "answerZh": "朱鸢是绝区零中顶级主C之一。她的以太伤害和精准射击非常强力。"
+      }
+    ],
+    "relatedCharacters": [
+      "nicole",
+      "qingyi"
+    ],
+    "tierRank": "SS",
+    "tierReason": "Top-tier Ether DPS, massive single-target damage",
+    "tierReasonZh": "顶级以太主C，单体伤害极高",
+    "skills": {
+      "normalAttack": {
+        "name": "以太射击",
+        "nameEn": "Ether Shot",
+        "description": "使用以太弹药进行精准射击。",
+        "descriptionEn": "Fire precise shots with Ether ammunition."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "快速闪避敌人的攻击。",
+        "descriptionEn": "Quickly dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援射击",
+        "nameEn": "Assist Shot",
+        "description": "切换入场时发动以太爆破射击。",
+        "descriptionEn": "Execute an Ether blast shot when switching in."
+      },
+      "special": {
+        "name": "指令射击",
+        "nameEn": "Command Shot",
+        "description": "蓄力后释放强力以太贯通射击。",
+        "descriptionEn": "Charge and release a powerful Ether piercing shot."
+      },
+      "ultimate": {
+        "name": "全弹发射",
+        "nameEn": "Full Barrage",
+        "description": "释放全部以太弹药，发动毁灭性的连续射击。",
+        "descriptionEn": "Unleash all Ether ammo for a devastating barrage."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动以太范围射击。",
+        "descriptionEn": "Execute an Ether AoE shot during a Chain Attack."
+      },
+      "corePassive": {
+        "name": "精准打击",
+        "nameEn": "Precision Strike",
+        "description": "暴击时额外造成以太属性伤害。",
+        "descriptionEn": "Deal additional Ether damage on critical hits."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "暴烈油画",
+      "bestWeaponEn": "Burst油画",
+      "alternativeWeapons": [
+        "星光引路"
+      ],
+      "bestDriveDisc": "混沌爵士",
+      "bestDriveDiscEn": "Chaos Jazz",
+      "mainStats": {
+        "4": "Crit Rate",
+        "5": "Ether DMG",
+        "6": "Crit DMG"
+      },
+      "mainStatsEn": {
+        "4": "Crit Rate",
+        "5": "Ether DMG",
+        "6": "Crit DMG"
+      },
+      "subStatPriority": [
+        "Crit Rate",
+        "Crit DMG",
+        "ATK%",
+        "PEN"
+      ],
+      "subStatPriorityEn": [
+        "Crit Rate",
+        "Crit DMG",
+        "ATK%",
+        "PEN"
+      ]
+    },
+    "teamComps": [
+      {
+        "name": "刑侦特勤组",
+        "nameEn": "CIST Standard",
+        "members": [
+          "zhu-yuan",
+          "nicole",
+          "qingyi"
+        ],
+        "description": "刑侦特勤组三人，妮可减防配合朱鸢输出。",
+        "descriptionEn": "CIST trio, Nicole's DEF shred boosts Zhu Yuan's damage."
+      }
+    ],
+    "image": "",
+    "availableAtLaunch": true,
+    "acquisitionMethod": "限定信号检索（卡池）",
+    "status": "available",
+    "cvZh": "Mace（中文配音信息待核验）",
+    "cvJp": "鬼頭明里",
+    "cvEn": "Samantha Cooper",
+    "cvJa": "鬼頭明里"
+  },
+  {
+    "id": "nekomata",
+    "name": "猫又",
+    "nameEn": "Nekomata",
+    "nameJa": "ネコマタ",
+    "attribute": "physical",
+    "specialty": "强攻",
+    "specialtyEn": "Attack",
+    "rank": "S",
+    "faction": "狡兔屋",
+    "factionEn": "Cunning Hares",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "拥有猫耳的敏捷少女，使用双刀进行高速物理斩击。",
+    "descriptionEn": "An agile cat-eared girl who uses dual blades for high-speed Physical slashes.",
+    "faq": [
+      {
+        "question": "Is Nekomata good in Zenless Zone Zero?",
+        "questionZh": "猫又值得培养吗？",
+        "answer": "Nekomata is a strong Physical DPS with fast attack speed and good mobility.",
+        "answerZh": "猫又是强力的物理主C，攻速快，机动性好。"
+      }
+    ],
+    "relatedCharacters": [
+      "anby",
+      "nicole"
+    ],
+    "tierRank": "S",
+    "tierReason": "Strong Physical DPS, fast and mobile",
+    "tierReasonZh": "强力物理主C，速度快机动性好",
+    "skills": {
+      "normalAttack": {
+        "name": "猫爪斩",
+        "nameEn": "Cat Claw Slash",
+        "description": "使用双刀进行高速连续斩击。",
+        "descriptionEn": "Perform high-speed consecutive slashes with dual blades."
+      },
+      "dodge": {
+        "name": "猫步闪避",
+        "nameEn": "Cat Step",
+        "description": "灵活闪避，闪避后可获得强化。",
+        "descriptionEn": "Agile dodge that grants a buff."
+      },
+      "assist": {
+        "name": "突袭斩",
+        "nameEn": "Ambush Slash",
+        "description": "切换入场时发动快速双刀突袭。",
+        "descriptionEn": "Execute a quick dual blade ambush when switching in."
+      },
+      "special": {
+        "name": "暗影乱舞",
+        "nameEn": "Shadow Dance",
+        "description": "蓄力后释放连续高速斩击。",
+        "descriptionEn": "Charge and release consecutive high-speed slashes."
+      },
+      "ultimate": {
+        "name": "猫爪乱舞",
+        "nameEn": "Claw Frenzy",
+        "description": "释放全力，发动超高速的连续斩击。",
+        "descriptionEn": "Unleash full power for ultra-fast consecutive slashes."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动物理范围斩击。",
+        "descriptionEn": "Execute Physical AoE slashes during a Chain Attack."
+      },
+      "corePassive": {
+        "name": "猫之敏捷",
+        "nameEn": "Feline Agility",
+        "description": "闪避攻击后提升下一次攻击伤害。",
+        "descriptionEn": "Boost next attack damage after dodge attack."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "钢铁肉垫",
+      "bestWeaponEn": "Steel Cushion",
+      "alternativeWeapons": [
+        "星光引路"
+      ],
+      "bestDriveDisc": "物理金属",
+      "bestDriveDiscEn": "Physical Metal",
+      "mainStats": {
+        "4": "Crit Rate",
+        "5": "Physical DMG",
+        "6": "Crit DMG"
+      },
+      "mainStatsEn": {
+        "4": "Crit Rate",
+        "5": "Physical DMG",
+        "6": "Crit DMG"
+      },
+      "subStatPriority": [
+        "Crit Rate",
+        "Crit DMG",
+        "ATK%",
+        "PEN"
+      ],
+      "subStatPriorityEn": [
+        "Crit Rate",
+        "Crit DMG",
+        "ATK%",
+        "PEN"
+      ]
+    },
+    "teamComps": [
+      {
+        "name": "物理输出队",
+        "nameEn": "Physical DPS Team",
+        "members": [
+          "nekomata",
+          "anby",
+          "nicole"
+        ],
+        "description": "猫又作为主C，搭配狡兔屋成员。",
+        "descriptionEn": "Nekomata as main DPS with Cunning Hares members."
+      }
+    ],
+    "image": "",
+    "availableAtLaunch": true,
+    "acquisitionMethod": "限定信号检索（卡池）",
+    "status": "available",
+    "cvZh": "花玲",
+    "cvJp": "佐藤美由希",
+    "cvEn": "Alice Himora"
+  },
+  {
+    "id": "lycaon",
+    "name": "莱卡恩",
+    "nameEn": "Lycaon",
+    "nameJa": "ライカオン",
+    "attribute": "ice",
+    "specialty": "击破",
+    "specialtyEn": "Stun",
+    "rank": "S",
+    "faction": "维多利亚家政",
+    "factionEn": "Victoria Housekeeping Co.",
+    "attackType": "打击",
+    "attackTypeEn": "Strike",
+    "description": "维多利亚家政的绅士狼人管家。使用冰属性格斗进行战斗，擅长眩晕敌人。",
+    "descriptionEn": "A gentleman wolfman butler of Victoria Housekeeping Co. Fights with Ice strikes, excelling at Dazing enemies.",
+    "faq": [
+      {
+        "question": "Is Lycaon good in Zenless Zone Zero?",
+        "questionZh": "莱卡恩值得培养吗？",
+        "answer": "Lycaon is one of the best Stun characters. His Ice Daze is essential for Ice teams.",
+        "answerZh": "莱卡恩是最强的击破角色之一。他的冰属性眩晕对冰队至关重要。"
+      }
+    ],
+    "relatedCharacters": [
+      "ellen",
+      "soukaku"
+    ],
+    "tierRank": "S",
+    "tierReason": "Top-tier Ice Stun, essential for Ice teams",
+    "tierReasonZh": "顶级冰系击破，冰队核心",
+    "skills": {
+      "normalAttack": {
+        "name": "绅士拳",
+        "nameEn": "Gentleman's Fist",
+        "description": "使用冰属性格斗术进行连续打击。",
+        "descriptionEn": "Perform consecutive Ice strikes."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "优雅地闪避敌人的攻击。",
+        "descriptionEn": "Gracefully dodge enemy attacks."
+      },
+      "assist": {
+        "name": "冰牙打击",
+        "nameEn": "Fang Strike",
+        "description": "切换入场时发动冰属性重击。",
+        "descriptionEn": "Execute an Ice heavy strike when switching in."
+      },
+      "special": {
+        "name": "冰霜裂爪",
+        "nameEn": "Frost Claw",
+        "description": "蓄力后释放冰属性连击。",
+        "descriptionEn": "Charge and release Ice combo strikes."
+      },
+      "ultimate": {
+        "name": "绅士之怒",
+        "nameEn": "Gentleman's Wrath",
+        "description": "释放全力，发动超强冰属性连续打击。",
+        "descriptionEn": "Unleash full power for devastating Ice strikes."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动冰属性范围打击。",
+        "descriptionEn": "Execute Ice AoE strikes during a Chain Attack."
+      },
+      "corePassive": {
+        "name": "绅士之道",
+        "nameEn": "Gentleman's Way",
+        "description": "攻击眩晕状态的敌人时造成额外伤害。",
+        "descriptionEn": "Deal extra damage to Dazed enemies."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "拘缚者的原罪",
+      "bestWeaponEn": "The Restrained",
+      "alternativeWeapons": [
+        "和平捍卫者"
+      ],
+      "bestDriveDisc": "极地金属",
+      "bestDriveDiscEn": "Polar Metal",
+      "mainStats": {
+        "4": "Impact",
+        "5": "Ice DMG",
+        "6": "Energy Regen"
+      },
+      "mainStatsEn": {
+        "4": "Impact",
+        "5": "Ice DMG",
+        "6": "Energy Regen"
+      },
+      "subStatPriority": [
+        "Impact",
+        "Energy Regen",
+        "ATK%",
+        "Crit Rate"
+      ],
+      "subStatPriorityEn": [
+        "Impact",
+        "Energy Regen",
+        "ATK%",
+        "Crit Rate"
+      ]
+    },
+    "teamComps": [
+      {
+        "name": "维多利亚冰队",
+        "nameEn": "Victoria Ice Team",
+        "members": [
+          "ellen",
+          "lycaon",
+          "soukaku"
+        ],
+        "description": "艾莲的最佳队友，提供冰属性眩晕和增益。",
+        "descriptionEn": "Ellen's best teammates, providing Ice Daze and buffs."
+      }
+    ],
+    "image": "",
+    "availableAtLaunch": true,
+    "acquisitionMethod": "限定信号检索（卡池）",
+    "status": "available",
+    "cvZh": "夏目響平",
+    "cvJp": "小西克幸",
+    "cvEn": "Stephen Fu"
+  },
+  {
+    "id": "grace",
+    "name": "格莉丝",
+    "nameEn": "Grace Howard",
+    "nameJa": "グレース",
+    "attribute": "electric",
+    "specialty": "异常",
+    "specialtyEn": "Anomaly",
+    "rank": "S",
+    "faction": "白铃重工",
+    "factionEn": "Belobog Heavy Industries",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "白铃重工的天才工程师少女。使用电属性武器进行战斗，擅长施加电属性异常状态。",
+    "descriptionEn": "A genius engineer girl from Belobog Heavy Industries. Fights with Electric weapons, excelling at inflicting Electric Anomaly.",
+    "faq": [
+      {
+        "question": "Is Grace good in Zenless Zone Zero?",
+        "questionZh": "格莉丝值得培养吗？",
+        "answer": "Grace is the best Electric Anomaly character. Her Disorder triggers are essential for Electric teams.",
+        "answerZh": "格莉丝是最强的电属性异常角色。她的属性紊乱触发对电队至关重要。"
+      }
+    ],
+    "relatedCharacters": [
+      "koleda",
+      "ben"
+    ],
+    "tierRank": "S",
+    "tierReason": "Best Electric Anomaly, great Disorder triggers",
+    "tierReasonZh": "最强电属性异常，属性紊乱触发优秀",
+    "skills": {
+      "normalAttack": {
+        "name": "电弧斩",
+        "nameEn": "Arc Slash",
+        "description": "使用带电武器进行连续斩击。",
+        "descriptionEn": "Perform consecutive Electric slashes."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "快速闪避敌人的攻击。",
+        "descriptionEn": "Quickly dodge enemy attacks."
+      },
+      "assist": {
+        "name": "电弧放电",
+        "nameEn": "Arc Discharge",
+        "description": "切换入场时释放电弧。",
+        "descriptionEn": "Release electric arc when switching in."
+      },
+      "special": {
+        "name": "电磁风暴",
+        "nameEn": "EM Storm",
+        "description": "蓄力后释放大范围电磁风暴。",
+        "descriptionEn": "Charge and release a wide electromagnetic storm."
+      },
+      "ultimate": {
+        "name": "超载放电",
+        "nameEn": "Overload Discharge",
+        "description": "释放全部电力，发动超强的电属性攻击。",
+        "descriptionEn": "Unleash full electrical power for devastating Electric attacks."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动电属性范围攻击。",
+        "descriptionEn": "Execute Electric AoE attack during a Chain Attack."
+      },
+      "corePassive": {
+        "name": "高压电流",
+        "nameEn": "High Voltage",
+        "description": "攻击时积累电属性异常值。",
+        "descriptionEn": "Accumulate Electric Anomaly on attacks."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "融合编译器",
+      "bestWeaponEn": "Fusion Compiler",
+      "alternativeWeapons": [
+        "雨中旋律"
+      ],
+      "bestDriveDisc": "自由布鲁斯",
+      "bestDriveDiscEn": "Freedom Blues",
+      "mainStats": {
+        "4": "Anomaly Mastery",
+        "5": "Electric DMG",
+        "6": "Anomaly Mastery"
+      },
+      "mainStatsEn": {
+        "4": "Anomaly Mastery",
+        "5": "Electric DMG",
+        "6": "Anomaly Mastery"
+      },
+      "subStatPriority": [
+        "Anomaly Mastery",
+        "ATK%",
+        "PEN Ratio",
+        "Energy Regen"
+      ],
+      "subStatPriorityEn": [
+        "Anomaly Mastery",
+        "ATK%",
+        "PEN Ratio",
+        "Energy Regen"
+      ]
+    },
+    "teamComps": [
+      {
+        "name": "白铃重工队",
+        "nameEn": "Belobog Team",
+        "members": [
+          "grace",
+          "koleda",
+          "ben"
+        ],
+        "description": "白铃重工三人组，攻守兼备。",
+        "descriptionEn": "Belobog trio with balanced offense and defense."
+      }
+    ],
+    "image": "",
+    "availableAtLaunch": true,
+    "acquisitionMethod": "限定信号检索（卡池）",
+    "status": "available",
+    "cvZh": "小敢",
+    "cvJp": "福圓美里",
+    "cvEn": "Brenna Larsen"
+  },
+  {
+    "id": "koleda",
+    "name": "珂蕾妲",
+    "nameEn": "Koleda Belobog",
+    "nameJa": "コレダ",
+    "attribute": "fire",
+    "specialty": "击破",
+    "specialtyEn": "Stun",
+    "rank": "S",
+    "faction": "白铃重工",
+    "factionEn": "Belobog Heavy Industries",
+    "attackType": "打击",
+    "attackTypeEn": "Strike",
+    "description": "白铃重工的年轻会长，使用火焰锤进行战斗。虽然外表年幼，但实力强大。",
+    "descriptionEn": "The young president of Belobog Heavy Industries. Fights with a flame hammer despite her childlike appearance.",
+    "tierRank": "S",
+    "tierReason": "Strong Fire Stun, great Daze application",
+    "tierReasonZh": "强力火系击破，眩晕积累优秀",
+    "acquisitionMethod": "常驻信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "grace",
+      "ben"
+    ],
+    "faq": [
+      {
+        "question": "Is Koleda Belobog good?",
+        "questionZh": "珂蕾妲值得培养吗？",
+        "answer": "Koleda Belobog is a Stun in ZZZ with notable strengths.",
+        "answerZh": "珂蕾妲是绝区零中击破。"
+      },
+      {
+        "question": "What is the best build for Koleda Belobog?",
+        "questionZh": "珂蕾妲最佳配装是什么？",
+        "answer": "Focus on core stats for Koleda Belobog's role. Check our build guide for details.",
+        "answerZh": "根据珂蕾妲的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "ben",
+    "name": "本·比格",
+    "nameEn": "Ben Bigger",
+    "nameJa": "ベン",
+    "attribute": "fire",
+    "specialty": "防护",
+    "specialtyEn": "Defense",
+    "rank": "A",
+    "faction": "白铃重工",
+    "factionEn": "Belobog Heavy Industries",
+    "attackType": "打击",
+    "attackTypeEn": "Strike",
+    "description": "白铃重工的财务顾问，体型巨大的兽人。擅长使用盾牌为队友提供保护。",
+    "descriptionEn": "The financial advisor of Belobog Heavy Industries. A large beastman who excels at shielding teammates.",
+    "tierRank": "B",
+    "tierReason": "Solid defensive unit, good shields",
+    "tierReasonZh": "可靠的防御角色，护盾能力强",
+    "acquisitionMethod": "信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "koleda",
+      "grace"
+    ],
+    "faq": [
+      {
+        "question": "Is Ben Bigger good?",
+        "questionZh": "本·比格值得培养吗？",
+        "answer": "Ben Bigger is a Defense in ZZZ with notable strengths.",
+        "answerZh": "本·比格是绝区零中防护。"
+      },
+      {
+        "question": "What is the best build for Ben Bigger?",
+        "questionZh": "本·比格最佳配装是什么？",
+        "answer": "Focus on core stats for Ben Bigger's role. Check our build guide for details.",
+        "answerZh": "根据本·比格的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "anton",
+    "name": "安东",
+    "nameEn": "Anton Ivanov",
+    "nameJa": "アントン",
+    "attribute": "electric",
+    "specialty": "强攻",
+    "specialtyEn": "Attack",
+    "rank": "A",
+    "faction": "白铃重工",
+    "factionEn": "Belobog Heavy Industries",
+    "attackType": "打击",
+    "attackTypeEn": "Strike",
+    "description": "白铃重工的热血员工，使用电钻进行战斗。充满干劲的青年。",
+    "descriptionEn": "A passionate employee of Belobog Heavy Industries who fights with an electric drill.",
+    "tierRank": "A",
+    "tierReason": "Decent Electric DPS, good burst windows",
+    "tierReasonZh": "不错的电系主C，爆发期伤害可观",
+    "acquisitionMethod": "信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "koleda",
+      "grace",
+      "ben"
+    ],
+    "faq": [
+      {
+        "question": "Is Anton Ivanov good?",
+        "questionZh": "安东值得培养吗？",
+        "answer": "Anton Ivanov is a Attack in ZZZ with notable strengths.",
+        "answerZh": "安东是绝区零中强攻。"
+      },
+      {
+        "question": "What is the best build for Anton Ivanov?",
+        "questionZh": "安东最佳配装是什么？",
+        "answer": "Focus on core stats for Anton Ivanov's role. Check our build guide for details.",
+        "answerZh": "根据安东的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "corin",
+    "name": "可琳",
+    "nameEn": "Corin Wickes",
+    "nameJa": "コリン",
+    "attribute": "physical",
+    "specialty": "强攻",
+    "specialtyEn": "Attack",
+    "rank": "A",
+    "faction": "维多利亚家政",
+    "factionEn": "Victoria Housekeeping Co.",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "维多利亚家政的成员，性格胆怯但战斗时异常凶猛。使用电锯进行物理攻击。",
+    "descriptionEn": "A timid but fierce member of Victoria Housekeeping who fights with a chainsaw.",
+    "tierRank": "A",
+    "tierReason": "Decent free Physical DPS",
+    "tierReasonZh": "不错的免费物理主C",
+    "acquisitionMethod": "信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "ellen",
+      "lycaon"
+    ],
+    "faq": [
+      {
+        "question": "Is Corin Wickes good?",
+        "questionZh": "可琳值得培养吗？",
+        "answer": "Corin Wickes is a Attack in ZZZ with notable strengths.",
+        "answerZh": "可琳是绝区零中强攻。"
+      },
+      {
+        "question": "What is the best build for Corin Wickes?",
+        "questionZh": "可琳最佳配装是什么？",
+        "answer": "Focus on core stats for Corin Wickes's role. Check our build guide for details.",
+        "answerZh": "根据可琳的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "soukaku",
+    "name": "苍角",
+    "nameEn": "Soukaku",
+    "nameJa": "蒼角",
+    "attribute": "ice",
+    "specialty": "支援",
+    "specialtyEn": "Support",
+    "rank": "A",
+    "faction": "对空六课",
+    "factionEn": "Hollow Special Operations Section 6",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "对空六课的鬼族少女，擅长使用冰属性能力为队友提供增益。",
+    "descriptionEn": "An oni girl from Section 6 who excels at providing Ice buffs to teammates.",
+    "tierRank": "A",
+    "tierReason": "Best free Ice Support, great ATK buffs",
+    "tierReasonZh": "最佳免费冰系支援，攻击增益优秀",
+    "acquisitionMethod": "信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "ellen",
+      "lycaon",
+      "miyabi"
+    ],
+    "faq": [
+      {
+        "question": "Is Soukaku good?",
+        "questionZh": "苍角值得培养吗？",
+        "answer": "Soukaku is a Support in ZZZ with notable strengths.",
+        "answerZh": "苍角是绝区零中支援。"
+      },
+      {
+        "question": "What is the best build for Soukaku?",
+        "questionZh": "苍角最佳配装是什么？",
+        "answer": "Focus on core stats for Soukaku's role. Check our build guide for details.",
+        "answerZh": "根据苍角的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "soldier-11",
+    "faq": [
+      {
+        "answer": "Soldier 11 is a Attack in ZZZ with notable strengths.",
+        "answerZh": "11号是绝区零中强攻。",
+        "question": "Is Soldier 11 good?",
+        "questionZh": "11号值得培养吗？"
+      },
+      {
+        "answer": "Focus on core stats for Soldier 11's role. Check our build guide for details.",
+        "answerZh": "根据11号的定位优先堆叠核心属性。查看配装指南了解详情。",
+        "question": "What is the best build for Soldier 11?",
+        "questionZh": "11号最佳配装是什么？"
+      }
+    ],
+    "name": "11号",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Soldier 11",
+    "nameJa": "ソルジャー11",
+    "skills": {
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      },
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      }
+    },
+    "status": "available",
+    "faction": "奥波尔小队",
+    "tierRank": "S",
+    "attribute": "fire",
+    "factionEn": "Obol Squad",
+    "specialty": "强攻",
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ],
+    "attackType": "斩击",
+    "tierReason": "Strong Fire DPS, reliable damage output",
+    "description": "奥波尔小队的精英战士，使用火焰刀刃进行高速斩击。",
+    "specialtyEn": "Attack",
+    "attackTypeEn": "Slash",
+    "tierReasonZh": "强力火系主C，输出稳定",
+    "descriptionEn": "An elite warrior of the Obol Squad who fights with flame blades at high speed.",
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "推荐音擎",
+      "mainStatsEn": {},
+      "bestWeaponEn": "Recommended W-Engine",
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "常驻信号检索",
+    "availableAtLaunch": true,
+    "relatedCharacters": [
+      "anby"
+    ]
+  },
+  {
+    "id": "rina",
+    "name": "丽娜",
+    "nameEn": "Alexandrina Sebastiane",
+    "nameJa": "リナ",
+    "attribute": "electric",
+    "specialty": "支援",
+    "specialtyEn": "Support",
+    "rank": "S",
+    "faction": "维多利亚家政",
+    "factionEn": "Victoria Housekeeping Co.",
+    "attackType": "穿刺",
+    "attackTypeEn": "Pierce",
+    "description": "维多利亚家政的优雅女仆长，使用电属性能力为队伍提供穿透率增益。",
+    "descriptionEn": "The elegant head maid of Victoria Housekeeping who provides PEN Ratio buffs to the team.",
+    "tierRank": "S",
+    "tierReason": "Top-tier Support, universal PEN buff",
+    "tierReasonZh": "顶级支援，通用穿透增益",
+    "acquisitionMethod": "常驻信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "ellen",
+      "lycaon",
+      "corin"
+    ],
+    "faq": [
+      {
+        "question": "Is Alexandrina Sebastiane good?",
+        "questionZh": "丽娜值得培养吗？",
+        "answer": "Alexandrina Sebastiane is a Support in ZZZ with notable strengths.",
+        "answerZh": "丽娜是绝区零中支援。"
+      },
+      {
+        "question": "What is the best build for Alexandrina Sebastiane?",
+        "questionZh": "丽娜最佳配装是什么？",
+        "answer": "Focus on core stats for Alexandrina Sebastiane's role. Check our build guide for details.",
+        "answerZh": "根据丽娜的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "seth",
+    "name": "赛斯",
+    "nameEn": "Seth Lowell",
+    "nameJa": "セス",
+    "attribute": "electric",
+    "specialty": "防护",
+    "specialtyEn": "Defense",
+    "rank": "A",
+    "faction": "刑侦特勤组",
+    "factionEn": "Criminal Investigation Special Response Team",
+    "attackType": "打击",
+    "attackTypeEn": "Strike",
+    "description": "刑侦特勤组的新人成员，使用电属性盾牌为队友提供保护和异常积蓄增益。",
+    "descriptionEn": "A rookie of CIST who uses Electric shields to protect teammates and boost Anomaly buildup.",
+    "tierRank": "A",
+    "tierReason": "Good defensive support for Anomaly teams",
+    "tierReasonZh": "优秀的异常队防御辅助",
+    "acquisitionMethod": "信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "zhu-yuan",
+      "qingyi"
+    ],
+    "faq": [
+      {
+        "question": "Is Seth Lowell good?",
+        "questionZh": "赛斯值得培养吗？",
+        "answer": "Seth Lowell is a Defense in ZZZ with notable strengths.",
+        "answerZh": "赛斯是绝区零中防护。"
+      },
+      {
+        "question": "What is the best build for Seth Lowell?",
+        "questionZh": "赛斯最佳配装是什么？",
+        "answer": "Focus on core stats for Seth Lowell's role. Check our build guide for details.",
+        "answerZh": "根据赛斯的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "qingyi",
+    "name": "青衣",
+    "nameEn": "Qingyi",
+    "nameJa": "青衣",
+    "attribute": "electric",
+    "specialty": "击破",
+    "specialtyEn": "Stun",
+    "rank": "S",
+    "faction": "刑侦特勤组",
+    "factionEn": "Criminal Investigation Special Response Team",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "刑侦特勤组的资深刑警，使用电属性太刀进行战斗。眩晕能力极强。",
+    "descriptionEn": "A veteran detective of CIST who fights with an Electric katana. Exceptional Daze capability.",
+    "tierRank": "SS",
+    "tierReason": "Best Electric Stun, universal Daze support",
+    "tierReasonZh": "最强电系击破，通用眩晕辅助",
+    "acquisitionMethod": "限定信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "zhu-yuan",
+      "nicole",
+      "seth"
+    ],
+    "faq": [
+      {
+        "question": "Is Qingyi good?",
+        "questionZh": "青衣值得培养吗？",
+        "answer": "Qingyi is a Stun in ZZZ with notable strengths.",
+        "answerZh": "青衣是绝区零中击破。"
+      },
+      {
+        "question": "What is the best build for Qingyi?",
+        "questionZh": "青衣最佳配装是什么？",
+        "answer": "Focus on core stats for Qingyi's role. Check our build guide for details.",
+        "answerZh": "根据青衣的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "jane",
+    "name": "简·杜",
+    "nameEn": "Jane Doe",
+    "nameJa": "ジェーン",
+    "attribute": "physical",
+    "specialty": "异常",
+    "specialtyEn": "Anomaly",
+    "rank": "S",
+    "faction": "刑侦特勤组",
+    "factionEn": "Criminal Investigation Special Response Team",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "刑侦特勤组的卧底特工，擅长物理异常积蓄。拥有变身的特殊能力。",
+    "descriptionEn": "An undercover agent of CIST who excels at Physical Anomaly buildup with transformation abilities.",
+    "tierRank": "SS",
+    "tierReason": "Top Physical Anomaly, massive Assault damage",
+    "tierReasonZh": "顶级物理异常，突击伤害极高",
+    "acquisitionMethod": "限定信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "qingyi",
+      "seth",
+      "zhu-yuan"
+    ],
+    "faq": [
+      {
+        "question": "Is Jane Doe good?",
+        "questionZh": "简·杜值得培养吗？",
+        "answer": "Jane Doe is a Anomaly in ZZZ with notable strengths.",
+        "answerZh": "简·杜是绝区零中异常。"
+      },
+      {
+        "question": "What is the best build for Jane Doe?",
+        "questionZh": "简·杜最佳配装是什么？",
+        "answer": "Focus on core stats for Jane Doe's role. Check our build guide for details.",
+        "answerZh": "根据简·杜的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "caesar",
+    "name": "凯撒",
+    "nameEn": "Caesar King",
+    "nameJa": "シーザー",
+    "attribute": "physical",
+    "specialty": "防护",
+    "specialtyEn": "Defense",
+    "rank": "S",
+    "faction": "凯勒莱德之子",
+    "factionEn": "Sons of Calydon",
+    "attackType": "打击",
+    "attackTypeEn": "Strike",
+    "description": "凯勒莱德之子的首领，使用重剑和护盾为队伍提供保护和攻击增益。",
+    "descriptionEn": "Leader of the Sons of Calydon who provides shields and ATK buffs to the squad.",
+    "tierRank": "SS",
+    "tierReason": "Best defensive support, universal shield+ATK buff",
+    "tierReasonZh": "最强防御辅助，通用护盾+攻击增益",
+    "acquisitionMethod": "限定信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "burnice",
+      "lighter"
+    ],
+    "faq": [
+      {
+        "question": "Is Caesar King good?",
+        "questionZh": "凯撒值得培养吗？",
+        "answer": "Caesar King is a Defense in ZZZ with notable strengths.",
+        "answerZh": "凯撒是绝区零中防护。"
+      },
+      {
+        "question": "What is the best build for Caesar King?",
+        "questionZh": "凯撒最佳配装是什么？",
+        "answer": "Focus on core stats for Caesar King's role. Check our build guide for details.",
+        "answerZh": "根据凯撒的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "burnice",
+    "name": "柏妮思",
+    "nameEn": "Burnice White",
+    "nameJa": "バーニス",
+    "attribute": "fire",
+    "specialty": "异常",
+    "specialtyEn": "Anomaly",
+    "rank": "S",
+    "faction": "凯勒莱德之子",
+    "factionEn": "Sons of Calydon",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "凯勒莱德之子的调酒师，擅长火属性异常积蓄。可以在后台持续施加灼烧。",
+    "descriptionEn": "A bartender of the Sons of Calydon who excels at Fire Anomaly. Can apply Burn from off-field.",
+    "tierRank": "S",
+    "tierReason": "Best Fire Anomaly, off-field Burn application",
+    "tierReasonZh": "最强火系异常，后台灼烧施加",
+    "acquisitionMethod": "限定信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "caesar",
+      "lighter"
+    ],
+    "faq": [
+      {
+        "question": "Is Burnice White good?",
+        "questionZh": "柏妮思值得培养吗？",
+        "answer": "Burnice White is a Anomaly in ZZZ with notable strengths.",
+        "answerZh": "柏妮思是绝区零中异常。"
+      },
+      {
+        "question": "What is the best build for Burnice White?",
+        "questionZh": "柏妮思最佳配装是什么？",
+        "answer": "Focus on core stats for Burnice White's role. Check our build guide for details.",
+        "answerZh": "根据柏妮思的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "lighter",
+    "faq": [
+      {
+        "answer": "Lighter is a Stun in ZZZ with notable strengths.",
+        "answerZh": "莱特是绝区零中击破。",
+        "question": "Is Lighter good?",
+        "questionZh": "莱特值得培养吗？"
+      },
+      {
+        "answer": "Focus on core stats for Lighter's role. Check our build guide for details.",
+        "answerZh": "根据莱特的定位优先堆叠核心属性。查看配装指南了解详情。",
+        "question": "What is the best build for Lighter?",
+        "questionZh": "莱特最佳配装是什么？"
+      }
+    ],
+    "name": "莱特",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Lighter",
+    "nameJa": "ライター",
+    "skills": {
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      },
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      }
+    },
+    "status": "available",
+    "faction": "卡吕冬之子",
+    "tierRank": "",
+    "attribute": "fire",
+    "factionEn": "Sons of Calydon",
+    "specialty": "击破",
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ],
+    "attackType": "打击",
+    "tierReason": "",
+    "description": "莱特是卡吕冬之子的火属性击破代理人，可为队伍提供冰属性与火属性增益。士气随时间和队伍能量消耗回复；士气达到要求后，第五段普通攻击可进入士气喷发，提升部分招式威力与自身冲击力。",
+    "specialtyEn": "Stun",
+    "attackTypeEn": "Strike",
+    "tierReasonZh": "",
+    "descriptionEn": "Lighter is a Fire Stun agent of the Sons of Calydon who provides Ice and Fire team benefits. Morale recovers over time and through squad Energy consumption; at the required threshold, the fifth Basic Attack enters Morale Burst, enhancing some moves and his Impact.",
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "推荐音擎",
+      "mainStatsEn": {},
+      "bestWeaponEn": "Recommended W-Engine",
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "限定信号检索",
+    "availableAtLaunch": true,
+    "relatedCharacters": [
+      "caesar",
+      "burnice"
+    ]
+  },
+  {
+    "id": "miyabi",
+    "name": "星见雅",
+    "nameEn": "Hoshimi Miyabi",
+    "nameJa": "星見雅",
+    "attribute": "ice",
+    "specialty": "异常",
+    "specialtyEn": "Anomaly",
+    "rank": "S",
+    "faction": "对空六课",
+    "factionEn": "Hollow Special Operations Section 6",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "对空六课的副课长，使用冰属性太刀的鬼族少女。冰属性异常能力极强。",
+    "descriptionEn": "Deputy chief of Section 6. An oni girl who wields an Ice katana with devastating Anomaly capability.",
+    "tierRank": "SS",
+    "tierReason": "Best Ice Anomaly/DPS, massive damage output",
+    "tierReasonZh": "最强冰系异常/输出，伤害极高",
+    "acquisitionMethod": "限定信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "soukaku",
+      "harumasa"
+    ],
+    "faq": [
+      {
+        "question": "Is Hoshimi Miyabi good?",
+        "questionZh": "星见雅值得培养吗？",
+        "answer": "Hoshimi Miyabi is a Anomaly in ZZZ with notable strengths.",
+        "answerZh": "星见雅是绝区零中异常。"
+      },
+      {
+        "question": "What is the best build for Hoshimi Miyabi?",
+        "questionZh": "星见雅最佳配装是什么？",
+        "answer": "Focus on core stats for Hoshimi Miyabi's role. Check our build guide for details.",
+        "answerZh": "根据星见雅的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "harumasa",
+    "faq": [
+      {
+        "answer": "Harumasa is an Electric Attack agent, not an Anomaly agent. Evaluate his field time, team conditions and owned equipment before investing.",
+        "answerZh": "悠真是电属性强攻代理人，并非异常代理人。培养前核对站场时间、队伍条件和已有装备，不依据旧异常定位规划。",
+        "question": "Is Asaba Harumasa good?",
+        "questionZh": "浅羽悠真值得培养吗？"
+      },
+      {
+        "answer": "Focus on core stats for Asaba Harumasa's role. Check our build guide for details.",
+        "answerZh": "根据浅羽悠真的定位优先堆叠核心属性。查看配装指南了解详情。",
+        "question": "What is the best build for Asaba Harumasa?",
+        "questionZh": "浅羽悠真最佳配装是什么？"
+      }
+    ],
+    "name": "浅羽悠真",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Asaba Harumasa",
+    "nameJa": "浅羽悠真",
+    "skills": {
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      },
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      }
+    },
+    "status": "available",
+    "faction": "对空六课",
+    "tierRank": "",
+    "attribute": "electric",
+    "factionEn": "Hollow Special Operations Section 6",
+    "specialty": "强攻",
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ],
+    "attackType": "穿刺",
+    "tierReason": "",
+    "description": "浅羽悠真是对空六课的电属性强攻代理人。部分招式可激活电壶发射甲乙矢，在敌人身上生成十文字标记，进入醒觉状态后可突进发动电属性斩击。机制依据1.4官方更新说明；本页尚未补齐技能等级倍率。",
+    "specialtyEn": "Attack",
+    "attackTypeEn": "Pierce",
+    "tierReasonZh": "",
+    "descriptionEn": "Asaba Harumasa is an Electric Attack agent of Section 6. Some moves activate Electro Quivers to fire Hiten no Tsuru and apply X-Marks; in the Awakened state he can dash in for Electric slashes. Based on the official v1.4 overview; full skill-level values remain incomplete.",
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "推荐音擎",
+      "mainStatsEn": {},
+      "bestWeaponEn": "Recommended W-Engine",
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "限定信号检索",
+    "availableAtLaunch": true,
+    "relatedCharacters": [
+      "miyabi",
+      "soukaku"
+    ]
+  },
+  {
+    "id": "astra",
+    "faq": [
+      {
+        "answer": "Astra Yao is a Support in ZZZ with notable strengths.",
+        "answerZh": "耀嘉音是绝区零中支援。",
+        "question": "Is Astra Yao good?",
+        "questionZh": "耀嘉音值得培养吗？"
+      },
+      {
+        "answer": "Focus on core stats for Astra Yao's role. Check our build guide for details.",
+        "answerZh": "根据耀嘉音的定位优先堆叠核心属性。查看配装指南了解详情。",
+        "question": "What is the best build for Astra Yao?",
+        "questionZh": "耀嘉音最佳配装是什么？"
+      }
+    ],
+    "name": "耀嘉音",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Astra Yao",
+    "nameJa": "アストラ",
+    "skills": {
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      },
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      }
+    },
+    "status": "available",
+    "faction": "反舌鸟",
+    "tierRank": "SS",
+    "attribute": "ether",
+    "factionEn": "Mockingbird",
+    "specialty": "支援",
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ],
+    "attackType": "穿刺",
+    "tierReason": "Best Support in game, universal team buff",
+    "description": "人气偶像，使用以太属性能力为全队提供强大的攻击和暴击增益。",
+    "specialtyEn": "Support",
+    "attackTypeEn": "Pierce",
+    "tierReasonZh": "游戏最强支援，通用队伍增益",
+    "descriptionEn": "A popular idol who provides powerful ATK and CRIT buffs to the entire squad.",
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "推荐音擎",
+      "mainStatsEn": {},
+      "bestWeaponEn": "Recommended W-Engine",
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "限定信号检索",
+    "availableAtLaunch": true,
+    "relatedCharacters": [
+      "evelyn"
+    ]
+  },
+  {
+    "id": "evelyn",
+    "name": "伊芙琳",
+    "nameEn": "Evelyn Chevalier",
+    "nameJa": "イヴリン",
+    "attribute": "fire",
+    "specialty": "强攻",
+    "specialtyEn": "Attack",
+    "rank": "S",
+    "faction": "反舌鸟",
+    "factionEn": "Mockingbird",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "反舌鸟的保镖，使用火属性刀刃进行高速连击。爆发伤害极高。",
+    "descriptionEn": "A bodyguard of Mockingbird who uses flame blades for high-speed combos with massive burst damage.",
+    "tierRank": "SS",
+    "tierReason": "Top Fire DPS, incredible burst damage",
+    "tierReasonZh": "顶级火系主C，爆发伤害惊人",
+    "acquisitionMethod": "限定信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "astra"
+    ],
+    "faq": [
+      {
+        "question": "Is Evelyn Chevalier good?",
+        "questionZh": "伊芙琳值得培养吗？",
+        "answer": "Evelyn Chevalier is a Attack in ZZZ with notable strengths.",
+        "answerZh": "伊芙琳是绝区零中强攻。"
+      },
+      {
+        "question": "What is the best build for Evelyn Chevalier?",
+        "questionZh": "伊芙琳最佳配装是什么？",
+        "answer": "Focus on core stats for Evelyn Chevalier's role. Check our build guide for details.",
+        "answerZh": "根据伊芙琳的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "hugo",
+    "name": "雨果",
+    "nameEn": "Hugo Vlad",
+    "nameJa": "ヒューゴー",
+    "attribute": "ice",
+    "specialty": "强攻",
+    "specialtyEn": "Attack",
+    "rank": "S",
+    "faction": "幻妄天使",
+    "factionEn": "Angels of Delusion",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "幻妄天使的成员，使用冰属性大剑进行强力斩击。拥有无视防御的特殊能力。",
+    "descriptionEn": "A member of Angels of Delusion who wields an Ice greatsword with DEF-ignoring abilities.",
+    "tierRank": "SS",
+    "tierReason": "Top Ice DPS, DEF ignore mechanic",
+    "tierReasonZh": "顶级冰系主C，无视防御机制",
+    "acquisitionMethod": "限定信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "lycaon"
+    ],
+    "faq": [
+      {
+        "question": "Is Hugo Vlad good?",
+        "questionZh": "雨果值得培养吗？",
+        "answer": "Hugo Vlad is a Attack in ZZZ with notable strengths.",
+        "answerZh": "雨果是绝区零中强攻。"
+      },
+      {
+        "question": "What is the best build for Hugo Vlad?",
+        "questionZh": "雨果最佳配装是什么？",
+        "answer": "Focus on core stats for Hugo Vlad's role. Check our build guide for details.",
+        "answerZh": "根据雨果的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "trigger",
+    "name": "扳机",
+    "nameEn": "Trigger",
+    "nameJa": "トリガー",
+    "attribute": "electric",
+    "specialty": "击破",
+    "specialtyEn": "Stun",
+    "rank": "S",
+    "faction": "奥波尔小队",
+    "factionEn": "Obol Squad",
+    "attackType": "穿刺",
+    "attackTypeEn": "Pierce",
+    "description": "奥波尔小队的狙击手，擅长使用电属性远程攻击积累眩晕值。",
+    "descriptionEn": "A sniper of the Obol Squad who excels at accumulating Daze with long-range Electric attacks.",
+    "tierRank": "S",
+    "tierReason": "Strong off-field Electric Stun",
+    "tierReasonZh": "强力后台电系击破",
+    "acquisitionMethod": "限定信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "soldier-11",
+      "anby"
+    ],
+    "faq": [
+      {
+        "question": "Is Trigger good?",
+        "questionZh": "扳机值得培养吗？",
+        "answer": "Trigger is a Stun in ZZZ with notable strengths.",
+        "answerZh": "扳机是绝区零中击破。"
+      },
+      {
+        "question": "What is the best build for Trigger?",
+        "questionZh": "扳机最佳配装是什么？",
+        "answer": "Focus on core stats for Trigger's role. Check our build guide for details.",
+        "answerZh": "根据扳机的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "piper",
+    "name": "派派",
+    "nameEn": "Piper Wheel",
+    "nameJa": "パイパー",
+    "attribute": "physical",
+    "specialty": "异常",
+    "specialtyEn": "Anomaly",
+    "rank": "A",
+    "faction": "狡兔屋",
+    "factionEn": "Cunning Hares",
+    "attackType": "打击",
+    "attackTypeEn": "Strike",
+    "description": "狡兔屋的老奶奶司机，驾驶卡车进行物理攻击。擅长物理异常积蓄。",
+    "descriptionEn": "The grandmotherly driver of Cunning Hares who fights with a truck. Excels at Physical Anomaly.",
+    "tierRank": "A",
+    "tierReason": "Decent free Physical Anomaly",
+    "tierReasonZh": "不错的免费物理异常",
+    "acquisitionMethod": "信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "nicole",
+      "anby",
+      "billy"
+    ],
+    "faq": [
+      {
+        "question": "Is Piper Wheel good?",
+        "questionZh": "派派值得培养吗？",
+        "answer": "Piper Wheel is a Anomaly in ZZZ with notable strengths.",
+        "answerZh": "派派是绝区零中异常。"
+      },
+      {
+        "question": "What is the best build for Piper Wheel?",
+        "questionZh": "派派最佳配装是什么？",
+        "answer": "Focus on core stats for Piper Wheel's role. Check our build guide for details.",
+        "answerZh": "根据派派的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "lucy",
+    "name": "露西",
+    "nameEn": "Luciana de Montefio",
+    "nameJa": "ルーシー",
+    "attribute": "fire",
+    "specialty": "支援",
+    "specialtyEn": "Support",
+    "rank": "A",
+    "faction": "凯勒莱德之子",
+    "factionEn": "Sons of Calydon",
+    "attackType": "打击",
+    "attackTypeEn": "Strike",
+    "description": "凯勒莱德之子的成员，使用火焰能力为队伍提供攻击力增益。",
+    "descriptionEn": "A member of the Sons of Calydon who provides ATK buffs to the squad with Fire abilities.",
+    "tierRank": "A",
+    "tierReason": "Good free Fire Support, ATK buff",
+    "tierReasonZh": "不错的免费火系支援，攻击增益",
+    "acquisitionMethod": "信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "caesar",
+      "burnice"
+    ],
+    "faq": [
+      {
+        "question": "Is Luciana de Montefio good?",
+        "questionZh": "露西值得培养吗？",
+        "answer": "Luciana de Montefio is a Support in ZZZ with notable strengths.",
+        "answerZh": "露西是绝区零中支援。"
+      },
+      {
+        "question": "What is the best build for Luciana de Montefio?",
+        "questionZh": "露西最佳配装是什么？",
+        "answer": "Focus on core stats for Luciana de Montefio's role. Check our build guide for details.",
+        "answerZh": "根据露西的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "pulchra",
+    "name": "普尔克拉",
+    "nameEn": "Pulchra Fellini",
+    "nameJa": "プルクラ",
+    "attribute": "physical",
+    "specialty": "击破",
+    "specialtyEn": "Stun",
+    "rank": "A",
+    "faction": "狡兔屋",
+    "factionEn": "Cunning Hares",
+    "attackType": "斩击",
+    "attackTypeEn": "Slash",
+    "description": "狡兔屋的成员，擅长物理属性的眩晕积累。",
+    "descriptionEn": "A member of Cunning Hares who excels at Physical Daze accumulation.",
+    "tierRank": "A",
+    "tierReason": "Decent Physical Stun option",
+    "tierReasonZh": "不错的物理击破选择",
+    "acquisitionMethod": "信号检索",
+    "status": "available",
+    "availableAtLaunch": true,
+    "image": "",
+    "relatedCharacters": [
+      "nicole",
+      "anby"
+    ],
+    "faq": [
+      {
+        "question": "Is Pulchra Fellini good?",
+        "questionZh": "普尔克拉值得培养吗？",
+        "answer": "Pulchra Fellini is a Stun in ZZZ with notable strengths.",
+        "answerZh": "普尔克拉是绝区零中击破。"
+      },
+      {
+        "question": "What is the best build for Pulchra Fellini?",
+        "questionZh": "普尔克拉最佳配装是什么？",
+        "answer": "Focus on core stats for Pulchra Fellini's role. Check our build guide for details.",
+        "answerZh": "根据普尔克拉的定位优先堆叠核心属性。查看配装指南了解详情。"
+      }
+    ],
+    "skills": {
+      "normalAttack": {
+        "name": "普通攻击",
+        "nameEn": "Basic Attack",
+        "description": "进行连续攻击。",
+        "descriptionEn": "Perform consecutive attacks."
+      },
+      "dodge": {
+        "name": "闪避",
+        "nameEn": "Dodge",
+        "description": "闪避敌人攻击。",
+        "descriptionEn": "Dodge enemy attacks."
+      },
+      "assist": {
+        "name": "支援突击",
+        "nameEn": "Assist",
+        "description": "切换入场发动攻击。",
+        "descriptionEn": "Switch in and attack."
+      },
+      "special": {
+        "name": "特殊技",
+        "nameEn": "Special Skill",
+        "description": "发动强力属性攻击。",
+        "descriptionEn": "Unleash a powerful elemental attack."
+      },
+      "ultimate": {
+        "name": "终结技",
+        "nameEn": "Ultimate",
+        "description": "释放全力发动超强攻击。",
+        "descriptionEn": "Unleash full power for a devastating attack."
+      },
+      "chain": {
+        "name": "连锁技",
+        "nameEn": "Chain Attack",
+        "description": "在连锁攻击中发动范围攻击。",
+        "descriptionEn": "Execute an AoE attack during Chain Attack."
+      },
+      "corePassive": {
+        "name": "核心被动",
+        "nameEn": "Core Passive",
+        "description": "提升战斗能力。",
+        "descriptionEn": "Enhances combat capabilities."
+      }
+    },
+    "recommendedBuild": {
+      "bestWeapon": "推荐音擎",
+      "bestWeaponEn": "Recommended W-Engine",
+      "alternativeWeapons": [],
+      "bestDriveDisc": "推荐驱动盘",
+      "bestDriveDiscEn": "Recommended Drive Disc",
+      "mainStats": {},
+      "mainStatsEn": {},
+      "subStatPriority": [],
+      "subStatPriorityEn": []
+    },
+    "teamComps": [
+      {
+        "name": "推荐配队",
+        "nameEn": "Recommended Team",
+        "members": [],
+        "description": "推荐配队组合。",
+        "descriptionEn": "Recommended team composition."
+      }
+    ]
+  },
+  {
+    "id": "tsukishiro-yanagi",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "名冢佳织",
+    "cvZh": "菊花花",
+    "name": "月城柳",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Tsukishiro Yanagi",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "对空六课",
+    "tierRank": "",
+    "attribute": "electric",
+    "factionEn": "对空六课 (CN)",
+    "specialty": "异常",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "月城柳是S级电属性异常代理人，属于对空六课，已于1.3版本实装。通过限定调频获取；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Anomaly",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Tsukishiro Yanagi is an S-Rank Electric Anomaly agent released in v1.3. Faction: 对空六课 (CN name). Obtained through limited channels. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "vivian-banshee",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "水野朔",
+    "cvZh": "陈阳",
+    "name": "薇薇安",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Vivian",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "反舌鸟",
+    "tierRank": "",
+    "attribute": "ether",
+    "factionEn": "反舌鸟 (CN)",
+    "specialty": "异常",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "薇薇安是S级以太属性异常代理人，属于反舌鸟，已于1.7版本实装。首发限定调频为「飞鸟坠入良夜」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Anomaly",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Vivian is an S-Rank Ether Anomaly agent released in v1.7. Faction: 反舌鸟 (CN name). The original CN limited channel was 飞鸟坠入良夜. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "soldier-0-anby",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "种崎敦美",
+    "cvZh": "宴宁",
+    "name": "零号·安比",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Soldier 0 - Anby",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "防卫军·白银小队",
+    "tierRank": "",
+    "attribute": "electric",
+    "factionEn": "防卫军·白银小队 (CN)",
+    "specialty": "强攻",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "零号·安比是S级电属性强攻代理人，属于防卫军·白银小队，已于1.6版本实装。首发限定调频为「露电倒影」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Attack",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Soldier 0 - Anby is an S-Rank Electric Attack agent released in v1.6. Faction: 防卫军·白银小队 (CN name). The original CN limited channel was 露电倒影. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "yixuan",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "能登麻美子",
+    "cvZh": "张昱",
+    "name": "仪玄",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Yixuan",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "云岿山",
+    "tierRank": "",
+    "attribute": "auric-ink",
+    "factionEn": "Yunkui Summit",
+    "specialty": "命破",
+    "teamComps": [],
+    "attackType": "斩击",
+    "tierReason": "",
+    "description": "仪玄是云岿山的S级玄墨属性命破代理人，已于2.0实装。她能造成无视防御的贯穿伤害，通过消耗闪能获取术法值，消耗全部术法值释放特殊终结技后获得一次玄墨极阵使用次数。关联音擎为青溟笼舍；完整技能倍率、装备效果和养成数量仍待逐项补齐。",
+    "specialtyEn": "Rupture",
+    "attackTypeEn": "Slash",
+    "tierReasonZh": "",
+    "descriptionEn": "Yixuan is an S-Rank Auric Ink Rupture agent of Yunkui Summit, released in v2.0. She deals defense-ignoring Sheer DMG, spends Adrenaline to obtain Technique Points, then consumes them for a special Ultimate and one Auric Ink formation use. The associated W-Engine is Qingming Birdcage. Full skill values, equipment effects and material quantities remain under review.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "pan-yinhu",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "竹内良太",
+    "cvZh": "王西瓜",
+    "name": "潘引壶",
+    "rank": "A",
+    "image": "",
+    "nameEn": "Pan Yinhu",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "云岿山",
+    "tierRank": "",
+    "attribute": "physical",
+    "factionEn": "云岿山 (CN)",
+    "specialty": "防护",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "潘引壶是A级物理属性防护代理人，属于云岿山，已于2.0版本实装。自2.1版本起永久加入「热门卡司」常驻频段，在独家频段和音擎频段调频时也有概率获得。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Defense",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Pan Yinhu is an A-Rank Physical Defense agent released in v2.0. Faction: 云岿山 (CN name). Since v2.1, Pan Yinhu has been permanently included in the Stable Channel 热门卡司 (CN name), and can also be obtained through Exclusive and W-Engine channels. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "调频；2.1版本起加入「热门卡司」常驻频段",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "seed",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "安野希世乃/玄田哲章",
+    "cvZh": "苏婉/赵梓涵",
+    "name": "「席德」",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Seed",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "奥波勒斯小队",
+    "tierRank": "",
+    "attribute": "electric",
+    "factionEn": "奥波勒斯小队 (CN)",
+    "specialty": "强攻",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "「席德」是S级电属性强攻代理人，属于奥波勒斯小队，已于2.2版本实装。首发限定调频为「泪铸生花」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Attack",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Seed is an S-Rank Electric Attack agent released in v2.2. Faction: 奥波勒斯小队 (CN name). The original CN limited channel was 泪铸生花. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "ju-fufu",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "诹访彩花",
+    "cvZh": "谢莹",
+    "name": "橘福福",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Ju Fufu",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "云岿山",
+    "tierRank": "",
+    "attribute": "fire",
+    "factionEn": "云岿山 (CN)",
+    "specialty": "击破",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "橘福福是S级火属性击破代理人，属于云岿山，已于2.0版本实装。首发限定调频为「福福生威」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Stun",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Ju Fufu is an S-Rank Fire Stun agent released in v2.0. Faction: 云岿山 (CN name). The original CN limited channel was 福福生威. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "alice-thymefield",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "田中美海",
+    "cvZh": "多多",
+    "name": "爱丽丝·泰姆菲尔德",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Alice Thymefield",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "怪啖屋",
+    "tierRank": "",
+    "attribute": "physical",
+    "factionEn": "怪啖屋 (CN)",
+    "specialty": "异常",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "爱丽丝·泰姆菲尔德是S级物理属性异常代理人，属于怪啖屋，已于2.1版本实装。首发限定调频为「馥草芳誓」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Anomaly",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Alice Thymefield is an S-Rank Physical Anomaly agent released in v2.1. Faction: 怪啖屋 (CN name). The original CN limited channel was 馥草芳誓. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "aria",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "前田佳织里",
+    "cvZh": "静宸",
+    "name": "爱芮",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Aria",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "妄想天使",
+    "tierRank": "",
+    "attribute": "ether",
+    "factionEn": "妄想天使 (CN)",
+    "specialty": "异常",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "爱芮是S级以太属性异常代理人，属于妄想天使，已于2.6版本实装。首发限定调频为「霓色天使」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Anomaly",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Aria is an S-Rank 以太 (CN attribute name) Anomaly agent released in v2.6. Faction: 妄想天使 (CN name). The original CN limited channel was 霓色天使. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "banyue",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "速水奖",
+    "cvZh": "刘北辰",
+    "name": "般岳",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Banyue",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "坎卜斯黑枝",
+    "tierRank": "",
+    "attribute": "fire",
+    "factionEn": "坎卜斯黑枝 (CN)",
+    "specialty": "命破",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "般岳是S级火属性命破代理人，属于坎卜斯黑枝，已于2.4版本实装。首发限定调频为「渡夜焚心」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Rupture",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Banyue is an S-Rank 火 (CN attribute name) Rupture agent released in v2.4. Faction: 坎卜斯黑枝 (CN name). The original CN limited channel was 渡夜焚心. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "cissia",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "菲鲁兹·蓝",
+    "cvZh": "降温",
+    "name": "希希芙",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Cissia",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "都市秩序部",
+    "tierRank": "",
+    "attribute": "electric",
+    "factionEn": "都市秩序部 (CN)",
+    "specialty": "强攻",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "希希芙是S级电属性强攻代理人，属于都市秩序部，已于2.7版本实装。首发限定调频为「贪食进化论」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Attack",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Cissia is an S-Rank Electric Attack agent released in v2.7. Faction: 都市秩序部 (CN name). The original CN limited channel was 贪食进化论. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "dialyn",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "竹达彩奈",
+    "cvZh": "蔡书瑾",
+    "name": "琉音",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Dialyn",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "坎卜斯黑枝",
+    "tierRank": "",
+    "attribute": "physical",
+    "factionEn": "坎卜斯黑枝 (CN)",
+    "specialty": "击破",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "琉音是S级物理属性击破代理人，属于坎卜斯黑枝，已于2.4版本实装。首发限定调频为「唤寂昔声」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Stun",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Dialyn is an S-Rank 物理 (CN attribute name) Stun agent released in v2.4. Faction: 坎卜斯黑枝 (CN name). The original CN limited channel was 唤寂昔声. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "komano-manato",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "興津和幸",
+    "cvZh": "李卓霆",
+    "name": "狛野真斗",
+    "rank": "A",
+    "image": "",
+    "nameEn": "Komano Manato",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "怪啖屋",
+    "tierRank": "",
+    "attribute": "fire",
+    "factionEn": "怪啖屋 (CN)",
+    "specialty": "命破",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "狛野真斗是A级火属性命破代理人，属于怪啖屋，已于2.3版本实装。自2.4版本起永久加入「热门卡司」常驻频段，在独家频段和音擎频段调频时也有概率获得。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Rupture",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Komano Manato is an A-Rank Fire Rupture agent released in v2.3. Faction: 怪啖屋 (CN name). Since v2.4, Manato has been permanently included in the Stable Channel 热门卡司 (CN name), and can also be obtained through Exclusive and W-Engine channels. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "调频；2.4版本起加入「热门卡司」常驻频段",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "lucia-elowen",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "土屋李央",
+    "cvZh": "梁爽",
+    "name": "卢西娅",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Lucia",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "怪啖屋",
+    "tierRank": "",
+    "attribute": "ether",
+    "factionEn": "怪啖屋 (CN)",
+    "specialty": "支援",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "卢西娅是S级以太属性支援代理人，属于怪啖屋，已于2.3版本实装。首发限定调频为「绮夜游灯」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Support",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Lucia is an S-Rank Ether Support agent released in v2.3. Faction: 怪啖屋 (CN name). The original CN limited channel was 绮夜游灯. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "orphie-magnusson-and-magus",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "宫本侑芽",
+    "cvZh": "刘十四",
+    "name": "奥菲丝&「鬼火」",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Orphie Magnusson & Magus",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "奥波勒斯小队",
+    "tierRank": "",
+    "attribute": "fire",
+    "factionEn": "奥波勒斯小队 (CN)",
+    "specialty": "强攻",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "奥菲丝&「鬼火」是S级火属性强攻代理人，属于奥波勒斯小队，已于2.2版本实装。首发限定调频为「孽火两畔」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Attack",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Orphie Magnusson & Magus is an S-Rank Fire Attack agent released in v2.2. Faction: 奥波勒斯小队 (CN name). The original CN limited channel was 孽火两畔. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "sunna",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "森嶋优花",
+    "cvZh": "木雅瑞林",
+    "name": "千夏",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Sunna",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "妄想天使",
+    "tierRank": "",
+    "attribute": "physical",
+    "factionEn": "妄想天使 (CN)",
+    "specialty": "支援",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "千夏是S级物理属性支援代理人，属于妄想天使，已于2.6版本实装。首发限定调频为「四三拍谬想」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Support",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Sunna is an S-Rank 物理 (CN attribute name) Support agent released in v2.6. Faction: 妄想天使 (CN name). The original CN limited channel was 四三拍谬想. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "ukinami-yuzuha",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "长谷川育美",
+    "cvZh": "金娜",
+    "name": "浮波柚叶",
+    "rank": "S",
+    "image": "",
+    "nameEn": "ukinami yuzuha",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "怪啖屋",
+    "tierRank": "",
+    "attribute": "physical",
+    "factionEn": "怪啖屋 (CN)",
+    "specialty": "支援",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "浮波柚叶是S级物理属性支援代理人，属于怪啖屋，已于2.1版本实装。通过限定调频获取；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Support",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "ukinami yuzuha is an S-Rank Physical Support agent released in v2.1. Faction: 怪啖屋 (CN name). Obtained through limited channels. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "ye-shunguang",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "M・A・O",
+    "cvZh": "陶典",
+    "name": "叶瞬光",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Ye Shunguang",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "云岿山",
+    "tierRank": "",
+    "attribute": "honed-edge",
+    "factionEn": "云岿山 (CN)",
+    "specialty": "强攻",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "叶瞬光是S级凛刃属性强攻代理人，属于云岿山，已于2.5版本实装。首发限定调频为「光落于指尖」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Attack",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Ye Shunguang is an S-Rank 凛刃 (CN attribute name) Attack agent released in v2.5. Faction: 云岿山 (CN name). The original CN limited channel was 光落于指尖. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "yidhari-murphy",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "原由实",
+    "cvZh": "张晔",
+    "name": "伊德海莉",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Yidhari",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "怪啖屋",
+    "tierRank": "",
+    "attribute": "ice",
+    "factionEn": "怪啖屋 (CN)",
+    "specialty": "命破",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "伊德海莉是S级冰属性命破代理人，属于怪啖屋，已于2.3版本实装。首发限定调频为「孤旅同梦」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Rupture",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Yidhari is an S-Rank Ice Rupture agent released in v2.3. Faction: 怪啖屋 (CN name). The original CN limited channel was 孤旅同梦. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "zhao",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "大空直美",
+    "cvZh": "诺亚",
+    "name": "照",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Zhao",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "坎卜斯黑枝",
+    "tierRank": "",
+    "attribute": "ice",
+    "factionEn": "坎卜斯黑枝 (CN)",
+    "specialty": "防护",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "照是S级冰属性防护代理人，属于坎卜斯黑枝，已于2.5版本实装。首发限定调频为「无价之心」；已实装不代表当前UP。历史活动「特别访客」曾在2.5版本更新后至2.6版本结束期间赠送照，需绳网等级≥5级、完成主线序章「兔与绳」并解锁活动功能；该活动现已结束。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Defense",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Zhao is an S-Rank 冰 (CN attribute name) Defense agent released in v2.5. Faction: 坎卜斯黑枝 (CN name). The original CN limited channel was 无价之心. Release status does not imply a current banner. The historical 特别访客 (CN title) event offered Zhao from the v2.5 update through the end of v2.6, requiring Inter-Knot Level 5, completion of the prologue 兔与绳 (CN title) and access to events. That giveaway has ended. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；2.5—2.6版本限时赠送活动已结束",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "nangong-yu",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "高尾奏音",
+    "cvZh": "杜晴晴",
+    "name": "南宫羽",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Nangong Yu",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "妄想天使",
+    "tierRank": "",
+    "attribute": "ether",
+    "factionEn": "妄想天使 (CN)",
+    "specialty": "击破",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "南宫羽是S级以太属性击破代理人，属于妄想天使，已于2.7版本实装。首发限定调频为「视线定格公理」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Stun",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Nangong Yu is an S-Rank Ether Stun agent released in v2.7. Faction: 妄想天使 (CN name). The original CN limited channel was 视线定格公理. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "promeia",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "鬼头明里",
+    "cvZh": "云鹤追",
+    "name": "普罗米娅",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Promeia",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "坎卜斯黑枝",
+    "tierRank": "",
+    "attribute": "ice",
+    "factionEn": "坎卜斯黑枝 (CN)",
+    "specialty": "异常",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "普罗米娅是S级冰属性异常代理人，属于坎卜斯黑枝，已于2.8版本实装。首发限定调频为「冷雨将尽之夜」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Anomaly",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Promeia is an S-Rank Ice Anomaly agent released in v2.8. Faction: 坎卜斯黑枝 (CN name). The original CN limited channel was 冷雨将尽之夜. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "norma-hollowell",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "和泉风花",
+    "cvZh": "王晓彤",
+    "name": "诺姆",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Norma Hollowell",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "外务筹策局",
+    "tierRank": "",
+    "attribute": "fire",
+    "factionEn": "外务筹策局 (CN)",
+    "specialty": "击破",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "诺姆是S级火属性击破代理人，外务筹策局的首席技术官，已于3.0版本实装。国服3.3下期与赛维里安同期UP，调频于2026年12月1日14:59结束；关联音擎为首席跟班。此处仅核验基础资料，技能数值、配装与材料数量仍待补充。",
+    "specialtyEn": "Stun",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Norma Hollowell is an S-Rank Fire Stun agent and the chief technical officer of her bureau. She was released in v3.0. Her CN v3.3 Phase II banner ends on December 1, 2026 at 14:59; her associated W-Engine is 首席跟班 (CN name). This profile covers basic information; skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "pyrois",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "",
+    "cvZh": "侯小菲/林景",
+    "name": "佩洛伊斯",
+    "rank": "独立",
+    "image": "",
+    "nameEn": "Pyrois",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "法厄同",
+    "tierRank": "",
+    "attribute": "ether",
+    "factionEn": "法厄同 (CN)",
+    "specialty": "强攻",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "佩洛伊斯是独立等级的以太属性强攻代理人，属于法厄同阵营，已于3.0版本实装。完成主线第三季第一章任务「对『症』诊疗」即可获得，不通过限定调频获取。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Attack",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Pyrois is an independent-grade Ether Attack agent released in v3.0. Faction: 法厄同 (CN name). Complete the Season 3 Chapter 1 main-story quest 对「症」诊疗 (CN title) to obtain Pyrois; he is not obtained through a limited banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "完成主线第三季第一章任务「对『症』诊疗」获得",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "starlight-billy-kid",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "林勇",
+    "cvZh": "陈润秋",
+    "name": "星徽·比利",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Starlight - Billy",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "狡兔屋",
+    "tierRank": "",
+    "attribute": "physical",
+    "factionEn": "狡兔屋 (CN)",
+    "specialty": "命破",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "星徽·比利是S级物理属性命破代理人，属于狡兔屋，已于2.8版本实装。首发限定调频为「星徽于此闪耀」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Rupture",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Starlight - Billy is an S-Rank Physical Rupture agent released in v2.8. Faction: 狡兔屋 (CN name). The original CN limited channel was 星徽于此闪耀. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "velina-airgid",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "斋藤千和",
+    "cvZh": "张安琪",
+    "name": "维琳娜",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Velina Airgid",
+    "nameJa": "",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "外务筹策局",
+    "tierRank": "",
+    "attribute": "wind",
+    "factionEn": "外务筹策局 (CN)",
+    "specialty": "异常",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "维琳娜是S级风属性异常代理人，属于外务筹策局，已于3.0版本实装。首发限定调频为「凛风吟仪」；已实装不代表当前UP。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Anomaly",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Velina Airgid is an S-Rank Wind Anomaly agent released in v3.0. Faction: 外务筹策局 (CN name). The original CN limited channel was 凛风吟仪. Release status does not imply a current banner. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "recommendedBuild": {
+      "teams": [],
+      "weapons": [],
+      "driveDiscs": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "remielle",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "大西沙织",
+    "cvZh": "醋醋",
+    "name": "蕾米埃尔",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Remielle Dan",
+    "nameJa": "レミエル",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "罗斯凯利法",
+    "tierRank": "",
+    "attribute": "lumen",
+    "factionEn": "罗斯凯利法 (CN)",
+    "specialty": "异常",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "蕾米埃尔·丹是S级流明属性异常代理人，已于3.1「漫长的告别」实装，可通过限定调频获取。关联音擎为空羽复归之诗。已实装不代表当前UP；技能数值、配装与材料数量仍待补充。",
+    "specialtyEn": "Anomaly",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Remielle Dan is an S-Rank Anomaly agent with the 流明 attribute (CN terminology), released in v3.1. Her associated W-Engine is 空羽复归之诗 (CN name). Release status does not imply a current banner. Skill values, builds and material quantities remain incomplete.",
+    "mindscapeCinema": [],
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "",
+      "mainStatsEn": {},
+      "bestWeaponEn": "",
+      "bestDriveDisc": "",
+      "bestDriveDiscEn": "",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": [
+      "sigrid"
+    ]
+  },
+  {
+    "id": "sigrid",
+    "faq": [],
+    "cvEn": "",
+    "cvJp": "甲斐田裕子",
+    "cvZh": "贺若帆",
+    "name": "希格莉德",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Sigrid De L'Azur",
+    "nameJa": "シグリッド",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "罗斯凯利法",
+    "tierRank": "",
+    "attribute": "ice",
+    "factionEn": "罗斯凯利法 (CN)",
+    "specialty": "强攻",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "希格莉德·德拉叙尔是S级冰属性强攻代理人，已于3.1「漫长的告别」实装。关联音擎为骁骑礼赞；3.1下期调频已于2026年9月8日14:59结束，不作为当前UP推荐。完整技能数值、配装与材料数量仍待补充。",
+    "specialtyEn": "Attack",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Sigrid De L'Azur is an S-Rank Ice Attack agent released in v3.1. Her associated W-Engine is 骁骑礼赞 (CN name). Her original CN Phase II banner ended on September 8, 2026 at 14:59; it is historical information. Full skill values, builds and material quantities remain incomplete.",
+    "mindscapeCinema": [],
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "",
+      "mainStatsEn": {},
+      "bestWeaponEn": "",
+      "bestDriveDisc": "",
+      "bestDriveDiscEn": "",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "限定调频；已实装不代表当前UP",
+    "availableAtLaunch": true,
+    "relatedCharacters": [
+      "remielle"
+    ]
+  },
+  {
+    "id": "severian-lowell",
+    "faq": [],
+    "cvJp": "森川智之",
+    "cvZh": "杨超然",
+    "name": "赛维里安·洛威尔",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Severian Lowell",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "都市秩序部",
+    "tierRank": "",
+    "attribute": "wind",
+    "factionEn": "都市秩序部 (CN)",
+    "specialty": "强攻",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "赛维里安·洛威尔是S级风属性强攻代理人，属于都市秩序部，担任治安局秩序督察，已于3.3版本实装。11月27日核验：国服3.3下期限定调频「答案在风中」开放至2026年12月1日14:59（服务器时间）。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Attack",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Severian Lowell is an S-Rank Wind Attack agent released in v3.3. Faction: 都市秩序部 (CN name). Checked on November 27, 2026: the CN limited channel 答案在风中 runs until December 1, 2026 at 14:59 (server time). This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "descriptionJa": "Severian Lowellは3.3実装のS級・風属性・強攻エージェントです。陣営：都市秩序部（中国版名称）。2026年11月27日確認：中国版の限定変調「答案在风中」は2026年12月1日14:59（サーバー時間）まで。基本情報を確認済み。スキル倍率、ビルド、育成素材数量は未確認です。",
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "",
+      "mainStatsEn": {},
+      "bestWeaponEn": "",
+      "bestDriveDisc": "",
+      "bestDriveDiscEn": "",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "限定调频「答案在风中」；国服本期至2026年12月1日14:59（服务器时间）",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "phoenix-reffaella",
+    "faq": [],
+    "cvJp": "藤田茜",
+    "cvZh": "宋媛媛",
+    "name": "菲欧妮·蕾法爱菈",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Phoenix Reffaella",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "坎卜斯黑枝",
+    "tierRank": "",
+    "attribute": "fire",
+    "factionEn": "坎卜斯黑枝 (CN)",
+    "specialty": "异常",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "菲欧妮·蕾法爱菈是S级火属性异常代理人，属于坎卜斯黑枝，已于3.3版本实装。原限定调频为「倾掷浮生」；已实装不代表当前处于UP，当前卡池请查看版本与卡池页面。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Anomaly",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Phoenix Reffaella is an S-Rank Fire Anomaly agent released in v3.3. Faction: 坎卜斯黑枝 (CN name). Her original limited channel is 倾掷浮生. Released status does not indicate a current rate-up; check the version and banner pages for the current schedule. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "descriptionJa": "Phoenix Reffaellaは3.3実装のS級・炎属性・異常エージェントです。陣営：坎卜斯黑枝（中国版名称）。初登場時の限定変調は「倾掷浮生」。実装済みは現在のピックアップを意味しません。基本情報を確認済み。スキル倍率、ビルド、育成素材数量は未確認です。",
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "",
+      "mainStatsEn": {},
+      "bestWeaponEn": "",
+      "bestDriveDisc": "",
+      "bestDriveDiscEn": "",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "限定调频「倾掷浮生」（原登场频段）；当前UP请查看卡池页面",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "roxy-ifrita-pryce",
+    "faq": [],
+    "cvJp": "赤﨑千夏",
+    "cvZh": "刘一蕾",
+    "name": "洛克茜·伊芙莉塔·普莱斯",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Roxy Ifrita Pryce",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "罗斯凯利法·弗林特工坊",
+    "tierRank": "",
+    "attribute": "wind",
+    "factionEn": "Flint Workshop",
+    "specialty": "击破",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "洛克茜·伊芙莉塔·普莱斯是S级风属性击破代理人，属于罗斯凯利法·弗林特工坊，已于3.2版本实装。原限定调频「烬夜安眠」在国服的首发期已于2026年10月20日14:59（服务器时间）结束；当前卡池请查看版本与卡池页面。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "Stun",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Roxy Ifrita Pryce is an S-Rank Wind Stun agent released in v3.2, from Flint Workshop. The original CN limited channel 烬夜安眠 has ended. Released status does not indicate a current rate-up; check the version and banner pages for the current schedule. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "descriptionJa": "Roxy Ifrita Pryceは3.2実装のS級・风属性・击破（中国版名称）エージェントです。陣営：罗斯凯利法·弗林特工坊（中国版名称）。初登場時の中国版限定変調「烬夜安眠」は終了済み。基本情報を確認済み。スキル倍率、ビルド、育成素材数量は未確認です。",
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "",
+      "mainStatsEn": {},
+      "bestWeaponEn": "",
+      "bestDriveDisc": "",
+      "bestDriveDiscEn": "",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "限定调频「烬夜安眠」（原登场频段，首发期已结束）；当前UP请查看卡池页面",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  },
+  {
+    "id": "claret-flint",
+    "faq": [],
+    "cvJp": "植田佳奈",
+    "cvZh": "柳知萧",
+    "name": "克拉蕾·弗林特",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Claret Flint",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "罗斯凯利法·弗林特工坊",
+    "tierRank": "",
+    "attribute": "electric",
+    "factionEn": "Flint Workshop",
+    "specialty": "锋御",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "克拉蕾·弗林特是S级电属性锋御代理人，属于罗斯凯利法·弗林特工坊，已于3.2版本实装。原限定调频「红月初升」在国服的首发期已于2026年9月30日11:59（服务器时间）结束；当前卡池请查看版本与卡池页面。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
+    "specialtyEn": "锋御 (CN)",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Claret Flint is an S-Rank Electric 锋御 (CN) agent released in v3.2, from Flint Workshop. The original CN limited channel 红月初升 has ended. Released status does not indicate a current rate-up; check the version and banner pages for the current schedule. This profile covers basic information; full skill values, builds and material quantities remain incomplete. Specialty label 锋御 uses the official CN update notice; its English name has not been verified.",
+    "descriptionJa": "Claret Flintは3.2実装のS級・电属性・锋御（中国版名称）エージェントです。陣営：罗斯凯利法·弗林特工坊（中国版名称）。初登場時の中国版限定変調「红月初升」は終了済み。基本情報を確認済み。スキル倍率、ビルド、育成素材数量は未確認です。",
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "",
+      "mainStatsEn": {},
+      "bestWeaponEn": "",
+      "bestDriveDisc": "",
+      "bestDriveDiscEn": "",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "限定调频「红月初升」（原登场频段，首发期已结束）；当前UP请查看卡池页面",
+    "availableAtLaunch": true,
+    "relatedCharacters": []
+  }
+]

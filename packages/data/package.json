@@ -1,0 +1,33 @@
+{
+  "name": "@gachia/data",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "scripts": {
+    "type-check": "tsc --noEmit",
+    "validate": "tsx scripts/validate.ts",
+    "generate:manifests": "node scripts/generate-manifests.mjs",
+    "verify:manifests": "node scripts/verify-manifests.mjs",
+    "check:sea-guides": "node scripts/sea-guide-contract.mjs",
+    "generate:sea-guides": "node scripts/sea-guide-contract.mjs --write",
+    "check:raw-mirrors": "node scripts/raw-mirror-contract.mjs",
+    "check:raw-inventory": "node scripts/raw-inventory-contract.mjs",
+    "generate:raw-mirrors": "node scripts/raw-mirror-contract.mjs --write",
+    "generate:character-summaries": "node scripts/generate-character-summaries.mjs",
+    "test": "vitest run",
+    "clean": "rm -rf dist node_modules"
+  },
+  "dependencies": {
+    "@gachia/core": "workspace:*",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vite": "8.1.6",
+    "vitest": "4.1.12"
+  }
+}

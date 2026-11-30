@@ -1,0 +1,68 @@
+{
+  "site": {
+    "title": "Gachia",
+    "description": "オープンワールドゲームの総合データベース"
+  },
+  "nav": {
+    "home": "ホーム",
+    "characters": "キャラクター",
+    "weapons": "武器",
+    "items": "アイテム",
+    "tierList": "ティアリスト",
+    "calculator": "計算機",
+    "map": "マップ",
+    "guides": "ガイド",
+    "news": "ニュース",
+    "compare": "比較",
+    "search": "検索",
+    "language": "言語"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "noData": "データがありません",
+    "filter": "フィルター",
+    "sort": "並び替え",
+    "reset": "リセット",
+    "all": "すべて",
+    "rarity": "レアリティ",
+    "element": "元素",
+    "weaponType": "武器タイプ",
+    "version": "バージョン",
+    "updatedAt": "更新日"
+  },
+  "guides": {
+    "allCategories": "すべてのカテゴリ",
+    "search": "ガイドを検索",
+    "readMore": "続きを読む",
+    "publishedOn": "{date}に公開",
+    "tableOfContents": "目次",
+    "faq": "よくある質問",
+    "relatedGuides": "関連ガイド",
+    "backToGuides": "ガイド一覧に戻る",
+    "noGuides": "ガイドがありません",
+    "guideCount": "{count}件のガイド"
+  },
+  "homepage": {
+    "heroTitle": "オープンワールドゲームの総合データベース",
+    "heroSubtitle": "原神、崩壊：スターレイル、鳴潮、異環（NTE）、ゼンレスゾーンゼロ、帰環、アナンタ、アークナイツ：エンドフィールド、シー・オブ・レムナンツなど、キャラクター図鑑・武器データ・ビルド推奨・ティアリスト・ガイド百科を網羅。",
+    "statsCharacters": "247+ キャラクター",
+    "statsWeapons": "384+ 武器",
+    "statsGuides": "87+ ガイド",
+    "statsGames": "9 ゲーム",
+    "statsGamesLabel": "ゲーム",
+    "featuredTitle": "注目キャラクター",
+    "aboutTitle": "Gachiaについて",
+    "aboutDescription": "Gachiaはオープンワールドゲームプレイヤー向けの総合データベースプラットフォームです。原神、崩壊：スターレイル、鳴潮、異環（NTE）、ゼンレスゾーンゼロ、帰環、アナンタ、アークナイツ：エンドフィールド、シー・オブ・レムナンツなど、人気タイトルを網羅しています。キャラクター図鑑、武器百科、聖遺物・遺器推奨、ビルドガイド、パーティ編成シミュレーター、ティアリスト、ダメージ計算機、インタラクティブマップなどのツールを提供しています。初心者から上級者まで、Gachiaで必要なゲームデータと最適なビルドを素早く見つけることができます。"
+  },
+  "gameHomepage": {
+    "featuredTitle": "注目キャラクター",
+    "guidesTitle": "人気ガイド",
+    "aboutTitle": "ゲーム紹介",
+    "quickNavTitle": "クイックナビ"
+  },
+  "footer": {
+    "disclaimer": "Gachiaは非公式資料サイトです。出典、適用バージョン、確認状況はページごとに確認が必要で、未確認の内容は公式確認を意味しません。素材の権利は各権利者に帰属します。",
+    "copyright": "© {year} Gachia. All rights reserved."
+  }
+}

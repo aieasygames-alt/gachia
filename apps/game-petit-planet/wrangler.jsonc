@@ -1,0 +1,25 @@
+{
+  "name": "gachia-game-petit-planet",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-29",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": true,
+  "vars": { "PUBLIC_ORIGIN": "https://gachia.com", "PREVIEW_MODE": "false" },
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [{
+    "binding": "CONTENT_DB",
+    "database_name": "gachia-petit-planet-content",
+    "database_id": "543656bb-0603-42a9-b7ae-1b4cc2a262b5",
+    "migrations_dir": "migrations"
+  }],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "traces": { "enabled": true, "head_sampling_rate": 0.1 }
+  }
+}

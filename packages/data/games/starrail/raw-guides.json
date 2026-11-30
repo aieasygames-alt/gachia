@@ -1,0 +1,1255 @@
+[
+  {
+    "id": "v4-4-preview-guide",
+    "title": "崩坏：星穹铁道 4.4「In Ravages Does the Whistle Sound」版本专题",
+    "titleEn": "Honkai: Star Rail v4.4 In Ravages Does the Whistle Sound Guide",
+    "category": "version",
+    "categoryZh": "版本攻略",
+    "categoryEn": "Version Guide",
+    "summary": "星铁 4.4 将于 2026 年 7 月 15 日上线，本页聚焦 Himeko Nova、Fate 联动、卡池规划、兑换码与版本资源安排。（历史归档：当前抽卡请先看 4.6 入口。）",
+    "summaryEn": "HSR v4.4 launches on July 15, 2026. This hub focuses on Himeko Nova, the Fate collaboration, banner planning, redeem codes, and resource routing. Archive note: use the v4.6 hub and live banner page for current decisions.",
+    "content": "## 历史归档提示\n\n本页保留 4.4 / Fate 周期的规划价值，但当前入口已转向 4.6 前瞻、直播码、下期跃迁和星琼预算。要做当期抽卡决策，请先返回 /starrail/version 或 /starrail/guides/banner-schedule-guide 核验 live 状态。\n\n## 星铁 4.4 版本专题\n\n4.4「In Ravages Does the Whistle Sound」将于 2026 年 7 月 15 日上线。当前搜索重点已经从“前瞻爆料”切换到“上线后怎么抽、先做什么、Fate 联动怎么处理”。\n\n### 版本重点\n\n- **上线时间**：2026 年 7 月 15 日。\n- **核心关键词**：4.4、Himeko Nova、Fate 联动、兑换码、卡池规划、星琼规划。\n- **内容策略**：把联动 FAQ、角色页、抽卡规划和兑换码入口放在同一屏，减少玩家来回跳转。\n\n### Himeko Nova 与卡池规划\n\nHimeko Nova 会带来大量角色查询和抽卡讨论。建议先判断：\n\n1. 你是否缺当前版本对应输出/辅助定位。\n2. Fate 联动角色是否仍是你的优先目标。\n3. 你当前保底距离和 4.4 活动资源是否足够。\n\n如果你同时想要 Himeko Nova 和 Fate 联动内容，建议先保留至少一轮大保底，再根据实装表现补抽。\n\n### Fate 联动 FAQ 整理\n\nFate 联动词会继续带来高相关问题量，内容页要避免只写新闻。更适合回答这些问题：\n\n- Fate 联动内容从哪里进入。\n- 联动奖励是否限时。\n- 新玩家是否来得及体验。\n- 和 4.4 卡池资源是否冲突。\n\n### 版本上线后先做什么\n\n1. 检查维护补偿、直播兑换码和版本邮件。\n2. 打开活动页，确认限时奖励周期。\n3. 记录当前保底和星琼缺口。\n4. 先试用新角色，再决定是否补光锥或命座。\n5. 如果只想追联动，避免被常驻资源消耗分散。\n\n### 推荐继续看\n\n- /starrail/version：4.4 总入口。\n- 角色页：Himeko Nova 与 Fate 相关角色。\n- 兑换码页：直播码、版本码、过期码状态。\n- 抽卡规划：星琼收入、保底计算和角色优先级。",
+    "contentEn": "## Archive note\n\nThis page keeps the v4.4 / Fate-cycle planning context. For current pull decisions, start from /starrail/version or /starrail/guides/banner-schedule-guide and verify the live warp phase, codes, and Jade budget first.\n\n## HSR v4.4 Version Hub\n\n### Freshness and archive status\n\nThis page is retained as a historical reference. Use the live version hub and current banner page for present schedules, rewards, and balance context.\nVersion 4.4, \"In Ravages Does the Whistle Sound\", launches on July 15, 2026. Search intent has moved from preview leaks to practical launch questions: what to pull, what to do first, and how the Fate collaboration fits into the resource plan.\n\n### Version Focus\n\n- **Launch date**: July 15, 2026.\n- **Core keywords**: v4.4, Himeko Nova, Fate collaboration, redeem codes, banner planning, Stellar Jade planning.\n- **Content strategy**: keep collab FAQ, character pages, pull planning, and code checks on one path.\n\n### Himeko Nova and Pull Planning\n\nBefore pulling Himeko Nova, check:\n\n1. Whether your account needs the role she fills.\n2. Whether Fate collaboration units remain your priority.\n3. Your pity count and how much v4.4 event income can cover.\n\nIf you want both Himeko Nova and the Fate content, keep at least one full pity banked before chasing upgrades.\n\n### Fate Collaboration FAQ\n\nFate-related searches will stay strong. The page should answer:\n\n- Where to access the collab content.\n- Whether rewards are time-limited.\n- Whether new players can still catch up.\n- Whether collab pulls conflict with v4.4 banner planning.\n\n### What to Do After Launch\n\n1. Claim maintenance compensation, livestream codes, and version mail.\n2. Check event timers and limited rewards.\n3. Record pity and Stellar Jade gaps.\n4. Trial new characters before pulling cones or copies.\n5. If your goal is only the collab, avoid spending resources on low-priority banners.\n\n### Internal Path\n\n- /starrail/version: v4.4 hub.\n- Character pages: Himeko Nova and Fate-related characters.\n- Redeem codes: livestream codes, version codes, expired status.\n- Pull planning: Stellar Jade income, pity math, and priority.",
+    "updatedAt": "2026-09-12",
+    "currentVersion": "HSR historical v4.x reference",
+    "serpTitle": {
+      "en": "HSR Relic Guide: Main Stats, Substats, Roles & Farming Priority",
+      "zh": "崩坏：星穹铁道遗器指南：主词条、副词条、定位与刷取优先级",
+      "ja": "スターレイル遺物ガイド：メイン、サブ、役割、周回優先度"
+    },
+    "serpDescription": {
+      "en": "Plan HSR relics by main stats, substats, role thresholds, and farming order. Verify current set effects, sources, and character needs in-game before choosing a best set.",
+      "zh": "按主词条、副词条、角色阈值与刷取顺序规划崩铁遗器；选择毕业套前请在游戏内核对当前套装效果、来源和角色需求。",
+      "ja": "メイン、サブ、役割ごとの閾値、周回順でスターレイル遺物を計画。最適セットを決める前にゲーム内で現行効果、入手先、キャラ要件を確認します。"
+    },
+    "quickFacts": {
+      "en": [
+        "Choose a character role and main-stat threshold before chasing a specific set or substat roll.",
+        "A usable main stat and stable rotation normally matter before perfect substats.",
+        "Current set effects, drops, and character requirements must be checked in the live client."
+      ],
+      "zh": [
+        "先确定角色定位与主词条阈值，再追特定套装或副词条。",
+        "可用主词条和稳定循环通常比完美副词条更重要。",
+        "当前套装效果、掉落和角色需求请以游戏内为准。"
+      ],
+      "ja": [
+        "特定セットやサブ厳選の前に、キャラ役割とメインの閾値を決めます。",
+        "使えるメインと安定した循環は、完璧なサブより優先されます。",
+        "現行セット効果、ドロップ、キャラ要件はゲーム内で確認してください。"
+      ]
+    },
+    "tags": [
+      "v4.4",
+      "Himeko Nova",
+      "Fate联动",
+      "卡池规划",
+      "兑换码",
+      "星琼",
+      "版本"
+    ],
+    "faq": [
+      {
+        "question": "When does HSR v4.4 launch?",
+        "questionZh": "星铁 4.4 什么时候上线？",
+        "answer": "Honkai: Star Rail v4.4 is scheduled to launch on July 15, 2026.",
+        "answerZh": "崩坏：星穹铁道 4.4 计划于 2026 年 7 月 15 日上线。"
+      },
+      {
+        "question": "Should I save for Fate or pull Himeko Nova?",
+        "questionZh": "应该留给 Fate 联动还是抽 Himeko Nova？",
+        "answer": "If Fate is your collection priority, keep a full pity reserved first. Pull Himeko Nova only after confirming your pity and v4.4 event income.",
+        "answerZh": "如果 Fate 联动是收藏优先目标，先保留一轮大保底；确认保底和 4.4 活动收入后再决定是否抽 Himeko Nova。"
+      }
+    ]
+  },
+  {
+    "id": "v4-3-version-guide",
+    "title": "崩坏星穹铁道4.3版本指南 — 千冶·刃与Fate联动第二弹",
+    "titleEn": "Honkai Star Rail v4.3 Guide — Mortenax Blade & Fate Collab Wave 2",
+    "category": "version",
+    "categoryZh": "版本",
+    "categoryEn": "Version",
+    "summary": "星铁v4.3「沉于生者的忘川」完整攻略：千冶·刃（火虚无主C）、昔涟复刻、记忆体系养成速查、差分宇宙DoT构筑、位面分裂双倍活动、Fate联动第二弹。",
+    "summaryEn": "HSR v4.3 'Sunken in the Lethe of the Living' complete guide: Mortenax Blade (Fire Nihility DPS), Xilian rerun, Memory system build guide, Differential Universe DoT build, Plane Split double drops, Fate collab Part 2.",
+    "content": "## v4.3「沉于生者的忘川」版本完整攻略\n\n**版本名称**：沉于生者的忘川\n**上线日期**：2026年6月1日\n\n### 一、新角色\n\n#### 千冶·刃 (Mortenax Blade) — 5星火·虚无\n\n| 属性 | 详情 |\n|------|------|\n| 命途 | 虚无 (Nihility) |\n| 属性 | 火 (Fire) |\n| 星级 | 5星 |\n| 原名 | 应星 (Yingxing) — 工艺大师的过去形态 |\n| 专属光锥 | Reforged in Hellfire |\n\n- HP上限Scaling的火系主C，拥有嘲讽机制\n- 与原版刃（风/毁灭）完全不同的战斗风格\n- 叠加HP获得增伤效果，需要高HP遗器搭配\n- 嘲讽机制使其可作为半生存位使用\n\n#### 昔涟 (Xilian) — 复刻角色\n\nv4.3 Phase 2 复刻限定五星，记忆体系核心角色。配合记忆命途体系可打出极高输出。\n\n### 二、卡池排期\n\n**Phase 1**\n- 千冶·刃 (新·火虚无) — 限定\n- Fate联动角色复刻\n\n**Phase 2**\n- 昔涟 (复刻) — 记忆体系核心\n- 其他限定复刻\n\n### 三、记忆体系养成速查\n\nv4.3版本记忆体系成为热门玩法，以下是养成优先级：\n\n| 角色 | 定位 | 优先级 | 关键光锥 |\n|------|------|--------|----------|\n| 昔涟 | 记忆主C | T0 | 专属限定光锥 |\n| 千冶·刃 | 火虚无主C | T0 | Reforged in Hellfire |\n| 银狼LV.999 | 欢愉/虚数 | T1 | Novaflare强化 |\n\n### 四、差分宇宙 — 标准四虚无DoT构筑\n\nv4.3差分宇宙最强构筑之一：\n\n- **核心**: 4名虚无命途角色组成DoT队\n- **关键祝福**: 火DOT增强、风化增强、触电增强\n- **输出循环**: 挂满5种DOT → 触发终结技 → 全DOT引爆\n- **优势**: 自动战斗友好，对群清杂极强\n- **注意**: 需要合理的速度配装保证DOT覆盖率\n\n### 五、版本活动\n\n#### 1. 「位面分裂」（6月16日起）\n- 位面饰品限时双倍掉落\n- 建议集中刷取记忆体系遗器\n- 最佳刷遗器时机\n\n#### 2. 千冶·刃主线任务「沉于生者的忘川」\n- 版本主线任务，免费原石来源\n- 揭示应星/刃的过去故事\n\n#### 3. v4.3新增关卡\n- 新遗忘花园/虚构叙事关卡更新\n- 新深渊环境适配火虚无体系\n\n### 六、Fate/stay night联动 第二弹\n\n- v4.3继续Fate/stay night联动\n- 联动角色: Saber、Archer可能复刻\n- 联动光锥可能返场\n- 联动为限定，错过不再有\n\n### 七、抽卡建议\n\n1. **千冶·刃**: 火虚无主C，全新HP Scaling机制，缺火系输出强烈推荐\n2. **昔涟复刻**: 记忆体系核心，补强记忆队的最佳选择\n3. **Fate联动**: 如果错过第一弹，这是最后补票机会\n4. **光锥**: Reforged in Hellfire是千冶·刃的专属，有千冶·刃必抽\n\n### 八、养成建议\n\n- 千冶·刃需要高HP遗器，提前储备位面饰品\n- 记忆体系角色需要专属光锥，位面分裂活动是最佳时机\n- 差分宇宙DoT队需要4名虚无角色，确保box深度",
+    "contentEn": "## v4.3 \"Sunken in the Lethe of the Living\" Complete Guide\n\n### Freshness and archive status\n\nThis page is retained as a historical reference. Use the live version hub and current banner page for present schedules, rewards, and balance context.\n**Version Name**: Sunken in the Lethe of the Living\n**Release Date**: June 1, 2026\n\n### 1. New Characters\n\n#### Mortenax Blade — 5-Star Fire Nihility\n\n| Attribute | Details |\n|-----------|---------|\n| Path | Nihility |\n| Element | Fire |\n| Rarity | 5-Star |\n| Original Name | Yingxing — the past form of the Craftsman Master |\n| Signature Light Cone | Reforged in Hellfire |\n\n- HP-scaling Fire main DPS with taunt mechanics\n- Completely different playstyle from original Blade (Wind/Destruction)\n- Stacks HP for damage bonus, requires high-HP relic builds\n- Taunt enables semi-sustain role\n\n#### Xilian — Rerun Character\n\nv4.3 Phase 2 rerun limited 5-star, core of the Memory system.\n\n### 2. Banner Schedule\n\n**Phase 1**: Mortenax Blade (New) + Fate collab reruns\n**Phase 2**: Xilian (Rerun) + other limited reruns\n\n### 3. Memory System Build Priority Guide\n\n| Character | Role | Priority | Key Light Cone |\n|-----------|------|----------|----------------|\n| Xilian | Memory Main DPS | T0 | Signature limited LC |\n| Mortenax Blade | Fire Nihility DPS | T0 | Reforged in Hellfire |\n| Silver Wolf LV.999 | Elation/Imaginary | T1 | Novaflare enhanced |\n\n### 4. Differential Universe — Standard 4-Nihility DoT Build\n\n- **Core**: 4 Nihility path characters forming a DoT team\n- **Key Blessings**: Fire DoT, Wind Shear, Shock enhancements\n- **Rotation**: Apply all 5 DoTs → Trigger Ultimate → Detonate all DoTs\n- **Advantage**: Auto-battle friendly, excellent AoE clearing\n\n### 5. Version Events\n\n#### Plane Split (from June 16)\n- Double drop rate for Planar Ornaments\n- Best time to farm Memory system relics\n\n### 6. Fate/stay night Collab Part 2\n- Saber and Archer may return\n- Collab light cones may be available again\n- Limited time only — do not miss\n\n### 7. Pull Recommendations\n\n1. **Mortenax Blade**: New HP-scaling Fire DPS — highly recommended if lacking Fire damage\n2. **Xilian Rerun**: Memory system core, best choice to strengthen Memory teams\n3. **Fate Collab**: Last chance if you missed Part 1",
+    "tags": [
+      "v4.3",
+      "版本",
+      "更新",
+      "Mortenax Blade",
+      "千冶刃",
+      "Fate",
+      "联动"
+    ],
+    "faq": [
+      {
+        "question": "Is Mortenax Blade different from regular Blade in HSR?",
+        "questionZh": "千冶·刃和普通刃有什么区别？",
+        "answer": "Yes. Original Blade is Wind/Destruction. Mortenax Blade is Fire/Nihility with HP-scaling and taunt mechanics. They play very differently despite being the same character (Yingxing).",
+        "answerZh": "是的。原版刃是风/毁灭命途。千冶·刃是火/虚无命途，HP上限Scaling和嘲讽机制，玩法完全不同，尽管都是应星。"
+      },
+      {
+        "question": "Should I pull Mortenax Blade or save for Fate reruns?",
+        "questionZh": "抽千冶·刃还是留星琼给Fate复刻？",
+        "answer": "If you lack Fire DPS, Mortenax Blade is strong. If you missed Fate collab Wave 1 characters, Wave 2 reruns may be your only chance as collabs may not return again.",
+        "answerZh": "如果缺火系输出，千冶·刃很强。如果错过Fate联动第一弹角色，第二弹复刻可能是唯一机会，因为联动可能不会再复刻。"
+      }
+    ],
+    "currentVersion": "HSR historical v4.x reference",
+    "updatedAt": "2026-09-12"
+  },
+  {
+    "id": "quick-start-guide",
+    "title": "崩坏：星穹铁道快速上手指南",
+    "titleEn": "Honkai: Star Rail Quick Start Guide",
+    "category": "beginner",
+    "categoryZh": "新手入门",
+    "categoryEn": "Beginner",
+    "summary": "从下载安装到30分钟内快速上手崩坏：星穹铁道的完整指南。",
+    "summaryEn": "Get started with Honkai: Star Rail in 30 minutes — from download to your first battle.",
+    "content": "## 崩坏：星穹铁道快速上手指南\n\n### 1. 基础操作\n- 战斗为回合制，速度决定行动顺序\n- 弱点击破是核心机制：使用对应元素攻击可以击破敌人弱点\n- 战技和终结技合理使用是关键\n\n### 2. 角色培养优先级\n- 主角是免费强力角色，优先培养\n- 开局送的娜塔莎（治疗）非常重要\n- 4星角色中，丹恒、三月七、黑塔都是好用的\n\n### 3. 日常规划\n- 每日完成日常任务获取星琼\n- 开拓力不要溢出，优先刷角色突破材料\n- 模拟宇宙每周奖励必拿\n\n### 4. 抽卡建议\n- 新手池50抽保底5星\n- 建议攒够保底再下池子\n- 优先抽主C角色，辅助角色可以通过其他方式获取",
+    "contentEn": "## Quick Start Guide\n\n### 1. Basic Controls\n- Combat is turn-based; Speed determines turn order\n- Weakness Break is the core mechanic: use matching elements to break enemy weaknesses\n- Proper use of Skill and Ultimate is key\n\n### 2. Character Build Priority\n- The Trailblazer is a strong free unit — build them first\n- Natasha (healer) is crucial early on\n- Among 4-stars, Dan Heng, March 7th, and Herta are all solid picks\n\n### 3. Daily Routine\n- Complete daily missions for Stellar Jade\n- Don't let Trailblaze Power overflow; prioritize ascension materials\n- Claim Simulated Universe weekly rewards\n\n### 4. Gacha Tips\n- The beginner banner guarantees a 5-star in 50 pulls\n- Save for pity before pulling\n- Prioritize main DPS characters; supports can be obtained through other means",
+    "tags": [
+      "新手",
+      "入门",
+      "弱点击破",
+      "Beginner",
+      "Weakness Break"
+    ],
+    "faq": [
+      {
+        "question": "Which character should I build first?",
+        "questionZh": "先练哪个角色？",
+        "answer": "Focus on the Trailblazer, Natasha, and one main DPS from your pulls.",
+        "answerZh": "优先培养主角、娜塔莎和你抽到的一个主C角色。"
+      },
+      {
+        "question": "How do I get more Stellar Jade?",
+        "questionZh": "怎么获得更多星琼？",
+        "answer": "Daily missions, events, achievements, and exploring all give Stellar Jade.",
+        "answerZh": "日常任务、活动、成就和探索都会给星琼。"
+      }
+    ]
+  },
+  {
+    "id": "combat-weakness-break",
+    "title": "弱点击破机制详解",
+    "titleEn": "Weakness Break Mechanism Guide",
+    "category": "combat",
+    "categoryZh": "战斗攻略",
+    "categoryEn": "Combat",
+    "summary": "深入了解崩坏：星穹铁道中弱点击破系统的运作方式，以及如何最大化利用它。",
+    "summaryEn": "Deep dive into Honkai: Star Rail's Weakness Break system and how to maximize its potential.",
+    "content": "## 弱点击破机制详解\n\n### 什么是弱点击破？\n- 每个敌人都有弱点属性（显示在血条上方）\n- 使用对应属性攻击会削减韧性条\n- 韧性条归零时触发弱点击破，造成额外伤害和负面效果\n\n### 各元素击破效果\n- **火**: 造成灼烧DOT\n- **冰**: 冻结敌人1回合\n- **雷**: 造成触电DOT\n- **风**: 造成风化DOT\n- **物理**: 造成流血DOT\n- **量子**: 延迟行动并造成额外伤害\n- **想象**: 延迟行动并降低速度\n\n### 击破流队伍构建\n- 主C选择高击破效率角色\n- 辅助选择能降低敌人抗性的角色\n- 注意速度搭配，确保在敌人行动前击破",
+    "contentEn": "## Weakness Break Mechanism Guide\n\n### What is Weakness Break?\n- Each enemy has weakness elements (shown above their HP bar)\n- Using matching elements reduces their Toughness bar\n- When Toughness reaches zero, a Break occurs, dealing extra damage and applying debuffs\n\n### Element Break Effects\n- **Fire**: Applies Burn DoT\n- **Ice**: Freezes enemy for 1 turn\n- **Lightning**: Applies Shock DoT\n- **Wind**: Applies Wind Shear DoT\n- **Physical**: Applies Bleed DoT\n- **Quantum**: Delays action and deals bonus damage\n- **Imaginary**: Delays action and reduces Speed\n\n### Break Team Building\n- Choose high Break Efficiency main DPS\n- Supports that reduce enemy resistance are valuable\n- Pay attention to Speed tuning for optimal Break timing",
+    "tags": [
+      "弱点击破",
+      "战斗",
+      "元素",
+      "Weakness Break",
+      "Combat"
+    ],
+    "faq": [
+      {
+        "question": "What is Break Efficiency?",
+        "questionZh": "什么是击破效率？",
+        "answer": "Break Efficiency determines how much Toughness you reduce per hit. Higher is better for Break teams.",
+        "answerZh": "击破效率决定了每次攻击削减多少韧性。击破流队伍需要更高的击破效率。"
+      },
+      {
+        "question": "Which elements are best for Weakness Break?",
+        "questionZh": "哪些元素最适合弱点击破？",
+        "answer": "It depends on the enemy's weakness — always match the element shown above their HP bar. However, Ice (Freeze) and Imaginary (Action Delay + SPD down) are generally the strongest Break effects because they disrupt enemy turns. Fire and Lightning DoT effects are great for sustained damage.",
+        "answerZh": "取决于敌人的弱点——始终匹配血条上方显示的属性。不过冰（冻结）和想象（行动延迟+降速）通常是最强的击破效果，因为它们能打断敌人行动。火和雷的持续伤害效果适合持续输出。"
+      },
+      {
+        "question": "Does Weakness Break work on bosses?",
+        "questionZh": "弱点击破对Boss有效吗？",
+        "answer": "Yes, Weakness Break works on bosses and is actually crucial for endgame content. Bosses have much higher Toughness bars, so high Break Efficiency and the right elements are essential. Note that some bosses have multiple phases with different weakness setups.",
+        "answerZh": "有效，弱点击破对Boss有效，而且对终局内容至关重要。Boss的韧性条更长，因此高击破效率和正确属性必不可少。注意部分Boss有多个阶段，各阶段弱点可能不同。"
+      }
+    ]
+  },
+  {
+    "id": "relic-guide",
+    "title": "遗器系统完全指南",
+    "titleEn": "HSR Relic Guide: Main Stats, Substats, Roles & Live Set Checks",
+    "category": "equipment",
+    "categoryZh": "装备攻略",
+    "categoryEn": "Equipment",
+    "summary": "从遗器基础到毕业搭配，全面了解崩坏：星穹铁道的遗器系统。",
+    "summaryEn": "HSR relic-planning guide for main stats, substats, role fit, and farming order. Verify current set effects, drop sources, and character requirements in-game before treating a set as best-in-slot.",
+    "updatedAt": "2026-09-20",
+    "currentVersion": "HSR relic-planning reference; verify live sets, drops, and character thresholds",
+    "serpTitle": {
+      "en": "HSR Relic Guide: Main Stats, Substats, Roles & Farming Priority",
+      "zh": "崩坏：星穹铁道遗器指南：主词条、副词条、定位与刷取优先级",
+      "ja": "スターレイル遺物ガイド：メイン、サブ、役割、周回優先度"
+    },
+    "serpDescription": {
+      "en": "Plan HSR relics by main stats, substats, role thresholds, and farming order. Verify current set effects, sources, and character needs in-game before choosing a best set.",
+      "zh": "按主词条、副词条、角色阈值与刷取顺序规划崩铁遗器；选择毕业套前请在游戏内核对当前套装效果、来源和角色需求。",
+      "ja": "メイン、サブ、役割ごとの閾値、周回順でスターレイル遺物を計画。最適セットを決める前にゲーム内で現行効果、入手先、キャラ要件を確認します。"
+    },
+    "quickFacts": {
+      "en": [
+        "Choose a character role and main-stat threshold before chasing a specific set or substat roll.",
+        "A usable main stat and stable rotation normally matter before perfect substats.",
+        "Current set effects, drops, and character requirements must be checked in the live client."
+      ],
+      "zh": [
+        "先确定角色定位与主词条阈值，再追特定套装或副词条。",
+        "可用主词条和稳定循环通常比完美副词条更重要。",
+        "当前套装效果、掉落和角色需求请以游戏内为准。"
+      ],
+      "ja": [
+        "特定セットやサブ厳選の前に、キャラ役割とメインの閾値を決めます。",
+        "使えるメインと安定した循環は、完璧なサブより優先されます。",
+        "現行セット効果、ドロップ、キャラ要件はゲーム内で確認してください。"
+      ]
+    },
+    "content": "## 遗器系统完全指南\n\n### 遗器基础\n- 6个遗器位：头部、手部、躯干、脚部、位面球、连接绳\n- 4件套来自侵蚀隧洞（4件洞窟遗器）\n- 2件套来自模拟宇宙（2件位面饰品）\n\n### 主词条与副词条\n- **头部**: 固定生命值\n- **手部**: 固定攻击力\n- **躯干**: 生命%/攻击%/防御%/治疗加成/暴击率/暴击伤害\n- **脚部**: 生命%/攻击%/防御%/速度\n- **位面球**: 生命%/攻击%/防御%/属性伤害加成\n- **连接绳**: 生命%/攻击%/防御%/击破特攻/能量回复\n\n### 副词条优先级\n- 暴击率和暴击伤害是最有价值的副词条\n- 速度是第二优先级\n- 攻击力%和生命值%根据角色需求选择",
+    "contentEn": "## Complete Relic Guide for Honkai: Star Rail\n\nRelics are the primary gear system in Honkai: Star Rail. Understanding how they work is essential for building strong characters.\n\n## Relic Basics\n\n### Slots\nCharacters have 6 relic slots divided into two categories:\n\n**Cavern Relics (4-piece sets)**\n- Head (Crown) — Fixed HP main stat\n- Hands (Gloves) — Fixed ATK main stat\n- Body (Chest) — Variable main stat\n- Feet (Boots) — Variable main stat\n\n**Planar Ornaments (2-piece sets)**\n- Planar Sphere — Variable main stat\n- Link Rope — Variable main stat\n\n### Rarity\n- **5-star relics** are the goal — significantly better than 4-star\n- Gold (5★) > Purple (4★) > Blue (3★)\n- Only farm at Equilibrium Level 5+ for guaranteed 5★ drops\n\n## Main Stats by Slot\n\n| Slot | Possible Main Stats |\n|------|-------------------|\n| Body | HP% / ATK% / DEF% / Outgoing Healing% / CRIT Rate% / CRIT DMG% |\n| Feet | HP% / ATK% / DEF% / SPD |\n| Planar Sphere | HP% / ATK% / DEF% / Elemental DMG% (Fire, Ice, Lightning, Wind, Physical, Quantum, Imaginary) |\n| Link Rope | HP% / ATK% / DEF% / Break Effect% / Energy Regeneration% |\n\n## Substats Explained\n\nEvery relic can have up to 4 substats (rolled from this pool):\n- CRIT Rate, CRIT DMG, SPD, HP%, ATK%, DEF%, Break Effect%, Effect Hit Rate%, Effect RES\n\n### Substat Priority by Role\n\n| Role | Priority |\n|------|----------|\n| DPS | CRIT Rate > CRIT DMG > SPD > ATK% |\n| Support | SPD > HP%/DEF% > Effect RES > Effect Hit Rate |\n| Sustain | SPD > HP%/DEF% > Outgoing Healing > Effect RES |\n| Break | Break Effect > SPD > HP%/DEF% > Effect Hit Rate |\n\n## Best Relic Sets by Path\n\n### Destruction\n- **4-piece**: Champion of Streetwise Boxing (stacking ATK)\n- **2-piece Planar**: Space Sealing Station or Rutilant Arena\n\n### Hunt (Single-target DPS)\n- **4-piece**: Wastelander of Banditry Desert or Musketeer of Wild Wheat\n- **2-piece Planar**: Rutilant Arena or Space Sealing Station\n\n### Erudition (AoE DPS)\n- **4-piece**: Genius of Brilliant Stars (DEF ignore) or Wastelander\n- **2-piece Planar**: Rutilant Arena or Space Sealing Station\n\n### Harmony (Buffer)\n- **4-piece**: Messenger Traversing Hackerspace (SPD team buff)\n- **2-piece Planar**: Fleet of the Ageless or Broken Keel\n\n### Nihility (Debuffer)\n- **4-piece**: Prisoner in Deep Confinement or Eagle\n- **2-piece Planar**: Pan-Cosmic Commercial Enterprise or Fleet of the Ageless\n\n### Preservation (Shielder)\n- **4-piece**: Knight of Purity Palace\n- **2-piece Planar**: Fleet of the Ageless or Belobog of the Architects\n\n### Abundance (Healer)\n- **4-piece**: Longevous Disciple or Passerby of Wandering Cloud\n- **2-piece Planar**: Fleet of the Ageless or Broken Keel\n\n## Farming Efficiency\n\n### Where to Farm\n- **Cavern of Corrosion**: 4-piece relic sets (costs 40 Trailblaze Power per run)\n- **Simulated Universe**: 2-piece planar ornaments (free, uses Trailblaze Power only for Immersifiers)\n\n### Tips for Efficient Farming\n1. **Farm Simulated Universe weekly** — use your free Immersifiers first\n2. **Focus on main stat** before worrying about substats — a correct main stat with bad substats is still usable\n3. **Keep relics with 3+ desired substats** — these have higher upgrade potential\n4. **Use the Relic Scorer** to check if your builds are optimal\n5. **Don't over-farm early** — pre-farm at Equilibrium 5+ for best efficiency\n\n## Common Mistakes\n\n1. **Ignoring SPD** — Speed is crucial for turn order; most supports want 134+ SPD\n2. **Wrong main stat on Body** — DPS characters almost always want CRIT Rate or CRIT DMG\n3. **Mixing sets randomly** — set bonuses are significant; try to complete 4-piece + 2-piece combos\n4. **Upgrading bad relics** — if a relic rolls Effect RES on your DPS, it's likely not worth maxing",
+    "tags": [
+      "遗器",
+      "装备",
+      "词条",
+      "Relics",
+      "Stats"
+    ],
+    "faq": [
+      {
+        "question": "What are the best relics in Honkai: Star Rail?",
+        "questionZh": "崩坏：星穹铁道最好的遗器是什么？",
+        "answer": "There is no permanent best relic set by Path alone. Start with the character's damage or support scaling, required speed and energy thresholds, then verify current set effects and available alternatives in-game.",
+        "answerZh": "没有只按命途就能确定的永久最佳遗器。先看角色的伤害或辅助倍率、速度与充能阈值，再在游戏内核对当前套装效果和可用替代。"
+      },
+      {
+        "question": "How do I get 5-star relics in HSR?",
+        "questionZh": "星穹铁道怎么获得5星遗器？",
+        "answer": "Use the live relic and planar-farming interfaces to check current difficulties, rewards, and costs. Prioritize the next meaningful main-stat or set upgrade after character levels, Light Cones, and key traces are stable.",
+        "answerZh": "请在游戏内遗器与位面饰品刷取界面核对当前难度、掉落和消耗。角色等级、光锥和关键行迹稳定后，再优先补下一个有意义的主词条或套装升级。"
+      }
+    ]
+  },
+  {
+    "id": "team-building-basics",
+    "title": "配队基础与思路",
+    "titleEn": "Team Building Fundamentals",
+    "category": "team",
+    "categoryZh": "配队攻略",
+    "categoryEn": "Team Building",
+    "summary": "学习如何构建一个高效的4人队伍，理解角色定位和协同效应。",
+    "summaryEn": "Learn how to build effective 4-character teams, understand roles and synergies.",
+    "content": "## 配队基础与思路\n\n### 角色定位\n- **主C（DPS）**: 队伍核心输出，如希儿、景元、银枝\n- **副C（Sub-DPS）**: 补充伤害，如刃、银狼\n- **辅助（Support）**: 增伤/减防，如布洛妮娅、阮梅\n- **生存（Sustain）**: 治疗/护盾，如白露、符玄\n\n### 基础配队模板\n- **单核队**: 1主C + 1辅助 + 1副C/辅助 + 1生存\n- **双核队**: 2主C + 1辅助 + 1生存\n- **击破队**: 以弱点击破为核心的队伍\n\n### 常见强力配队\n- 希儿 + 银狼 + 布洛妮娅 + 白露\n- 景元 + 停云 + 布洛妮娅 + 罗刹\n- 刃 + 银狼 + 阮梅 + 符玄",
+    "contentEn": "## Team Building Fundamentals\n\n### Character Roles\n- **Main DPS**: Core damage dealer, e.g., Seele, Jing Yuan, Silver Wolf\n- **Sub-DPS**: Supplementary damage, e.g., Blade, Silver Wolf\n- **Support**: Buff/Debuff, e.g., Bronya, Ruan Mei\n- **Sustain**: Heal/Shield, e.g., Bailu, Fu Xuan\n\n### Basic Team Templates\n- **Single Carry**: 1 DPS + 1 Support + 1 Flex + 1 Sustain\n- **Dual Carry**: 2 DPS + 1 Support + 1 Sustain\n- **Break Team**: Built around Weakness Break mechanics\n\n### Popular Teams\n- Seele + Silver Wolf + Bronya + Bailu\n- Jing Yuan + Tingyun + Bronya + Luocha\n- Blade + Silver Wolf + Ruan Mei + Fu Xuan",
+    "tags": [
+      "配队",
+      "协同",
+      "阵容",
+      "Team Building",
+      "Synergy"
+    ],
+    "faq": [
+      {
+        "question": "Do I need 5-star characters to clear content?",
+        "questionZh": "需要5星角色才能通关吗？",
+        "answer": "No. Many 4-star characters are excellent. A well-built 4-star team can clear most content.",
+        "answerZh": "不需要。很多4星角色非常优秀，合理培养的4星队伍可以通关大部分内容。"
+      },
+      {
+        "question": "How many teams do I need for endgame?",
+        "questionZh": "终局需要几支队伍？",
+        "answer": "You need at least 2 well-built teams for Memory of Chaos, Pure Fiction, and Apocalyptic Shadow — each mode requires two independent teams running simultaneously. Aim for 2–3 teams covering different elements and playstyles.",
+        "answerZh": "混沌回忆、虚构叙事和末日幻影都需要2支独立队伍同时作战。建议培养2–3支覆盖不同属性和流派的队伍。"
+      },
+      {
+        "question": "Can I share characters between teams?",
+        "questionZh": "不同队伍可以共用角色吗？",
+        "answer": "No — each team in endgame modes must have completely separate rosters. A character used on one side cannot appear on the other. This is why building a diverse roster of supports and sustains is so important.",
+        "answerZh": "不行——终局模式的两路队伍角色不能重复，一边用过的角色不能出现在另一边。因此培养多个辅助和生存角色非常重要。"
+      }
+    ]
+  },
+  {
+    "id": "trailblaze-power-guide",
+    "title": "开拓力规划指南",
+    "titleEn": "Trailblaze Power Planning Guide",
+    "category": "progression",
+    "categoryZh": "养成攻略",
+    "categoryEn": "Progression",
+    "summary": "如何高效利用每日开拓力，从新手到后期的体力规划建议。",
+    "summaryEn": "How to efficiently use daily Trailblaze Power, with planning tips from early to endgame.",
+    "content": "## 开拓力规划指南\n\n### 开拓力基础\n- 最大开拓力240点（可通过道具恢复）\n- 每6分钟恢复1点，每日自然恢复240点\n- 合理使用开拓力是游戏进度的关键\n\n### 前期优先级（1-50级）\n1. 角色突破材料（拟造花萼/凝滞虚影）\n2. 经验和信用点（拟造花萼）\n3. 光锥突破材料\n4. 行迹材料\n\n### 中期优先级（50-65级）\n1. 遗器（侵蚀隧洞）\n2. 行迹升级\n3. 角色等级上限\n\n### 后期优先级（65级+）\n1. 毕业遗器刷取\n2. 全角色行迹毕业\n3. 模拟宇宙每周奖励",
+    "contentEn": "## Trailblaze Power Planning Guide\n\n### Trailblaze Power Basics\n- Maximum 240 Trailblaze Power (can be restored with items)\n- Recovers 1 point every 6 minutes, totaling 240 per day\n- Efficient use of Trailblaze Power is key to progression\n\n### Early Game Priority (Level 1-50)\n1. Character ascension materials (Calyx/Stagnant Shadow)\n2. EXP and Credits (Calyx)\n3. Light Cone materials\n4. Trace materials\n\n### Mid Game Priority (Level 50-65)\n1. Relics (Cavern of Corrosion)\n2. Trace upgrades\n3. Character level cap\n\n### Late Game Priority (Level 65+)\n1. Endgame relic farming\n2. Full trace completion\n3. Simulated Universe weekly rewards",
+    "tags": [
+      "开拓力",
+      "体力",
+      "规划",
+      "Trailblaze Power",
+      "Planning"
+    ],
+    "faq": [
+      {
+        "question": "What should I spend Trailblaze Power on first?",
+        "questionZh": "开拓力优先刷什么？",
+        "answer": "Early game: character ascension materials and EXP. Mid game: relics. Late game: optimizing substats.",
+        "answerZh": "前期：角色突破材料和经验。中期：遗器。后期：刷好词条。"
+      },
+      {
+        "question": "When should I use Fuel?",
+        "questionZh": "什么时候该用燃料？",
+        "answer": "Save Fuel for late-game relic farming (Equilibrium Level 5+), where drops are guaranteed 5-star. Using Fuel too early on lower-tier materials is wasteful since those are easy to farm naturally. A good rule: only spend Fuel during double-drop events or when farming endgame relics.",
+        "answerZh": "建议留到后期刷遗器（均衡等级5+）时使用，那时必掉5星。前期用在低级材料上太浪费。原则：只在双倍掉落活动或刷毕业遗器时使用燃料。"
+      },
+      {
+        "question": "What should I prioritize farming?",
+        "questionZh": "刷材料优先级是什么？",
+        "answer": "Follow this priority: (1) Character ascension materials to unlock level caps, (2) Light Cone and Trace materials to boost combat power, (3) Credits and EXP to keep your team leveled, (4) Relics only after reaching Equilibrium Level 5. Never let Trailblaze Power cap — always spend it on something useful.",
+        "answerZh": "优先级：(1) 角色突破材料解锁等级上限，(2) 光锥和行迹材料提升战力，(3) 信用点和经验保持队伍等级，(4) 均衡5级后再集中刷遗器。开拓力不要溢出，始终花在有收益的地方。"
+      }
+    ]
+  },
+  {
+    "id": "simulated-universe-guide",
+    "title": "模拟宇宙攻略指南",
+    "titleEn": "Simulated Universe Guide",
+    "category": "progression",
+    "categoryZh": "养成攻略",
+    "categoryEn": "Progression",
+    "summary": "模拟宇宙玩法详解，包括祝福选择、队伍推荐和每周奖励规划。",
+    "summaryEn": "Complete Simulated Universe guide including Blessing choices, team recommendations, and weekly rewards.",
+    "content": "## 模拟宇宙攻略指南\n\n### 什么是模拟宇宙？\n- 模拟宇宙是Roguelike玩法模式\n- 通过选择祝福（Blessing）和奇物（Curio）来强化队伍\n- 每周可以获取丰厚奖励\n\n### 祝福选择策略\n- **存护流**: 以护盾为核心，适合有盾辅的队伍\n- **巡猎流**: 高伤害单攻，适合单体DPS\n- **毁灭流**: 高伤害群攻，适合AOE角色\n- **丰饶流**: 高回复生存流，适合新手\n\n### 队伍推荐\n- 带上治疗或护盾角色确保生存\n- 主C选择你练度最高的角色\n- 模拟宇宙中祝福的配合比角色本身更重要",
+    "contentEn": "## Simulated Universe Guide\n\n### What is Simulated Universe?\n- A Roguelike game mode\n- Strengthen your team by choosing Blessings and Curios\n- Weekly rewards are available\n\n### Blessing Strategy\n- **Preservation Path**: Shield-focused, great with shield supports\n- **Hunt Path**: High single-target damage, ideal for single DPS\n- **Destruction Path**: High AoE damage, great for AoE characters\n- **Abundance Path**: High sustain, beginner-friendly\n\n### Team Recommendations\n- Bring a healer or shielder for survival\n- Use your best-built main DPS\n- In Simulated Universe, Blessing synergies matter more than raw character power",
+    "tags": [
+      "模拟宇宙",
+      "祝福",
+      "Roguelike",
+      "Simulated Universe",
+      "Blessing"
+    ],
+    "faq": [
+      {
+        "question": "Which Simulated Universe path is easiest?",
+        "questionZh": "模拟宇宙哪个命途最简单？",
+        "answer": "Abundance (preservation/healing) path is the most forgiving for beginners.",
+        "answerZh": "丰饶命途（治疗/护盾）对新手最友好。"
+      },
+      {
+        "question": "Which path is best for beginners in Simulated Universe?",
+        "questionZh": "新手模拟宇宙推荐哪个命途？",
+        "answer": "Abundance is the safest choice for beginners because it provides strong healing and lets you survive longer. Preservation is another beginner-friendly option since shields reduce damage taken. Once you are more experienced, Hunt and Destruction paths offer faster clears with higher damage.",
+        "answerZh": "丰饶是新手最安全的选择，提供强力治疗让你生存更久。存护也是新手友好选项，护盾减少受到的伤害。熟练后可以尝试巡猎和毁灭命途，伤害更高通关更快。"
+      },
+      {
+        "question": "How do I unlock higher difficulties in Simulated Universe?",
+        "questionZh": "怎么解锁模拟宇宙更高难度？",
+        "answer": "Higher difficulties unlock by completing the previous difficulty level and progressing your Equilibrium Level. Each new world in Simulated Universe also has its own unlock requirements tied to the main story. Focus on raising your Equilibrium Level and clearing each world at the current difficulty to unlock the next.",
+        "answerZh": "通过通关当前难度并提升均衡等级来解锁更高难度。模拟宇宙中每个新世界也有对应的主线进度解锁条件。优先提升均衡等级并通关当前难度即可逐步解锁。"
+      }
+    ]
+  },
+  {
+    "id": "elation-path-guide",
+    "title": "欢愉命途完全攻略",
+    "titleEn": "Elation Path Complete Guide",
+    "category": "combat",
+    "categoryZh": "战斗攻略",
+    "categoryEn": "Combat",
+    "summary": "v4.0全新欢愉命途机制详解：笑点系统、曜青与火花机角色玩法、配队思路。",
+    "summaryEn": "Complete guide to the new Elation path introduced in v4.0 — Punchline mechanics, Yao Guang and Sparxie, team building and path synergies.",
+    "content": "## 欢愉命途完全攻略\n\n### 欢愉命途概述\n- 欢愉命途于v4.0版本正式上线，是第七个战斗命途\n- 核心机制为「笑点」（Punchline），通过特定操作积累笑点值\n- 笑点满后触发强力效果，造成大量伤害并提供团队增益\n\n### 核心机制：笑点系统\n- 队伍中欢愉命途角色使用战技或终结技可积累笑点\n- 笑点层数影响最终爆发的伤害倍率\n- 合理安排技能释放顺序以最大化笑点收益\n\n### 代表角色\n- **曜青（Yao Guang）**: 首批欢愉5星角色，擅长通过高频攻击积累笑点\n- **火花机（Sparxie）**: 欢愉命途辅助型角色，提供笑点加速和团队增伤\n\n### 配队建议\n- 欢愉队伍通常需要2名欢愉命途角色触发共鸣\n- 搭配高频率攻击的角色可加速笑点积累\n- 与谐乐命途辅助配合效果优秀\n\n### 与其他命途的协同\n- 欢愉+毁灭：爆发输出极高\n- 欢愉+谐乐：笑点积累速度最大化\n- 欢愉+虚无：利用减防进一步提升伤害",
+    "contentEn": "## Elation Path Complete Guide\n\n### Overview\nThe Elation path launched in v4.0 as the seventh combat path in Honkai: Star Rail. It revolves around the **Punchline** mechanic — a stacking resource that builds up during combat and unleashes powerful effects when fully charged.\n\n### Core Mechanic: Punchline System\n- Elation characters generate Punchline stacks through Skills and Ultimates\n- Higher Punchline stacks increase the damage multiplier of the final burst\n- Strategic skill sequencing is key to maximizing Punchline efficiency\n\n### Key Characters\n- **Yao Guang**: The first 5-star Elation DPS, excels at rapidly building Punchline through multi-hit attacks\n- **Sparxie**: An Elation support who accelerates Punchline generation and provides team-wide damage buffs\n\n### Team Building\n- Elation teams typically want at least 2 Elation characters for resonance bonuses\n- Pair with high-frequency attackers to speed up Punchline stacking\n- Harmony supports synergize extremely well with Elation compositions\n\n### Path Synergies\n| Combo | Strength |\n|-------|----------|\n| Elation + Destruction | Massive burst damage |\n| Elation + Harmony | Maximum Punchline stacking speed |\n| Elation + Nihility | DEF shred amplifies burst window |",
+    "tags": [
+      "欢愉",
+      "笑点",
+      "命途",
+      "Elation",
+      "Punchline",
+      "Path"
+    ],
+    "faq": [
+      {
+        "question": "How does the Punchline mechanic work?",
+        "questionZh": "笑点机制怎么运作？",
+        "answer": "Elation characters build Punchline stacks through Skills and Ultimates. When stacks reach max, a powerful burst effect triggers. Timing your skills to maximize stacks before bursting is the key to playing Elation effectively.",
+        "answerZh": "欢愉角色通过战技和终结技积累笑点层数。当层数叠满时触发强力爆发效果。合理安排技能顺序以最大化笑点层数是玩好欢愉的关键。"
+      },
+      {
+        "question": "Which characters work best with Elation teams?",
+        "questionZh": "欢愉队伍适合搭配哪些角色？",
+        "answer": "Yao Guang and Sparxie are the core Elation characters. Pair them with Harmony supports for faster Punchline stacking, or with Nihility debuffers to amplify the burst damage window.",
+        "answerZh": "曜青和火花机是欢愉核心角色。搭配谐乐辅助加速笑点积累，或搭配虚无减防角色放大爆发伤害。"
+      },
+      {
+        "question": "Is Elation viable for endgame content?",
+        "questionZh": "欢愉命途回合适合打终局内容吗？",
+        "answer": "Yes. Elation teams perform well in Pure Fiction and Apocalyptic Shadow where burst windows align with phase transitions. They are especially strong in AoE-heavy encounters.",
+        "answerZh": "适合。欢愉队伍在虚构叙事和末日幻影中表现出色，尤其在需要爆发窗口和多目标场景中非常强力。"
+      }
+    ]
+  },
+  {
+    "id": "remembrance-path-guide",
+    "title": "记忆命途完全攻略",
+    "titleEn": "Remembrance Path Complete Guide",
+    "category": "combat",
+    "categoryZh": "战斗攻略",
+    "categoryEn": "Combat",
+    "summary": "v3.x记忆命途详解：忆灵机制、海辛与永夜等核心角色玩法、忆灵在战斗中的运作方式。",
+    "summaryEn": "Complete guide to the Remembrance path — Memosprite mechanics, key characters like Hyacine and Evernight, and how to build effective Remembrance teams.",
+    "content": "## 记忆命途完全攻略\n\n### 记忆命途概述\n- 记忆命途于v3.x版本引入，带来全新的「忆灵」战斗机制\n- 忆灵是独立于角色之外召唤物，拥有自己的血量、速度和技能\n- 合理管理忆灵是玩好记忆命途的关键\n\n### 核心机制：忆灵（Memosprite）\n- 记忆命途角色可在战斗中召唤忆灵\n- 忆灵拥有独立的行动条和技能组\n- 忆灵可以承受伤害、施加增益或造成额外输出\n- 忆灵被击倒后可以重新召唤，但有冷却时间\n\n### 代表角色\n- **海辛（Hyacine）**: 记忆命途5星输出，忆灵可进行强力追加攻击\n- **永夜（Evernight）**: 记忆命途生存型角色，忆灵提供护盾与持续治疗\n- **赛伦（Cyrene）**: 记忆命途辅助，忆灵为全队提供增益效果\n\n### 配队思路\n- 记忆命途角色占用额外行动回合，需注意整体速度轴\n- 搭配能加速或拉条的角色可有效提升忆灵出场频率\n- 忆灵的额外行动可触发其他角色的追击或协同效果\n\n### 操作要点\n- 注意忆灵的血量，及时重新召唤\n- 利用忆灵技能与本体技能形成连招\n- 某些忆灵在特定条件下会获得强化，注意触发条件",
+    "contentEn": "## Remembrance Path Complete Guide\n\n### Overview\nThe Remembrance path was introduced in v3.x and brought the entirely new **Memosprite** mechanic to Honkai: Star Rail. Memosprites are independent summons with their own HP, Speed, and abilities — adding a new strategic layer to combat.\n\n### Core Mechanic: Memosprite\n- Remembrance characters can summon a Memosprite during battle\n- Memosprites have their own action bar, stats, and skill set\n- They can absorb damage, apply buffs, or deal additional damage\n- If a Memosprite is defeated, it can be resummoned after a cooldown\n\n### Key Characters\n- **Hyacine**: A 5-star Remembrance DPS whose Memosprite unleashes powerful follow-up attacks\n- **Evernight**: A Remembrance sustain whose Memosprite provides shields and continuous healing\n- **Cyrene**: A Remembrance support whose Memosprite grants team-wide buffs\n\n### Team Building\n- Memosprites consume additional action turns, so Speed tuning is critical\n- Pair with action-forward or Speed-boosting characters to increase Memosprite frequency\n- Memosprite extra turns can trigger follow-up attacks and synergy effects from other characters\n\n### Key Tips\n| Tip | Details |\n|-----|----------|\n| Watch Memosprite HP | Resummon promptly when defeated |\n| Chain skills | Combine Memosprite and character abilities for combos |\n| Conditional buffs | Some Memosprites gain power under specific conditions |",
+    "tags": [
+      "记忆",
+      "忆灵",
+      "命途",
+      "Remembrance",
+      "Memosprite",
+      "Path"
+    ],
+    "faq": [
+      {
+        "question": "What is a Memosprite and how does it work?",
+        "questionZh": "忆灵是什么？怎么运作？",
+        "answer": "A Memosprite is an independent summon created by Remembrance characters. It has its own HP, Speed, and abilities, and acts on its own turn. If defeated, it can be resummoned after a cooldown.",
+        "answerZh": "忆灵是记忆命途角色召唤的独立单位，拥有自己的血量、速度和技能，在独立行动条上行动。被击倒后可在冷却后重新召唤。"
+      },
+      {
+        "question": "How do I Speed-tune Remembrance teams?",
+        "questionZh": "记忆命途队伍怎么调速？",
+        "answer": "Since Memosprites take extra turns, ensure your support characters have enough SPD to act before both the main character and the Memosprite. Aim for 134+ SPD on supports to maintain smooth rotations.",
+        "answerZh": "由于忆灵会占用额外行动回合，确保辅助角色的速度高于主C和忆灵。辅助建议134+速度以保持流畅轮转。"
+      },
+      {
+        "question": "Which Remembrance character should I pull first?",
+        "questionZh": "记忆命途先抽哪个角色？",
+        "answer": "Hyacine is the recommended first pull for Remembrance — she provides strong DPS through her Memosprite's follow-up attacks. If you already have a strong DPS, Cyrene is an excellent support option.",
+        "answerZh": "推荐先抽海辛——她的忆灵追击能提供强力输出。如果已有强力输出位，赛伦是优秀的辅助选择。"
+      }
+    ]
+  },
+  {
+    "id": "planarcadia-guide",
+    "title": "Planarcadia区域探索攻略",
+    "titleEn": "Planarcadia Region Exploration Guide",
+    "category": "exploration",
+    "categoryZh": "探索攻略",
+    "categoryEn": "Exploration",
+    "summary": "全新Amphoreus/Planarcadia区域探索指南：黄金裔故事、新探索机制、新Boss与奖励。",
+    "summaryEn": "Complete exploration guide for the Amphoreus/Planarcadia region — Chrysos Heirs storyline, new mechanics, bosses, and rewards.",
+    "content": "## Planarcadia区域探索攻略\n\n### 区域概述\n- Planarcadia（星面乐园）是Amphoreus星球上的全新探索区域\n- 区域以「黄金裔」（Chrysos Heirs）故事线为核心\n- 包含大量新探索内容、解谜和隐藏奖励\n\n### 主要探索内容\n- **黄金裔主线**: 跟随Chrysos Heirs的故事揭开Amphoreus的秘密\n- **星面迷宫**: 独特的迷宫探索玩法，需要利用环境机关\n- **忆界碎片**: 收集散落在各处的记忆碎片解锁隐藏剧情\n- **世界Boss**: 多个新世界Boss掉落全新遗器套装和材料\n\n### 新探索机制\n- **维度切换**: 部分区域可在不同维度间切换，发现隐藏路径\n- **共鸣石碑**: 激活石碑可获得临时增益，帮助应对强敌\n- **裂隙挑战**: 限时战斗挑战，完成后获得珍贵奖励\n\n### Boss与奖励\n| Boss | 主要掉落 | 推荐属性 |\n|------|----------|----------|\n| 黄金守卫 | 新遗器套装 | 冰/量子 |\n| 裂隙领主 | 角色突破材料 | 风/想象 |\n| 忆界之主 | 光锥升级材料 | 火/雷 |\n\n### 探索建议\n- 优先完成主线解锁传送点\n- 维度切换机制需要仔细观察环境线索\n- 裂隙挑战建议练好队伍后再挑战",
+    "contentEn": "## Planarcadia Region Exploration Guide\n\n### Region Overview\nPlanarcadia is the new exploration area on the planet Amphoreus. The region centers around the **Chrysos Heirs** storyline and introduces a wealth of new exploration content, puzzles, and hidden rewards.\n\n### Main Exploration Content\n- **Chrysos Heirs Storyline**: Follow the narrative to uncover Amphoreus's deepest secrets\n- **Planar Labyrinth**: A unique maze mechanic that requires manipulating environmental mechanisms\n- **Memory Shards**: Collect scattered memory fragments to unlock hidden lore and side stories\n- **World Bosses**: Multiple new bosses drop brand-new relic sets and ascension materials\n\n### New Exploration Mechanics\n- **Dimension Shift**: Toggle between parallel dimensions to reveal hidden paths and treasures\n- **Resonance Monoliths**: Activate stone monoliths for temporary combat buffs against powerful enemies\n- **Rift Challenges**: Timed combat encounters with valuable rewards\n\n### Bosses and Rewards\n| Boss | Main Drops | Recommended Elements |\n|------|-----------|---------------------|\n| Golden Sentinel | New relic set | Ice / Quantum |\n| Rift Overlord | Character ascension mats | Wind / Imaginary |\n| Lord of Memoria | Light Cone upgrade mats | Fire / Lightning |\n\n### Exploration Tips\n- Complete the main quest first to unlock all teleport waypoints\n- Pay close attention to visual clues for Dimension Shift puzzles\n- Save Rift Challenges until your team is well-geared",
+    "tags": [
+      "Planarcadia",
+      "探索",
+      "Amphoreus",
+      "黄金裔",
+      "Exploration",
+      "Chrysos Heirs"
+    ],
+    "faq": [
+      {
+        "question": "How do I unlock Planarcadia?",
+        "questionZh": "怎么解锁Planarcadia区域？",
+        "answer": "Progress through the main story to the Amphoreus chapter. Planarcadia becomes accessible after completing the introductory quest line in the new region.",
+        "answerZh": "推进主线至Amphoreus章节，完成该区域的引导任务线后即可解锁Planarcadia。"
+      },
+      {
+        "question": "What are the best rewards in Planarcadia?",
+        "questionZh": "Planarcadia有什么重要奖励？",
+        "answer": "The region offers new relic sets from world bosses, exclusive Light Cones, Stellar Jade from chests and achievements, and memory shards that unlock bonus story content.",
+        "answerZh": "区域提供世界Boss掉落的新遗器套装、限定光锥、宝箱和成就给的星琼，以及忆界碎片解锁的额外剧情内容。"
+      },
+      {
+        "question": "How does Dimension Shift work?",
+        "questionZh": "维度切换怎么用？",
+        "answer": "Dimension Shift lets you toggle between two parallel versions of the same area. Hidden paths and treasures only appear in one dimension. Look for visual distortions as clues for where to switch.",
+        "answerZh": "维度切换可在同一区域的两个平行版本间切换。隐藏路径和宝箱只在一个维度中出现。注意观察视觉扭曲作为切换线索。"
+      }
+    ]
+  },
+  {
+    "id": "planar-sphere-guide",
+    "title": "位面饰品选择：繁星竞技场与折断的龙骨",
+    "titleEn": "Planar Sphere & Link Rope Selection Guide",
+    "category": "equipment",
+    "categoryZh": "装备攻略",
+    "categoryEn": "Equipment",
+    "summary": "核对繁星竞技场和折断的龙骨的两件套效果、触发门槛与适用思路，再结合角色主要伤害来源选择。",
+    "summaryEn": "A verified English edition is pending. The Chinese guide states the checked facts, sources and remaining limitations.",
+    "content": "## 繁星竞技场：8% 暴击率，70% 门槛\n两件套使装备者暴击率提高 8%。当装备者当前暴击率达到或超过 70% 时，普攻和战技造成的伤害提高 20%。此处提高的是普攻、战技伤害，不是攻击力。\n\n## 繁星竞技场的使用检查\n先确认角色主要伤害是否来自普攻或战技，再核对战斗中能否满足暴击率门槛。不能仅凭“输出角色”标签直接套用，也不要把此套效果计入终结技等其他伤害类型。\n\n## 折断的龙骨：10% 效果抵抗，30% 门槛\n两件套使装备者效果抵抗提高 10%。当装备者效果抵抗达到或超过 30% 时，我方全体暴击伤害提高 10%。此前页面写成全队 8% 暴击伤害，现更正为 10%。\n\n## 折断的龙骨的使用检查\n核对装备者效果抵抗能否达到门槛，并判断队伍是否能利用暴击伤害增益。培养建议应结合角色与队伍伤害机制，不能把同一辅助饰品列为所有队伍的统一答案。\n\n## 位面球与连结绳如何选择\n套装效果与主词条分开检查：先依据角色的伤害、治疗、护盾或辅助机制确定所需属性，再比较现有装备。本文不把攻击球、属性球、充能绳或其他主词条写成所有角色通用的固定最优选。\n\n## 适用范围与待核验项\n本页精确核验范围为繁星竞技场与折断的龙骨两件套。尚未完成全部位面饰品、4.7新增饰品中文名与效果、刷取入口和各角色主词条收益计算；其他套装请查对应详情及游戏内说明。\n\n## 第三方来源\nhttps://www.prydwen.gg/star-rail/guides/relic-sets",
+    "contentEn": "## Verification pending\n\nA verified English edition is pending. Please consult the Chinese guide for checked facts, sources and limitations.",
+    "tags": [
+      "位面球",
+      "连结绳",
+      "位面饰品",
+      "Planar Sphere",
+      "Link Rope",
+      "Planar Ornaments"
+    ],
+    "faq": [],
+    "updatedAt": "2026-11-25",
+    "summaryJa": "確認済み日本語版は準備中です。中国語ガイドに確認済みの内容、出典と未確認事項を明記しています。",
+    "contentJa": "## 確認中\n\n確認済み日本語版は準備中です。中国語ガイドで確認済みの内容、出典と未確認事項を確認してください。"
+  },
+  {
+    "id": "endgame-modes-guide",
+    "title": "虚构叙事与末日幻影：计分逻辑与队伍准备",
+    "titleEn": "Endgame Modes Guide: Pure Fiction & Apocalyptic Shadow",
+    "category": "progression",
+    "categoryZh": "进阶攻略",
+    "categoryEn": "Progression",
+    "summary": "区分清理多波敌人的计分目标与首领战行动值计分，按当期关卡和增益准备队伍。",
+    "summaryEn": "A verified English edition is pending. The Chinese guide states the checked facts, sources and remaining limitations.",
+    "content": "## 虚构叙事：围绕多波敌人与分数安排输出\n第三方模式指南将虚构叙事描述为在限定轮次中对多波敌人造成伤害并击败敌人来获得分数的挑战。队伍准备要同时考虑清杂效率、转波和当期增益，不能只看单体首领伤害。\n\n## 末日幻影：关注首领机制与行动值\n末日幻影通过击败首领以及完成战斗的效率计分，行动值消耗会影响最终分数。应先阅读当期首领特性和可选增益，再判断削韧、输出与生存的安排；不能照搬混沌回忆的轮次目标。\n\n## 准备队伍时先看当期规则\n逐个查看游戏内各节点的敌人、弱点与增益，再分配角色。队伍数量、可重复使用角色的限制和增益选择规则以当前挑战界面为准，不把早期攻略的两队结构直接当作所有当前挑战的完整规则。\n\n## 领取奖励前核对任务条件\n挑战通关、得分和星级奖励分别按客户端显示判断。本文不再使用“两个模式都只有 3 关、9 星”的错误表格，也不据此估算当期星琼。\n\n## 适用范围与待核验项\n2026-11-25核验时，Prydwen虚构叙事指南标注最后更新2025-01-21，而2026-11-18统计页已出现Node 1/2/3，旧指南不能单独证明当前队伍结构。当前完整关卡数、总星数、分数门槛、重置日期及奖励总量仍待国服正式资料核验。\n\n## 第三方来源\nhttps://www.prydwen.gg/star-rail/guides/pure-fiction\nhttps://www.prydwen.gg/star-rail/guides/apocalyptic-shadow\nhttps://www.prydwen.gg/star-rail/pure-fiction",
+    "contentEn": "## Verification pending\n\nA verified English edition is pending. Please consult the Chinese guide for checked facts, sources and limitations.",
+    "tags": [
+      "终局",
+      "虚构叙事",
+      "末日幻影",
+      "Endgame",
+      "Pure Fiction",
+      "Apocalyptic Shadow"
+    ],
+    "faq": [],
+    "updatedAt": "2026-11-25",
+    "summaryJa": "確認済み日本語版は準備中です。中国語ガイドに確認済みの内容、出典と未確認事項を明記しています。",
+    "contentJa": "## 確認中\n\n確認済み日本語版は準備中です。中国語ガイドで確認済みの内容、出典と未確認事項を確認してください。"
+  },
+  {
+    "id": "meta-teams-guide",
+    "title": "当前版本主流配队推荐",
+    "titleEn": "HSR Team Reference: Legacy Comps, Roles & Current-Team Checks",
+    "category": "team",
+    "categoryZh": "配队攻略",
+    "categoryEn": "Teams",
+    "summary": "v4.x当前版本主流配队一览：黄泉单核、飞霄追击、流萤击破、云璃反击等顶级队伍推荐。",
+    "summaryEn": "Historical HSR team reference for legacy comps, roles, and playstyles. Verify the current endgame mode, enemy lineup, and roster before treating any comp as a live recommendation.",
+    "content": "## 当前版本主流配队推荐\n\n### 黄泉单核队（Acheron Hypercarry）\n- **核心**: 黄泉 + 花火 + 银狼/佩拉 + 存护/丰饶\n- 黄泉是目前最强单体输出之一\n- 花火提供高额增伤和行动提前\n- 银狼或佩拉负责减防和挂弱点\n\n### 飞霄追击队（Feixiao Follow-up）\n- **核心**: 飞霄 + 知更鸟 + 停云 + 生存位\n- 飞霄的追击机制伤害极高\n- 知更鸟提供全队增伤和能量回复\n- 适合虚构叙事和混沌回忆\n\n### 流萤击破队（Firefly Break）\n- **核心**: 流萤 + 阮梅 + 同谐主 + 生存位\n- 流萤是击破流核心输出\n- 阮梅提供击破效率和减抗\n- 同谐主提供超击破加成\n\n### 云璃反击队（Yunli Counter）\n- **核心**: 云璃 + 知更鸟 + 停云/花火 + 生存位\n- 云璃以反击为核心输出方式\n- 需要吸引敌人攻击触发反击\n- 知更鸟的增伤完美适配\n\n### 欢愉队（Elation Teams）\n- **核心**: 曜青 + 火花机 + 谐乐辅助 + 生存位\n- 基于笑点系统的高爆发队伍\n- v4.0新命途配队\n\n### 记忆队（Remembrance Teams）\n- **核心**: 海辛 + 赛伦 + 辅助 + 生存位\n- 忆灵提供额外行动和输出\n- 适合长线战斗",
+    "contentEn": "## Current Meta Team Recommendations (v4.x)\n\n### Acheron Hypercarry\n- **Core**: Acheron + Sparkle + Silver Wolf / Pela + Sustain\n- Acheron is one of the strongest single-target DPS in the game\n- Sparkle provides massive damage buffs and action advance\n- Silver Wolf or Pela handles DEF shred and weakness implant\n\n### Feixiao Follow-up\n- **Core**: Feixiao + Robin + Tingyun + Sustain\n- Feixiao's follow-up attack mechanic deals incredible damage\n- Robin provides team-wide buffs and energy regeneration\n- Strong in both Pure Fiction and Memory of Chaos\n\n### Firefly Break\n- **Core**: Firefly + Ruan Mei + Harmony MC + Sustain\n- Firefly is the premier Break DPS\n- Ruan Mei provides Break Efficiency and resistance penetration\n- Harmony Trailblazer adds Super Break scaling\n\n### Yunli Counter\n- **Core**: Yunli + Robin + Tingyun / Sparkle + Sustain\n- Yunli deals damage primarily through counter-attacks\n- Requires drawing enemy aggro to trigger counters\n- Robin's buffs perfectly complement counter damage\n\n### Elation Teams (v4.0)\n- **Core**: Yao Guang + Sparxie + Harmony support + Sustain\n- Built around the Punchline burst mechanic\n- The newest path in the current meta\n\n### Remembrance Teams\n- **Core**: Hyacine + Cyrene + Support + Sustain\n- Memosprites provide additional actions and damage\n- Strong in sustained, longer fights",
+    "updatedAt": "2026-09-20",
+    "currentVersion": "Historical HSR team reference; verify live endgame and roster conditions",
+    "serpTitle": {
+      "en": "HSR Team Reference: Roles, Legacy Comps & Current-Team Checks",
+      "zh": "崩坏：星穹铁道配队参考：定位、旧配队与当前核验",
+      "ja": "スターレイル編成参考：役割、過去編成、現行確認"
+    },
+    "serpDescription": {
+      "en": "Use legacy HSR team examples to understand roles and playstyles. Confirm current endgame mode, enemy lineup, and available supports before building or pulling.",
+      "zh": "用旧配队示例理解崩铁角色定位和流派；养成或抽卡前，请核对当前终局模式、敌人环境和可用辅助。",
+      "ja": "過去のHSR編成例で役割と流派を理解し、育成やガチャ前に現行エンドコンテンツ、敵編成、所持サポートを確認します。"
+    },
+    "quickFacts": {
+      "en": [
+        "This is a historical team reference, not a live v4.x meta list.",
+        "Start from the current mode, enemy weakness, and the supports you actually own.",
+        "Use current banners and character pages before spending Stellar Jade on a team plan."
+      ],
+      "zh": [
+        "本页是历史配队参考，不是当前 v4.x 强度榜。",
+        "先按当前模式、敌人弱点和已有辅助确定队伍核心。",
+        "为队伍投入星琼前，请先核对当前卡池和角色页面。"
+      ],
+      "ja": [
+        "本ページは過去の編成参考で、現行v4.xのメタ表ではありません。",
+        "現在のモード、敵の弱点、所持サポートからコアを決めます。",
+        "星玉を使う前に現在バナーとキャラページを確認してください。"
+      ]
+    },
+    "tags": [
+      "配队",
+      "主流",
+      "版本",
+      "Meta",
+      "Teams",
+      "v4.x"
+    ],
+    "faq": [
+      {
+        "question": "Which team should I invest in first?",
+        "questionZh": "先投资哪个队伍？",
+        "answer": "Acheron hypercarry is the most versatile and consistently strong across all endgame modes. Firefly Break is the best choice if you prefer a lower-investment team that clears efficiently.",
+        "answerZh": "黄泉单核队最全面，在各种终局模式中表现稳定。流萤击破队是低投入高效通关的最佳选择。"
+      },
+      {
+        "question": "Are the new Elation and Remembrance teams competitive?",
+        "questionZh": "新欢愉和记忆队有竞争力吗？",
+        "answer": "Yes. Elation teams excel in burst scenarios and AoE content, while Remembrance teams shine in sustained fights. Both are fully viable for clearing all endgame content.",
+        "answerZh": "有。欢愉队擅长爆发场景和AOE内容，记忆队在持久战中表现出色。两队都完全可以通关所有终局内容。"
+      },
+      {
+        "question": "How often does the meta shift?",
+        "questionZh": "环境多久变一次？",
+        "answer": "HSR's meta shifts with each major version (roughly every 6 weeks). New characters and path mechanics can shake up team rankings. However, core teams like Acheron and Firefly remain strong across multiple patches.",
+        "answerZh": "星铁环境随每个大版本变化（约6周）。新角色和新命途机制会影响排名。但黄泉和流萤等核心队伍在多个版本中保持强势。"
+      }
+    ]
+  },
+  {
+    "id": "fate-collab-guide",
+    "title": "崩铁 Fate 联动当前入口：Saber、Archer、奖励、复刻风险和抽卡规划",
+    "titleEn": "HSR Fate Collab Guide: Saber, Archer, Rewards, Banners & Pull Plan",
+    "category": "event",
+    "categoryZh": "活动攻略",
+    "categoryEn": "Event",
+    "summary": "崩坏：星穹铁道 Fate/stay night 联动当前入口，整理 Saber、Archer、奖励、Rin/Gilgamesh 搜索、复刻风险、兑换码和 v4.4 星琼抽卡规划。（历史归档：当前抽卡请先看 4.6 入口。）",
+    "summaryEn": "Decision-first HSR Fate/stay night collab guide for Saber, Archer, rewards, Rin/Gilgamesh context, current v4.4 banners, rerun risk, redeem codes, Stellar Jade budget, and pull planning. Archive note: use the v4.6 hub and live banner page for current decisions.",
+    "content": "## 历史归档提示\n\n本页保留 4.4 / Fate 周期的规划价值，但当前入口已转向 4.6 前瞻、直播码、下期跃迁和星琼预算。要做当期抽卡决策，请先返回 /starrail/version 或 /starrail/guides/banner-schedule-guide 核验 live 状态。\n\n## 2026-08-03 当前联动入口\n\n如果你搜索 Fate 联动，不要只问 Saber 或 Archer 强不强。当前更重要的是：联动目标是否可能长期稀缺、奖励和兑换码能补多少星琼、以及你是否还在追 v4.4 当前卡池或光锥。\n\n推荐路线：先看本页确认联动边界，再看当前跃迁页计算星琼，最后决定角色优先还是光锥优先。\n\n## Fate/stay night联动完全攻略\n\n崩坏：星穹铁道×Fate/stay night联动于v3.4（2025年7月11日）正式开启，带来了Saber和Archer两位Fate系列经典角色。联动角色为真正的限定角色，下架后不会复刻。\n\n### 一、联动概要\n\n- **第一弹上线时间**: 2025年7月11日（v3.4）\n- **联动角色**: Saber（阿尔托莉雅·潘德拉贡）、Archer（英灵卫宫/EMIYA）\n- **联动性质**: 真正的限定角色——一旦Banner结束，不会复刻\n- **第二弹**: 截至目前官方尚未公布联动第二弹的具体信息\n\n### 二、Saber（5星·毁灭·风）\n\n#### 角色定位\n- **命途**: 毁灭(Destruction)\n- **属性**: 风(Wind)\n- **核心机制**: 「核聚共鸣」(Core Resonance)能量系统\n- **终结技**: 誓约胜利之剑(Excalibur)——消耗360能量的强力AOE\n\n#### 专属光锥\n- **「无冠之加冕」**(A Thankless Coronation): 5星限定，大幅提升Saber的风属性伤害和暴击率\n\n#### 配队建议\n| 位置 | 推荐角色 | 说明 |\n|------|----------|------|\n| 主C | Saber | 核心输出 |\n| 增伤辅助 | 知更鸟/花火 | 提供高额增伤 |\n| 虚无辅助 | 银狼/佩拉 | 减防配合 |\n| 生存 | 藿藿/砂金 | 保障生存 |\n\n#### 养成优先级\n- 专属光锥 > 遗器（风套4件+停转的萨尔索图2件）> 行迹全满\n- 核心属性：暴击率/暴击伤害 > 风属性伤害 > 攻击力%\n\n### 三、Archer（5星·巡猎·量子）\n\n#### 角色定位\n- **命途**: 巡猎(Hunt)\n- **属性**: 量子(Quantum)\n- **核心机制**: 「回路连接」(Circuit Connection)状态，每回合战技最多可释放5次\n- **终结技**: 无限剑制(Unlimited Blade Works)——1000%倍率的单体攻击，消耗220能量\n\n#### 获取方式\n- **Archer在联动活动中免费获得！**\n- 专属光锥可通过抽卡200次免费获得（不限定特定Banner）\n\n#### 专属光锥\n- **「理想燃烧的地狱」**(The Hell Where Ideals Burn): 5星限定，提升Archer的量子伤害和暴击伤害\n\n#### 配队建议\n| 位置 | 推荐角色 | 说明 |\n|------|----------|------|\n| 主C | Archer | 核心单体输出 |\n| 增伤辅助 | 知更鸟/花火 | 提供暴击和增伤 |\n| 量子辅助 | 银狼/花火 | 量子队核心组件 |\n| 生存 | 符玄/藿藿 | 量子队生存位 |\n\n### 四、联动限定光锥汇总\n\n| 光锥 | 稀有度 | 命途 | 获取方式 |\n|------|--------|------|----------|\n| 无冠之加冕 | 5星 | 毁灭 | Saber专属Banner |\n| 理想燃烧的地狱 | 5星 | 巡猎 | 累计抽卡200次免费 |\n\n### 五、联动活动玩法\n\n1. **联动剧情**: 独立故事线，Fate角色在星穹铁道世界的冒险\n2. **限时挑战**: 使用联动角色或己方角色挑战关卡\n3. **活动商店**: 通过活动代币兑换养成材料和限定道具\n4. **联动免费奖励**: Archer免费获取+活动代币奖励\n\n### 六、联动第二弹前瞻\n\n截至目前（2026年6月），HoYoverse尚未正式公布Fate联动第二弹的具体信息。可能的走向：\n- **新角色猜测**: 基于UBW线，远坂凛(Tohsaka Rin)和伊莉雅(Illyasviel)是热门候选\n- **预计时间**: 如果有第二弹，可能在2026年下半年\n- **建议**: 关注官方社交媒体和版本前瞻直播获取最新消息\n\n### 七、抽卡建议\n\n1. **Saber**: 风属性毁灭T1级输出，如果你缺少风系主C，强烈推荐\n2. **Archer**: 免费获得，量子巡猎单体爆发极强，必拿\n3. **光锥**: Saber专锥提升明显；Archer专锥可通过200抽免费获得，性价比极高\n4. **联动角色不会复刻**: 一旦下架即为绝版，有条件建议不要错过\n\n### 八、准备清单\n\n- 储备**星琼**: 至少一个保底(160抽 = 25,600星琼)给Saber\n- 准备**风属性**遗器套装（先驱之麦4件或风套4件）\n- 准备**量子属性**遗器套装（量子套4件）\n- 保留**体力**用于联动角色养成\n- 完成前置主线任务",
+    "contentEn": "## Archive note\n\nThis page keeps the v4.4 / Fate-cycle planning context. For current pull decisions, start from /starrail/version or /starrail/guides/banner-schedule-guide and verify the live warp phase, codes, and Jade budget first.\n\n## Live Fate Collab Hub for August 3, 2026\n\nIf you are searching the Fate collab, do not only ask whether Saber or Archer is strong. The better question is whether collab targets may be harder to replace, how many rewards and codes reduce the Stellar Jade gap, and whether your v4.4 banner or Light Cone plans are competing for the same pulls.\n\nRecommended route: use this page to confirm collab boundaries, open the current warp guide to calculate Jade, then decide character priority before Light Cone chasing.\n\n## Fate/stay Night Collab Complete Guide\n\nThe Honkai: Star Rail x Fate/stay night collaboration launched on v3.4 (July 11, 2025), bringing two iconic Fate characters to the Astral Express. These are true limited characters — once their banners end, they will not rerun.\n\n### 1. Collab Overview\n\n- **Part 1 Launch**: July 11, 2025 (v3.4)\n- **Collab Characters**: Saber (Artoria Pendragon) and Archer (EMIYA)\n- **Limited Nature**: True limited characters — no reruns once banners close\n- **Part 2**: As of June 2026, HoYoverse has not announced details for a Part 2\n\n### 2. Saber (5-star · Destruction · Wind)\n\n#### Character Profile\n- **Path**: Destruction\n- **Element**: Wind\n- **Core Mechanic**: \"Core Resonance\" energy system\n- **Ultimate**: Excalibur — powerful AoE attack consuming 360 energy\n\n#### Signature Light Cone\n- **\"A Thankless Coronation\"**: 5-star limited, significantly boosts Wind DMG and CRIT Rate\n\n#### Team Recommendations\n| Slot | Recommended | Notes |\n|------|-------------|-------|\n| Main DPS | Saber | Core damage dealer |\n| Buffer | Robin / Sparkle | High DMG amplification |\n| Debuffer | Silver Wolf / Pela | DEF shred synergy |\n| Sustain | Huohuo / Aventurine | Survival insurance |\n\n#### Build Priority\n- Signature LC > Relics (Wind 4pc + Salsotto 2pc) > Max Traces\n- Key stats: CRIT Rate / CRIT DMG > Wind DMG > ATK%\n\n### 3. Archer (5-star · Hunt · Quantum)\n\n#### Character Profile\n- **Path**: Hunt\n- **Element**: Quantum\n- **Core Mechanic**: \"Circuit Connection\" state — Skill can be used up to 5 times per turn\n- **Ultimate**: Unlimited Blade Works — 1000% ATK single-target attack, 220 energy cost\n\n#### How to Get\n- **Archer is FREE from the collab event!**\n- His signature Light Cone is free after 200 pulls on any banner\n\n#### Signature Light Cone\n- **\"The Hell Where Ideals Burn\"**: 5-star limited, boosts Quantum DMG and CRIT DMG\n\n#### Team Recommendations\n| Slot | Recommended | Notes |\n|------|-------------|-------|\n| Main DPS | Archer | Core single-target DPS |\n| Buffer | Robin / Sparkle | CRIT and DMG amplification |\n| Quantum Support | Silver Wolf / Sparkle | Quantum team core |\n| Sustain | Fu Xuan / Huohuo | Quantum sustain |\n\n### 4. Collab Light Cone Summary\n\n| Light Cone | Rarity | Path | Acquisition |\n|------------|--------|------|-------------|\n| A Thankless Coronation | 5-star | Destruction | Saber's signature banner |\n| The Hell Where Ideals Burn | 5-star | Hunt | Free after 200 total pulls |\n\n### 5. Event Content\n\n1. **Collab Story**: Independent storyline featuring Fate characters in the HSR universe\n2. **Timed Challenges**: Battle stages using collab or owned characters\n3. **Event Shop**: Exchange event currency for upgrade materials and exclusive items\n4. **Free Rewards**: Archer is free + event currency rewards\n\n### 6. Part 2 Outlook\n\nAs of June 2026, HoYoverse has not officially announced a Part 2 collaboration. Possibilities:\n- **Character speculation**: Based on the UBW route, Tohsaka Rin and Illyasviel are popular candidates\n- **Expected timing**: If a Part 2 happens, likely in late 2026\n- **Recommendation**: Follow official social media and livestreams for the latest announcements\n\n### 7. Pull Recommendations\n\n1. **Saber**: T1 Wind Destruction DPS — highly recommended if you need a Wind carry\n2. **Archer**: Free to obtain, extremely strong Quantum single-target burst — must-get\n3. **Light Cones**: Saber's signature is a significant boost; Archer's is free at 200 pulls — excellent value\n4. **No reruns**: Once these banners close, the characters become permanently unavailable\n\n### 8. Preparation Checklist\n\n- Save **Stellar Jade**: At least one pity (160 pulls = 25,600 Stellar Jade) for Saber\n- Prepare **Wind** relic sets (Pioneer Diver 4pc or Wind 4pc)\n- Prepare **Quantum** relic sets (Genius of Brilliant Stars 4pc)\n- Reserve **Trailblaze Power** for collab character building\n- Complete prerequisite story quests",
+    "tags": [
+      "Fate",
+      "联动",
+      "Collab",
+      "Saber",
+      "Archer",
+      "限定",
+      "Limited",
+      "无限剑制"
+    ],
+    "faq": [
+      {
+        "question": "Will the Fate collab characters ever rerun?",
+        "questionZh": "Fate联动角色会复刻吗？",
+        "answer": "No. HoYoverse confirmed these are true limited characters — once their banners end, they will not return. This is different from normal limited characters who get reruns. Pull now or miss them forever.",
+        "answerZh": "不会。官方确认这是真正的限定角色——Banner结束后不会返场，不同于普通限定角色会有复刻。想要就必须在活动期间抽取。"
+      },
+      {
+        "question": "Is Archer really free?",
+        "questionZh": "Archer真的是免费的吗？",
+        "answer": "Yes! Archer is given for free during the collab event. His signature 5-star Light Cone is also free after 200 pulls on any banner. This makes him one of the best value picks in the game.",
+        "answerZh": "是的！Archer在联动活动中免费获得。他的专属5星光锥也是通过在任意卡池累计抽卡200次免费获得。这让Archer成为游戏内性价比最高的角色之一。"
+      },
+      {
+        "question": "Will there be a Fate collab Part 2?",
+        "questionZh": "Fate联动会有第二弹吗？",
+        "answer": "As of June 2026, HoYoverse has not announced a Part 2. While the collab was well-received, any speculation about additional Fate characters (like Tohsaka Rin) is unconfirmed. Follow official channels for announcements.",
+        "answerZh": "截至2026年6月，官方尚未公布第二弹。虽然联动反响很好，但关于追加Fate角色（如远坂凛）的猜测都未经确认。建议关注官方渠道获取最新消息。"
+      },
+      {
+        "question": "Is Saber or Archer stronger?",
+        "questionZh": "Saber和Archer哪个更强？",
+        "answer": "They serve different roles. Saber is a Wind Destruction AoE DPS, great for Memory of Chaos and Pure Fiction. Archer is a Quantum Hunt single-target burst monster, excellent for Apocalyptic Shadow bosses. Both are strong — Saber costs pulls, Archer is free, so get Archer regardless.",
+        "answerZh": "两者定位不同。Saber是风属性毁灭AOE输出，适合混沌回忆和虚构叙事。Archer是量子巡猎单体爆发，适合末日幻影Boss战。两个都很强——Saber需要抽，Archer免费拿，所以Archer无论如何都要获取。"
+      }
+    ],
+    "updatedAt": "2026-08-22",
+    "currentVersion": "HSR v4.4 Fate collab rewards and pull route",
+    "serpTitle": {
+      "en": "HSR Fate Collab Guide: Saber, Archer, Rewards & Pull Plan",
+      "zh": "崩铁 Fate 联动：Saber、Archer、奖励、复刻风险和抽卡规划",
+      "ja": "HSR Fateコラボ：Saber、Archer、報酬、復刻リスク、ガチャ"
+    },
+    "serpDescription": {
+      "en": "Track HSR Fate collab rewards, Saber, Archer, Rin/Gilgamesh context, current v4.4 banners, rerun risk, redeem codes, Stellar Jade budget, and pulls.",
+      "zh": "整理崩铁 Fate 联动、Saber、Archer、奖励、Rin / Gilgamesh 相关信息、复刻风险、兑换码、v4.4 卡池和星琼规划。",
+      "ja": "HSR Fateコラボ、Saber、Archer、報酬、Rin/Gilgamesh、復刻リスク、コード、v4.4バナー、星玉計画。"
+    },
+    "quickFacts": {
+      "en": [
+        "Built for HSR Fate collab, Saber, Archer, rewards, banners, and pull-plan searches.",
+        "Treat Fate targets separately from normal reruns before spending Stellar Jade.",
+        "Claim codes and rewards, then return to the current banner page before chasing Light Cones."
+      ],
+      "zh": [
+        "Fate 目标要和普通复刻分开判断。",
+        "先领奖励和兑换码，再计算星琼缺口。",
+        "追光锥前先回到 v4.4 当前卡池确认预算。"
+      ],
+      "ja": [
+        "Fate目標は通常復刻と分けて判断。",
+        "報酬とコードを先に確認して星玉不足を計算。",
+        "光円錐前にv4.4現在バナーへ戻って予算確認。"
+      ]
+    }
+  },
+  {
+    "id": "endgame-cycle-guide",
+    "title": "终局挑战周期规划：混沌回忆、虚构叙事与末日幻影",
+    "titleEn": "HSR Endgame Guide: Mode Fundamentals, Team Planning & Live Checks",
+    "category": "endgame",
+    "categoryZh": "终局攻略",
+    "categoryEn": "Endgame",
+    "summary": "按模式分别记录挑战目标、剩余时间、已领与未领奖励，避免把历史规则合并成固定收益预算。",
+    "summaryEn": "A verified English edition is pending. The Chinese guide states the checked facts, sources and remaining limitations.",
+    "content": "## 混沌回忆：先确认当期关卡与目标\n混沌回忆的队伍安排要围绕敌人弱点、记忆紊流和挑战目标展开。2026-11-18更新的第三方统计页明确采集第12层数据，因此原文写“共10层”已失去可靠依据；统计页不是国服当期完整奖励规则，本文不据此推导总星数。\n\n## 虚构叙事：优先解决清杂和转波\n虚构叙事以分数表现衡量挑战结果，队伍应围绕多波敌人、有效伤害和当期增益安排。统计中的角色使用率受到敌人与环境影响，不能直接当成抽取价值或所有账号的配队结论。\n\n## 末日幻影：围绕首领机制控制行动值消耗\n末日幻影的首领特性、增益与行动值计分共同影响挑战结果。先理解当期机制，再比较队伍，不把混沌回忆的轮次指标直接换算成末日幻影分数。\n\n## 周期清单：每个模式单独记录\n在游戏内分别记录模式名称、当期结束时间、已完成目标和剩余奖励，再安排挑战顺序。本文建议先完成临近结束且现有队伍能稳定达成的目标；不以旧的统一周期表预测当前重置日。\n\n## 预算只计入可确认的资源\n已领取资源可以计入当前余额；尚未达成的挑战奖励单独列为待完成项。旧文“所有模式均30星、每期各600星琼”的统一口径已撤下，当前各模式奖励总量未完成核验前不计入确定抽取预算。\n\n## 适用范围与待核验项\n本页核验模式差异并撤下互相冲突的星数、层数和固定收益表。第三方统计页用于识别旧文失效，不作为完整官方规则；当前总星数、队伍限制、奖励门槛、重置时刻以及新增终局模式的完整规则仍待国服正式资料核验。\n\n## 第三方来源\nhttps://www.prydwen.gg/star-rail/memory-of-chaos\nhttps://www.prydwen.gg/star-rail/pure-fiction\nhttps://www.prydwen.gg/star-rail/guides/apocalyptic-shadow",
+    "contentEn": "## Verification pending\n\nA verified English edition is pending. Please consult the Chinese guide for checked facts, sources and limitations.",
+    "updatedAt": "2026-11-25",
+    "tags": [
+      "终局",
+      "混沌回忆",
+      "虚构叙事",
+      "末日幻影",
+      "Endgame",
+      "Memory of Chaos",
+      "Pure Fiction",
+      "Apocalyptic Shadow"
+    ],
+    "faq": [],
+    "summaryJa": "確認済み日本語版は準備中です。中国語ガイドに確認済みの内容、出典と未確認事項を明記しています。",
+    "contentJa": "## 確認中\n\n確認済み日本語版は準備中です。中国語ガイドで確認済みの内容、出典と未確認事項を確認してください。"
+  },
+  {
+    "id": "build-acheron",
+    "title": "黄泉配装与养成攻略",
+    "titleEn": "Acheron Build Guide",
+    "category": "build",
+    "categoryZh": "配装攻略",
+    "categoryEn": "Build Guide",
+    "summary": "黄泉是崩坏：星穹铁道最强虚无输出之一，本攻略详解光锥、遗器、行迹、配队与星魂优先级。",
+    "summaryEn": "Acheron is one of the strongest Nihility DPS in Honkai: Star Rail. Complete build guide covering Light Cones, Relics, Traces, team comps, and Eidolon milestones.",
+    "content": "## 黄泉配装与养成攻略\n\n黄泉（Acheron）是虚无命途的雷属性输出角色，以高倍率终结技和无视弱点的跨属性伤害闻名，是当前版本最强主C之一。\n\n### 最佳光锥\n- **「于夜色中」**(Along the Shore): 专属5星光锥，大幅提升暴击伤害和终结技伤害\n- **「如泥酣眠」**(Sleep Like the Dead): 高暴击伤害加成，暴击后回能\n- **「银河铁路之夜」**(Night on the Milky Way): 通用5星虚无光锥，高攻击加成\n- **「晚安与睡颜」**(Good Night and Sleep Well): 4星最佳替代，负面效果增伤\n\n### 最佳遗器\n- **4件套**: 「死水深潜的先驱」(Pioneer Diver of Dead Waters) — 4件套提供暴击率和暴击伤害加成\n- **2件套**: 「停转的萨尔索图」(Rutilant Arena) — 暴击率和暴击伤害加成\n- **替代4件套**: 「激奏雷电的乐队」(Band of Sizzling Thunder) — 雷属性伤害加成\n\n#### 主词条推荐\n- 躯干：暴击伤害 / 暴击率\n- 脚部：攻击力% / 速度\n- 位面球：雷属性伤害加成\n- 连结绳：攻击力%\n\n#### 副词条优先级\n暴击率 = 暴击伤害 > 攻击力% > 速度 > 生命%\n\n### 行迹优先级\n1. 终结技（核心输出技能，最优先拉满）\n2. 战技（次要输出和充能手段）\n3. 天赋（被动增伤）\n4. 普攻（优先级最低）\n\n额外行迹（小行迹）建议全部解锁，优先攻击力和暴击相关节点。\n\n### 配队推荐\n\n#### 1. 黄泉单核队\n- 黄泉 + 花火 + 银狼 + 生存位（砂金/藿藿）\n- 花火提供增伤和行动提前，银狼挂弱点减防\n- 适合混沌回忆和末日幻影\n\n#### 2. 黄泉双虚无队\n- 黄泉 + 银狼 + 佩拉 + 生存位\n- 双虚无提供大量减防，黄泉终结技伤害最大化\n- 更高稳定性，不需要限定辅助\n\n#### 3. 黄泉通用队\n- 黄泉 + 布洛妮娅/花火 + 佩拉/银狼 + 生存位\n- 布洛妮娅替代花火也能打出不错的效果\n- 适合新手过渡使用\n\n### 星魂里程碑\n- **E0**: 完整体，0命即可使用，强度在线\n- **E1**: 战技增加一次充能，显著提升输出节奏\n- **E2**: 终结技无视更多防御，质变命座\n- **E6**: 全面数值提升，达到天花板级别",
+    "contentEn": "## Acheron Build Guide\n\nAcheron is a Lightning Nihility DPS renowned for her high-multiplier Ultimate and ability to deal massive damage regardless of enemy weaknesses. She is one of the strongest main DPS characters in the current meta.\n\n### Best Light Cones\n- **\"Along the Shore\"**: Signature 5-star Light Cone, massive CRIT DMG and Ultimate DMG boost\n- **\"Sleep Like the Dead\"**: High CRIT DMG with energy regeneration on crit\n- **\"Night on the Milky Way\"**: Universal 5-star Nihility LC with high ATK scaling\n- **\"Good Night and Sleep Well\"**: Best 4-star alternative, damage boost per debuff on enemy\n\n### Best Relics\n- **4-piece**: Pioneer Diver of Dead Waters — provides CRIT Rate and CRIT DMG bonuses\n- **2-piece**: Rutilant Arena — CRIT Rate and CRIT DMG bonus\n- **Alternative 4-piece**: Band of Sizzling Thunder — Lightning DMG bonus\n\n#### Recommended Main Stats\n- Body: CRIT DMG / CRIT Rate\n- Feet: ATK% / SPD\n- Planar Sphere: Lightning DMG Bonus\n- Link Rope: ATK%\n\n#### Substat Priority\nCRIT Rate = CRIT DMG > ATK% > SPD > HP%\n\n### Trace Priority\n1. Ultimate (core damage skill, max first)\n2. Skill (secondary damage and energy generation)\n3. Talent (passive damage amplification)\n4. Basic ATK (lowest priority)\n\nUnlock all minor traces, prioritizing ATK and CRIT nodes.\n\n### Team Compositions\n\n#### 1. Acheron Hypercarry\n- Acheron + Sparkle + Silver Wolf + Sustain (Aventurine / Huohuo)\n- Sparkle provides DMG buffs and action advance; Silver Wolf implants weaknesses and shreds DEF\n- Best for Memory of Chaos and Apocalyptic Shadow\n\n#### 2. Acheron Double Nihility\n- Acheron + Silver Wolf + Pela + Sustain\n- Double Nihility provides massive DEF shred, maximizing Acheron's Ultimate damage\n- More F2P-friendly, doesn't require limited Harmony supports\n\n#### 3. Acheron Budget Team\n- Acheron + Bronya / Sparkle + Pela / Silver Wolf + Sustain\n- Bronya can substitute for Sparkle with decent results\n- Good transition team for newer players\n\n### Eidolon Milestones\n- **E0**: Complete kit, fully functional at E0 — strong out of the box\n- **E1**: Skill grants additional charge, significantly improving damage rotation\n- **E2**: Ultimate ignores more DEF — a transformative Eidolon\n- **E6**: Full numerical upgrade, ceiling-level performance",
+    "tags": [
+      "配装",
+      "黄泉",
+      "Build",
+      "Acheron",
+      "虚无",
+      "Nihility",
+      "雷属性"
+    ],
+    "faq": [
+      {
+        "question": "Is Acheron good at E0?",
+        "questionZh": "黄泉0命强吗？",
+        "answer": "Yes. Acheron is fully functional and very strong at E0. Her signature Light Cone is a bigger damage increase than E1. Focus on getting her LC before considering Eidolons.",
+        "answerZh": "强。黄泉0命即完整可用，强度在线。专属光锥的提升比1命更大，建议先抽专武再考虑星魂。"
+      },
+      {
+        "question": "Does Acheron need Silver Wolf?",
+        "questionZh": "黄泉需要银狼吗？",
+        "answer": "Silver Wolf is Acheron's best partner because she implants Lightning weakness and provides DEF shred. However, Pela can serve as a budget alternative — the team still works well with double Nihility using Pela + another debuffer.",
+        "answerZh": "银狼是黄泉最佳搭档，可以植入雷弱点并提供减防。但佩拉可以作为下位替代——双虚无配队中佩拉+其他减防角色依然好用。"
+      },
+      {
+        "question": "What Speed should Acheron have?",
+        "questionZh": "黄泉堆多少速度？",
+        "answer": "Acheron can work at base Speed in a Sparkle team since Sparkle advances her turns. Without Sparkle, aim for 134+ SPD to get an extra action per cycle. Don't over-invest in SPD at the cost of CRIT stats.",
+        "answerZh": "在花火队伍中黄泉可以用基础速度，因为花火会拉条。没有花火的话建议134+速度以获得额外行动。不要为了速度牺牲暴击属性。"
+      }
+    ]
+  },
+  {
+    "id": "build-firefly",
+    "title": "流萤配装与养成攻略",
+    "titleEn": "Firefly Build Guide",
+    "category": "build",
+    "categoryZh": "配装攻略",
+    "categoryEn": "Build Guide",
+    "summary": "流萤击破流配装参考，覆盖光锥、遗器、行迹、队伍与星魂思路；当前版本强度、配队条件和替代方案请以游戏内数据与实时内容核验。",
+    "summaryEn": "Firefly Break build reference covering Light Cones, Relics, Traces, teams, and Eidolons. Verify current endgame value, team conditions, and alternatives with live game data.",
+    "content": "## 流萤配装与养成攻略\n\n流萤（Firefly）是毁灭命途的火属性击破流输出角色。她通过强化状态下的高速行动和超高击破伤害称霸终局内容，是当前版本最强击破主C。\n\n### 最佳光锥\n- **「于焦土之上」**(Whereabouts Should Dreams Rest): 专属5星光锥，提供击破特攻和击破伤害加成\n- **「记忆的质料」**(Brighter Than the Sun): 5星替代，高攻击力加成\n- **「秘密誓心」**(Swordplay): 4星替代，对同一目标叠加增伤\n- **「无处可逃」**(Nowhere to Run): 4星替代，提供攻击力和击破相关效果\n\n### 最佳遗器\n- **4件套**: 「铁骑漫踪」(Iron Cavalry Against the Scourge) — 击破流专属套装，大幅提升击破伤害\n- **2件套**: 「劫火莲灯之乡」(Forge of the Kalpagna) — 击破特攻加成\n- **替代2件套**: 「盗贼公国」(Thief of Shooting Meteor) — 击破特攻和击破回能\n\n#### 主词条推荐\n- 躯干：击破特攻%\n- 脚部：攻击力% / 速度\n- 位面球：火属性伤害加成 / 攻击力%\n- 连结绳：击破特攻%\n\n#### 副词条优先级\n击破特攻 > 速度 > 攻击力% > 暴击率/暴击伤害（暴击对流萤价值低）\n\n### 行迹优先级\n1. 终结技（核心强化状态，最优先拉满）\n2. 战技（强化状态下的主要输出手段）\n3. 天赋（击破增伤相关被动）\n4. 普攻（优先级最低）\n\n### 配队推荐\n\n#### 1. 流萤超击破队（最强配队）\n- 流萤 + 阮梅 + 同谐主（开拓者）+ 生存位（加拉赫/藿藿）\n- 阮梅提供击破效率和减抗，同谐主提供超击破倍率\n- 当前版本最强击破配队\n\n#### 2. 流萤通用击破队\n- 流萤 + 阮梅 + 停云 + 生存位\n- 停云提供充能和增伤，循环更流畅\n- 适合没有同谐主练度的玩家\n\n#### 3. 流萤预算队\n- 流萤 + 阮梅 + 佩拉 + 生存位\n- 佩拉提供减防辅助击破\n- 低成本高效率\n\n### 星魂里程碑\n- **E0**: 完整可用的击破主C，强度在线\n- **E1**: 强化状态下速度进一步提升，输出节奏更好\n- **E2**: 击破时无视更多防御，伤害质变\n- **E6**: 击破伤害上限大幅提升，达到天花板",
+    "contentEn": "## Firefly Build Guide\n\nFirefly is a Fire Destruction DPS built around the Break playstyle. Through her enhanced state with high-Speed actions and massive Break damage, she dominates endgame content as the premier Break DPS in the current meta.\n\n### Best Light Cones\n- **\"Whereabouts Should Dreams Rest\"**: Signature 5-star LC, provides Break Effect and Break DMG bonus\n- **\"Brighter Than the Sun\"**: 5-star alternative with high ATK scaling\n- **\"Swordplay\"**: 4-star alternative, stacking DMG bonus on same target\n- **\"Nowhere to Run\"**: 4-star alternative, ATK and Break-related effects\n\n### Best Relics\n- **4-piece**: Iron Cavalry Against the Scourge — dedicated Break set, massive Break DMG boost\n- **2-piece**: Forge of the Kalpagna — Break Effect bonus\n- **Alternative 2-piece**: Thief of Shooting Meteor — Break Effect and Energy on Break\n\n#### Recommended Main Stats\n- Body: Break Effect%\n- Feet: ATK% / SPD\n- Planar Sphere: Fire DMG Bonus / ATK%\n- Link Rope: Break Effect%\n\n#### Substat Priority\nBreak Effect > SPD > ATK% > CRIT Rate / CRIT DMG (CRIT has low value for Firefly)\n\n### Trace Priority\n1. Ultimate (core enhanced state, max first)\n2. Skill (primary damage dealer during enhanced state)\n3. Talent (Break DMG-related passives)\n4. Basic ATK (lowest priority)\n\n### Team Compositions\n\n#### 1. Super Break Team (Best)\n- Firefly + Ruan Mei + Harmony MC (Trailblazer) + Sustain (Gallagher / Huohuo)\n- Ruan Mei provides Break Efficiency and RES PEN; Harmony MC adds Super Break multiplier\n- The strongest Break composition in the current version\n\n#### 2. Firefly General Break Team\n- Firefly + Ruan Mei + Tingyun + Sustain\n- Tingyun provides energy and DMG buffs for smoother rotations\n- Good option if Harmony MC is not built\n\n#### 3. Firefly Budget Team\n- Firefly + Ruan Mei + Pela + Sustain\n- Pela provides DEF shred to support Break damage\n- Low-cost, high-efficiency option\n\n### Eidolon Milestones\n- **E0**: Fully functional Break DPS, strong out of the box\n- **E1**: Enhanced state grants more SPD, better damage rotation\n- **E2**: Break ignores more DEF — transformative damage increase\n- **E6**: Break DMG ceiling significantly raised, top-tier performance",
+    "updatedAt": "2026-09-20",
+    "currentVersion": "Historical Firefly build reference; verify current endgame and team conditions",
+    "quickFacts": {
+      "en": [
+        "This is a Firefly Break-build reference, not a current meta ranking.",
+        "Check the current endgame mode, enemy weakness, and available supports before copying a team.",
+        "Use current character, team, and banner pages before spending pulls or relic resources."
+      ],
+      "zh": [
+        "本页是流萤击破配装参考，不代表当前版本强度排名。",
+        "照搬配队前先确认当前终局环境、敌人弱点和可用辅助。",
+        "投入星琼或遗器体力前，请核对当前角色、配队和卡池页面。"
+      ],
+      "ja": [
+        "本ページはFireflyの撃破ビルド参考で、現行メタ順位ではありません。",
+        "編成を使う前に、現行エンドコンテンツ、弱点、所持サポートを確認してください。",
+        "星玉や遺物素材を使う前に、現行キャラ、編成、バナー情報を確認してください。"
+      ]
+    },
+    "tags": [
+      "配装",
+      "流萤",
+      "Build",
+      "Firefly",
+      "击破",
+      "Break",
+      "火属性",
+      "毁灭"
+    ],
+    "faq": [
+      {
+        "question": "Does Firefly need CRIT stats?",
+        "questionZh": "流萤需要暴击吗？",
+        "answer": "No. Firefly's damage comes almost entirely from Break, which cannot crit. Prioritize Break Effect, SPD, and ATK%. CRIT Rate and CRIT DMG are her lowest-value stats.",
+        "answerZh": "不需要。流萤的伤害几乎全部来自击破，击破伤害不能暴击。优先堆击破特攻、速度和攻击力%。暴击对她价值最低。"
+      },
+      {
+        "question": "Is Ruan Mei required for Firefly?",
+        "questionZh": "流萤需要阮梅吗？",
+        "answer": "Ruan Mei is Firefly's best support by far — she provides Break Efficiency and All-Type RES PEN that massively amplify Break damage. While Firefly can work without Ruan Mei, the performance drop is significant. Ruan Mei is highly recommended.",
+        "answerZh": "阮梅是流萤的最佳辅助——提供击破效率和全属性减抗，大幅放大击破伤害。流萤没有阮梅也能玩，但强度下降明显。强烈推荐搭配阮梅。"
+      },
+      {
+        "question": "How much Break Effect does Firefly need?",
+        "questionZh": "流萤需要多少击破特攻？",
+        "answer": "Aim for at least 250-300% Break Effect for strong results. With her signature Light Cone and Iron Cavalry set, reaching 300%+ is very achievable. Every point of Break Effect directly translates to more damage.",
+        "answerZh": "建议至少250-300%击破特攻。搭配专属光锥和铁骑套装，300%+非常容易达成。击破特攻每一点都直接转化为伤害。"
+      }
+    ]
+  },
+  {
+    "id": "build-robin",
+    "title": "知更鸟配装与养成攻略",
+    "titleEn": "Robin Build Guide",
+    "category": "build",
+    "categoryZh": "配装攻略",
+    "categoryEn": "Build Guide",
+    "summary": "知更鸟是崩坏：星穹铁道最强谐乐辅助之一，本攻略详解光锥、遗器、行迹、配队与星魂优先级。",
+    "summaryEn": "Robin is one of the strongest Harmony supports in Honkai: Star Rail. Complete build guide covering Light Cones, Relics, Traces, team comps, and Eidolon milestones.",
+    "content": "## 知更鸟配装与养成攻略\n\n知更鸟（Robin）是谐乐命途的物理辅助角色，以全队增伤、暴击伤害加成和追加攻击协同闻名。她是追击队和通用增伤队的核心辅助。\n\n### 最佳光锥\n- **「夜色流光」**(Night upon the Milky Way / Flowing Nightglow): 专属5星光锥，全队增伤和能量回复\n- **「但战斗还未结束」**(But the Battle Isn't Over): 5星替代，布洛妮娅光锥，高额增伤和回能\n- **「镂月裁云之意」**(Carve the Moon, Weave the Clouds): 4星替代，随机增伤效果\n- **「与行星的共舞」**(Dance Dance Dance): 4星替代，全队拉条效果\n\n### 最佳遗器\n- **4件套**: 「骇域漫游的信使」(Messenger Traversing Hackerspace) — 全队速度加成\n- **2件套**: 「不老的仙舟」(Fleet of the Ageless) — 全队攻击力加成\n- **替代2件套**: 「碎裂的龙骨」(Broken Keel) — 全队暴击伤害加成\n\n#### 主词条推荐\n- 躯干：攻击力% / 生命%\n- 脚部：速度（最关键属性）\n- 位面球：攻击力% / 生命%\n- 连结绳：能量回复效率（强烈推荐）\n\n#### 副词条优先级\n速度 > 生命% > 攻击力% > 效果抵抗 > 防御%\n\n### 行迹优先级\n1. 终结技（核心全队增伤，最优先拉满）\n2. 战技（单体增伤和充能）\n3. 天赋（追加攻击协同）\n4. 普攻（最低优先级）\n\n### 配队推荐\n\n#### 1. 追击队（最佳配队）\n- 飞霄/云璃 + 知更鸟 + 停云 + 生存位\n- 知更鸟的追加攻击协同完美适配追击角色\n- 当前版本最强追击配队核心\n\n#### 2. 黄泉/通用增伤队\n- 黄泉 + 知更鸟 + 银狼/佩拉 + 生存位\n- 知更鸟的全队暴击伤害加成提升主C输出\n- 适合各种输出角色\n\n#### 3. 双核输出队\n- 主C + 副C + 知更鸟 + 生存位\n- 知更鸟的全队增伤让双核同时受益\n- 适合虚构叙事等多目标场景\n\n### 星魂里程碑\n- **E0**: 完整辅助能力，0命即顶级辅助\n- **E1**: 增伤效果进一步提升\n- **E2**: 全队速度加成，质变命座\n- **E6**: 追加攻击大幅强化，攻守兼备",
+    "contentEn": "## Robin Build Guide\n\nRobin is a Physical Harmony support famous for her team-wide DMG buffs, CRIT DMG sharing, and follow-up attack synergy. She is the core support for Follow-up teams and general hypercarry compositions.\n\n### Best Light Cones\n- **\"Flowing Nightglow\"**: Signature 5-star LC, team-wide DMG boost and energy regeneration\n- **\"But the Battle Isn't Over\"**: 5-star alternative (Bronya's LC), high DMG buff and energy regen\n- **\"Carve the Moon, Weave the Clouds\"**: 4-star alternative, random DMG boost effects\n- **\"Dance Dance Dance\"**: 4-star alternative, team-wide action advance\n\n### Best Relics\n- **4-piece**: Messenger Traversing Hackerspace — team SPD bonus\n- **2-piece**: Fleet of the Ageless — team ATK bonus\n- **Alternative 2-piece**: Broken Keel — team CRIT DMG bonus\n\n#### Recommended Main Stats\n- Body: ATK% / HP%\n- Feet: SPD (most critical stat)\n- Planar Sphere: ATK% / HP%\n- Link Rope: Energy Regeneration% (strongly recommended)\n\n#### Substat Priority\nSPD > HP% > ATK% > Effect RES > DEF%\n\n### Trace Priority\n1. Ultimate (core team-wide DMG buff, max first)\n2. Skill (single-target DMG boost and energy)\n3. Talent (follow-up attack synergy)\n4. Basic ATK (lowest priority)\n\n### Team Compositions\n\n#### 1. Follow-up Team (Best)\n- Feixiao / Yunli + Robin + Tingyun + Sustain\n- Robin's follow-up attack synergy perfectly complements Follow-up DPS characters\n- Core of the strongest Follow-up compositions\n\n#### 2. Acheron / General Buffer Team\n- Acheron + Robin + Silver Wolf / Pela + Sustain\n- Robin's team-wide CRIT DMG buff amplifies main DPS output\n- Works with virtually any DPS character\n\n#### 3. Dual Carry Team\n- Main DPS + Sub-DPS + Robin + Sustain\n- Robin's team-wide buffs benefit both carries simultaneously\n- Excellent for Pure Fiction and multi-target scenarios\n\n### Eidolon Milestones\n- **E0**: Complete support kit, top-tier at E0\n- **E1**: DMG buffs further enhanced\n- **E2**: Team-wide SPD bonus — transformative Eidolon\n- **E6**: Follow-up attacks massively strengthened, hybrid offense/support",
+    "tags": [
+      "配装",
+      "知更鸟",
+      "Build",
+      "Robin",
+      "谐乐",
+      "Harmony",
+      "辅助"
+    ],
+    "faq": [
+      {
+        "question": "Does Robin need Energy Regeneration on her Link Rope?",
+        "questionZh": "知更鸟连结绳要带能量回复吗？",
+        "answer": "Yes, Energy Regeneration% is strongly recommended on Robin's Link Rope. Her Ultimate is her most important skill and has a high energy cost. Ensuring she can use it every rotation is critical for team damage output.",
+        "answerZh": "强烈推荐。知更鸟的终结技是最重要的技能，能量消耗高。确保她每轮都能放出终结技对全队输出至关重要。"
+      },
+      {
+        "question": "How much SPD does Robin need?",
+        "questionZh": "知更鸟需要多少速度？",
+        "answer": "Aim for at least 134 SPD to get an extra action per cycle in endgame modes. Robin wants to act before your DPS to apply buffs. 160+ SPD is ideal but requires good substat rolls.",
+        "answerZh": "建议至少134速度以在终局模式中获得额外行动。知更鸟需要在主C之前行动来提供增益。160+是理想值但需要好的副词条。"
+      },
+      {
+        "question": "Is Robin better than Bronya?",
+        "questionZh": "知更鸟比布洛妮娅强吗？",
+        "answer": "They serve different roles. Robin provides team-wide buffs and follow-up synergy, making her better for Follow-up and multi-DPS teams. Bronya provides single-target action advance and is better for hypercarry teams where one DPS needs to act more often. Both are top-tier.",
+        "answerZh": "两者定位不同。知更鸟提供全队增益和追击协同，更适合追击队和双核队。布洛妮娅提供单体拉条，更适合单核队让主C多行动。两者都是顶级辅助。"
+      }
+    ]
+  },
+  {
+    "id": "build-ruan-mei",
+    "title": "阮梅配装与养成攻略",
+    "titleEn": "Ruan Mei Build Guide",
+    "category": "build",
+    "categoryZh": "配装攻略",
+    "categoryEn": "Build Guide",
+    "summary": "阮梅是崩坏：星穹铁道最强谐乐辅助之一，以击破效率加成和全属性减抗闻名，本攻略详解配装。",
+    "summaryEn": "Ruan Mei is one of the strongest Harmony supports in HSR, known for Break Efficiency buffs and All-Type RES PEN. Complete build guide inside.",
+    "content": "## 阮梅配装与养成攻略\n\n阮梅（Ruan Mei）是谐乐命途的冰属性辅助角色。她的核心价值在于提供击破效率加成、全属性抗性穿透和全队伤害提升，是击破流和通用队伍的最强辅助之一。\n\n### 最佳光锥\n- **「镜中故我」**(Past Self in Mirror): 专属5星光锥，全队增伤和击破效率加成\n- **「但战斗还未结束」**(But the Battle Isn't Over): 5星替代，高额增伤和回能\n- **「记忆的质料」**(Memories of the Past): 4星最佳替代，提供能量和击破相关效果\n- **「镂月裁云之意」**(Carve the Moon, Weave the Clouds): 4星替代，随机增伤\n\n### 最佳遗器\n- **4件套**: 「骇域漫游的信使」(Messenger Traversing Hackerspace) — 全队速度加成\n- **2件套**: 「碎裂的龙骨」(Broken Keel) — 全队暴击伤害加成（需效果抵抗≥30%）\n- **替代2件套**: 「不老的仙舟」(Fleet of the Ageless) — 全队攻击力加成\n- **击破特化2件套**: 「劫火莲灯之乡」(Forge of the Kalpagna) — 击破特攻加成\n\n#### 主词条推荐\n- 躯干：生命% / 效果抵抗\n- 脚部：速度\n- 位面球：生命% / 冰属性伤害加成\n- 连结绳：能量回复效率 / 击破特攻%\n\n#### 副词条优先级\n速度 > 生命% > 效果抵抗 > 击破特攻 > 防御%\n\n### 行迹优先级\n1. 终结技（核心全队增伤和击破效率，最优先拉满）\n2. 战技（全属性抗性穿透）\n3. 天赋（击破相关被动增益）\n4. 普攻（最低优先级）\n\n### 配队推荐\n\n#### 1. 流萤击破队（最佳配队）\n- 流萤 + 阮梅 + 同谐主 + 生存位（加拉赫）\n- 阮梅的击破效率和减抗完美适配流萤\n- 当前版本最强击破配队\n\n#### 2. 通用增伤队\n- 主C + 阮梅 + 布洛妮娅/花火 + 生存位\n- 阮梅的全属性减抗让任何主C受益\n- 万能辅助位\n\n#### 3. 双辅助增伤队\n- 主C + 阮梅 + 知更鸟 + 生存位\n- 双谐乐叠加巨额增伤\n- 适合需要极限输出的场景\n\n### 星魂里程碑\n- **E0**: 完整辅助能力，0命即最强辅助之一\n- **E1**: 击破效率进一步提升\n- **E2**: 全队速度加成，质变命座\n- **E6**: 击破时额外伤害和全队增伤，攻守兼备",
+    "contentEn": "## Ruan Mei Build Guide\n\nRuan Mei is an Ice Harmony support whose core value lies in providing Break Efficiency buffs, All-Type RES PEN, and team-wide DMG increases. She is one of the strongest supports for both Break teams and general compositions.\n\n### Best Light Cones\n- **\"Past Self in Mirror\"**: Signature 5-star LC, team-wide DMG boost and Break Efficiency\n- **\"But the Battle Isn't Over\"**: 5-star alternative, high DMG buff and energy regen\n- **\"Memories of the Past\"**: Best 4-star alternative, provides energy and Break-related effects\n- **\"Carve the Moon, Weave the Clouds\"**: 4-star alternative, random DMG boost\n\n### Best Relics\n- **4-piece**: Messenger Traversing Hackerspace — team SPD bonus\n- **2-piece**: Broken Keel — team CRIT DMG bonus (requires Effect RES >= 30%)\n- **Alternative 2-piece**: Fleet of the Ageless — team ATK bonus\n- **Break-focused 2-piece**: Forge of the Kalpagna — Break Effect bonus\n\n#### Recommended Main Stats\n- Body: HP% / Effect RES\n- Feet: SPD\n- Planar Sphere: HP% / Ice DMG Bonus\n- Link Rope: Energy Regeneration% / Break Effect%\n\n#### Substat Priority\nSPD > HP% > Effect RES > Break Effect > DEF%\n\n### Trace Priority\n1. Ultimate (core team-wide DMG buff and Break Efficiency, max first)\n2. Skill (All-Type RES PEN)\n3. Talent (Break-related passive buffs)\n4. Basic ATK (lowest priority)\n\n### Team Compositions\n\n#### 1. Firefly Break Team (Best)\n- Firefly + Ruan Mei + Harmony MC + Sustain (Gallagher)\n- Ruan Mei's Break Efficiency and RES PEN perfectly complement Firefly\n- The strongest Break composition in the current version\n\n#### 2. General Buffer Team\n- Main DPS + Ruan Mei + Bronya / Sparkle + Sustain\n- Ruan Mei's All-Type RES PEN benefits any DPS character\n- Universal support slot\n\n#### 3. Double Harmony Team\n- Main DPS + Ruan Mei + Robin + Sustain\n- Double Harmony stacks massive DMG buffs\n- Best for scenarios requiring maximum damage output\n\n### Eidolon Milestones\n- **E0**: Complete support kit, one of the best supports at E0\n- **E1**: Break Efficiency further enhanced\n- **E2**: Team-wide SPD bonus — transformative Eidolon\n- **E6**: Extra Break damage and team buffs, hybrid offense/support",
+    "tags": [
+      "配装",
+      "阮梅",
+      "Build",
+      "Ruan Mei",
+      "谐乐",
+      "Harmony",
+      "击破",
+      "辅助"
+    ],
+    "faq": [
+      {
+        "question": "Is Ruan Mei worth pulling if I don't have Firefly?",
+        "questionZh": "没有流萤值得抽阮梅吗？",
+        "answer": "Absolutely. Ruan Mei's All-Type RES PEN and team-wide buffs make her one of the best universal supports in the game. She works with virtually every DPS and enhances any team she joins. Her value extends far beyond Break teams.",
+        "answerZh": "非常值得。阮梅的全属性减抗和全队增伤让她成为最强通用辅助之一。她几乎适配所有输出角色，价值远超击破队。"
+      },
+      {
+        "question": "Should Ruan Mei use Energy Regeneration or Break Effect on Link Rope?",
+        "questionZh": "阮梅连结绳用能量回复还是击破特攻？",
+        "answer": "Energy Regeneration% is generally better to ensure her Ultimate is available every rotation. Break Effect% is viable if you have other energy sources or are specifically optimizing for Break teams. Test your rotation to see if you have enough energy.",
+        "answerZh": "通常能量回复更好，确保终结技每轮都能放出。如果有其他回能手段或专门为击破队优化，击破特攻也可以。根据实际轮转测试决定。"
+      },
+      {
+        "question": "How much Effect RES does Ruan Mei need for Broken Keel?",
+        "questionZh": "阮梅需要多少效果抵抗触发龙骨？",
+        "answer": "Broken Keel requires 30% Effect RES to activate its team CRIT DMG bonus. Ruan Mei's base Effect RES plus one or two substat rolls is usually enough. If you can't reach 30%, use Fleet of the Ageless instead.",
+        "answerZh": "龙骨需要30%效果抵抗才能触发全队暴击伤害加成。阮梅的基础效果抵抗加上一两下副词条通常就够了。如果达不到30%，改用不老的仙舟。"
+      }
+    ]
+  },
+  {
+    "id": "build-aventurine",
+    "title": "砂金配装与养成攻略",
+    "titleEn": "Aventurine Build Guide",
+    "category": "build",
+    "categoryZh": "配装攻略",
+    "categoryEn": "Build Guide",
+    "summary": "砂金是崩坏：星穹铁道最强存护护盾角色，以全队护盾、追加攻击和效果抵抗闻名，本攻略详解配装。",
+    "summaryEn": "Aventurine is the strongest Preservation shielder in HSR, known for team-wide shields, follow-up attacks, and Effect RES. Complete build guide inside.",
+    "content": "## 砂金配装与养成攻略\n\n砂金（Aventurine）是存护命途的想象属性护盾角色。他以全队高额护盾、追加攻击触发和效果抵抗提升闻名，是当前版本最强生存位之一。\n\n### 最佳光锥\n- **「命运从未公平」**(An Instant Before Gaze): 专属5星光锥，防御力加成和追加攻击增伤\n- **「但战斗还未结束」**(Moment of Victory): 5星替代，高防御力和效果抵抗\n- **「余生的第一天」**(Day One of My New Life): 4星替代，全队减伤\n- **「我们是地火」**(We Are Wildfire): 4星替代，护盾效果提升\n\n### 最佳遗器\n- **4件套**: 「净庭教宗的圣骑」(Knight of Purity Palace) — 护盾效果大幅提升\n- **2件套**: 「不老的仙舟」(Fleet of the Ageless) — 全队攻击力加成\n- **替代2件套**: 「碎裂的龙骨」(Broken Keel) — 全队暴击伤害加成\n- **替代2件套**: 「贝洛伯格的建造者」(Belobog of the Architects) — 防御力和效果命中\n\n#### 主词条推荐\n- 躯干：防御力% / 暴击伤害（如果用暴击流砂金）\n- 脚部：速度 / 防御力%\n- 位面球：想象属性伤害加成 / 防御力%\n- 连结绳：防御力% / 能量回复效率\n\n#### 副词条优先级\n防御力% > 速度 > 效果抵抗 > 暴击伤害 > 生命%\n\n### 行迹优先级\n1. 终结技（核心护盾技能，最优先拉满）\n2. 战技（单体护盾和充能）\n3. 天赋（追加攻击触发和效果抵抗提升）\n4. 普攻（最低优先级）\n\n### 配队推荐\n\n#### 1. 黄泉单核队\n- 黄泉 + 花火 + 银狼/佩拉 + 砂金\n- 砂金提供全队护盾保障生存，同时追加攻击触发黄泉充能\n- 混沌回忆和末日幻影的强力配队\n\n#### 2. 追击队\n- 飞霄/云璃 + 知更鸟 + 砂金 + 停云\n- 砂金的追加攻击完美适配追击队体系\n- 知更鸟增伤+砂金护盾攻守兼备\n\n#### 3. 通用生存队\n- 主C + 辅助 + 辅助 + 砂金\n- 砂金是最通用的生存位，适配几乎所有队伍\n- 全队护盾+效果抵抗+追加攻击三重价值\n\n### 星魂里程碑\n- **E0**: 完整护盾和追加攻击能力，0命即顶级生存位\n- **E1**: 护盾量和追加攻击伤害提升\n- **E2**: 全队效果抵抗大幅增加，控场克星\n- **E6**: 追加攻击变为强力输出手段，攻守兼备",
+    "contentEn": "## Aventurine Build Guide\n\nAventurine is an Imaginary Preservation shielder known for his team-wide high-value shields, follow-up attack triggers, and Effect RES boosts. He is one of the strongest sustain characters in the current meta.\n\n### Best Light Cones\n- **\"An Instant Before Gaze\"**: Signature 5-star LC, DEF bonus and follow-up ATK DMG boost\n- **\"Moment of Victory\"**: 5-star alternative, high DEF and Effect RES\n- **\"Day One of My New Life\"**: 4-star alternative, team-wide DMG reduction\n- **\"We Are Wildfire\"**: 4-star alternative, shield strength boost\n\n### Best Relics\n- **4-piece**: Knight of Purity Palace — shield strength greatly increased\n- **2-piece**: Fleet of the Ageless — team ATK bonus\n- **Alternative 2-piece**: Broken Keel — team CRIT DMG bonus\n- **Alternative 2-piece**: Belobog of the Architects — DEF and Effect Hit Rate\n\n#### Recommended Main Stats\n- Body: DEF% / CRIT DMG (if using CRIT build Aventurine)\n- Feet: SPD / DEF%\n- Planar Sphere: Imaginary DMG Bonus / DEF%\n- Link Rope: DEF% / Energy Regeneration%\n\n#### Substat Priority\nDEF% > SPD > Effect RES > CRIT DMG > HP%\n\n### Trace Priority\n1. Ultimate (core shield skill, max first)\n2. Skill (single-target shield and energy)\n3. Talent (follow-up attack trigger and Effect RES boost)\n4. Basic ATK (lowest priority)\n\n### Team Compositions\n\n#### 1. Acheron Hypercarry Team\n- Acheron + Sparkle + Silver Wolf / Pela + Aventurine\n- Aventurine provides team-wide shields for survival while his follow-up attacks generate Acheron's charge\n- Strong composition for Memory of Chaos and Apocalyptic Shadow\n\n#### 2. Follow-up Team\n- Feixiao / Yunli + Robin + Aventurine + Tingyun\n- Aventurine's follow-up attacks perfectly complement the Follow-up team archetype\n- Robin's buffs + Aventurine's shields = offense and defense\n\n#### 3. Universal Sustain Team\n- Main DPS + Support + Support + Aventurine\n- Aventurine is the most versatile sustain, fitting into nearly any team\n- Team shields + Effect RES + follow-up attacks = triple value\n\n### Eidolon Milestones\n- **E0**: Complete shield and follow-up kit, top-tier sustain at E0\n- **E1**: Shield value and follow-up ATK DMG increased\n- **E2**: Massive team-wide Effect RES boost, counters crowd control\n- **E6**: Follow-up attacks become a strong damage source, hybrid offense/support",
+    "tags": [
+      "配装",
+      "砂金",
+      "Build",
+      "Aventurine",
+      "存护",
+      "Preservation",
+      "护盾",
+      "生存"
+    ],
+    "faq": [
+      {
+        "question": "Is Aventurine better than Fu Xuan?",
+        "questionZh": "砂金比符玄强吗？",
+        "answer": "They excel in different areas. Aventurine provides team-wide shields and follow-up synergy, making him better for Follow-up teams and Acheron compositions. Fu Xuan provides team-wide Crit Rate and damage reduction, making her better for crit-dependent hypercarry teams. Both are top-tier sustains.",
+        "answerZh": "各有所长。砂金提供全队护盾和追击协同，更适合追击队和黄泉队。符玄提供全队暴击率和减伤，更适合暴击型单核队。两者都是顶级生存位。"
+      },
+      {
+        "question": "Should I build CRIT on Aventurine?",
+        "questionZh": "砂金需要堆暴击吗？",
+        "answer": "A CRIT build on Aventurine is viable but optional. At E0, focus on DEF%, SPD, and Effect RES for pure shielding. If you want to squeeze out extra damage from his follow-up attacks, CRIT DMG on the Body sphere is a good choice. E6 Aventurine benefits much more from CRIT investment.",
+        "answerZh": "暴击流砂金可行但非必需。0命建议专注防御%、速度和效果抵抗做纯护盾。如果想从追加攻击挤出额外伤害，躯干用暴击伤害是不错的选择。6命砂金从暴击投资中收益更大。"
+      },
+      {
+        "question": "Does Aventurine's shield scale with DEF?",
+        "questionZh": "砂金的护盾受防御力加成吗？",
+        "answer": "Yes. Aventurine's shield strength scales directly off his DEF stat. This is why DEF% is his most important stat. Higher DEF means stronger shields for the entire team, making him extremely tanky and his shields very hard to break.",
+        "answerZh": "是的。砂金的护盾强度直接受防御力加成。这是为什么防御%是他最重要的属性。更高的防御力意味着更强的全队护盾，让他的护盾极难被打破。"
+      }
+    ]
+  },
+  {
+    "id": "banner-schedule-guide",
+    "title": "星穹铁道当前跃迁日程与抽取规划",
+    "titleEn": "Honkai: Star Rail Current Warp Schedule and Planning",
+    "category": "banner",
+    "categoryZh": "卡池攻略",
+    "categoryEn": "Banner Guide",
+    "summary": "读取已发布的区服跃迁公告，分别核对角色、光锥和复刻窗口；按可用资源规划抽取。",
+    "summaryEn": "Read published regional warp notices, compare character, light cone and rerun windows, and plan around available resources.",
+    "content": "## 2026-08-03 当前跃迁入口\n\n如果你搜索的是 “HSR banner schedule / hsr current banner / hsr next banner”，先按 **v4.4 live** 来处理。这个版本还带有 Fate 联动相关搜索，所以不要把当前角色池、光锥池和联动目标混成一个预算。\n\n1. 先确认当前限定角色是否补队伍缺口。\n2. 再看下期/复刻和 Fate 目标是否更值得预留。\n3. 把角色池保底、光锥池保底和星琼缺口分开算。\n4. 抽前先领兑换码和版本奖励。\n\n### 今天的阅读路径\n\n| 你的问题 | 先看哪里 | 为什么 |\n| --- | --- | --- |\n| 当前跃迁值不值 | 命途定位 + 队伍缺口 | 缺核心位再抽，非刚需等复刻 |\n| Fate/联动要不要留 | Fate 抽卡规划 | 联动目标复刻不确定，优先级要单独看 |\n| 光锥要不要追 | 角色是否已到手 | 大多数账号先角色后光锥 |\n| 星琼不够 | 兑换码 + 活动 + 保底状态 | 不满一次保底时避免分散下池 |\n\n推荐下一步：[/starrail/guides/himeko-nova-fate-pull-plan](/starrail/guides/himeko-nova-fate-pull-plan)、[/starrail/redeem-codes](/starrail/redeem-codes)、[/starrail/characters](/starrail/characters)、[/starrail/build](/starrail/build)。\n\n## 先看结论\n\n如果你搜索的是 HSR banner schedule、当前跃迁或下期卡池，先确认当前限定角色、下期/复刻目标、保底状态和星琼缺口。崩铁抽卡规划最容易亏在“角色池、光锥池和联动目标一起追”。\n\n### 当前跃迁检查表\n\n| 问题 | 先看什么 | 建议 |\n| --- | --- | --- |\n| 当前角色要不要抽 | 队伍缺口和命途定位 | 缺核心位再抽，非刚需可以等复刻 |\n| 下期/复刻更重要吗 | 后续目标和联动时间 | Fate/限定联动目标优先预留星琼 |\n| 要不要抽光锥 | 角色是否已到手 | 大多数账号先角色后光锥 |\n| 星琼够不够 | 当前垫抽和大小保底 | 不满一次保底时避免分散下池 |\n\n## 崩铁跃迁卡池排期与抽卡规划指南\n\n### 一、版本更新与卡池周期\n\n崩坏：星穹铁道每个版本持续约6周，分为两个卡池阶段：\n- **上半（Phase 1）**：版本更新后立即开启，持续约3周\n- **下半（Phase 2）**：上半结束后开启，持续约3周\n\n每个阶段通常包含：\n- 1个限定角色跃迁池（Character Event Warp）\n- 1个限定光锥跃迁池（Light Cone Event Warp）\n- 对应的4星角色/光锥概率提升\n\n### 二、卡池类型详解\n\n#### 1. 角色活动跃迁（Character Event Warp）\n- 限定5星角色概率提升\n- 搭配3个概率提升的4星角色\n- 每90抽硬保底出5星角色\n- 50/50机制：首次出5星有50%概率为当期限定角色\n- 若首次歪了（出常驻角色），下次必出限定角色（大保底）\n- 保底计数跨池继承（仅限同类池之间）\n\n#### 2. 光锥活动跃迁（Light Cone Event Warp）\n- 限定5星光锥概率提升\n- 搭配概率提升的4星光锥\n- 每80抽硬保底出5星光锥\n- 75/25机制：首次出5星光锥有75%概率为当期限定光锥\n- 若首次歪了，下次必出限定光锥\n- 需要对应命途角色才能发挥最大效果\n\n#### 3. 联动卡池（Collaboration Warp）\n- 特殊限定活动，通常有独立保底池\n- 联动角色和光锥仅在活动期间可获得\n- 可能不会进入常驻池，错过可能复刻无期\n- 建议联动角色优先抽取\n\n#### 4. 常驻跃迁（Standard Warp / 始发跃迁）\n- 常驻5星角色和光锥\n- 无限定内容，保底90抽出5星\n- 300抽自选常驻5星角色（仅一次）\n- 一般不建议投入星琼，随缘即可\n\n#### 5. 新手跃迁（Departure Warp）\n- 仅限新账号，50抽保底5星常驻角色\n- 8折优惠（每次跃迁消耗8张星轨通票而非10张）\n- 共可抽取50次，必出至少1个5星常驻角色\n\n### 三、保底机制详细说明\n\n| 池子类型 | 软保底起始 | 硬保底 | 限定概率 | 保底继承 |\n|---------|-----------|-------|---------|--------|\n| 角色池 | 74抽 | 90抽 | 50% | 同类型池继承 |\n| 光锥池 | 65抽 | 80抽 | 75% | 同类型池继承 |\n| 常驻池 | 74抽 | 90抽 | 无限定 | 永久 |\n| 新手池 | - | 50抽 | 无限定 | 不继承 |\n\n**软保底说明**：从第74抽（角色池）或第65抽（光锥池）开始，出5星概率显著上升。实际上大多数5星出在75-85抽之间。\n\n**大保底计算**：最坏情况下，确保一个限定角色需要180抽（90抽歪+90抽保底），确保一个限定光锥需要160抽（80抽歪+80抽保底）。\n\n### 四、当前版本卡池排期（v3.x）\n\n> 注：具体排期以官方公告为准，以下为一般规律\n\n每个版本的卡池安排遵循以下模式：\n- **新角色优先**：通常新5星角色排在上半年\n- **复刻角色搭配**：复刻角色与新角色搭配出现\n- **版本主题活动**：卡池角色与版本主线/活动内容关联\n- **强度节奏**：官方会在不同命途之间平衡卡池角色\n\n### 五、星琼收入估算\n\n每版本（6周）大约可获得：\n\n| 来源 | 免费玩家 | 月卡玩家 |\n|------|---------|---------|\n| 日常任务（42天） | 2520 | 2520 |\n| 月卡（42天） | - | 2520 |\n| 版本活动 | 约2000 | 约2000 |\n| 模拟宇宙 | 约600 | 约600 |\n| 开拓任务/遗忘之庭 | 约800 | 约800 |\n| 混沌回忆/虚构叙事 | 约1200 | 约1200 |\n| 其他（兑换码、维护补偿等） | 约600 | 约600 |\n| **合计** | **约7700** | **约10200** |\n\n- 7700星琼 ≈ 48抽\n- 10200星琼 ≈ 63抽\n\n### 六、抽卡规划建议\n\n1. **提前规划**：关注官方预告和测试服信息，提前确定目标角色\n2. **攒够保底**：至少准备大保底（180抽=28800星琼）再下池子\n3. **优先主C**：新玩家优先抽取强力主C角色\n4. **光锥权衡**：专武提升约15-25%，但成本接近一个角色，量力而行\n5. **联动必抽**：联动角色复刻周期不确定，遇到喜欢的联动角色建议优先抽取\n6. **跳过策略**：不是每个角色都需要抽，学会跳过不适合自己队伍的卡池\n7. **4星也重要**：高命座的4星角色（如停云、佩拉）在某些队伍中不输5星",
+    "contentEn": "## HSR Banner Schedule: Current, Next, Upcoming, and Reruns\n\n### Data status and decision boundary\n\nThis page was checked through 2026-09-12. Treat live and officially announced banners as confirmed; rerun timing and leak-based forecasts are not guarantees. Confirm the exact phase and end time in the in-game notice or official announcement before spending premium currency.\n\nUse this page when you search for \"hsr banner schedule\", \"hsr banners\", \"hsr current banner\", or \"hsr next banner\". The goal is to decide whether to warp now, save for the next phase, or reserve Stellar Jade for Fate/collab targets.\n\n### 30-second warp answer\n\n| Search intent | Answer first | Best next action |\n| --- | --- | --- |\n| HSR current banner | Does the featured 5-star solve a real team or account gap? | Pull only when the role is account-critical |\n| HSR next banner | Is the next phase or rerun a better guarantee target? | Keep one full character guarantee if undecided |\n| HSR reruns | Does a rerun beat the new unit for your roster? | Compare role value before hype value |\n| Light Cone banner | Is the character already secured? | Delay cones unless Jade budget is comfortable |\n\nNext pages: [/starrail/version](/starrail/version), [/starrail/redeem-codes](/starrail/redeem-codes), [/starrail/guides/fate-collab-guide](/starrail/guides/fate-collab-guide), and [/starrail/teams](/starrail/teams).\n\n## HSR Banner Schedule & Pull Planning Guide\n\n### 1. Version Updates & Banner Cycles\n\nHonkai: Star Rail patches last approximately 6 weeks, divided into two banner phases:\n- **Phase 1**: Begins immediately after the version update, lasts about 3 weeks\n- **Phase 2**: Begins after Phase 1 ends, lasts about 3 weeks\n\nEach phase typically includes:\n- 1 limited Character Event Warp (5-star rate-up)\n- 1 limited Light Cone Event Warp (5-star rate-up)\n- Featured 4-star characters/Light Cones with rate-up\n\n### 2. Banner Types Explained\n\n#### Character Event Warp\n- Rate-up for a limited 5-star character\n- Features 3 rate-up 4-star characters\n- Hard pity at 90 pulls for a guaranteed 5-star\n- 50/50 mechanic: First 5-star has a 50% chance to be the featured character\n- If you lose the 50/50 (get a standard character), the next 5-star is guaranteed to be the featured character\n- Pity count carries over between banners of the same type\n\n#### Light Cone Event Warp\n- Rate-up for a limited 5-star Light Cone\n- Features rate-up 4-star Light Cones\n- Hard pity at 80 pulls for a guaranteed 5-star Light Cone\n- 75/25 mechanic: First 5-star has a 75% chance to be the featured Light Cone\n- If you lose, the next 5-star is guaranteed to be featured\n- Requires matching Path characters for maximum effectiveness\n\n#### Collaboration Warp\n- Special limited-time events with a separate pity pool\n- Collaboration characters and Light Cones are only available during the event\n- They may never enter the standard pool, so reruns are not guaranteed\n- Highly recommended to prioritize collaboration characters\n\n#### Standard Warp (Stellar Warp)\n- Permanent 5-star characters and Light Cones\n- No limited content; pity at 90 pulls for a 5-star\n- 300-pull selector for a standard 5-star character (one-time only)\n- Generally not worth spending Stellar Jade on\n\n#### Departure Warp (Beginner Banner)\n- Available only for new accounts\n- 50-pull guarantee for a 5-star standard character\n- 20% discount (8 Star Rail Passes per 10-pull instead of 10)\n- Total of 50 pulls available, guarantees at least one 5-star\n\n### 3. Pity Mechanics in Detail\n\n| Banner Type | Soft Pity Start | Hard Pity | Limited Rate | Pity Inheritance |\n|-------------|----------------|-----------|-------------|-----------------|\n| Character | 74 pulls | 90 pulls | 50% | Same type only |\n| Light Cone | 65 pulls | 80 pulls | 75% | Same type only |\n| Standard | 74 pulls | 90 pulls | N/A | Permanent |\n| Beginner | - | 50 pulls | N/A | Does not carry over |\n\n**Soft Pity**: Starting from pull 74 (Character) or pull 65 (Light Cone), the 5-star rate increases significantly. Most 5-stars appear between pulls 75-85.\n\n**Worst-Case Guarantee**: To guarantee one limited character, plan for 180 pulls (90 lost 50/50 + 90 guaranteed). For one limited Light Cone, plan for 160 pulls (80 lost + 80 guaranteed).\n\n### 4. Current Version Banner Schedule (v4.4 Live)\n\n> Exact phase details should follow official announcements and the live client. Gachia uses this page as the v4.4 decision hub, connecting current warps, next banners, reruns, Fate collaboration planning, codes, and Stellar Jade gaps.\n\nBanner scheduling should be read this way:\n- **Current warp first**: Decide whether the active 5-star changes your teams today\n- **Rerun pairings**: Compare rerun value against new or collaboration targets\n- **Fate/collab routing**: Keep collaboration goals separate from normal Light Cone temptation\n- **Path balance**: Check whether your account lacks the Path role before pulling\n\n### 5. Stellar Jade Income Estimates\n\nPer patch (6 weeks), approximate income:\n\n| Source | F2P Player | Express Pass Player |\n|--------|-----------|-------------------|\n| Daily Missions (42 days) | 2,520 | 2,520 |\n| Express Pass (42 days) | - | 2,520 |\n| Version Events | ~2,000 | ~2,000 |\n| Simulated Universe | ~600 | ~600 |\n| Trailblaze Quests / Forgotten Hall | ~800 | ~800 |\n| Memory of Chaos / Pure Fiction | ~1,200 | ~1,200 |\n| Other (codes, maintenance comp) | ~600 | ~600 |\n| **Total** | **~7,700** | **~10,200** |\n\n- 7,700 Jade = ~48 pulls\n- 10,200 Jade = ~63 pulls\n\n### 6. Pull Planning Tips\n\n1. **Plan ahead**: Follow official teasers and beta information to identify target characters early\n2. **Save for guarantee**: Always have at least 180 pulls (28,800 Jade) before pulling for a character\n3. **Prioritize main DPS**: New players should focus on strong main DPS characters first\n4. **Light Cone trade-offs**: Signature weapons provide ~15-25% improvement, but cost nearly as much as a character — pull wisely\n5. **Collaboration priority**: Collaboration characters have uncertain rerun timelines; pull for ones you like when available\n6. **Skip strategy**: You do not need every character — learn to skip banners that do not fit your teams\n7. **4-stars matter too**: High-constellation 4-stars (like Tingyun, Pela) can rival 5-stars in certain team comps",
+    "tags": [
+      "卡池",
+      "保底",
+      "星琼",
+      "跃迁",
+      "抽卡规划",
+      "Banner",
+      "Pity",
+      "Stellar Jade",
+      "Pull Planning",
+      "Warp"
+    ],
+    "faq": [
+      {
+        "question": "Does pity carry over between banners?",
+        "questionZh": "保底会继承到下一个卡池吗？",
+        "answer": "Yes, pity carries over between banners of the same type. Character Event Warp pity carries to the next Character Event Warp, and Light Cone Event Warp pity carries to the next Light Cone Event Warp. However, pity does not carry over between different banner types.",
+        "answerZh": "是的，同类型卡池之间的保底计数会继承。角色活动跃迁的保底会继承到下一个角色活动跃迁，光锥活动跃迁同理。但不同类型卡池之间的保底不互通。"
+      },
+      {
+        "question": "How many pulls can I save per patch as F2P?",
+        "questionZh": "免费玩家每个版本能攒多少抽？",
+        "answer": "Patch income changes with events, exploration, schedules, and account progress. Check the current version notices, your completed content, and the live reward list before treating any pull estimate as a budget guarantee.",
+        "answerZh": "版本资源会受活动、探索、周期和账号进度影响。不要把固定抽数当作预算保证；请先核对当前版本公告、已完成内容和游戏内奖励列表。"
+      },
+      {
+        "question": "Should I pull for a character or their signature Light Cone first?",
+        "questionZh": "先抽角色还是先抽专武？",
+        "answer": "Secure the character first when that agent fills a real roster gap. Compare the live Light Cone banner, available alternatives, and your next character guarantee before deciding whether a signature is worth the remaining Jade.",
+        "answerZh": "当角色能补上真实队伍缺口时，先确保角色。决定是否追专属光锥前，请比较当前光锥池、可用替代和下一个角色保底所需的星琼。"
+      },
+      {
+        "question": "What happens if I lose the 50/50?",
+        "questionZh": "歪了以后怎么办？",
+        "answer": "If you lose the 50/50 on a Character Event Warp, your next 5-star is guaranteed to be the featured limited character. This guarantee carries over to future Character Event Warps, so even if you cannot afford more pulls in the current banner, your next 5-star on any Character Event Warp will be the featured one.",
+        "answerZh": "如果你在角色活动跃迁中歪了（出了常驻5星），下一个5星必定是当期限定角色。这个大保底会继承到未来的角色活动跃迁，所以即使当前卡池抽不起，下一个角色活动跃迁出的5星也必定是限定角色。"
+      }
+    ],
+    "updatedAt": "2026-11-25",
+    "currentVersion": "Published regional warp notices — verify live",
+    "serpTitle": {
+      "en": "HSR Banner Schedule: Current, Next, Reruns & Jade Plan",
+      "zh": "崩铁卡池排期：当前跃迁、下期与复刻规划",
+      "ja": "崩スタ バナー予定：現在跳躍・次回・復刻"
+    },
+    "serpDescription": {
+      "zh": "读取已发布的区服跃迁公告，分别核对角色、光锥和复刻窗口；按可用资源规划抽取。",
+      "en": "Read published regional warp notices, character, light cone and rerun windows. Verify live warps and end times on your server before pulling.",
+      "ja": "現在の跳躍告知と対象地域、キャラ・光円錐・復刻の開催期間、資源の計画方法を確認します。"
+    },
+    "quickFacts": {
+      "en": [
+        "Confirm the live warp and its end time in-game for your server.",
+        "Track character and light cone warp histories separately.",
+        "Count only owned resources and rewards you can certainly claim."
+      ],
+      "zh": [
+        "核对所在服务器的跃迁与结束时间。",
+        "角色与光锥跃迁分别记录历史。",
+        "只计入已有资源和确定可领取的奖励。"
+      ],
+      "ja": [
+        "自身のサーバーで跳躍と終了時刻を確認。",
+        "キャラと光円錐の履歴は分けて確認。",
+        "所持資源と確実な報酬だけで計画。"
+      ]
+    }
+  },
+  {
+    "id": "boss-strategy-guide",
+    "title": "历战余响：每周奖励次数与材料选择",
+    "titleEn": "Honkai Star Rail Boss Strategy Guide: Echo of War Boss Mechanics & Team Building",
+    "category": "combat",
+    "categoryZh": "战斗攻略",
+    "categoryEn": "Combat Guide",
+    "summary": "先核对每周共享奖励次数与角色所需材料，再选择历战余响首领；本页说明通用准备流程。",
+    "summaryEn": "A verified English edition is pending. The Chinese guide states the checked facts, sources and remaining limitations.",
+    "content": "## 消耗与奖励次数\n领取一次历战余响奖励消耗 30 点开拓力，每周共有 3 次奖励领取机会，由所有历战余响关卡共享。同一首领可以重复领取奖励；这不是“每个首领各有 3 次”。\n\n## 按行迹材料选择首领\n先在角色行迹界面确认需要的周本材料，再从材料详情进入对应历战余响。不要仅按角色的属性、命途或所属地区选择首领。\n\n## 进入战斗前检查\n确认已解锁的难度、敌方弱点与关卡机制，再决定输出、生存和辅助配置。本文建议在生存稳定后再提高输出，不把某一套角色组合写成所有账号通用的最佳队伍。\n\n## 奖励与战斗规划分开记录\n周本奖励次数用于材料规划，战斗失败与挑战用时用于调整队伍。每次领取前核对客户端显示的剩余奖励次数，避免把共享额度误当作单个首领的额度。\n\n## 适用范围与待核验项\n本页替换了原先未逐项核验的“所有首领机制与最佳配队”正文，只确认通用消耗、次数及材料选择流程。各首领当前阶段机制、抗性、精确伤害和推荐阵容仍待独立核验，本文不提供未经核验的数值。\n\n## 第三方来源\nhttps://www.prydwen.gg/star-rail/guides/game-modes",
+    "contentEn": "## Verification pending\n\nA verified English edition is pending. Please consult the Chinese guide for checked facts, sources and limitations.",
+    "tags": [
+      "BOSS攻略",
+      "历战余响",
+      "弱点击破",
+      "队伍搭配",
+      "命途推荐",
+      "Boss Strategy",
+      "Echo of War",
+      "Weakness Break",
+      "Team Building",
+      "Path Guide"
+    ],
+    "faq": [],
+    "updatedAt": "2026-11-25",
+    "summaryJa": "確認済み日本語版は準備中です。中国語ガイドに確認済みの内容、出典と未確認事項を明記しています。",
+    "contentJa": "## 確認中\n\n確認済み日本語版は準備中です。中国語ガイドで確認済みの内容、出典と未確認事項を確認してください。"
+  },
+  {
+    "id": "farming-route-guide",
+    "title": "开拓力与材料刷取规划：先查缺口，再选副本",
+    "titleEn": "HSR Farming Route Guide: Trailblaze Power, Relics, Traces & Materials",
+    "category": "farming",
+    "categoryZh": "刷取攻略",
+    "categoryEn": "Farming Guide",
+    "summary": "按培养目标区分拟造花萼、凝滞虚影、侵蚀隧洞与历战余响，核对每次领取所需开拓力，避免刷错材料。",
+    "summaryEn": "A verified English edition is pending. The Chinese guide states the checked facts, sources and remaining limitations.",
+    "content": "## 先列缺口，再决定刷取顺序\n先在角色培养界面核对等级、突破、光锥与各项行迹的目标等级和背包库存，再从材料详情跳转到对应副本。本文建议先补当前队伍能立即使用的确定提升，再投入随机词条遗器；这是资源安排建议，不代表固定收益最优解。\n\n## 拟造花萼：单次 10 点开拓力\n拟造花萼（金）用于角色经验、光锥经验和信用点等资源；拟造花萼（赤）用于行迹与光锥晋阶相关材料。一次可排队进行最多 6 轮，每轮消耗 10 点，6 轮合计 60 点。实际材料名称和掉落档位要核对具体关卡。\n\n## 凝滞虚影：单次 30 点开拓力\n凝滞虚影提供角色晋阶所需的特定材料。不同角色需求不同，刷取前从目标角色的晋阶界面确认材料，不要只按属性或命途猜测。\n\n## 侵蚀隧洞：单次 40 点开拓力\n侵蚀隧洞用于刷取对应的遗器套装。规划时同时考虑同一副本的两套遗器能否被队伍使用；主词条、副词条与套装效果应结合角色机制判断。位面饰品要另行核对对应获取入口。\n\n## 历战余响：单次 30 点，每周共享 3 次奖励\n历战余响的每周奖励次数由不同首领共享，同一首领可以重复领取奖励。按当前角色需要的周本材料分配次数；不要按“第一次 30 点、之后 60 点”的旧错误说明预留体力。\n\n## 每周安排建议\n先查看历战余响剩余奖励次数，再处理确定的晋阶与行迹缺口，最后安排遗器。双倍掉落活动须同时核对活动日期、适用副本及剩余双倍次数；不要把普通掉落估算当作活动实得。\n\n## 适用范围与待核验项\n本页核验副本用途、基础开拓力消耗及历战余响奖励次数。未核验开拓力恢复、上限、后备开拓力转换和补充价格，因此不提供相关数字；不同难度的掉落数量、具体角色材料和行迹上限也须独立核验。\n\n## 第三方来源\nhttps://www.prydwen.gg/star-rail/guides/game-modes",
+    "contentEn": "## Verification pending\n\nA verified English edition is pending. Please consult the Chinese guide for checked facts, sources and limitations.",
+    "tags": [
+      "刷取",
+      "开拓力",
+      "遗器",
+      "行迹",
+      "素材",
+      "Farming",
+      "Trailblaze Power",
+      "Relics",
+      "Traces",
+      "Materials"
+    ],
+    "faq": [],
+    "updatedAt": "2026-11-25",
+    "summaryJa": "確認済み日本語版は準備中です。中国語ガイドに確認済みの内容、出典と未確認事項を明記しています。",
+    "contentJa": "## 確認中\n\n確認済み日本語版は準備中です。中国語ガイドで確認済みの内容、出典と未確認事項を確認してください。"
+  },
+  {
+    "id": "cross-game-comparison-guide",
+    "title": "二次元抽卡游戏横向对比：原神·崩铁·绝区零·鸣潮",
+    "titleEn": "Genshin vs HSR vs ZZZ vs WuWa: Which Anime Gacha Should You Play?",
+    "category": "guide",
+    "categoryZh": "综合攻略",
+    "categoryEn": "General Guide",
+    "summary": "四大热门二次元抽卡游戏全面对比：玩法、画风、肝度、氪度、剧情、终局内容，帮助你选择最适合的游戏。",
+    "summaryEn": "Decision guide comparing Genshin, Honkai: Star Rail, ZZZ, and Wuthering Waves by combat, exploration, daily time, F2P value, story, current banners, redeem codes, and newcomer route.",
+    "content": "## 当前入坑说明\n\n这篇对比用于选择适合的玩法循环，不用于判断某一期卡池谁更强。创建账号或消费前，请在各游戏链接的当前入口确认卡池、兑换码、平台可用性和新手奖励。\n\n## 二次元抽卡游戏横向对比：原神 vs 崩铁 vs 绝区零 vs 鸣潮\n\n选择一款适合自己的二次元抽卡游戏并不容易，本文从多个维度对当前最热门的四款游戏进行详细对比。\n\n### 一、基本信息对比\n\n| 对比项 | 原神 | 崩坏：星穹铁道 | 绝区零 | 鸣潮 |\n|--------|------|---------------|--------|------|\n| 开发商 | 米哈游 | 米哈游 | 米哈游 | 库洛游戏 |\n| 上线时间 | 2020.9 | 2023.4 | 2024.7 | 2024.5 |\n| 类型 | 开放世界动作RPG | 回合制RPG | 动作RPG（都市） | 开放世界动作RPG |\n| 平台 | PC/手机/PS | PC/手机/PS | PC/手机/PS | PC/手机/PS |\n| 核心卖点 | 探索+元素反应 | 策略+剧情 | 动作连招+都市风 | 战斗+声骸系统 |\n\n### 二、战斗系统对比\n\n**原神**：即时动作战斗，4人队伍切换。核心是元素反应机制（蒸发、融化、超导等），讲究属性搭配和出场顺序。操作门槛中等，上限高。\n\n**崩铁**：回合制战斗，自动战斗+手动操作。核心是弱点击破机制，需要根据敌人弱点选择对应属性。策略性强，操作要求低，适合上班族摸鱼。\n\n**绝区零**：快节奏即时动作战斗，3人小队。核心是极限闪避+连携攻击，强调操作手感和打击感。战斗节奏最快，操作上限最高。\n\n**鸣潮**：即时动作战斗，3人队伍。核心是共鸣技能+声骸系统，完美闪避触发子弹时间。操作手感接近传统动作游戏，声骸搭配增加策略深度。\n\n### 三、抽卡系统对比\n\n| 对比项 | 原神 | 崩铁 | 绝区零 | 鸣潮 |\n|--------|------|------|--------|------|\n| 5星基础概率 | 0.6% | 0.6% | 0.6% | 0.8% |\n| 5星硬保底 | 90抽 | 90抽 | 90抽 | 80抽 |\n| 软保底起始 | ~75抽 | ~75抽 | ~75抽 | ~65抽 |\n| 4星保底 | 10抽 | 10抽 | 10抽 | 10抽 |\n| 大保底机制 | 歪后下次必UP | 歪后下次必UP | 歪后下次必UP | 歪后下次必UP |\n| 武器池保底 | 定轨2命定 | 80抽(歪率低) | 80抽 | 80抽(定轨) |\n| 零氪每版本抽数 | ~50-60抽 | ~48-63抽 | ~39-50抽 | ~40-60抽 |\n\n### 四、内容体量对比\n\n| 对比项 | 原神 | 崩铁 | 绝区零 | 鸣潮 |\n|--------|------|------|--------|------|\n| 主线剧情量 | 极大（5国+） | 大（多个星球） | 中等 | 中等偏大 |\n| 大世界探索 | 大量（开放世界） | 无（箱庭关卡） | 有限（空洞副本） | 大量（开放世界） |\n| 终局内容 | 深境螺旋、幻想真境剧诗 | 混沌回忆、虚构叙事、末日幻影 | 零号空洞、危局强袭战 | 深境挑战、全息投影 |\n| 剧情质量 | 优秀，世界观宏大 | 极佳，角色塑造突出 | 良好，轻松都市风 | 良好，持续优化中 |\n| 更新节奏 | 6周一版本 | 6周一版本 | 6周一版本 | 6周一版本 |\n\n### 五、肝度与时间投入对比\n\n**原神**：每日委托+树脂消耗约20-30分钟。探索和收集内容极多，追求全收集需要数百小时。圣遗物刷取可能非常耗时。\n\n**崩铁**：每日+体力约15-20分钟。可自动战斗，是四款中最省时间的。模拟宇宙和忘却之庭需要额外时间。\n\n**绝区零**：每日+体力约15-25分钟。战斗节奏快，但零号空洞等周常内容需要较多时间。\n\n**鸣潮**：每日+波片约20-30分钟。声骸刷取类似原神圣遗物，随机性较大。开放世界探索内容丰富。\n\n### 六、氪度与零氪友好度\n\n四款游戏的零氪友好度整体都不错，但各有侧重：\n\n- **崩铁**最友好：回合制降低了操作要求，自动战斗方便，零氪也能轻松通关大部分内容\n- **原神**很友好：免费角色（香菱、行秋、班尼特）强度极高，深境螺旋零氪可满星\n- **鸣潮**友好：保底线最低（80抽），送的抽数也比较多\n- **绝区零**适中：S级角色差距相对明显，但核心内容不需要高练度\n\n### 七、画风与音乐对比\n\n- **原神**：日系幻想风，画面精美，音乐由伦敦交响乐团等演奏，质量极高\n- **崩铁**：科幻+日系混合，UI设计前卫，音乐风格多变（从摇滚到古典）\n- **绝区零**：潮流都市风，美术风格最独特，音乐偏电音和街头风格\n- **鸣潮**：偏写实二次元风格，美术质量持续提升，音乐氛围感强\n\n### 八、适合人群推荐\n\n| 玩家类型 | 推荐游戏 | 理由 |\n|---------|---------|------|\n| 喜欢探索冒险 | 原神、鸣潮 | 开放世界自由度最高 |\n| 时间有限上班族 | 崩铁 | 自动战斗，最省时间 |\n| 追求操作手感 | 绝区零、鸣潮 | 动作战斗体验最佳 |\n| 策略型玩家 | 崩铁 | 回合制讲究配队和策略 |\n| 重视剧情体验 | 崩铁、原神 | 剧情质量和量最大 |\n| 喜欢都市潮流风 | 绝区零 | 独特的现代都市美学 |\n| 零氪/微氪玩家 | 崩铁、鸣潮 | 零氪体验最好 |\n\n### 总结\n\n四款游戏各有千秋，没有绝对的\"最好\"。建议先体验每款游戏的前几个小时，找到最适合自己的风格。许多玩家同时玩2-3款，互相搭配也完全可以。最重要的是享受游戏带来的乐趣！",
+    "contentEn": "## Current-entry note\n\nThis comparison helps you choose a game loop, not a temporary banner winner. Confirm current banners, codes, platform availability, and beginner rewards on each game's linked live route before creating an account or spending.\n\n## Anime Gacha Games Comparison: Genshin Impact vs Honkai: Star Rail vs ZZZ vs Wuthering Waves\n\nChoosing the right anime gacha game can be tough. This guide compares the four most popular titles across multiple dimensions.\n\n### 1. Basic Information\n\n| Feature | Genshin Impact | Honkai: Star Rail | ZZZ | Wuthering Waves |\n|---------|---------------|-------------------|-----|-----------------|\n| Developer | HoYoverse | HoYoverse | HoYoverse | Kuro Games |\n| Release | Sep 2020 | Apr 2023 | Jul 2024 | May 2024 |\n| Genre | Open-world Action RPG | Turn-based RPG | Action RPG (Urban) | Open-world Action RPG |\n| Platforms | PC/Mobile/PS | PC/Mobile/PS | PC/Mobile/PS | PC/Mobile/PS |\n| Core Appeal | Exploration + Reactions | Strategy + Story | Action Combos + Urban | Combat + Echo System |\n\n### 2. Combat System Comparison\n\n**Genshin Impact**: Real-time action combat with 4-character switching. The core mechanic is elemental reactions (Vaporize, Melt, Superconduct, etc.), emphasizing element matching and rotation order. Moderate skill floor, high ceiling.\n\n**Honkai: Star Rail**: Turn-based combat with auto-battle and manual control. The core mechanic is Weakness Break — matching enemy weaknesses with the right elements. Highly strategic, low mechanical requirement, great for busy schedules.\n\n**ZZZ**: Fast-paced real-time action combat with 3-agent teams. The core is Perfect Dodge + Chain Attacks, emphasizing timing and combo feel. Fastest combat pace and highest mechanical ceiling.\n\n**Wuthering Waves**: Real-time action combat with 3-character teams. The core is Resonance Skills + the Echo system, with perfect dodges triggering slow-motion. Feels closest to a traditional action game, with Echo customization adding strategic depth.\n\n### 3. Gacha System Comparison\n\n| Feature | Genshin | HSR | ZZZ | WuWa |\n|---------|---------|-----|-----|------|\n| 5-star Base Rate | 0.6% | 0.6% | 0.6% | 0.8% |\n| 5-star Hard Pity | 90 pulls | 90 pulls | 90 pulls | 80 pulls |\n| Soft Pity Start | ~75 pulls | ~75 pulls | ~75 pulls | ~65 pulls |\n| 4-star Pity | 10 pulls | 10 pulls | 10 pulls | 10 pulls |\n| Guarantee System | Next 5-star guaranteed if lost | Next 5-star guaranteed if lost | Next S-Rank guaranteed if lost | Next 5-star guaranteed if lost |\n| Weapon Pity | Epitomized Path (2 fate) | 80 pulls (low lose rate) | 80 pulls | 80 pulls (with fate point) |\n| F2P Pulls per Patch | ~50-60 | ~48-63 | ~39-50 | ~40-60 |\n\n### 4. Content Volume\n\n| Feature | Genshin | HSR | ZZZ | WuWa |\n|---------|---------|-----|-----|------|\n| Main Story | Massive (5+ nations) | Large (multiple planets) | Moderate | Moderate-Large |\n| Open World | Extensive | None (corridor dungeons) | Limited (Hollow instances) | Extensive |\n| Endgame | Spiral Abyss, Imaginarium Theater | MoC, Pure Fiction, Apocalyptic Shadow | Hollow Zero, Deadly Assault | Tower of Adversity, Holograms |\n| Story Quality | Excellent, grand world-building | Outstanding, character-driven | Good, lighthearted urban vibe | Good, continuously improving |\n| Update Cadence | 6-week patches | 6-week patches | 6-week patches | 6-week patches |\n\n### 5. Grind Level and Time Commitment\n\n**Genshin Impact**: Dailies + resin take about 20-30 minutes. Exploration and collection content is massive — completionists may need hundreds of hours. Artifact farming can be extremely time-consuming.\n\n**Honkai: Star Rail**: Dailies + stamina take about 15-20 minutes. Auto-battle makes it the most time-efficient of the four. Simulated Universe and Forgotten Hall require extra time.\n\n**ZZZ**: Dailies + stamina take about 15-25 minutes. Combat is fast-paced, but weekly content like Hollow Zero takes more time.\n\n**Wuthering Waves**: Dailies + waveplate take about 20-30 minutes. Echo farming is similar to Genshin's artifact system with high RNG. Open world exploration is rich.\n\n### 6. F2P Friendliness\n\nAll four games are reasonably F2P-friendly, but with different strengths:\n\n- **HSR** is the most friendly: turn-based lowers the mechanical bar, auto-battle is convenient, and F2P players can clear most content easily\n- **Genshin** is very friendly: free characters (Xiangling, Xingqiu, Bennett) are meta-defining, and Spiral Abyss 36 stars is achievable F2P\n- **WuWa** is friendly: the lowest hard pity (80 pulls) and generous free pulls\n- **ZZZ** is moderate: S-Rank agents are noticeably stronger, but core content doesn't require high investment\n\n### 7. Art Style and Music\n\n- **Genshin**: Japanese fantasy style, stunning visuals, music performed by the London Symphony Orchestra and others — exceptional quality\n- **HSR**: Sci-fi + anime blend, cutting-edge UI design, eclectic soundtrack (from rock to classical)\n- **ZZZ**: Trendy urban aesthetic, the most unique art direction, electronic and street-style music\n- **WuWa**: Realistic anime style, art quality continuously improving, atmospheric soundtrack\n\n### 8. Recommended For\n\n| Player Type | Recommended Game | Reason |\n|-------------|-----------------|--------|\n| Exploration lovers | Genshin, WuWa | Most open-world freedom |\n| Busy professionals | HSR | Auto-battle, least time commitment |\n| Action combat fans | ZZZ, WuWa | Best action combat experience |\n| Strategy thinkers | HSR | Turn-based rewards team building and planning |\n| Story enthusiasts | HSR, Genshin | Highest story quality and volume |\n| Urban/trendy aesthetic | ZZZ | Unique modern city visual style |\n| F2P/light spenders | HSR, WuWa | Best F2P experience |\n\n### Conclusion\n\nEach game excels in different areas — there is no single \"best\" choice. We recommend trying the first few hours of each game to find the style that suits you best. Many players enjoy 2-3 titles simultaneously, which works perfectly fine. The most important thing is to have fun!",
+    "tags": [
+      "对比",
+      "横评",
+      "原神",
+      "崩铁",
+      "绝区零",
+      "鸣潮",
+      "Comparison",
+      "Genshin",
+      "HSR",
+      "ZZZ",
+      "WuWa"
+    ],
+    "faq": [
+      {
+        "question": "Which gacha game is the most F2P-friendly?",
+        "questionZh": "哪款游戏对零氪最友好？",
+        "answer": "Honkai: Star Rail is generally considered the most F2P-friendly due to its auto-battle system, lower mechanical requirements, and generous free pulls. Wuthering Waves also stands out with the lowest hard pity at 80 pulls. All four games are playable F2P, but HSR and WuWa offer the smoothest experience without spending.",
+        "answerZh": "崩坏：星穹铁道通常被认为对零氪最友好，因为它有自动战斗系统、较低的机械操作要求，以及慷慨的免费抽数。鸣潮也很突出，硬保底仅需80抽。四款游戏都可以零氪游玩，但崩铁和鸣潮的零氪体验最为流畅。"
+      },
+      {
+        "question": "Can I play multiple gacha games at the same time?",
+        "questionZh": "可以同时玩多款抽卡游戏吗？",
+        "answer": "Yes, many players play 2-3 games simultaneously. The key is to pick games with different playstyles — for example, pairing an action game (Genshin/ZZZ/WuWa) with a turn-based game (HSR) prevents burnout. Dedicate 20-30 minutes per game for dailies, and focus on events and story during weekends.",
+        "answerZh": "可以，很多玩家同时玩2-3款。关键是选择玩法不同的组合——比如搭配一款动作游戏（原神/绝区零/鸣潮）和一款回合制（崩铁），这样不容易腻。每天每款游戏花20-30分钟做日常，周末集中推剧情和活动即可。"
+      },
+      {
+        "question": "Which game has the best combat system?",
+        "questionZh": "哪款游戏的战斗系统最好？",
+        "answer": "It depends on your preference. ZZZ has the most technically demanding and satisfying action combat with its dodge-counter chain system. Genshin's elemental reaction system is the most strategic. HSR's turn-based system is the most relaxing. WuWa's Echo system adds a unique layer of customization to action combat. Try each one to find your favorite.",
+        "answerZh": "取决于你的偏好。绝区零的闪避-连招系统是操作感最强的动作战斗。原神的元素反应系统是最有策略性的。崩铁的回合制最轻松。鸣潮的声骸系统为动作战斗增加了独特的自定义层次。建议每款都试一下，找到最喜欢的。"
+      },
+      {
+        "question": "I'm a new player — which game should I start with in 2025?",
+        "questionZh": "2025年新手应该入坑哪款？",
+        "answer": "For exploration and adventure, start with Genshin Impact — it has the most content and polish after years of updates. For a relaxed experience, try Honkai: Star Rail. For pure action, pick ZZZ. If you want something fresh with improving quality, try Wuthering Waves. All four have active communities and regular updates, so you can't go wrong.",
+        "answerZh": "喜欢探索冒险就选原神——经过多年更新，内容量最大、完成度最高。想要轻松体验就选崩铁。追求动作手感就选绝区零。想体验不断进步的新作就选鸣潮。四款都有活跃社区和稳定更新，无论选哪款都不会失望。"
+      }
+    ],
+    "updatedAt": "2026-09-20",
+    "currentVersion": "2026 anime gacha comparison: current-entry route",
+    "serpTitle": {
+      "en": "Genshin vs HSR vs ZZZ vs WuWa: Which Gacha Should You Play?",
+      "zh": "原神 vs 崩铁 vs 绝区零 vs 鸣潮：哪款二游适合你",
+      "ja": "原神 vs HSR vs ZZZ vs WuWa：どれを遊ぶべき？"
+    },
+    "serpDescription": {
+      "en": "Compare Genshin, HSR, ZZZ, and WuWa by combat, exploration, daily grind, F2P value, story, current banners, codes, team builders, and newcomer route.",
+      "zh": "从战斗、探索、肝度、零氪体验、剧情、终局和每日耗时对比原神、崩铁、绝区零与鸣潮。",
+      "ja": "原神、HSR、ZZZ、鳴潮を戦闘、探索、周回、無課金、物語、終盤、日課時間で比較。"
+    },
+    "quickFacts": {
+      "en": [
+        "Compare playstyle, daily time, and account goals before comparing current banners or isolated character tiers.",
+        "Use each game's current banner and team pages only after choosing the gameplay loop that fits your time and device.",
+        "Live banners, codes, and platform availability can change; confirm them in the linked current routes before starting."
+      ],
+      "zh": [
+        "先比较玩法、每日时间和账号目标，再比较当前卡池或单个角色强度。",
+        "确定适合自己的玩法循环后，再进入各游戏的当前卡池与配队页面。",
+        "卡池、兑换码和平台可用性会变化，入坑前请在链接的当前入口确认。"
+      ],
+      "ja": [
+        "現在バナーや単体Tierより先に、遊び方、日課時間、アカウント目標を比較してください。",
+        "自分に合うゲームループを決めてから、各ゲームの現在バナーと編成ページへ進みます。",
+        "バナー、コード、対応プラットフォームは変わるため、開始前にリンク先の現在入口で確認してください。"
+      ]
+    }
+  },
+  {
+    "id": "himeko-nova-fate-pull-plan",
+    "title": "星铁 4.4 Himeko Nova 与 Fate 联动抽卡规划：Rin/Gilgamesh、星琼缺口与兑换码路线",
+    "titleEn": "HSR v4.4 Himeko Nova and Fate Collab Pull Plan: Rin/Gilgamesh, Jade Gaps, and Code Route",
+    "category": "version",
+    "categoryZh": "版本攻略",
+    "categoryEn": "Version Guide",
+    "summary": "把 Himeko Nova、Fate 联动、Rin/Gilgamesh、星琼缺口、兑换码和卡池优先级放到同一条规划路线里，适合 4.4 上线后资源不足的玩家。（历史归档：当前抽卡请先看 4.6 入口。）",
+    "summaryEn": "A v4.4 pull-planning route that combines Himeko Nova, the Fate collab, Rin/Gilgamesh, Jade gaps, codes, and banner priority for resource-limited players. Archive note: use the v4.6 hub and live banner page for current decisions.",
+    "content": "## 历史归档提示\n\n本页保留 4.4 / Fate 周期的规划价值，但当前入口已转向 4.6 前瞻、直播码、下期跃迁和星琼预算。要做当期抽卡决策，请先返回 /starrail/version 或 /starrail/guides/banner-schedule-guide 核验 live 状态。\n\n## 先看结论\n\n4.4 上线后，Himeko Nova 和 Fate 联动会抢同一批星琼。不要先问“哪个更强”，先问你账号现在缺什么，以及你离下一次保底还有多远。\n\n### 三步决策\n\n1. **先算星琼缺口**：当前星琼 + 版本活动 + 兑换码 + 周期奖励，能不能到小保底或大保底。\n2. **再排优先级**：Himeko Nova、Fate 联动、Rin/Gilgamesh、复刻目标分别是不是刚需。\n3. **最后决定抽不抽光锥**：角色没稳之前，光锥通常不应该抢走保底资源。\n\n## 账号类型怎么选\n\n| 账号状态 | 优先看 | 建议 |\n|---|---|---|\n| 缺核心输出 | Himeko Nova 定位 | 如果刚好补短板，可以优先保角色 |\n| Fate 粉丝 / 收藏党 | Fate 联动 | 先留联动保底，不要被短期强度带跑 |\n| 资源只够一次保底 | 星琼缺口 | 只选一个目标，别同时追角色和光锥 |\n| 老玩家队伍完整 | 联动稀缺性 | 可以把限时联动放在更高优先级 |\n| 新玩家 | 通用队伍需求 | 先保证能推主线和活动的角色体系 |\n\n## Himeko Nova 怎么判断\n\nHimeko Nova 的搜索热度高，但规划时要拆成三个问题：\n\n- 她补的是你缺的输出、辅助、机制位，还是只是想收藏？\n- 你现有遗器、光锥和队友能不能马上让她上场？\n- 抽她是否会影响 Fate 联动目标的保底？\n\n如果三个答案里有两个都不确定，建议先等实装口碑和实测，再决定是否补抽。\n\n## Fate 联动资源路线\n\nFate 联动更适合按“限时稀缺”来规划：\n\n1. 先确认联动奖励和角色获取窗口。\n2. 再确认 Rin/Gilgamesh 等联动相关内容是否是你的主目标。\n3. 如果你是 Fate 粉丝，提前预留一轮保底比追逐短期复刻更稳。\n4. 如果只是强度玩家，等实测队伍和终局表现再做决定。\n\n## 兑换码与星琼检查\n\n抽卡前先把这些资源补完：\n\n- 版本维护补偿与邮件。\n- 直播兑换码和版本兑换码。\n- 活动首通与限时任务。\n- 模拟宇宙 / 终局周期奖励。\n- 还没完成的主线、同行任务和地图宝箱。\n\n## 一句话路线\n\n资源紧张：只选一个目标。\n\nFate 粉丝：优先留联动保底。\n\n缺队伍核心：先判断 Himeko Nova 是否补短板。\n\n老玩家：把稀缺联动、收藏价值和复刻周期放进同一张表。",
+    "contentEn": "## Archive note\n\nThis page keeps the v4.4 / Fate-cycle planning context. For current pull decisions, start from /starrail/version or /starrail/guides/banner-schedule-guide and verify the live warp phase, codes, and Jade budget first.\n\n## Quick answer\n\nAfter v4.4 goes live, Himeko Nova and the Fate collab compete for the same Stellar Jade. Do not start with \"which is stronger.\" Start with what your account lacks and how far you are from pity.\n\n### Three-step decision\n\n1. **Calculate your Jade gap**: Current Jade + patch events + codes + cycle rewards. Can you reach soft pity or guarantee?\n2. **Rank priorities**: Himeko Nova, Fate collab, Rin/Gilgamesh, and reruns are not equally urgent for every account.\n3. **Decide on Light Cones last**: If the character is not secured, Light Cones should usually not consume guarantee resources.\n\n## Account-based priority\n\n| Account state | Check first | Recommendation |\n|---|---|---|\n| Missing core DPS | Himeko Nova role | If she fills the gap, prioritize the character |\n| Fate fan / collector | Fate collab | Reserve collab pity before chasing short-term hype |\n| Only one guarantee | Jade gap | Pick one target, not character plus cone |\n| Complete veteran roster | Collab scarcity | Limited collab value may rank higher |\n| New player | General team needs | Secure a team that clears story and events first |\n\n## How to judge Himeko Nova\n\nBreak the Himeko Nova decision into three questions:\n\n- Does she fill a missing DPS, support, or mechanic slot, or is she mainly a collection target?\n- Do you already have relics, cones, and teammates that let her work immediately?\n- Would pulling her break your Fate collab guarantee?\n\nIf two answers are uncertain, wait for release testing and team data before committing.\n\n## Fate collab resource route\n\nThe Fate collab is best planned around limited availability:\n\n1. Confirm reward and character windows.\n2. Confirm whether Rin/Gilgamesh-related content is your main goal.\n3. Fate fans should reserve a guarantee before chasing short-term rerun pressure.\n4. Strength-only players can wait for tested teams and endgame results.\n\n## Codes and Jade checklist\n\nBefore pulling, collect:\n\n- Maintenance compensation and mail.\n- Livestream and patch redeem codes.\n- Event first-clear and limited tasks.\n- Simulated Universe / endgame cycle rewards.\n- Unfinished story, companion missions, and map chests.\n\n## One-line route\n\nLow resources: pick one target.\n\nFate fan: reserve collab guarantee first.\n\nMissing team core: judge whether Himeko Nova fills the gap.\n\nVeteran: compare collab scarcity, collection value, and rerun timing together.",
+    "tags": [
+      "4.4",
+      "Himeko Nova",
+      "Fate",
+      "Rin",
+      "Gilgamesh",
+      "Stellar Jade",
+      "codes",
+      "banner planning"
+    ],
+    "faq": [
+      {
+        "question": "Should I pull Himeko Nova or save for Fate?",
+        "questionZh": "应该抽 Himeko Nova 还是留给 Fate？",
+        "answer": "If Himeko Nova fills a missing team core, she can be first. If you are a Fate fan or have limited resources, reserve collab pity first.",
+        "answerZh": "如果 Himeko Nova 正好补队伍核心，可以优先；如果你是 Fate 粉丝或资源有限，先留联动保底更稳。"
+      },
+      {
+        "question": "Should I pull Light Cones before securing characters?",
+        "questionZh": "角色没稳前要抽光锥吗？",
+        "answer": "Usually no. Secure the character target first, then consider Light Cones only if your Jade budget still supports the next priority.",
+        "answerZh": "通常不建议。先保证角色目标，再看剩余星琼是否还能覆盖下一个优先级。"
+      },
+      {
+        "question": "What should I collect before pulling?",
+        "questionZh": "抽卡前先收哪些资源？",
+        "answer": "Collect mail, maintenance compensation, redeem codes, event rewards, cycle rewards, and unfinished exploration Jade before pulling.",
+        "answerZh": "先收邮件、维护补偿、兑换码、活动奖励、周期奖励和未完成探索星琼，再决定抽卡。"
+      }
+    ],
+    "currentVersion": "HSR historical v4.4 / Fate archive; current decisions should verify v4.6 live routes"
+  },
+  {
+    "id": "fate-rin-gilgamesh-reward-faq",
+    "title": "星铁 Fate 联动奖励 FAQ：Rin/Gilgamesh、Saber/Archer、兑换码和 4.4 后续怎么规划",
+    "titleEn": "HSR Fate Collab Reward FAQ: Rin/Gilgamesh, Saber/Archer, Codes, and v4.4 Planning",
+    "category": "version",
+    "categoryZh": "版本攻略",
+    "categoryEn": "Version Guide",
+    "summary": "把 Fate/stay night 联动奖励、Rin/Gilgamesh 搜索、Saber/Archer 老内容、兑换码和星琼规划拆成一页 FAQ，方便 4.4 上线后快速判断下一步。（历史归档：当前抽卡请先看 4.6 入口。）",
+    "summaryEn": "A Fate/stay night collab FAQ covering rewards, Rin/Gilgamesh searches, Saber/Archer context, codes, and Jade planning after v4.4. Archive note: use the v4.6 hub and live banner page for current decisions.",
+    "content": "## 历史归档提示\n\n本页保留 4.4 / Fate 周期的规划价值，但当前入口已转向 4.6 前瞻、直播码、下期跃迁和星琼预算。要做当期抽卡决策，请先返回 /starrail/version 或 /starrail/guides/banner-schedule-guide 核验 live 状态。\n\n## 先看结论\n\n如果你搜的是星铁 Fate 联动、Rin、Gilgamesh、Saber、Archer 或联动奖励，先把问题拆成两类：已经可以领取/确认的奖励，以及需要等官方活动页或版本公告确认的后续内容。抽卡规划不要只看角色名热度，要同时看联动窗口、星琼缺口和你账号已有队伍。\n\n## 快速判断表\n\n| 你在找什么 | 先看哪里 | 注意点 |\n|---|---|---|\n| Fate 联动奖励 | 活动页 / 版本专题 | 先确认领取时间和任务门槛 |\n| Rin / Gilgamesh | 联动 FAQ | 不把讨论热度直接等同于实装顺序 |\n| Saber / Archer | 旧联动资料 | 区分已上线内容和后续猜测 |\n| 兑换码 | 兑换码页 | 先领码再算星琼缺口 |\n| 4.4 抽卡 | Himeko Nova 规划页 | 资源有限时只保一个目标 |\n\n## Rin / Gilgamesh 怎么看\n\nRin 和 Gilgamesh 是玩家常搜的联动角色，但页面口径要稳：\n\n- 如果官方已经公布奖励或活动节点，优先写活动时间、领取条件和是否限时。\n- 如果只是社区讨论或角色期待，不要写成确定卡池。\n- 如果你是 Fate 粉丝，先预留保底，不要被短期复刻或光锥带走资源。\n- 如果你只看强度，等实测队伍、终局表现和版本环境再决定。\n\n## Saber / Archer 和新联动有什么关系\n\nSaber / Archer 适合作为联动背景页入口，但不要让旧内容混淆当前规划。建议顺序是：\n\n1. 先确认当前 4.4 活动和奖励。\n2. 再看 Saber / Archer 已有资料，判断联动体系和收藏价值。\n3. 最后把 Himeko Nova、Fate 目标和复刻目标放到同一张资源表。\n\n## 奖励和兑换码清单\n\n抽卡或换目标前，先补齐这些资源：\n\n- 版本维护补偿和站点邮件。\n- 直播兑换码、版本兑换码和社区活动码。\n- Fate 联动任务、签到和限时活动奖励。\n- 终局周期奖励、模拟宇宙/差分宇宙资源。\n- 主线、同行任务、地图宝箱和成就星琼。\n\n## 资源少时的路线\n\n| 账号状态 | 建议 |\n|---|---|\n| Fate 粉丝 | 先留联动保底，光锥放到第二优先级 |\n| 只够一次保底 | 在 Himeko Nova 和 Fate 目标之间二选一 |\n| 新玩家 | 先保证能推进主线和活动的通用队伍 |\n| 老玩家 | 可以把稀缺联动和收藏价值放到更高权重 |\n| 强度党 | 等实测和终局表现，不靠名字热度决定 |\n\n## 推荐下一步\n\n- /starrail/version：4.4 与 Fate 专题。\n- /starrail/guides/himeko-nova-fate-pull-plan：Himeko Nova 和联动抽卡规划。\n- /starrail/guides/fate-collab-guide：Saber / Archer 联动背景。\n- /starrail/redeem-codes：兑换码和版本奖励入口。",
+    "contentEn": "## Archive note\n\nThis page keeps the v4.4 / Fate-cycle planning context. For current pull decisions, start from /starrail/version or /starrail/guides/banner-schedule-guide and verify the live warp phase, codes, and Jade budget first.\n\n## Quick answer\n\nIf you are searching for the HSR Fate collab, Rin, Gilgamesh, Saber, Archer, or collab rewards, split the topic into confirmed rewards and items that still need official event-page or patch-note confirmation. Do not plan pulls from name hype alone. Compare the collab window, your Jade gap, and your existing teams.\n\n## Fast routing table\n\n| Search intent | Open first | Watch out for |\n|---|---|---|\n| Fate rewards | Event page / version hub | Claim window and task requirements |\n| Rin / Gilgamesh | Collab FAQ | Discussion heat is not a banner confirmation |\n| Saber / Archer | Existing collab guide | Separate released content from future speculation |\n| Codes | Redeem-code page | Claim codes before calculating Jade gaps |\n| v4.4 pulls | Himeko Nova plan | With low resources, guarantee one target only |\n\n## How to read Rin / Gilgamesh demand\n\nRin and Gilgamesh are strong search anchors, but the wording should stay careful:\n\n- If official rewards or event timing are published, lead with dates, tasks, and whether the reward is limited.\n- If the topic is community expectation, do not phrase it as a confirmed banner.\n- Fate fans should reserve pity before spending on reruns or Light Cones.\n- Strength-focused players should wait for tested teams and endgame results.\n\n## Saber / Archer context\n\nUse Saber / Archer as background context, not as a replacement for current planning. Confirm the live v4.4 event first, then read existing collab material, and finally compare Himeko Nova, Fate targets, and reruns in one resource table.\n\n## Rewards and code checklist\n\nBefore pulling or switching targets, collect maintenance mail, livestream and patch codes, Fate event tasks, login rewards, endgame-cycle rewards, story Jade, exploration chests, and achievements.\n\n## Low-resource route\n\n| Account state | Recommendation |\n|---|---|\n| Fate fan | Reserve collab pity first; Light Cones second |\n| One guarantee only | Choose between Himeko Nova and the Fate target |\n| New player | Secure a general team for story and events |\n| Veteran | Collab scarcity and collection value can rank higher |\n| Meta-focused | Wait for testing instead of name hype |\n\n## Next steps\n\n- /starrail/version: v4.4 and Fate hub.\n- /starrail/guides/himeko-nova-fate-pull-plan: Himeko Nova and collab pull plan.\n- /starrail/guides/fate-collab-guide: Saber / Archer context.\n- /starrail/redeem-codes: Codes and rewards entry.",
+    "tags": [
+      "Fate",
+      "Rin",
+      "Gilgamesh",
+      "Saber",
+      "Archer",
+      "codes",
+      "Stellar Jade",
+      "v4.4",
+      "collab rewards"
+    ],
+    "faq": [
+      {
+        "question": "Are Rin and Gilgamesh confirmed as pull targets?",
+        "questionZh": "Rin 和 Gilgamesh 已经确定是抽卡目标吗？",
+        "answer": "Use official event pages and patch notes as the source of truth. Community discussion should not be treated as banner confirmation.",
+        "answerZh": "以官方活动页和版本公告为准；社区讨论热度不能直接当作卡池确认。"
+      },
+      {
+        "question": "Should Fate fans save before pulling Himeko Nova?",
+        "questionZh": "Fate 粉丝要先留资源再抽 Himeko Nova 吗？",
+        "answer": "Usually yes if your resources are limited. Reserve one collab guarantee first, then decide whether Himeko Nova fits your roster.",
+        "answerZh": "资源有限时通常建议先留一轮联动保底，再判断 Himeko Nova 是否补队伍短板。"
+      },
+      {
+        "question": "What should I collect before planning the collab?",
+        "questionZh": "规划联动前先收哪些资源？",
+        "answer": "Claim mail, maintenance compensation, redeem codes, event rewards, endgame-cycle rewards, story Jade, exploration chests, and achievements.",
+        "answerZh": "先领取邮件、维护补偿、兑换码、活动奖励、终局周期奖励、主线星琼、探索宝箱和成就。"
+      }
+    ],
+    "date": "2026-07-21",
+    "currentVersion": "HSR historical v4.4 / Fate archive; current decisions should verify v4.6 live routes"
+  },
+  {
+    "id": "4x-fate-gilgamesh-kafka-cyrene-evergreen-plan",
+    "title": "崩坏：星穹铁道 4.x Fate / Gilgamesh / Kafka / Cyrene 常青抽取规划",
+    "titleEn": "Honkai: Star Rail 4.x Fate / Gilgamesh / Kafka / Cyrene Evergreen Pull Plan",
+    "category": "banner",
+    "categoryZh": "卡池攻略",
+    "categoryEn": "Banner Guide",
+    "summary": "把 4.x 长尾搜索里的 Fate 联动、Gilgamesh、Kafka、Cyrene、兑换码、卡池和队伍构建放进常青规划。",
+    "summaryEn": "An evergreen 4.x planner for Fate collab, Gilgamesh, Kafka, Cyrene, codes, banners, and team-building searches.",
+    "tags": [
+      "4.x",
+      "Fate collab",
+      "Gilgamesh",
+      "Kafka",
+      "Cyrene",
+      "banners",
+      "codes",
+      "team builder"
+    ],
+    "content": "## 先看结论\n\n星铁 4.x 搜索已经从单版本爆点转成常青规划：Fate 联动、Gilgamesh、Kafka、Cyrene、兑换码、卡池和队伍构建需要放在一条资源路线里。\n\n## 规划顺序\n\n| 顺序 | 先看什么 |\n|---|---|\n| 1 | 兑换码和版本奖励 |\n| 2 | 当前跃迁和复刻节奏 |\n| 3 | Fate / Gilgamesh 是否是必留目标 |\n| 4 | Kafka / Cyrene 是否补队伍缺口 |\n| 5 | 队伍构建和光锥资源 |\n\n## 内容边界\n\n不承接 leaks、内鬼、成人同人或未证实卡池。联动、角色和复刻节奏以官方公告和游戏内跃迁为准。",
+    "contentEn": "## Quick answer\n\nHSR 4.x searches have become evergreen planning around Fate collab, Gilgamesh, Kafka, Cyrene, codes, banners, and team building. Route players through rewards, current warps, collab priority, rerun value, and team gaps.\n\n## Boundary\n\nDo not route leaks, adult fan content, or unconfirmed banners. Use official notices and in-game warps for final timing.",
+    "faq": [
+      {
+        "question": "Should I save for Fate or pull Kafka/Cyrene?",
+        "questionZh": "该留给 Fate 还是抽 Kafka/Cyrene？",
+        "answer": "Save for Fate/Gilgamesh if collab priority is highest; pull Kafka or Cyrene only if they solve a real team gap and resources remain.",
+        "answerZh": "如果联动优先级最高就留给 Fate/Gilgamesh；Kafka 或 Cyrene 只有在补真实队伍缺口且资源够时再抽。"
+      }
+    ],
+    "date": "2026-08-31"
+  }
+]

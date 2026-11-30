@@ -1,0 +1,41 @@
+// Run against the local Worker only. Never point lifecycle/withdrawal tests at production.
+import assert from 'node:assert/strict';
+import { readFile, writeFile } from 'node:fs/promises';
+const origin = 'http://127.0.0.1:4330';
+const secretFile = new URL('../.dev.vars', import.meta.url);
+const token = (await readFile(secretFile, 'utf8')).match(/^PETIT_PLANET_PUBLISH_TOKEN=(.+)$/m)?.[1];
+assert.ok(token);
+const input = JSON.parse(await readFile(new URL('../../../reports/petit-planet-v1-2026-11-29/launch-status.input.json', import.meta.url), 'utf8'));
+const d = { ...input, _status: 'published', hold: false };
+const url = `${origin}/api/cms/petit-planet`;
+const checks = [];
+const put = (value, auth = token) => fetch(url, { method: 'PUT', headers: { authorization: `Bearer ${auth}`, 'content-type': 'application/json' }, body: JSON.stringify(value) });
+const body = (baseRevision, docs) => ({ schemaVersion: 1, game: 'petit-planet', locale: 'zh', baseRevision, docs });
+const initial = await (await fetch(url)).json();
+let revision = initial.revision;
+assert.equal((await put(body(revision, [d]), 'invalid')).status, 401); checks.push('unauthorized write denied');
+assert.equal((await put(body(revision, [{ ...d, _status: 'draft' }]))).status, 400); checks.push('draft publication denied');
+assert.equal((await put({ ...body(revision, [d]), game: 'starrail' })).status, 400); checks.push('other game denied');
+assert.equal((await put(body(revision, [{ ...d, body: 'x'.repeat(300000) }]))).status, 413); checks.push('oversize stream denied');
+const first = await put(body(revision, [d])); assert.equal(first.status, 200); const receipt = await first.json();
+assert.equal(receipt.revision, revision + 1);
+const retry = await put(body(revision, [d])); assert.equal(retry.status, 200); assert.equal((await retry.json()).revision, receipt.revision); checks.push('same request idempotent');
+assert.equal((await put(body(revision, [{ ...d, title: 'stale content' }]))).status, 409); checks.push('stale revision denied');
+revision = receipt.revision;
+for (const path of ['/zh/petit-planet', '/zh/petit-planet/guides', '/zh/petit-planet/guides/launch-status', '/_games/petit-planet/site.css', '/sitemaps/petit-planet/index.xml']) {
+  const r = await fetch(origin + path); assert.equal(r.status, 200, path); assert.equal(r.headers.get('x-robots-tag'), 'noindex, nofollow'); checks.push(`${path} served`);
+}
+const detail = await (await fetch(origin + '/zh/petit-planet/guides/launch-status')).text(); assert.ok(detail.includes(input.body.split('\n\n')[0]));
+assert.ok(detail.includes('https://gachia.com/zh/petit-planet/guides/launch-status')); checks.push('exact CMS text and canonical');
+const head = await fetch(origin + '/zh/petit-planet', { method: 'HEAD' }); assert.equal(head.status, 200); assert.equal(await head.text(), ''); checks.push('HEAD has no body');
+assert.equal((await fetch(origin + '/en/petit-planet')).status, 404); checks.push('unreleased locale is 404');
+const edit = { ...d, body: d.body + '\n\n本地更新验证。' };
+assert.equal((await put(body(revision, [edit]))).status, 200); revision++;
+assert.ok((await (await fetch(origin + '/zh/petit-planet/guides/launch-status')).text()).includes('本地更新验证')); checks.push('content updated without build');
+assert.equal((await put(body(revision, []))).status, 200); revision++;
+assert.equal((await fetch(origin + '/zh/petit-planet/guides/launch-status')).status, 404);
+assert.ok(!(await (await fetch(origin + '/sitemaps/petit-planet/index.xml')).text()).includes('<url>')); checks.push('withdrawal removes details and sitemap');
+assert.equal((await put(body(revision, [d]))).status, 200); revision++; checks.push('content restored without build');
+const report = { target: origin, compatibilityDate: '2026-07-15 (local installed runtime); deployment target remains 2026-11-29', checks, count: checks.length, revision };
+await writeFile(new URL('../../../reports/petit-planet-v1-2026-11-29/local-runtime-checks.json', import.meta.url), JSON.stringify(report, null, 2) + '\n');
+console.log(JSON.stringify({ passed: checks.length, revision }));

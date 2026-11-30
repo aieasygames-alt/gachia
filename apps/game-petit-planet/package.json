@@ -1,0 +1,24 @@
+{
+  "name": "@gachia/game-petit-planet",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "wrangler dev --ip 127.0.0.1 --port 4330 --compatibility-date 2026-07-15",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "type-check": "wrangler types --strict-vars false && tsc --noEmit",
+    "types": "wrangler types --strict-vars false",
+    "test": "node --test tests/*.test.mjs",
+    "cms": "node scripts/cms.mjs",
+    "sync": "node scripts/sync.mjs",
+    "publish:content": "node scripts/publish.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260702.1",
+    "@types/node": "25.6.0",
+    "typescript": "^5.8.0",
+    "wrangler": "^4.110.0"
+  }
+}

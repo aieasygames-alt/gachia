@@ -1,0 +1,418 @@
+[
+  {
+    "id": "chaos-jazz",
+    "name": "混沌爵士",
+    "image": "",
+    "nameEn": "Chaos Jazz",
+    "pieces": 4,
+    "bestFor": [
+      "zhu-yuan"
+    ],
+    "element": null,
+    "category": "general",
+    "characters": [
+      "zhu-yuan"
+    ],
+    "setDescription2pc": "异常精通＋30点。",
+    "setDescription4pc": "火属性伤害和电属性伤害提升15%；位于后场时，[强化特殊技]和[支援攻击]造成的伤害提升20%，换入前场后，该增益效果仍然保留，持续5秒，保留效果7.5秒内最多触发一次。",
+    "setDescription2pcEn": "Anomaly Proficiency +30.",
+    "setDescription4pcEn": "Fire and Electric DMG +15%. While off-field, EX Special Attack and Assist Attack DMG +20%. This bonus remains for 5s after entering the field; this retained effect can trigger once every 7.5s."
+  },
+  {
+    "id": "polar-metal",
+    "name": "极地重金属",
+    "image": "",
+    "nameEn": "Polar Metal",
+    "pieces": 4,
+    "bestFor": [
+      "ellen",
+      "lycaon"
+    ],
+    "element": "ice",
+    "category": "elemental",
+    "characters": [
+      "ellen",
+      "lycaon"
+    ],
+    "setDescription2pc": "冰属性伤害+10%。",
+    "setDescription4pc": "[普通攻击]和[冲刺攻击]造成的伤害提升20%，队伍中任意角色对敌人施加[冻结]或触发[碎冰]效果时，该增益额外提升20%，持续12秒。",
+    "setDescription2pcEn": "Ice DMG +10%.",
+    "setDescription4pcEn": "Basic Attack and Dash Attack DMG +20%. When any squad member applies Freeze or triggers Shatter on an enemy, this bonus increases by a further 20% for 12s."
+  },
+  {
+    "id": "fanged-metal",
+    "name": "獠牙重金属",
+    "image": "",
+    "nameEn": "Fanged Metal",
+    "pieces": 4,
+    "bestFor": [
+      "nekomata"
+    ],
+    "element": "physical",
+    "category": "elemental",
+    "characters": [
+      "nekomata",
+      "billy"
+    ],
+    "setDescription2pc": "物理伤害+10%。",
+    "setDescription4pc": "队伍中任意角色对敌人施加[强击]效果时，装备者对目标造成的伤害提升35%，持续12秒。",
+    "setDescription2pcEn": "Physical DMG +10%.",
+    "setDescription4pcEn": "When any squad member inflicts Assault on an enemy, the equipper deals 35% more damage to that target for 12s."
+  },
+  {
+    "id": "shockstar-disco",
+    "name": "震星迪斯科",
+    "image": "",
+    "nameEn": "Shockstar Disco",
+    "pieces": 4,
+    "bestFor": [
+      "anby",
+      "lycaon"
+    ],
+    "element": null,
+    "category": "general",
+    "characters": [
+      "anby",
+      "lycaon",
+      "qingyi"
+    ],
+    "setDescription2pc": "冲击力+6%。",
+    "setDescription4pc": "[普通攻击]、[冲刺攻击]、[闪避反击]对主要攻击目标造成的失衡值提升20%。",
+    "setDescription2pcEn": "Impact +6%.",
+    "setDescription4pcEn": "Basic Attacks, Dash Attacks and Dodge Counters inflict 20% more Daze on their main target."
+  },
+  {
+    "id": "freedom-blues",
+    "name": "自由蓝调",
+    "image": "",
+    "nameEn": "Freedom Blues",
+    "pieces": 4,
+    "bestFor": [
+      "grace",
+      "nicole"
+    ],
+    "element": null,
+    "category": "general",
+    "characters": [
+      "grace",
+      "nicole"
+    ],
+    "setDescription2pc": "异常精通+30点。",
+    "setDescription4pc": "[强化特殊技]命中敌人时，根据装备者的属性类型，使目标对应属性异常积蓄抗性降低20%，持续8秒，相同属性的效果不可叠加。",
+    "setDescription2pcEn": "Anomaly Proficiency +30.",
+    "setDescription4pcEn": "When an EX Special Attack hits an enemy, its Anomaly Buildup RES to the equipper's attribute is reduced by 20% for 8s. Effects of the same attribute do not stack."
+  },
+  {
+    "id": "hormone-punk",
+    "name": "激素朋克",
+    "image": "",
+    "nameEn": "Hormone Punk",
+    "pieces": 4,
+    "bestFor": [
+      "nekomata",
+      "billy"
+    ],
+    "element": null,
+    "category": "general",
+    "characters": [
+      "nekomata",
+      "billy"
+    ],
+    "setDescription2pc": "攻击力+10%。",
+    "setDescription4pc": "成为接战状态下的当前操作角色时，装备者的攻击力提升25%，持续10秒，20秒内最多触发一次。",
+    "setDescription2pcEn": "ATK +10%.",
+    "setDescription4pcEn": "When becoming the active character in combat, the equipper gains 25% ATK for 10s. Can trigger once every 20s."
+  },
+  {
+    "id": "woodpecker-electro",
+    "name": "啄木鸟电音",
+    "image": "",
+    "nameEn": "Woodpecker Electro",
+    "pieces": 4,
+    "bestFor": [
+      "billy"
+    ],
+    "element": null,
+    "category": "general",
+    "characters": [
+      "billy",
+      "anby"
+    ],
+    "setDescription2pc": "暴击率+8%。",
+    "setDescription4pc": "[普通攻击]、[闪避反击]或[强化特殊技]命中敌人并触发暴击时，分别为装备者提供1层增益效果，每层增益效果使装备者的攻击力提升9%，持续6秒，不同招式分别结算持续时间。",
+    "setDescription2pcEn": "CRIT Rate +8%.",
+    "setDescription4pcEn": "A critical hit from a Basic Attack, Dodge Counter or EX Special Attack grants one stack for that move type. Each stack grants 9% ATK for 6s, with durations tracked separately for each move type."
+  },
+  {
+    "id": "swing-jazz",
+    "name": "摇摆爵士",
+    "image": "",
+    "nameEn": "Swing Jazz",
+    "pieces": 4,
+    "bestFor": [
+      "nicole",
+      "soukaku"
+    ],
+    "element": null,
+    "category": "general",
+    "characters": [
+      "nicole",
+      "soukaku"
+    ],
+    "setDescription2pc": "能量自动回复+20%。",
+    "setDescription4pc": "发动[连携技]或[终结技]时，全队角色造成的伤害提升15%，持续12秒，同名被动效果之间不可叠加。",
+    "setDescription2pcEn": "Energy Regen +20%.",
+    "setDescription4pcEn": "Using a Chain Attack or Ultimate increases all squad members' DMG by 15% for 12s. Identical passive effects do not stack."
+  },
+  {
+    "id": "soul-rock",
+    "name": "灵魂摇滚",
+    "image": "",
+    "nameEn": "Soul Rock",
+    "pieces": 4,
+    "bestFor": [
+      "ben"
+    ],
+    "element": null,
+    "category": "general",
+    "characters": [
+      "ben"
+    ],
+    "setDescription2pc": "防御力+16%。",
+    "setDescription4pc": "受到敌方攻击并损失生命值时，装备者受到的伤害降低40%，持续2.5秒，15秒内最多触发一次。",
+    "setDescription2pcEn": "DEF +16%.",
+    "setDescription4pcEn": "After an enemy attack causes the equipper to lose HP, damage received is reduced by 40% for 2.5s. Can trigger once every 15s."
+  },
+  {
+    "id": "inferno-metal",
+    "name": "炎狱重金属",
+    "image": "",
+    "nameEn": "Inferno Metal",
+    "pieces": 4,
+    "bestFor": [],
+    "element": "fire",
+    "category": "elemental",
+    "characters": [],
+    "setDescription2pc": "火属性伤害+10%。",
+    "setDescription4pc": "攻击命中处于[灼烧]状态下的敌人时，装备者的暴击率提升28%，持续8秒。",
+    "setDescription2pcEn": "Fire DMG +10%.",
+    "setDescription4pcEn": "Hitting an enemy affected by Burn increases the equipper's CRIT Rate by 28% for 8s."
+  },
+  {
+    "id": "thunder-metal",
+    "name": "雷暴重金属",
+    "image": "",
+    "nameEn": "Thunder Metal",
+    "pieces": 4,
+    "bestFor": [
+      "grace"
+    ],
+    "element": "electric",
+    "category": "elemental",
+    "characters": [
+      "grace",
+      "anby"
+    ],
+    "setDescription2pc": "电属性伤害+10%。",
+    "setDescription4pc": "当场上存在处于[感电]状态下的敌人时，装备者的攻击力提升28%。",
+    "setDescription2pcEn": "Electric DMG +10%.",
+    "setDescription4pcEn": "While an enemy on the field is affected by Shock, the equipper's ATK increases by 28%."
+  },
+  {
+    "id": "puffer-electro",
+    "name": "河豚电音",
+    "image": "",
+    "nameEn": "Puffer Electro",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "穿透率+8%。",
+    "setDescription4pc": "[终结技]造成的伤害提升20%；发动[终结技]时，装备者的攻击力提升15%，持续12秒。",
+    "setDescription2pcEn": "PEN Ratio +8%.",
+    "setDescription4pcEn": "Ultimate DMG +20%. Using an Ultimate increases the equipper's ATK by 15% for 12s."
+  },
+  {
+    "id": "branch-blade-song",
+    "name": "折枝剑歌",
+    "image": "",
+    "nameEn": "折枝剑歌 (CN)",
+    "pieces": 4,
+    "bestFor": [],
+    "element": "",
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "暴击伤害+16%。",
+    "setDescription4pc": "异常掌控大于等于115点时，装备者的暴击伤害提升30%；队伍中任意角色对敌人施加[冻结]或触发[碎冰]效果时，装备者的暴击率提升12%，持续15秒。",
+    "setDescription2pcEn": "CRIT DMG +16%.",
+    "setDescription4pcEn": "At 115 or more Anomaly Mastery, the equipper gains 30% CRIT DMG. When any squad member applies Freeze or triggers Shatter, the equipper gains 12% CRIT Rate for 15s."
+  },
+  {
+    "id": "chaotic-metal",
+    "name": "混沌重金属",
+    "image": "",
+    "nameEn": "Chaotic Metal",
+    "pieces": 4,
+    "bestFor": [],
+    "element": "ether",
+    "category": "elemental",
+    "characters": [
+      "nicole"
+    ],
+    "setDescription2pc": "以太伤害+10%。",
+    "setDescription4pc": "装备者的暴击伤害提升20%，队伍中任意角色触发[侵蚀]伤害时，该增益效果额外提升5.5%，最多叠加6层，持续8秒，重复触发时刷新持续时间。",
+    "setDescription2pcEn": "Ether DMG +10%.",
+    "setDescription4pcEn": "CRIT DMG +20%. When any squad member triggers Corruption damage, this bonus increases by a further 5.5%, up to 6 stacks for 8s. Repeated triggers refresh the duration."
+  },
+  {
+    "id": "proto-punk",
+    "name": "原始朋克",
+    "image": "",
+    "nameEn": "Proto Punk",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "施加的护盾值+15%。",
+    "setDescription4pc": "队伍中任意角色发动[招架支援]和[回避支援]时，全队角色造成的伤害提升15%，持续10秒，同名被动效果之间不可叠加。",
+    "setDescription2pcEn": "Shield value provided +15%.",
+    "setDescription4pcEn": "When any squad member uses a Defensive Assist or Evasive Assist, all squad members deal 15% more damage for 10s. Identical passive effects do not stack."
+  },
+  {
+    "id": "shadow-harmony",
+    "name": "如影相随",
+    "image": "",
+    "nameEn": "如影相随 (CN)",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "[追加攻击]和[冲刺攻击]造成的伤害提升15%。",
+    "setDescription4pc": "[追加攻击]或[冲刺攻击]命中敌人时，若造成的伤害与装备者的属性一致，则获得1层增益效果，同一招式内最多触发一次；每拥有1层增益效果，装备者的攻击力提升4%，暴击率提升4%，最多叠加3层，持续15秒，重复触发时刷新持续时间。",
+    "setDescription2pcEn": "Aftershock and Dash Attack DMG +15%.",
+    "setDescription4pcEn": "When an Aftershock or Dash Attack hits and deals damage matching the equipper's attribute, gain one stack, at most once per move. Each stack grants 4% ATK and 4% CRIT Rate, up to 3 stacks for 15s. Repeated triggers refresh the duration."
+  },
+  {
+    "id": "astral-voice",
+    "name": "静听嘉音",
+    "image": "",
+    "nameEn": "静听嘉音 (CN)",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "攻击力+10%。",
+    "setDescription4pc": "队伍中任意角色通过[快速支援]入场时，全队角色获得1层[嘉音]，最多叠加3层，持续15秒，重复触发时刷新持续时间，每拥有1层[嘉音]，通过[快速支援]入场的角色造成的伤害提升8%，该效果全队唯一。",
+    "setDescription2pcEn": "ATK +10%.",
+    "setDescription4pcEn": "When any squad member enters through Quick Assist, the squad gains one stack of 嘉音, up to 3 stacks for 15s. Repeated triggers refresh the duration. Each stack increases the damage dealt by characters entering through Quick Assist by 8%. This effect is unique across the squad."
+  },
+  {
+    "id": "phaethon-melody",
+    "name": "法厄同之歌",
+    "image": "",
+    "nameEn": "法厄同之歌 (CN)",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "异常掌控+8%。",
+    "setDescription4pc": "队伍中任意角色发动[强化特殊技]时，装备者的异常精通提升45点，持续8秒；如果发动[强化特殊技]的角色不是装备者本人时，装备者造成的以太伤害提升25%。",
+    "setDescription2pcEn": "Anomaly Mastery +8%.",
+    "setDescription4pcEn": "When any squad member uses an EX Special Attack, the equipper gains 45 Anomaly Proficiency for 8s. If that character is not the equipper, the equipper also gains 25% Ether DMG."
+  },
+  {
+    "id": "king-of-the-summit",
+    "name": "山大王",
+    "image": "",
+    "nameEn": "山大王 (CN)",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "攻击造成的失衡值提升6%。",
+    "setDescription4pc": "装备者为[击破]角色时，发动[强化特殊技]或[连携技]会使全队角色暴击伤害提升15%，装备者的暴击率大于等于50%时暴击伤害额外提升15%，持续15秒，重复触发时刷新持续时间，同名被动效果之间不可叠加。",
+    "setDescription2pcEn": "Daze inflicted by attacks +6%.",
+    "setDescription4pcEn": "When equipped by a Stun agent, using an EX Special Attack or Chain Attack grants all squad members 15% CRIT DMG, plus a further 15% if the equipper has at least 50% CRIT Rate, for 15s. Repeated triggers refresh the duration. Identical passive effects do not stack."
+  },
+  {
+    "id": "yunkui-tales",
+    "name": "云岿如我",
+    "image": "",
+    "nameEn": "云岿如我 (CN)",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "生命值+10%",
+    "setDescription4pc": "发动[强化特殊技]、[连携技]、[终结技]时，暴击率提升4%，最多叠加3层，持续15秒，重复触发时刷新持续时间，拥有3层效果时，造成的贯穿伤害提升10%。",
+    "setDescription2pcEn": "HP +10%.",
+    "setDescription4pcEn": "Using an EX Special Attack, Chain Attack or Ultimate grants 4% CRIT Rate, up to 3 stacks for 15s. Repeated triggers refresh the duration. At 3 stacks, Sheer DMG increases by 10%."
+  },
+  {
+    "id": "dawns-bloom",
+    "name": "拂晓生花",
+    "image": "",
+    "nameEn": "拂晓生花 (CN)",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "[普通攻击]造成的伤害提升15%。",
+    "setDescription4pc": "[普通攻击]造成的伤害提升20%，装备者为[强攻]角色时，发动[强化特殊技]或[终结技]会使[普通攻击]造成的伤害额外提升20%，持续25秒，重复触发时刷新持续时间。",
+    "setDescription2pcEn": "Basic Attack DMG +15%.",
+    "setDescription4pcEn": "Basic Attack DMG +20%. When equipped by an Attack agent, using an EX Special Attack or Ultimate grants a further 20% Basic Attack DMG for 25s. Repeated triggers refresh the duration."
+  },
+  {
+    "id": "moonlight-lullaby",
+    "name": "月光骑士颂",
+    "image": "",
+    "nameEn": "月光骑士颂 (CN)",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "能量自动回复+20%。",
+    "setDescription4pc": "装备者为[支援]角色时，发动[强化特殊技]或[终结技]会使全队角色造成的伤害提升18%，持续25秒，重复触发时刷新持续时间，同名被动效果之间不可叠加。",
+    "setDescription2pcEn": "Energy Regen +20%.",
+    "setDescription4pcEn": "When equipped by a Support agent, using an EX Special Attack or Ultimate increases all squad members' DMG by 18% for 25s. Repeated triggers refresh the duration. Identical passive effects do not stack."
+  },
+  {
+    "id": "bunny-in-wonderland",
+    "name": "雪兔梦游仙境",
+    "image": "",
+    "nameEn": "雪兔梦游仙境 (CN)",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "general",
+    "characters": [],
+    "setDescription2pc": "生命值+10%。",
+    "setDescription4pc": "[防护]角色装备时：装备者发动[强化特殊技]或队伍中任意队友发动[招架支援]、[回避支援]时，全队角色造成伤害提升6%，最多叠加3层，持续25秒，层数逐层衰减，获得或者衰减时刷新持续时间，同名被动效果之间不可叠加。",
+    "setDescription2pcEn": "HP +10%.",
+    "setDescription4pcEn": "When equipped by a Defense agent: using an EX Special Attack, or any teammate using a Defensive Assist or Evasive Assist, increases all squad members' DMG by 6%, up to 3 stacks for 25s. Stacks expire one at a time; gaining or losing a stack refreshes the duration. Identical passive effects do not stack."
+  },
+  {
+    "id": "notes-from-the-chained",
+    "name": "囚徒手记",
+    "image": "",
+    "nameEn": "囚徒手记 (CN)",
+    "pieces": 4,
+    "bestFor": [],
+    "element": null,
+    "category": "elemental",
+    "characters": [],
+    "setDescription2pc": "冰属性伤害+10%。",
+    "setDescription4pc": "装备者触发[异放]时，装备者异常精通提升48点，持续30秒；重复触发时刷新持续时间；装备者触发[冻结]效果时，装备者造成的所有属性异常伤害、[紊乱]伤害提升16%，持续30秒，重复触发时刷新持续时间。",
+    "setDescription2pcEn": "Ice DMG +10%.",
+    "setDescription4pcEn": "When the equipper triggers Abloom (异放), gain 48 Anomaly Proficiency for 30s. When the equipper applies Freeze, all Attribute Anomaly DMG and Disorder DMG dealt by the equipper increase by 16% for 30s. Repeated triggers refresh the respective duration."
+  }
+]

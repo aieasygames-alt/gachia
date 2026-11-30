@@ -1,0 +1,48 @@
+/_next/static/*
+  Cache-Control: public,max-age=31536000,immutable
+
+/data/zzz/raw-characters.json
+  Cache-Control: no-store
+/data/zzz/raw-weapons.json
+  Cache-Control: no-store
+/data/zzz/raw-drive-discs.json
+  Cache-Control: no-store
+/data/zzz/raw-guides.json
+  Cache-Control: no-store
+/data/zzz/raw-redeem-codes.json
+  Cache-Control: no-store
+
+/data/wuwa/raw-guides.json
+  Cache-Control: no-store
+
+/data/wuwa/raw-characters.json
+  Cache-Control: no-store
+/data/wuwa/raw-weapons.json
+  Cache-Control: no-store
+/data-client/tier-list-wuwa.json
+  Cache-Control: no-store
+
+/data/wuwa/raw-character-profiles.json
+  Cache-Control: no-store
+
+/data/endfield/raw-guides.json
+  Cache-Control: no-store
+
+/data/endfield/raw-weapons.json
+  Cache-Control: no-store
+
+/data/hi3/raw-guides.json
+  Cache-Control: no-store
+
+/data/hi3/raw-characters.json
+  Cache-Control: no-store
+/data/hi3/raw-astral-ops.json
+  Cache-Control: no-store
+/data/hi3/raw-weapons.json
+  Cache-Control: no-store
+
+/data/hi3/raw-stigma-sets.json
+  Cache-Control: no-store
+
+/data/hi3/raw-materials.json
+  Cache-Control: no-store

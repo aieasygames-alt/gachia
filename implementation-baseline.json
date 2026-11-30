@@ -1,0 +1,10 @@
+{
+  "source": "/Users/robert/Library/Application Support/GachiaCMS/operations/petit-planet-v2-20261129/site-release",
+  "baselineVersion": "3469a188-5ce2-45eb-afa6-4e56950e804c",
+  "mainSourceFiles": 3513,
+  "additionalSources": [
+    "apps/game-petit-planet",
+    "apps/router"
+  ],
+  "originalCheckout": "/Users/robert/Documents/gachia"
+}

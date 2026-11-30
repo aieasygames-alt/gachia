@@ -1,0 +1,31 @@
+[
+  {
+    "id": "senadina",
+    "name": "希娜狄雅",
+    "role": "命运之轮队伍协同者",
+    "nameEn": "Senadina",
+    "nameJa": "セナディナ",
+    "roleEn": "Wheel of Destiny Astral Ring support",
+    "roleJa": "Wheel of Destiny編成向けAstralOp（英語名参照）",
+    "status": "available",
+    "description": "9.0 新增协同者希娜狄雅（Senadina），面向命运之轮队伍；星环爆发期间可协同攻击、牵引敌人并造成火焰元素伤害。9.1 新增「十条命的游戏」效果：仅当时序之律者担任队长时，提高时序之律者的火焰元素伤害和全伤害，并提高队伍初始星之环能级。此处不提供未核实倍率，也不代表当前补给开放。",
+    "descriptionEn": "Senadina is an AstralOp introduced in v9.0 for Wheel of Destiny teams. During Stellar Outburst she performs synergy attacks, gathers enemies and deals Fire DMG. In v9.1, A Game with Ten Lives gained an effect only when Herrscher of Time is the leader: it boosts Herrscher of Time’s Fire DMG and Total DMG and increases the team’s initial Astral Ring Intensity. No unverified multipliers or current Supply availability are implied.",
+    "descriptionJa": "Ver.9.0で登場したAstralOp・Senadina。Wheel of Destiny編成向けで、Stellar Outburst中に連携攻撃、敵の牽引、炎ダメージを行います。Ver.9.1ではA Game with Ten Livesに、Herrscher of Timeがリーダーの場合のみ、同キャラの炎ダメージ・全ダメージとチームの初期Astral Ring Intensityを高める効果が追加されました。名称は英語版告知を参照し、日本語公式表記・倍率・現在の補給は未確認です。",
+    "releaseVersion": "9.0"
+  },
+  {
+    "id": "vita",
+    "name": "薇塔",
+    "nameEn": "Vita (CN AstralOp)",
+    "nameJa": "薇塔（中国版協同者）",
+    "description": "国服9.2新增S级协同者薇塔，推荐无存之仪队伍。星环爆发时协同攻击牵引敌人、造成冰冻元素伤害并提高敌人受到的伤害；仅由「孑遗千星」担任队长开启星环爆发时，额外释放造成雷电元素伤害的特殊星环强袭。无存之仪激活后的增益及星环盈余的后续效果需满足公告条件，不补造倍率。国服30级解锁协同补给，公告窗口至2027年1月8日12:00，至多60次必得；前60次每10次返装备卡×2、至多12张，取得薇塔的养成奖励另有装备卡×2。领取与累计资格以国服客户端为准，不套用Global或日本服。",
+    "descriptionEn": "CN v9.2 introduces Vita as an S-rank AstralOp recommended for 无存之仪 teams. Stellar Outburst triggers synergy attacks that gather enemies, deal Ice DMG and increase damage taken. Only when 孑遗千星 leads and activates Stellar Outburst does she perform a special Astral Ring attack dealing extra Lightning DMG. Further buffs require the notice’s conditions; multipliers are not supplied. CN level-30 Supply is announced until January 8, 2027 at 12:00, with a 60-pull guarantee. Within the first 60 pulls, each 10 returns 2 Equipment Supply Cards, up to 12; obtaining Vita has a separate 2-card growth reward. Check CN account eligibility. This is not a Global or JP schedule; Chinese terms are retained where official localized labels were not checked.",
+    "descriptionJa": "中国版9.2で登場するS級協同者「薇塔」。無存之儀向けで、星環爆発時に敵を牽引し、氷ダメージと被ダメージ増加を与えます。「孑遺千星」がリーダーとして星環爆発を発動した場合のみ、雷ダメージの特殊攻撃が追加されます。追加強化には告知条件があり、倍率は未確認です。中国版Lv.30からの協同補給は2027年1月8日12:00までと告知され、最大60回で確定。最初の60回では10回ごとに装備補給カード2枚、最大12枚。薇塔獲得の育成報酬2枚は別条件です。中国版アカウントの資格を確認し、Global・日本版の日程として使用しないでください。日本語正式名称は未確認です。",
+    "releaseVersion": "9.2",
+    "status": "officially-announced",
+    "sourceImage": "/images/hi3/astral-ops/vita-cn-9-2.png",
+    "role": "无存之仪队伍协同者",
+    "roleEn": "CN 无存之仪 AstralOp support",
+    "roleJa": "中国版「無存之儀」向け協同者"
+  }
+]

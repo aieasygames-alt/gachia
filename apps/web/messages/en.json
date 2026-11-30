@@ -1,0 +1,68 @@
+{
+  "site": {
+    "title": "Gachia",
+    "description": "Your ultimate anime open-world game database"
+  },
+  "nav": {
+    "home": "Home",
+    "characters": "Characters",
+    "weapons": "Weapons",
+    "items": "Items",
+    "tierList": "Tier List",
+    "calculator": "Calculator",
+    "map": "Map",
+    "guides": "Guides",
+    "news": "News",
+    "compare": "Compare",
+    "search": "Search",
+    "language": "Language"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "noData": "No data available",
+    "filter": "Filter",
+    "sort": "Sort",
+    "reset": "Reset",
+    "all": "All",
+    "rarity": "Rarity",
+    "element": "Element",
+    "weaponType": "Weapon Type",
+    "version": "Version",
+    "updatedAt": "Updated at"
+  },
+  "guides": {
+    "allCategories": "All Categories",
+    "search": "Search guides",
+    "readMore": "Read more",
+    "publishedOn": "Published on {date}",
+    "tableOfContents": "Table of Contents",
+    "faq": "FAQ",
+    "relatedGuides": "Related Guides",
+    "backToGuides": "Back to Guides",
+    "noGuides": "No guides available",
+    "guideCount": "{count} guides"
+  },
+  "homepage": {
+    "heroTitle": "Your Ultimate Anime Open-World Game Database",
+    "heroSubtitle": "Covering Genshin Impact, Honkai: Star Rail, Wuthering Waves, Neverness to Everness, Zenless Zone Zero, Guihuan, Ananta, Arknights: Endfield, and Sea of Remnants — character guides, weapon databases, build recommendations, tier lists, and more.",
+    "statsCharacters": "247+ Characters",
+    "statsWeapons": "384+ Weapons",
+    "statsGuides": "87+ Guides",
+    "statsGames": "9 Games",
+    "statsGamesLabel": "Games",
+    "featuredTitle": "Featured Characters",
+    "aboutTitle": "About Gachia",
+    "aboutDescription": "Gachia is a comprehensive database platform for anime open-world game players, providing accurate, complete, and easy-to-use game data. We cover Genshin Impact, Honkai: Star Rail, Wuthering Waves, Neverness to Everness (NTE), Zenless Zone Zero (ZZZ), Guihuan, Ananta, Arknights: Endfield, and Sea of Remnants. Our tools include character databases, weapon encyclopedias, artifact and relic recommendations, build guides, team composition simulators, tier lists, damage calculators, and interactive maps. Whether you're a new player or a seasoned guide author, Gachia helps you find the game data and optimal builds you need."
+  },
+  "gameHomepage": {
+    "featuredTitle": "Featured Characters",
+    "guidesTitle": "Popular Guides",
+    "aboutTitle": "About This Game",
+    "quickNavTitle": "Quick Navigation"
+  },
+  "footer": {
+    "disclaimer": "Gachia is an unofficial reference site. Sources, version scope and review status require page-by-page checks; unverified content is not official confirmation. Asset rights remain with their respective holders.",
+    "copyright": "© {year} Gachia. All rights reserved."
+  }
+}

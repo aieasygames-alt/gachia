@@ -1,0 +1,68 @@
+{
+  "site": {
+    "title": "Gachia",
+    "description": "一站式二次元开放世界游戏数据库"
+  },
+  "nav": {
+    "home": "首页",
+    "characters": "角色图鉴",
+    "weapons": "武器",
+    "items": "材料道具",
+    "tierList": "节奏榜",
+    "calculator": "计算器",
+    "map": "地图",
+    "guides": "攻略百科",
+    "news": "资讯",
+    "compare": "对比",
+    "search": "搜索",
+    "language": "语言"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "出错了",
+    "noData": "暂无数据",
+    "filter": "筛选",
+    "sort": "排序",
+    "reset": "重置",
+    "all": "全部",
+    "rarity": "稀有度",
+    "element": "元素",
+    "weaponType": "武器类型",
+    "version": "版本",
+    "updatedAt": "更新于"
+  },
+  "guides": {
+    "allCategories": "全部分类",
+    "search": "搜索攻略",
+    "readMore": "阅读全文",
+    "publishedOn": "发布于 {date}",
+    "tableOfContents": "目录",
+    "faq": "常见问题",
+    "relatedGuides": "相关攻略",
+    "backToGuides": "返回攻略列表",
+    "noGuides": "暂无攻略",
+    "guideCount": "共 {count} 篇攻略"
+  },
+  "homepage": {
+    "heroTitle": "一站式二次元开放世界游戏数据库",
+    "heroSubtitle": "覆盖原神、崩坏：星穹铁道、鸣潮、异环、绝区零、归环、无限大、明日方舟：终末地、遗忘之海等热门游戏的角色图鉴、武器数据、配装推荐、节奏榜与攻略百科。",
+    "statsCharacters": "247+ 角色",
+    "statsWeapons": "384+ 武器",
+    "statsGuides": "87+ 攻略",
+    "statsGames": "9 款游戏",
+    "statsGamesLabel": "游戏",
+    "featuredTitle": "热门角色",
+    "aboutTitle": "关于 Gachia",
+    "aboutDescription": "Gachia 是一个面向二次元开放世界游戏玩家的综合数据库平台，致力于提供准确、全面、易用的游戏数据查询服务。我们覆盖原神、崩坏：星穹铁道、鸣潮、异环（Neverness to Everness）、绝区零、归环、无限大、明日方舟：终末地、遗忘之海等多款热门游戏，提供角色图鉴、武器数据库、圣遗物/遗器推荐、配装方案、配队模拟、节奏榜、伤害计算器、交互地图等实用工具。无论你是新手玩家还是资深攻略研究者，Gachia 都能帮助你快速查找所需的游戏数据与最优配装方案。"
+  },
+  "gameHomepage": {
+    "featuredTitle": "热门角色",
+    "guidesTitle": "精选攻略",
+    "aboutTitle": "游戏简介",
+    "quickNavTitle": "快速导航"
+  },
+  "footer": {
+    "disclaimer": "Gachia 是非官方资料站。内容来源、适用版本与核验状态需逐页核对；未核实内容不代表官方确认。素材权利归各自权利人所有。",
+    "copyright": "© {year} Gachia. All rights reserved."
+  }
+}

@@ -1,0 +1,397 @@
+[
+  {
+    "id": "download",
+    "title": "伊莫下载、上线时间与平台指南",
+    "titleEn": "Aniimo Download, Release Date & Platforms",
+    "category": "download",
+    "categoryZh": "下载配置",
+    "categoryEn": "Download",
+    "summary": "S1「逐风启程」现已全平台上线。下载伊莫时，优先使用官方网站和各平台官方商店；不同地区的商店可见性、账号、区服与活动条件仍应以当前客户端和官方公告为准。不要使用 APK 镜像、转载安装包或来源不明的下载按钮。",
+    "summaryEn": "S1 is live across platforms. Use Aniimo's official site and platform stores as the safest download routes, and confirm regional storefront visibility, account, server, and event conditions in the live client and official notices. Avoid APK mirrors and reposted installers.",
+    "content": "## 如何安全下载伊莫\n\nS1「逐风启程」已全平台上线。下载伊莫时，优先从 Aniimo 官方网站、Steam、Epic Games Store、Xbox、PlayStation、Google Play 或 App Store 等官方入口进入。不同平台会显示不同的安装、关注或更新入口，账号、区服与活动资格应以当前客户端和官方公告为准。\n\n不要点击 APK 镜像、转载安装包、网盘安装器或来源不明的“高速下载”按钮。即使某个地区暂时看不到商店页面，也应先通过官方网站确认入口，不要改用非官方分发包。\n\n## 上线节点如何理解\n\nPC、主机与云游戏的首个上线节点为 2026 年 9 月 16 日；iOS 与 Android 的上线节点为 2026 年 9 月 23 日。这两个日期现在是历史发售里程碑，而不是仍在等待的倒计时。当前更值得核对的是所选平台的商店可见性、账号登录、区服、跨平台规则与活动条件。\n\n## 安装后检查\n\n安装后先确认发布商与开发团队信息是否和官方页面一致，使用准备长期游玩的账号体系，并把预注册奖励、活动奖励和兑换码分开看。奖励可能通过账号系统、活动页或游戏内入口发放，不能因为出现奖励描述就假定存在可输入代码。\n\n- 官方入口：从官网或平台商店进入，不从镜像站下载。\n- 当前核验：确认商店版本、账号、区服和活动条件。\n- 奖励区分：预注册、活动与兑换码不是同一种领取方式。",
+    "contentEn": "## Download Aniimo safely\n\nS1 is live across platforms. Start from the official Aniimo website, Steam, Epic Games Store, Xbox, PlayStation, Google Play, or the App Store. Each platform can expose a different install, follow, or update action; confirm account, server, and event eligibility in the live client and official notices.\n\nAvoid APK mirrors, reposted installers, cloud-drive packages, and unknown fast-download buttons. If a regional storefront is not visible, verify the route through the official site rather than switching to an unofficial distribution package.\n\n## Understand the launch milestones\n\nPC, console, and cloud first opened on September 16, 2026. iOS and Android opened on September 23, 2026. These are historical release milestones, not active countdowns. The useful current checks are storefront availability for your region, account sign-in, server choice, cross-platform rules, and active event conditions.\n\n## After installation\n\nConfirm that publisher and developer information matches the official listing and use the account ecosystem you intend to keep. Keep pre-registration rewards, event rewards, and redeem codes separate: a reward description does not establish that an enterable code exists.\n\n- Official routes: Use the website or platform store, never a mirror.\n- Current checks: Confirm store build, account, server, and event requirements.\n- Reward boundaries: Pre-registration, events, and redeem codes are separate claim methods.",
+    "tags": [
+      "download",
+      "platforms",
+      "release"
+    ],
+    "faq": [
+      {
+        "question": "Where can I pre-register for Aniimo?",
+        "questionZh": "在哪里预约伊莫？",
+        "answer": "Use the official Aniimo website and official store pages such as Google Play when available in your region.",
+        "answerZh": "优先使用 Aniimo 官方网站和所在地区可见的官方商店页面，例如 Google Play、App Store、Steam 或主机商店。",
+        "questionJa": "アニモはどこで事前登録できますか？",
+        "answerJa": "アニモ（Aniimo）公式サイトと、地域で表示されている Google Play、App Store、Steam、各コンソールストアなどの公式ページを使ってください。"
+      },
+      {
+        "question": "What platforms is Aniimo launching on?",
+        "questionZh": "Aniimo 会在哪些平台上线？",
+        "answer": "Official news lists PC and consoles on September 16, 2026, and mobile on September 23, 2026.",
+        "answerZh": "官方信息显示 PC 与主机版本在 2026 年 9 月 16 日上线，移动端在 2026 年 9 月 23 日上线。",
+        "questionJa": "Aniimo はどの平台で配信されますか？",
+        "answerJa": "公式情報では、PC・コンソール版が 2026 年 9 月 16 日、モバイル版が 2026 年 9 月 23 日に配信予定です。"
+      }
+    ],
+    "updatedAt": "2026-09-30",
+    "titleJa": "アニモ ダウンロード・配信日・対応プラットフォーム",
+    "summaryJa": "S1は全プラットフォームで配信中です。Aniimoは公式サイトと各プラットフォームの公式ストアから入手し、地域別のストア表示、アカウント、サーバー、イベント条件は現行クライアントと公式告知で確認してください。非公式 APK や転載インストーラーは避けましょう。",
+    "contentJa": "## Aniimoを安全にダウンロードする方法\n\nS1は全プラットフォームで配信中です。Aniimoは公式サイト、Steam、Epic Games Store、Xbox、PlayStation、Google Play、App Storeなどの公式導線から入手してください。プラットフォームごとにインストール、フォロー、更新の表示は異なり、アカウント、サーバー、イベント参加条件は現行クライアントと公式告知で確認します。\n\n非公式 APK、転載インストーラー、クラウドドライブ配布、出所不明の高速ダウンロードボタンは避けてください。地域でストアが見えない場合も、非公式配布へ移らず公式サイトで導線を確認します。\n\n## 配信の節目\n\nPC・コンソール・クラウドは 2026 年 9 月 16 日、iOS・Android は 2026 年 9 月 23 日に開始しました。これらは現在は過去の配信節目であり、カウントダウンではありません。現在確認すべきなのは、地域のストア表示、ログイン、サーバー、クロスプラットフォーム規則、開催中イベントです。\n\n## インストール後の確認\n\n配信元と開発元が公式情報と一致すること、継続して使うアカウントであることを確認します。事前登録報酬、イベント報酬、交換コードは別扱いです。報酬の説明だけで入力可能なコードがあるとは限りません。\n\n- 公式導線：公式サイトまたは各ストアを使い、ミラーは使わない。\n- 現在の確認：ストア版、アカウント、サーバー、イベント条件を確認。\n- 報酬区分：事前登録、イベント、交換コードは別の受け取り方法です。",
+    "currentVersion": "Aniimo S1 live across platforms; verify store, account, server, and event conditions in the current client"
+  },
+  {
+    "id": "release-date",
+    "title": "伊莫上线时间与全球发售日",
+    "titleEn": "Aniimo Release Date",
+    "category": "release",
+    "categoryZh": "发售日期",
+    "categoryEn": "Release",
+    "summary": "伊莫（Aniimo）已全平台上线：PC、主机与云游戏于 2026 年 9 月 16 日开放，iOS 与 Android 于 2026 年 9 月 23 日开放。两个日期现作为历史发售节点保留；当前账号、区服、活动和商店状态以客户端及官方公告为准。",
+    "summaryEn": "Aniimo is live across platforms: PC, console, and cloud opened on September 16, 2026, followed by iOS and Android on September 23, 2026. These are historical launch milestones; current account, server, event, and store status should follow the live client and official notices.",
+    "content": "## 伊莫全球上线时间摘要\n\n伊莫（Aniimo）已全平台上线。PC、主机与云游戏于 2026 年 9 月 16 日开放，iOS 与 Android 于 2026 年 9 月 23 日开放。两个日期保留为历史发售节点，分别对应 PC/主机/云游戏与移动端商店入口。\n\n## 当前仍需核验什么？\n\nPawprint Studio 开发、免费开放世界 RPG 定位、生物捕捉、Aniipod、Twine、Homeland、实时挑战和区域探索等属于已公开的核心系统。当前服务器条件、地区商店可见性、完整刷新点、数值平衡与活动规则，应以现行客户端和官方公告为准。\n\n## 如何维护这个时间页面\n\n发售日期页面优先引用官方公开信息、官方商店、官网新闻与官方 Wiki。旧测试日期、封闭测试时间和预注册里程碑仅作为历史节点展示，不与当前上线状态混淆。\n\n- PC、主机与云游戏：2026 年 9 月 16 日开放。\n- 移动端：2026 年 9 月 23 日开放。\n- 当前状态：账号、区服、活动与商店情况以客户端和官方公告为准。",
+    "contentEn": "## Aniimo global release milestones\n\nAniimo is live across platforms. PC, console, and cloud opened on September 16, 2026, followed by iOS and Android on September 23, 2026. These dates are retained as historical launch milestones for Steam, Epic Games Store, Xbox, PlayStation, Google Play, and App Store discovery.\n\n## What still needs live verification?\n\nThe developer, free-to-play creature-catching open-world RPG positioning, and systems such as Aniipods, Twine, Homeland, real-time challenges, and regional exploration are public information. Current server conditions, region-specific store availability, complete spawn tables, balance values, and active-event rules should follow the live client and official notices.\n\n## How this release tracker is maintained\n\nThis page prioritizes official public sources, including official storefronts, news posts, and the Aniimo Wiki. Older test dates and pre-registration milestones remain historical context rather than current availability claims.\n\n- PC, console, and cloud: Opened September 16, 2026.\n- Mobile: Opened September 23, 2026.\n- Current status: Check the live client and official notices for account, server, and event conditions.",
+    "tags": [
+      "release",
+      "launch",
+      "platforms"
+    ],
+    "faq": [
+      {
+        "question": "What is Aniimo?",
+        "questionZh": "伊莫是什么游戏？",
+        "answer": "Aniimo is a free-to-play creature-catching open-world RPG set on Idyll, developed by Pawprint Studio.",
+        "answerZh": "伊莫（Aniimo）是 Pawprint Studio 开发的免费开放世界生物收集 RPG，舞台是 Idyll。",
+        "questionJa": "アニモはどんなゲームですか？",
+        "answerJa": "アニモ（Aniimo）は Pawprint Studio が開発する基本プレイ無料のオープンワールド生物収集 RPG で、舞台は Idyll です。"
+      },
+      {
+        "question": "When does Aniimo launch?",
+        "questionZh": "伊莫什么时候上线？",
+        "answer": "Official site news lists PC and console launch for September 16, 2026, with mobile launch on September 23, 2026.",
+        "answerZh": "官方信息显示 PC 与主机版本为 2026 年 9 月 16 日，移动端为 2026 年 9 月 23 日。",
+        "questionJa": "アニモはいつ配信されますか？",
+        "answerJa": "公式情報では PC・コンソール版が 2026 年 9 月 16 日、モバイル版が 2026 年 9 月 23 日に予定されています。"
+      },
+      {
+        "question": "What is Twine in Aniimo?",
+        "questionZh": "Aniimo 的 Twine 是什么？",
+        "answer": "Twine lets players become collected Aniimo and use their skills for puzzles, battles, traversal and exploration.",
+        "answerZh": "Twine 允许玩家与已收集的 Aniimo 连接，借用它们的能力解决谜题、战斗、移动和探索。",
+        "questionJa": "Aniimo の Twine とは何ですか？",
+        "answerJa": "Twine は集めた Aniimo とつながり、その能力をパズル、戦闘、移動、探索に使う仕組みです。"
+      }
+    ],
+    "updatedAt": "2026-09-30",
+    "titleJa": "アニモ 配信日・グローバルリリース情報",
+    "summaryJa": "Aniimoは全プラットフォームで配信中です。PC・コンソール・クラウドは 2026 年 9 月 16 日、iOS・Android は 2026 年 9 月 23 日に開始しました。両日は過去の配信節目として残し、現在のアカウント、サーバー、イベント、ストア状況は現行クライアントと公式告知を基準にします。",
+    "contentJa": "## Aniimoのグローバル配信節目\n\nAniimoは全プラットフォームで配信中です。PC・コンソール・クラウドは 2026 年 9 月 16 日、iOS・Android は 2026 年 9 月 23 日に開始しました。Steam、Epic Games Store、Xbox、PlayStation、Google Play、App Storeにおける発見導線の歴史的な節目として、これらの日付を保持します。\n\n## 現行版で確認が必要な項目\n\n開発元、基本プレイ無料の生物収集オープンワールド RPG という位置付け、Aniipod、Twine、Homeland、リアルタイムチャレンジ、地域探索は公開情報です。現在のサーバー条件、地域別ストア表示、完全な出現表、数値バランス、開催中イベント規則は現行クライアントと公式告知を基準にします。\n\n## このページの更新方針\n\n公式ストア、ニュース、Aniimo Wikiを含む公式公開情報を優先します。過去のテスト日程と事前登録の節目は、現在の配信可否ではなく履歴として扱います。\n\n- PC・コンソール・クラウド：2026 年 9 月 16 日に開始。\n- モバイル：2026 年 9 月 23 日に開始。\n- 現在の状態：アカウント、サーバー、イベント条件は現行クライアントと公式告知で確認。"
+  },
+  {
+    "id": "codes-rewards",
+    "title": "伊莫兑换码与上线奖励追踪",
+    "titleEn": "Aniimo Codes: No Confirmed Public Codes & Launch Rewards",
+    "category": "codes",
+    "categoryZh": "兑换码与奖励",
+    "categoryEn": "Codes",
+    "summary": "目前本站尚未确认任何公开可兑换的伊莫兑换码。S1 已全平台上线，但预注册奖励、里程碑奖励和上线活动奖励仍应与可输入代码分开标记，并以当前客户端与官方公告核验。",
+    "summaryEn": "No public Aniimo redeem code is confirmed. S1 is live across platforms, but pre-registration rewards, milestone rewards, and launch event rewards must remain separate from enterable codes and be verified in the live client and official notices.",
+    "content": "## 现在有伊莫兑换码吗？\n\n目前本站尚未确认任何公开可兑换的伊莫兑换码。玩家搜索“codes”时，最容易混淆预注册奖励、里程碑奖励、上线活动奖励和真正的兑换码。前几类奖励可能自动发放或通过活动页面领取，不一定需要输入字符串。\n\n在官方渠道发布兑换码、游戏内出现兑换入口，或官网提供兑换页面之前，不应把截图转载、社区传言或未知来源列表标成有效代码。\n\n## 如何验证伊莫兑换码\n\n有效兑换码应能追溯到官方新闻、官方社媒、平台活动、直播活动或游戏内兑换界面。上线后，理想的兑换码页面应包含代码、奖励内容、地区限制、平台限制、过期时间、兑换步骤和最后测试时间。\n\n## 已确认的奖励\n\n目前可追踪的奖励包括 Glimmer、Aniipod Ultra、Companion Promise 头像框、Sunlit Meadow 外观、Prismana Aniimo 自选以及神秘 Susuta 蛋。这些适合放在奖励追踪里，但在没有兑换字符串前，不应写成“可用兑换码”。\n\n- 兑换码：暂无本站确认的公开兑换码。\n- 预约奖励：与兑换码分开展示，避免误导玩家。\n- 验证规则：只有官方发布或游戏内可兑换后才标为有效。",
+    "contentEn": "## Are there Aniimo codes right now?\n\nNo public Aniimo redeem code is confirmed on this site yet. That distinction matters for search users because pre-registration rewards, milestone rewards and launch event gifts are real rewards, but they are not necessarily typed into a code redemption box. Until an official channel publishes a redeemable string or the game client exposes a redemption flow, code claims should stay in watchlist status.\n\n## How to verify an Aniimo code\n\nA code should be checked against official news, verified social posts, platform campaigns, launch livestreams or the in-game redemption screen. If a code is shared only through reposted screenshots or unsourced lists, it should not be marked active. Once launch begins, the best code page experience will include the code, reward, region, platform restrictions, expiration date, redemption steps and a last-tested timestamp.\n\n## Rewards that are confirmed\n\nConfirmed rewards currently include pre-registration and milestone items such as Glimmer, Aniipod Ultra, the Companion Promise avatar frame, the Sunlit Meadow outfit, a Prismana Aniimo choice and a mysterious Susuta egg. These belong on the rewards tracker even when there is no active redeem code.\n\n- Redeem codes: No public redeem code is confirmed here yet. Keep code claims separate from official pre-registration rewards.\n- Reward milestones: Milestone rewards are confirmed through official launch and pre-registration pages, even when they are not typed as redeem codes.\n- Verification rule: A code should only be marked active after it appears on an official channel or can be redeemed in-game.",
+    "tags": [
+      "codes",
+      "rewards",
+      "pre-registration"
+    ],
+    "faq": [
+      {
+        "question": "Are there official Aniimo codes?",
+        "questionZh": "Aniimo 有官方兑换码吗？",
+        "answer": "No public redeem code is confirmed here yet. This page separates redeem codes from official milestone rewards.",
+        "answerZh": "目前本站尚未确认公开可兑换的 伊莫兑换码。本页会把兑换码和官方里程碑奖励分开记录。",
+        "questionJa": "Aniimo に公式交換コードはありますか？",
+        "answerJa": "現時点で、このサイトでは公開済みの交換コードを確認していません。交換コードと公式マイルストーン報酬は分けて掲載します。"
+      },
+      {
+        "question": "What are the official pre-registration rewards?",
+        "questionZh": "伊莫官方预注册奖励有哪些？",
+        "answer": "Official rewards include Glimmer, Aniipod Ultra, Companion Promise avatar frame, Sunlit Meadow outfit, a Prismana Aniimo choice and a Susuta egg.",
+        "answerZh": "已公开奖励包括 Glimmer、Aniipod Ultra、Companion Promise 头像框、Sunlit Meadow 外观、Prismana Aniimo 自选和 Susuta 蛋。",
+        "questionJa": "Aniimo の事前登録報酬は何ですか？",
+        "answerJa": "Glimmer、Aniipod Ultra、Companion Promise アバターフレーム、Sunlit Meadow 衣装、Prismana Aniimo 選択報酬、Susuta 卵などが公開されています。"
+      }
+    ],
+    "updatedAt": "2026-09-30",
+    "currentVersion": "Aniimo post-launch reward watchlist; no confirmed public redeem code",
+    "serpTitle": {
+      "en": "Aniimo Codes: No Confirmed Public Codes & Launch Rewards",
+      "zh": "伊莫兑换码：暂无已确认公开码与上线奖励",
+      "ja": "アニモコード：確認済み公開コードなし・リリース報酬"
+    },
+    "serpDescription": {
+      "en": "No public Aniimo redeem code is confirmed. Track official launch rewards, pre-registration milestones, and the official redemption flow separately from unverified code lists.",
+      "zh": "暂无已确认的公开伊莫兑换码。预注册、里程碑和上线奖励与可输入代码分开追踪，只有官方公告或游戏内入口可核验后才标为有效。",
+      "ja": "確認済みの公開アニモ交換コードはありません。事前登録、マイルストーン、リリース報酬は未確認コードと分け、公式告知またはゲーム内で確認後に有効扱いにします。"
+    },
+    "quickFacts": {
+      "en": [
+        "Current answer: no public Aniimo redeem code is confirmed.",
+        "Pre-registration and milestone rewards are not automatically redeemable code strings.",
+        "Treat a code as active only after it appears in an official notice or can be redeemed in the live client."
+      ],
+      "zh": [
+        "当前结论：暂无已确认的公开伊莫兑换码。",
+        "预注册与里程碑奖励不等于可输入的兑换字符串。",
+        "只有官方公告或游戏内可兑换后，才将代码标为有效。"
+      ],
+      "ja": [
+        "現在の結論：確認済みの公開アニモ交換コードはありません。",
+        "事前登録・マイルストーン報酬は、入力できる交換文字列とは別です。",
+        "公式告知またはゲーム内で交換できた場合のみ、有効として扱います。"
+      ]
+    },
+    "titleJa": "Aniimo 交換コード・リリース報酬まとめ",
+    "summaryJa": "現時点で、このサイトでは公開済みの Aniimo 交換コードを確認していません。事前登録報酬、マイルストーン報酬、リリースイベント報酬は実在する報酬ですが、必ずしもコード入力で受け取るとは限りません。公式が交換文字列を公開するか、ゲーム内に交換導線が出るまでは、コード情報は確認待ちとして扱います。",
+    "contentJa": "## 現在 Aniimo の交換コードはありますか？\n\n現時点で、このサイトでは公開済みの Aniimo 交換コードを確認していません。「codes」と検索するユーザーは、事前登録報酬、マイルストーン報酬、リリースイベント報酬、本当の交換コードを混同しやすいです。前者は自動配布やイベントページ受け取りの場合があり、文字列入力が不要なこともあります。\n\n公式チャンネルがコードを公開する、ゲーム内に交換画面が出る、または公式サイトに交換ページが用意されるまでは、転載画像や出所不明のリストを有効コードとして扱わない方針です。\n\n## Aniimo コードの確認方法\n\n有効なコードは、公式ニュース、公式 SNS、プラットフォームキャンペーン、配信イベント、またはゲーム内交換画面にたどれる必要があります。配信後は、コード、報酬、地域制限、プラットフォーム制限、有効期限、交換手順、最終確認時刻をまとめるのが理想です。\n\n## 確認済みの報酬\n\n現在追跡している報酬には、Glimmer、Aniipod Ultra、Companion Promise アバターフレーム、Sunlit Meadow 衣装、Prismana Aniimo 選択報酬、謎の Susuta 卵があります。これらは報酬トラッカーに載せられますが、交換文字列がない限り「使用可能コード」とは表記しません。\n\n- 交換コード：現時点で確認済みの公開コードはありません。\n- 事前登録報酬：コードとは別枠で整理します。\n- 確認ルール：公式公開またはゲーム内交換確認後に有効扱いにします。"
+  },
+  {
+    "id": "beginner-guide",
+    "title": "Aniimo 新手入门指南",
+    "titleEn": "Aniimo Beginner Guide: Public Systems, Launch-Day Checks & First Steps",
+    "category": "beginner",
+    "categoryZh": "新手指南",
+    "categoryEn": "Beginner",
+    "summary": "Aniimo 的前期重点是理解捕捉、Twine、环境遭遇、Egg Heist 和 Homeland。玩家会用 Aniipod 捕捉 Aniimo，通过陷阱和时机提高成功率，再借助 Twine 使用已收集 Aniimo 的能力完成战斗、移动和解谜。PC/主机上线后仍以官方公开机制和实机核验为准，具体数值、刷新点与移动端差异继续等待补充。",
+    "summaryEn": "Aniimo beginner guide to catching with Aniipods, Twine, exploration, Egg Heist, and Homeland. Use the live client for exact routes, spawns, unlocks, and progression conditions.",
+    "content": "## 生物捕捉\n\nAniimo 的核心循环之一是用 Aniipod 捕捉 Aniimo。已公开信息显示，捕捉不只是丢道具，还会涉及遭遇行为、陷阱、时机和环境条件。新手应先熟悉不同 Aniimo 的行动习惯，再判断是否需要等待天气、时间或区域条件。\n\n## Twine\n\nTwine 让玩家与已收集的 Aniimo 连接，借用它们的能力解决谜题、参与战斗、穿越地形或开启探索路线。它不只是外观变身，更像是把生物能力变成地图和战斗工具。\n\n## 环境遭遇\n\n部分 Aniimo 可能与地区、天气、自然现象和时间段相关。上线初期不要把预告片或单次实测当成最终刷新表，优先记录“在哪个地区出现过”“是否和天气有关”“是否需要特定 Twine 能力”。\n\n## Egg Heist\n\nEgg Heist 被描述为三人队伍参与的 PVEVP 模式，玩家会在 Lost Isles 中搜索、遭遇和战斗。它可能是上线后最需要实测的模式之一，因为路线、奖励和对抗强度都需要玩家验证。\n\n## Homeland 与 RV\n\nPathfinder 拥有个人 RV 与 Homeland，可种植作物、布置装饰，并与 Aniimo 互动。对休闲玩家来说，这部分可能和收集图鉴同样重要。\n\n- 图鉴状态：本站目前追踪 89 个公开 Aniimo 条目。\n- 地图状态：六个公开区域已接入地图与攻略入口。\n- 维护重点：上线后优先补充刷新点、天气条件、Twine 用途和截图。",
+    "contentEn": "## Creature catching\n\nPlayers catch Aniimo with Aniipods, set traps, and time catches around encounter behavior.\n\n## Twine\n\nPlayers can Twine with collected Aniimo, essentially becoming them to use skills for puzzles, battles and traversal.\n\n## Environment-based encounters\n\nUnique Aniimo can appear according to environment, weather, phenomena and time of day.\n\n## Egg Heist\n\nEgg Heist is described as a PVEVP mode where three-player teams search and battle in the Lost Isles.\n\n## Homeland and RV\n\nPathfinders have a personal RV and Homeland where they can plant crops, build decorations and interact with Aniimo.\n\n- Aniimo index: The database currently tracks all 89 public Aniimo entries discoverable from the official Wiki probe page. Entries with incomplete element, role or stage data remain labeled as watchlist fields.\n- Map index: Six public world regions are connected to guide pages with official artwork and representative Aniimo.\n- Maintenance: New official Wiki and site updates should flow into the changelog before pages are refreshed.",
+    "currentVersion": "Aniimo S1 live systems reference; verify routes, spawns, and progression in the current client",
+    "serpTitle": {
+      "en": "Aniimo Beginner Guide: Catching, Twine, Exploration & Launch Checks",
+      "zh": "伊莫新手指南：捕捉、Twine、探索与上线核验",
+      "ja": "アニモ初心者ガイド：捕獲、Twine、探索、配信後確認"
+    },
+    "serpDescription": {
+      "en": "Start Aniimo with public catching, Twine, exploration, and reward fundamentals. Verify live routes, spawn conditions, and progression rules after launch instead of relying on preview claims.",
+      "zh": "从捕捉、Twine、探索和奖励基础开始了解伊莫；上线后请核验实际路线、出没条件和成长规则，不把预览信息当作最终攻略。",
+      "ja": "捕獲、Twine、探索、報酬の基本からアニモを始めます。プレビュー情報を最終攻略とせず、配信後にルート、出現、進行規則を確認してください。"
+    },
+    "quickFacts": {
+      "en": [
+        "Use public systems to plan your first session; exact spawn routes and progression unlocks need live verification.",
+        "Start with official download or store pages, then confirm account, server, and reward rules before claiming anything.",
+        "Keep pre-registration rewards separate from redeem-code claims until an official redemption flow appears."
+      ],
+      "zh": [
+        "先用公开系统规划首日体验；精确出没路线和解锁条件需以上线实测为准。",
+        "先从官网或商店入口开始，领奖前核对账号、区服和奖励规则。",
+        "官方兑换入口出现前，请把预注册奖励与兑换码分开看。"
+      ],
+      "ja": [
+        "公開システムで初日を計画し、正確な出現ルートと解放条件は配信後に確認します。",
+        "公式サイトまたはストアから始め、報酬前にアカウント、サーバー、規則を確認します。",
+        "公式交換導線が出るまで、事前登録報酬とコードを分けて扱います。"
+      ]
+    },
+    "tags": [
+      "beginner",
+      "twine",
+      "aniipod",
+      "homeland"
+    ],
+    "faq": [
+      {
+        "question": "What is Aniimo?",
+        "questionZh": "Aniimo 是什么？",
+        "answer": "Aniimo is a free-to-play creature-catching open-world RPG set on Idyll, developed by Pawprint Studio.",
+        "answerZh": "Aniimo 是 Pawprint Studio 开发的免费开放世界生物收集 RPG，玩家会探索 Idyll、捕捉 Aniimo 并使用它们的能力。",
+        "questionJa": "Aniimo はどんなゲームですか？",
+        "answerJa": "Aniimo は Pawprint Studio が開発する基本プレイ無料のオープンワールド生物収集 RPG で、Idyll を探索し Aniimo を集めて能力を使います。"
+      },
+      {
+        "question": "When does Aniimo launch?",
+        "questionZh": "Aniimo 什么时候上线？",
+        "answer": "Official site news lists PC and console launch for September 16, 2026, with mobile launch on September 23, 2026.",
+        "answerZh": "官方信息显示 PC 与主机版本为 2026 年 9 月 16 日，移动端为 2026 年 9 月 23 日。",
+        "questionJa": "Aniimo はいつ配信されますか？",
+        "answerJa": "公式情報では PC・コンソール版が 2026 年 9 月 16 日、モバイル版が 2026 年 9 月 23 日に予定されています。"
+      },
+      {
+        "question": "What is Twine in Aniimo?",
+        "questionZh": "Twine 有什么用？",
+        "answer": "Twine lets players become collected Aniimo and use their skills for puzzles, battles, traversal and exploration.",
+        "answerZh": "Twine 可以让玩家借用已收集 Aniimo 的能力，用于解谜、战斗、移动和探索。",
+        "questionJa": "Twine は何に使いますか？",
+        "answerJa": "Twine は集めた Aniimo の能力を借り、謎解き、戦闘、移動、探索に使う仕組みです。"
+      }
+    ],
+    "updatedAt": "2026-09-30",
+    "titleJa": "Aniimo 初心者ガイド",
+    "summaryJa": "Aniimoの序盤では、捕獲、Twine、環境遭遇、Egg Heist、Homelandを理解することが重要です。Aniipodで捕獲し、集めたAniimoの能力を戦闘、移動、謎解きに使います。正確な数値、出現地点、解放条件は現行クライアントで確認してください。",
+    "contentJa": "## 生物の捕獲\n\nAniimoの中核ループの一つは、Aniipodを使った捕獲です。捕獲には行動パターン、罠、タイミング、環境条件が関係するため、まず各Aniimoの挙動を確認し、天候、時間帯、地域条件を現行クライアントで記録します。\n\n## Twine\n\nTwineは集めたAniimoとつながり、その能力をパズル、戦闘、移動、探索に使う仕組みです。見た目の変身だけでなく、生物の能力をマップ攻略と戦闘の道具として扱います。\n\n## 環境による遭遇\n\n一部のAniimoは地域、天候、自然現象、時間帯に関係する可能性があります。PVや単発の遭遇を最終出現表として扱わず、地域、条件、必要なTwine能力を現行版で確認してください。\n\n## Egg Heist\n\nEgg Heistは3人チームでLost Islesを探索し、遭遇と戦闘を行うPVEVPモードです。ルート、報酬、対抗要素は現行クライアントと公式告知で確認します。\n\n## Homeland と RV\n\nPathfinderには個人用RVとHomelandがあり、作物栽培、装飾、Aniimoとの交流ができます。\n\n- 図鑑状態：このサイトでは現在89体の公開Aniimoを追跡しています。\n- マップ状態：6つの公開地域をマップとガイド導線に接続済み。\n- 更新重点：出現地点、天候条件、Twine用途、スクリーンショットを現行版に合わせて補います。"
+  },
+  {
+    "id": "s1-new-player-route",
+    "title": "《伊莫》S1 新手开荒路线：首日解锁、捉宠、飞行与资源优先级",
+    "titleEn": "Aniimo S1 New Player Route: First-Day Unlocks, Catching, Flight, and Resources",
+    "titleJa": "Aniimo S1 初心者ルート：初日の解放、捕獲、飛行、資源優先度",
+    "category": "beginner",
+    "categoryZh": "新手指南",
+    "categoryEn": "Beginner",
+    "summary": "面向 S1「逐风启程」的首日路线：先推进主线和功能解锁，再建立捉宠、探索、家园与活动之间的资源顺序。具体等级门槛和奖励以当前客户端为准。",
+    "summaryEn": "A first-day route for S1, prioritizing story unlocks before creature catching, exploration, Homeland tasks, and events. Exact requirements and rewards must be checked in the live client.",
+    "summaryJa": "S1 向けの初日ルートです。まずメイン進行と機能解放を進め、捕獲、探索、ホームランド、イベントの順序を整えます。条件と報酬は現行クライアントで確認してください。",
+    "content": "## 首日先做什么\n\n先以主线和系统引导为主，记录地图、捕捉、研究、家园和活动功能的实际解锁条件。不要为了追赶一张路线图而跳过会开启传送、移动、捕捉或奖励入口的教学。\n\n## 捉宠和资源的顺序\n\n前期优先保留能够稳定推进探索和战斗的伊莫组合，再为图鉴、虹光或收藏目标投入时间。活动赠送高稀有伊莫时，仍应保留自然捕捉、研究和图鉴进度的长期价值；先确认它是否补足当前队伍，再决定培养材料的投入。\n\n## 探索、飞行与活动\n\n飞行和区域移动相关功能解锁后，再回访此前受地形限制的路线。活动页面应先看结束时间、领取条件、账号与区服范围；限时奖励不要只看展示图或社区转述。\n\n## 每日记录模板\n\n- 今天解锁了哪些功能，以及对应主线节点。\n- 当前队伍缺什么：移动能力、元素应对、生存还是捕捉效率。\n- 哪些资源是活动限时，哪些可通过探索稳定补充。\n- 遇到异常时，先查官方已知问题和维护公告，再改变画质或重复任务。\n\n本页不提供固定等级、坐标或数值结论；这些信息会随客户端验证逐步补充。",
+    "contentEn": "## First-day priority\n\nFollow story and system tutorials first, recording the actual unlock conditions for map, catching, research, Homeland, and events. Do not skip tutorials that unlock travel, movement, catching, or reward routes merely to follow a route list.\n\n## Catching and resources\n\nBuild a reliable exploration and combat roster before committing to index, Rainbow, or collection goals. Event-gifted high-rarity Aniimo do not remove the long-term value of natural catching, research, and index progress. Confirm whether a gift fills a real team gap before spending materials.\n\n## Exploration, flight, and events\n\nRevisit terrain-gated paths after flight or regional movement systems unlock. Check an event's end time, claim requirements, and account/server scope before acting on a reward.\n\n## Daily log\n\n- Record unlocked systems and their story gates.\n- Identify the current team gap: traversal, element coverage, survival, or catching efficiency.\n- Separate limited event resources from reliably farmable exploration resources.\n- Check official known issues and maintenance notices before changing settings or retrying a blocked task.",
+    "tags": [
+      "S1",
+      "new player",
+      "starter",
+      "catching",
+      "flight",
+      "resources"
+    ],
+    "faq": [
+      {
+        "question": "What should I prioritize on my first day in Aniimo?",
+        "questionZh": "伊莫首日优先做什么？",
+        "questionJa": "Aniimo の初日は何を優先すべきですか？",
+        "answer": "Prioritize story and system unlocks, then build a reliable exploration and combat roster before investing heavily in collection goals.",
+        "answerZh": "优先推进主线和功能解锁，再建立能稳定探索和战斗的队伍，最后才重投入图鉴或收藏目标。",
+        "answerJa": "メイン進行と機能解放を優先し、安定した探索・戦闘編成を作ってから図鑑や収集に大きく投資します。"
+      }
+    ],
+    "updatedAt": "2026-09-30"
+  },
+  {
+    "id": "rainbow-aniimo-guide",
+    "title": "《伊莫》虹光伊莫指南：选择、获取、研究进度与限时活动核验",
+    "titleEn": "Aniimo Rainbow Guide: Choice, Acquisition, Research Progress, and Limited Events",
+    "titleJa": "Aniimo 虹光ガイド：選択、入手、研究進行、期間限定イベントの確認",
+    "category": "collection",
+    "categoryZh": "收集与养成",
+    "categoryEn": "Collection & Progression",
+    "summary": "整理虹光伊莫的选择与研究需求：把自选、活动奖励、自然捕捉、研究记录分开处理，避免将外观处理或旧攻略误算为新的图鉴进度。",
+    "summaryEn": "A Rainbow Aniimo guide that separates selectors, event rewards, natural catches, and research records so cosmetic treatment or old advice is not mistaken for new index progress.",
+    "summaryJa": "虹光の自選、イベント報酬、自然捕獲、研究記録を分けて整理し、外観処理や古い攻略を新しい図鑑進行と誤認しないためのガイドです。",
+    "content": "## 先确认目标\n\n虹光目标通常同时涉及队伍补强、图鉴/研究、外观收藏和限时活动。领取自选前先写清目标：是补足当前探索和战斗需求，还是完成研究条件；不要因为短期热度把所有材料投入同一个收藏目标。\n\n## 自选与自然获取不是同一条进度\n\n活动自选、赠送伊莫、自然捕捉和后续外观处理可能在研究系统中以不同条件计入。提交研究前，直接查看当前客户端的计数、品种和来源提示；不要假定“已有伊莫做外观变化”一定等价于获得一个新种类。\n\n## 限时活动核验\n\n对限时虹光，按“活动页结束时间、前置任务、领取位置、账号/区服范围、是否需要重新登录”五项逐条确认。若社区攻略与客户端描述不一致，以当前活动页和官方公告为准。\n\n## 选择顺序\n\n1. 先补当前稳定队伍缺口。\n2. 再判断是否满足研究或图鉴条件。\n3. 最后考虑纯收藏目标与重复培养。\n\n这样可以避免赠送与捕捉之间互相削弱价值，也能让活动奖励服务于长期探索目标。",
+    "contentEn": "## Confirm the goal first\n\nA Rainbow goal can serve team strength, index/research, appearance collection, or a limited event. Before using a selector, decide which one matters; do not commit every material to a short-lived collection target.\n\n## Selectors and natural catches are different progress\n\nSelectors, gifted Aniimo, natural catches, and later cosmetic treatment may count differently in research. Check the live client's count, species, and source requirement before submitting research. Do not assume an appearance change on an owned Aniimo always equals a new species.\n\n## Verify limited events\n\nCheck the end time, prerequisite, claim location, account/server scope, and whether a relog is required. When a community guide conflicts with the client, use the live event page and official notice.\n\n## Choice order\n\n1. Fill a stable roster gap.\n2. Check research or index requirements.\n3. Consider pure collection and duplicate investment last.",
+    "tags": [
+      "rainbow",
+      "虹光",
+      "research",
+      "event",
+      "collection"
+    ],
+    "faq": [
+      {
+        "question": "Does changing an existing Aniimo into a Rainbow form always count as a new research entry?",
+        "questionZh": "已有伊莫做虹光变化一定算新的研究进度吗？",
+        "questionJa": "所持Aniimoを虹光化すると必ず新しい研究進行になりますか？",
+        "answer": "Do not assume so. Check the live research counter and source rules because acquisition and cosmetic changes can be recorded differently.",
+        "answerZh": "不能默认算。请查看当前客户端的研究计数与来源规则，获得方式和外观变化可能按不同条件记录。",
+        "answerJa": "必ずしもそうではありません。入手方法と外観変化は別条件で記録される場合があるため、現行クライアントの研究カウンターと規則を確認してください。"
+      }
+    ],
+    "updatedAt": "2026-09-30"
+  },
+  {
+    "id": "homeland-resource-guide",
+    "title": "《伊莫》家园与房车资源路线：升级、生产、伊莫需求与减负安排",
+    "titleEn": "Aniimo Homeland and RV Resources: Upgrades, Production, Needs, and Lower-Friction Planning",
+    "titleJa": "Aniimo ホームランドとRV資源ルート：強化、生産、Aniimoの需要、負担を抑える計画",
+    "category": "progression",
+    "categoryZh": "养成攻略",
+    "categoryEn": "Progression",
+    "summary": "将家园升级、生产与伊莫需求放进同一份资源清单：先处理当前任务与明确产出，不把所有材料和时间都压在家园循环上。",
+    "summaryEn": "A Homeland resource route that puts upgrades, production, and Aniimo needs in one checklist: serve current tasks and clear outputs first instead of letting every material and session become a home loop.",
+    "summaryJa": "ホームランド強化、生産、Aniimoの需要を一つの資源リストにまとめます。すべての素材と時間をホーム循環に寄せず、現在の任務と明確な産出を優先します。",
+    "content": "## 10月16日周更新与家园赛季\n\n[官方周更新](https://www.yimo.com/newslist/detail/100043)确认月露萝卜、盈月椒变异概率与产物盈月值提升，未公布倍率不填。10月21日04:00开放第三阶段「丰收集会」，举办或参与可获奖励；公告未注明时区，不自行换算。100辉石补偿要求1.1更新前注册，领取截止日未注明。更新后重启客户端。\n\n## 家园的定位\n\n家园应支持探索与养成，而不是与主线、捕捉和活动争抢所有资源。每次升级前先确认它会解锁什么：当前任务前置、稳定资源产出、移动/探索便利，还是纯装饰。\n\n## 资源投入顺序\n\n1. 主线和活动明确要求的材料。\n2. 能稳定改善当前队伍或探索效率的生产设施。\n3. 伊莫照料与日常消耗中会阻断派遣或生产的缺口。\n4. 纯装饰、低频材料和暂时没有用途的重复产出。\n\n## 减少重复劳动\n\n把每日处理拆成短清单：领取已完成产出、补一次真正短缺的材料、确认伊莫需求、再回到主线或探索。若某一生产链没有当前消耗去向，不必为了“全开”占用时间和资源。\n\n## 版本更新后的检查\n\n家园配方、产出、需求和解锁条件可能调整。每次版本更新后先检查当前客户端说明与官方公告，再沿用旧路线；将异常方块、进入家园失败或领奖异常单列为问题追踪，不要用反复消耗资源的方式绕过。",
+    "contentEn": "## October 16 weekly update\n\nThe [official notice](https://www.yimo.com/newslist/detail/100043) increases mutation chances and seasonal output values for two crops, without a stated multiplier. The third-phase gathering opens October 21 at 04:00; no timezone is specified. Hosting or joining earns rewards. The 100-currency compensation requires registration before v1.1; no claim deadline is given. Restart the client for resources.\n\n## Homeland's job\n\nHomeland should support exploration and progression rather than compete with story, catching, and events for every resource. Before upgrading, identify whether it unlocks a current quest requirement, reliable output, traversal convenience, or cosmetics only.\n\n## Resource order\n\n1. Materials explicitly required by story or events.\n2. Facilities that reliably improve the current roster or exploration efficiency.\n3. Aniimo care and daily shortages that block dispatch or production.\n4. Cosmetics, low-frequency materials, and duplicate outputs with no current use.\n\n## Reduce repetition\n\nUse a short daily loop: claim completed output, fill one real shortage, check Aniimo needs, then return to story or exploration. Do not consume time and materials merely to unlock every facility when an output has no use.\n\n## Recheck after updates\n\nRecipes, output, needs, and gates can change. Check the current client and official notes after each update before reusing an old route.",
+    "tags": [
+      "homeland",
+      "RV",
+      "home",
+      "resources",
+      "progression"
+    ],
+    "faq": [
+      {
+        "question": "Should I prioritize every Homeland upgrade before exploration?",
+        "questionZh": "要先把家园全部升级完再探索吗？",
+        "questionJa": "探索前にホームランドをすべて強化すべきですか？",
+        "answer": "No. Prioritize upgrades that solve a current requirement or produce something you will immediately use, then return to story and exploration.",
+        "answerZh": "不需要。优先当前任务需要或马上会消耗的产出，再回到主线和探索。",
+        "answerJa": "いいえ。現在の任務を解決する強化や、すぐ使う産出を優先してから、メイン進行と探索に戻りましょう。"
+      }
+    ],
+    "updatedAt": "2026-10-18",
+    "contentJa": "## 10月16日週次更新\n\n[公式告知](https://www.yimo.com/newslist/detail/100043)で2種の作物の変異確率・生産物盈月値を増加。倍率は未公開。第3段階集会は10月21日04:00、タイムゾーン未記載。開催・参加で報酬。補償100は1.1更新前登録が条件で締切未記載。リソース取得には再起動。\n\n## October 16 weekly update\n\nThe [official notice](https://www.yimo.com/newslist/detail/100043) increases mutation chances and seasonal output values for two crops, without a stated multiplier. The third-phase gathering opens October 21 at 04:00; no timezone is specified. Hosting or joining earns rewards. The 100-currency compensation requires registration before v1.1; no claim deadline is given. Restart the client for resources.\n\n## Homeland's job\n\nHomeland should support exploration and progression rather than compete with story, catching, and events for every resource. Before upgrading, identify whether it unlocks a current quest requirement, reliable output, traversal convenience, or cosmetics only.\n\n## Resource order\n\n1. Materials explicitly required by story or events.\n2. Facilities that reliably improve the current roster or exploration efficiency.\n3. Aniimo care and daily shortages that block dispatch or production.\n4. Cosmetics, low-frequency materials, and duplicate outputs with no current use.\n\n## Reduce repetition\n\nUse a short daily loop: claim completed output, fill one real shortage, check Aniimo needs, then return to story or exploration. Do not consume time and materials merely to unlock every facility when an output has no use.\n\n## Recheck after updates\n\nRecipes, output, needs, and gates can change. Check the current client and official notes after each update before reusing an old route."
+  },
+  {
+    "id": "map-regions",
+    "title": "Aniimo 地图与区域指南",
+    "titleEn": "Aniimo Map Guide: Public Regions, Creature Leads & Launch Checks",
+    "category": "map",
+    "categoryZh": "地图与区域",
+    "categoryEn": "Map",
+    "summary": "Aniimo 地图指南把已公开区域整理成可搜索、可继续扩展的路线页面。S1 全平台上线后，优先核验公共区域、代表 Aniimo、玩法机制、刷新点、天气、时间段、Twine 能力和路线截图，并区分客户端实测与待验证内容。",
+    "summaryEn": "Aniimo map coverage organizes public regions into searchable, expandable route pages. With S1 live across platforms, verify regions, creature leads, mechanics, spawns, weather, time windows, Twine abilities, and route screenshots while separating live-client checks from open items.",
+    "content": "## Aniimo 地图指南如何使用\n\nAniimo 地图指南把已公开区域整理成可搜索的路线页面。每个区域会连接官方场景、代表 Aniimo、相关机制和验证备注。上线后玩家通常会先搜索某个 Aniimo，再需要知道它可能在哪个区域、是否有天气或时间条件、是否与进化线相关。\n\n## 上线后哪些内容会变化？\n\n准确刷新点、时间段、天气条件、移动限制和 Twine 能力要求，都需要等玩家进入正式版本后验证。当前地图页不把预览画面当成最终坐标表，而是先区分“已公开区域名”和“仍待实测路线”。\n\n## 地图后续升级重点\n\n上线后，最有价值的地图升级会是坐标、路线截图、天气筛选、时间筛选、Twine 能力要求，以及从区域页到相关 Aniimo 图鉴页的内链。这样既方便玩家查路线，也方便搜索引擎理解地点、属性、定位和进化线的关系。\n\n- Mistwoods：枯枝与雾气中的森林区域，可追踪 Emberpup、Iris、Leafy。\n- Echoback Landing：围绕搁浅巨型 Aniimo 与歌声线索的区域。\n- Sea of Flowers：花海与香氛村落，适合连接花系和飞行类 Aniimo。\n- Blitzwood：雷电现象明显，是电系 Aniimo 路线的重点。\n- Nimbus Fields：草地、云层与开放移动路线相关。\n- Forest of Falling Stars：与 Celestis、Stellarys、Susuta 等稀有条目相关。",
+    "contentEn": "## How the Aniimo map guide works\n\nThe Aniimo map guide organizes known public regions into search-friendly route pages. Each region connects official scenery, representative Aniimo, mechanics, and verification notes. With S1 live, the map acts as a hub from a creature query to a region, route condition, or related evolution line without presenting preview material as a final coordinate table.\n\n## What needs live verification?\n\nExact spawn points, time windows, weather requirements, traversal locks, and Twine requirements must be verified in the current client. The guide separates public region names and confirmed mechanics from route details that still need repeatable in-game checks.\n\n## Current map improvements\n\nPrioritize coordinates, route screenshots, weather and time filters, required Twine abilities, and internal links from regions to related Aniimo pages. This makes the relationship among locations, elements, roles, and evolution lines useful to players and understandable to search crawlers.\n\n- Mistwoods: An off-key singing echoes among withered twigs, while swamp mists and glimmer fruits guide lost travelers.\n- Echoback Landing: A stranded giant Aniimo waits away from the sea, with answers hidden in the enchanting Echoback singing.\n- Sea of Flowers: Endless flowers paint the landscape, surrounding a perfume village that has lived beside Aniimo for generations.\n- Blitzwood: Thunder drawn by Bolties carves scorched furrows through grassy slopes as electric sparks crackle in the woods.\n- Nimbus Fields: Soft clouds caress thick grassland, where field Aniimo move through open routes and sky-adjacent paths.\n- Forest of Falling Stars: Upstream from the forest, Celestises glide among starine trees like tiny shooting stars.",
+    "tags": [
+      "map",
+      "regions",
+      "locations"
+    ],
+    "faq": [
+      {
+        "question": "How many Aniimo names are listed?",
+        "questionZh": "本站列出了多少个 Aniimo 名称？",
+        "answer": "This site currently tracks 89 public Aniimo names discoverable from the official Aniimo Wiki probe page.",
+        "answerZh": "本站目前追踪 89 个可从官方 Aniimo Wiki 探测页发现的公开 Aniimo 名称。",
+        "questionJa": "このサイトには何体の Aniimo が掲載されていますか？",
+        "answerJa": "現在、公式 Aniimo Wiki の公開情報から確認できる 89 体の Aniimo 名称を追跡しています。"
+      },
+      {
+        "question": "Are elements and roles official?",
+        "questionZh": "Aniimo 的属性和定位都是官方的吗？",
+        "answer": "Confirmed entries use official Wiki element, role and stage labels. Newly synced index-only entries keep unknown fields labeled until verified.",
+        "answerZh": "已确认条目使用官方 Wiki 的属性、定位和阶段标签；仅同步索引的条目会继续标为待验证。",
+        "questionJa": "Aniimo の属性や役割は公式情報ですか？",
+        "answerJa": "確認済みの項目は公式 Wiki の属性、役割、段階ラベルを使用します。索引のみ同期した項目は確認待ちとして扱います。"
+      }
+    ],
+    "updatedAt": "2026-09-30",
+    "currentVersion": "Aniimo S1 live public-region reference; coordinates and spawns require current-client verification",
+    "serpTitle": {
+      "en": "Aniimo Map Guide: Public Regions, Creature Leads & Launch Checks",
+      "zh": "伊莫地图指南：已公开区域、精灵线索与上线核验",
+      "ja": "アニモマップガイド：公開地域・生物の手掛かり・配信後確認"
+    },
+    "serpDescription": {
+      "en": "Explore public Aniimo regions and creature leads. This is not a marker-by-marker interactive map; exact coordinates, filters, weather, and spawn rules need live-game verification.",
+      "zh": "查看伊莫已公开区域与精灵线索。本页不是逐点位互动地图；精确坐标、筛选器、天气和出没规则需以上线后的游戏内信息核验。",
+      "ja": "公開済みアニモ地域と生物の手掛かりを確認。本ページはピン単位のインタラクティブマップではなく、座標、フィルター、天候、出現規則は配信後に確認します。"
+    },
+    "quickFacts": {
+      "en": [
+        "This page is a public-region guide, not a marker-by-marker interactive map.",
+        "Use it to connect a region with a representative creature and a verification note.",
+        "Exact coordinates, weather, time windows, and spawn rules need live-game confirmation."
+      ],
+      "zh": [
+        "本页是公开区域指南，不是逐点位互动地图。",
+        "可用它连接区域、代表精灵与待核验信息。",
+        "精确坐标、天气、时间窗口和出没规则需以上线实测为准。"
+      ],
+      "ja": [
+        "本ページは公開地域ガイドで、ピン単位のインタラクティブマップではありません。",
+        "地域、代表生物、確認待ち情報をつなげて確認できます。",
+        "座標、天候、時間帯、出現規則は配信後の実機確認が必要です。"
+      ]
+    },
+    "titleJa": "Aniimo マップ・地域ガイド",
+    "summaryJa": "Aniimoのマップガイドでは、公開済み地域を検索しやすく、後から拡張しやすいルートページとして整理します。S1配信中の現在は、地域、代表Aniimo、機構、出現地点、天候、時間帯、Twine能力、ルート画像を現行クライアントで確認し、確認済み情報と未確認項目を分けます。",
+    "contentJa": "## Aniimoマップガイドの使い方\n\nAniimoのマップガイドは、公開済み地域を検索しやすいルートページとして整理します。各地域では公式風景、代表的なAniimo、関連システム、確認メモをまとめます。S1配信中の現在は、特定のAniimoから地域、ルート条件、進化ラインへつなぎつつ、プレビュー情報を最終座標表として扱わないことが重要です。\n\n## 現行版で確認が必要な項目\n\n正確な出現地点、時間帯、天候条件、移動制限、必要なTwine能力は現行クライアントで確認します。公開済み地域名と確認済み機構を、再現可能な実機確認が必要なルート詳細から分けて掲載します。\n\n## 現在のマップ更新方針\n\n座標、ルート画像、天候・時間帯フィルター、必要なTwine能力、地域ページから関連Aniimo図鑑への内部リンクを優先します。これにより、地域、属性、役割、進化ラインの関係をプレイヤーと検索エンジンの両方が把握しやすくなります。\n\n- Mistwoods：枯れ枝と霧に包まれた森林地域。Emberpup、Iris、Leafy を追跡。\n- Echoback Landing：座礁した巨大 Aniimo と歌声の手がかりがある地域。\n- Sea of Flowers：花畑と香りの村を中心にした地域。\n- Blitzwood：雷の現象が強く、電気系 Aniimo の導線に重要。\n- Nimbus Fields：草地、雲、開けた移動ルートに関係。\n- Forest of Falling Stars：Celestis、Stellarys、Susuta など希少な項目と関係。"
+  }
+]

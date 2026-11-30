@@ -1,0 +1,102 @@
+[
+  {
+    "code": "3.3_LIVESTREAM_PENDING",
+    "region": "global",
+    "reward": "历史前瞻占位记录，不是真实兑换码，已停止展示。",
+    "source": "official-watchlist",
+    "status": "archived",
+    "rewardEn": "Archived preview placeholder, not a redeemable code.",
+    "expiresAt": "watchlist",
+    "revealedAt": "2026-10-08"
+  },
+  {
+    "code": "FLINTWORKS",
+    "reward": "3.2 特别节目直播码，奖励以官方兑换结果为准",
+    "rewardEn": "v3.2 special program livestream code. Rewards follow the official redemption result.",
+    "status": "expired",
+    "expiresAt": "2026-08-29T23:59:59+08:00",
+    "source": "2026-08-28 v3.2 special program",
+    "region": "global",
+    "revealedAt": "2026-08-28"
+  },
+  {
+    "code": "ZZZCUTENESS",
+    "region": "global",
+    "reward": "待复核：缺少2026年11月27日有效性及奖励证据；历史记录：音擎能源模块x1、丁尼x20000",
+    "source": "permanent",
+    "status": "watchlist",
+    "rewardEn": "Needs verification as of November 27, 2026; historical reward record: W-Engine Energy Module x1, Denny x20,000",
+    "expiresAt": "",
+    "revealedAt": "2024-07-04"
+  },
+  {
+    "code": "ZZZGIGO",
+    "region": "global",
+    "reward": "待复核：缺少2026年11月27日有效性及奖励证据；历史记录：音擎能源模块x1、高级调查员记录x1、丁尼x15000",
+    "source": "permanent",
+    "status": "watchlist",
+    "rewardEn": "Needs verification as of November 27, 2026; historical reward record: W-Engine Energy Module x1, Senior Investigator Log x1, Denny x15,000",
+    "expiresAt": "",
+    "revealedAt": "2024-07-04"
+  },
+  {
+    "code": "ZENLESSGIFT",
+    "region": "global",
+    "reward": "待复核：缺少2026年11月27日有效性及奖励证据；历史记录：菲林x50、正式调查员记录x2、音擎能源补给x3、邦布算法模块x1",
+    "source": "permanent",
+    "status": "watchlist",
+    "rewardEn": "Needs verification as of November 27, 2026; historical reward record: Polychrome x50, Official Investigator Log x2, W-Engine Power Supply x3, Bangboo Algorithm Module x1",
+    "expiresAt": "",
+    "revealedAt": "2024-07-04"
+  },
+  {
+    "code": "AODDEBUT",
+    "region": "global",
+    "reward": "待复核：缺少2026年11月27日有效性及奖励证据；历史记录：菲林x30、高级调查员记录x3、丁尼x6666",
+    "source": "event",
+    "status": "watchlist",
+    "rewardEn": "Needs verification as of November 27, 2026; historical reward record: Polychrome x30, Senior Investigator Log x3, Denny x6,666",
+    "expiresAt": "",
+    "revealedAt": "2025-11-01"
+  },
+  {
+    "code": "ZZZ26DELUSION",
+    "region": "global",
+    "reward": "待复核：缺少2026年11月27日有效性及奖励证据；历史记录：菲林x60、丁尼x6666",
+    "source": "event",
+    "status": "watchlist",
+    "rewardEn": "Needs verification as of November 27, 2026; historical reward record: Polychrome x60, Denny x6,666",
+    "expiresAt": "",
+    "revealedAt": "2026-01-15"
+  },
+  {
+    "code": "ZZZCREATOR26",
+    "region": "global",
+    "reward": "待复核：缺少2026年11月27日有效性及奖励证据；历史记录：高级调查员记录x2、音擎能源模块x3、丁尼x10000",
+    "source": "event",
+    "status": "watchlist",
+    "rewardEn": "Needs verification as of November 27, 2026; historical reward record: Senior Investigator Log x2, W-Engine Energy Module x3, Denny x10,000",
+    "expiresAt": "",
+    "revealedAt": "2026-02-01"
+  },
+  {
+    "code": "ZZZANGELS",
+    "region": "global",
+    "reward": "待复核：缺少2026年11月27日有效性及奖励证据；历史记录：菲林x50",
+    "source": "event",
+    "status": "watchlist",
+    "rewardEn": "Needs verification as of November 27, 2026; historical reward record: Polychrome x50",
+    "expiresAt": "",
+    "revealedAt": "2026-03-01"
+  },
+  {
+    "code": "ZHAOISFREE",
+    "region": "global",
+    "reward": "待复核：缺少2026年11月27日有效性及奖励证据；历史记录：菲林x50",
+    "source": "event",
+    "status": "watchlist",
+    "rewardEn": "Needs verification as of November 27, 2026; historical reward record: Polychrome x50",
+    "expiresAt": "",
+    "revealedAt": "2026-03-06"
+  }
+]

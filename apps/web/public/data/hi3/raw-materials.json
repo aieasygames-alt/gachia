@@ -1,0 +1,46 @@
+[
+  {
+    "id": "source-prism",
+    "name": "根源棱镜",
+    "type": "装备锻造材料",
+    "nameEn": "Source Prism",
+    "nameJa": "根源棱镜（中国版名称）",
+    "rarity": 0,
+    "source": "国服官方名称为「根源棱镜」，Global英文公告称Source Prism；本站旧称「源晶」已更正，原资料地址保留。国服9.0「泣之哲人」与9.2「星空的谱乐师」推荐圣痕的公告配方均为每件根源棱镜×2、以太燃素×600；不是整套价格，也不能套用为武器或所有圣痕的成本。9.2公告将根源棱镜列为剧情、主题活动等奖励，但不证明所有活动当前均可领取；具体阶段、资格、库存和其他配方以国服客户端为准。9.0活动来源只作历史参考。",
+    "sourceEn": "The CN official name is 根源棱镜; Global English notices use Source Prism. This corrects the site’s old Chinese label 源晶 while retaining the URL. CN v9.0 泣之哲人 and v9.2 星空的谱乐师 recommended-stigma notices each specify 2 Source Prisms plus 600 Ether Fuel per piece, not per full set or as a weapon/all-stigmata cost. The CN v9.2 notice lists Prisms among story and featured-event rewards; it does not establish that every reward is currently claimable. Verify stages, eligibility, inventory and other recipes in the CN client. V9.0 event sources are historical; this is not a Global/JP schedule.",
+    "sourceJa": "中国版公式名は「根源棱镜」、Global英語告知はSource Prismです。旧中国語ラベル「源晶」を修正し、URLは維持します。中国版9.0「泣之哲人」と9.2「星空的谱乐师」の推奨聖痕は、1部位ごとに根源棱镜2個と以太燃素600個。全セット、武器、全聖痕共通の費用ではありません。9.2告知はストーリーやテーマイベントの報酬に掲載していますが、全報酬の現在の受取可否は示しません。段階・資格・所持数・他の配方は中国版ゲーム内で確認し、9.0イベントは履歴として扱います。日本版の日程・正式訳名は未確認です。"
+  },
+  {
+    "id": "honkai-shard",
+    "name": "三分结晶",
+    "type": "装备材料",
+    "nameEn": "Honkai Shard",
+    "nameJa": "三分结晶（中国版名称）",
+    "rarity": 0,
+    "source": "国服正式名为「三分结晶」，Global英文9.0公告对应Honkai Shard；本站旧中文名「崩坏结晶」已更正，原URL保留。国服9.0「舰舰与许愿树秘闻」及「飞向瓯夏」邀请赛公告将其列为活动奖励，这是历史来源记录，不能据此判断现在还能领取。公告未给出本材料的稳定刷取点、每日产量、完整兑换比例或武器升级所需数量；应按对应区服客户端核对实际用途、来源、库存与配方。根源棱镜与以太燃素的圣痕单件配方不等于三分结晶的兑换或武器成本。日本服正式名和星级尚未核验。",
+    "sourceEn": "The official CN name is 三分结晶, corresponding to Honkai Shard in Global English v9.0. The old Chinese label 崩坏结晶 is corrected; the URL stays. CN v9.0 Captain’s Wishing Tree Secrets and Flying to Oxia Invitation Contest notices list it among event rewards. These are historical sources, not proof of a current claim. The notices do not verify a repeatable farming location, daily yield, full conversion ratio or weapon upgrade quantities. Check actual uses, sources, inventory and recipes in the relevant server’s client. The Source Prism/Ether Fuel per-piece stigma recipe does not establish a Shard conversion or weapon cost. Official JP name and star count remain unverified.",
+    "sourceJa": "中国版正式名は「三分结晶」、Global英語9.0ではHonkai Shardです。旧中国語名「崩坏结晶」を修正し、URLを維持します。中国9.0「舰舰与许愿树秘闻」と「飞向瓯夏」招待大会の告知でイベント報酬に記載されていますが、過去の入手記録であり、現在の受取可否は示しません。周回先・1日の獲得数・全交換比率・武器強化の必要数は告知で未確認。用途・入手・所持数・配方は対象サーバーのゲーム内で確認してください。根源棱镜と以太燃素の聖痕1部位の配方から、本素材の交換比率や武器費用は推定できません。日本版正式名と星数は未確認です。"
+  },
+  {
+    "id": "ether-fuel",
+    "name": "以太燃素",
+    "type": "装备锻造材料",
+    "nameEn": "Ether Fuel",
+    "nameJa": "以太燃素（中国版名称）",
+    "rarity": 0,
+    "source": "国服9.2「星空的谱乐师」（威廉·赫歇尔）圣痕直接锻造每件需以太燃素×600、根源棱镜×2；国服9.0「泣之哲人」公告也采用这一单件配方，属于对应套装的记录。先核对已有部位和自选箱再补缺件，不能将600燃素当作整套、覆羽终端本体或超限武器的锻造成本，也不能推广为所有圣痕配方。公告没有给出稳定刷取位置、每日产量或完整兑换表，本条不补造；实际来源、数量与配方以对应区服客户端为准。",
+    "sourceEn": "Direct forging of one CN v9.2 星空的谱乐师 (威廉·赫歇尔) stigma costs 600 Ether Fuel and 2 Source Prisms. CN v9.0 泣之哲人 has the same documented per-piece recipe; these are set-specific records. Check owned pieces and the selector before forging gaps. The 600 Fuel is not a full-set, base 覆羽终端 or PRI-ARM weapon cost, nor a universal stigma recipe. These notices do not supply a verified repeatable farming location, daily yield or complete exchange table. Check sources, quantities and recipes in the relevant server’s client; no Global/JP availability is inferred.",
+    "sourceJa": "中国版9.2「星空的谱乐师」（威廉·赫歇尔）の直接鍛造は1部位に以太燃素600個・根源棱镜2個。中国9.0「泣之哲人」も同じ1部位の配方ですが、対象セットの記録です。所持部位と選択箱を先に確認して不足分を鍛造してください。600個は全セット、本体「覆羽终端」、超限武器の費用でも、全聖痕共通の配方でもありません。周回場所・1日の獲得数・全交換表は告知で確認できず、記載しません。入手先・必要数・配方は対象サーバーのゲーム内で確認。日本語正式名は未確認のため中国語原名を保持します。"
+  },
+  {
+    "id": "weeping-philosopher-stigma-option",
+    "name": "泣之哲人圣痕自选箱",
+    "type": "版本活动奖励",
+    "nameEn": "Weeping Philosopher Stigma Option",
+    "nameJa": "泣之哲人聖痕選択箱（中国版名称）",
+    "rarity": 0,
+    "source": "国服9.0「承辉之星」登录活动的历史奖励，官方名称为「泣之哲人」圣痕自选箱（Global英文9.0称Weeping Philosopher Stigma Option），本站旧称「忧郁哲人圣痕自选箱」已更正，原URL保留。国服公告要求15级及以上，第一天登录领箱×1，开启后在「浮生·渡尘之羽」推荐圣痕中任选一件；不是完成七日才得箱，也不是领取整套。该期活动至2026年9月24日04:00，现已结束；没有据此核定已领箱子的失效时间。国服9.2「旧日来客」另发「星空的谱乐师」箱，15级首日领取一件自选，至2027年1月28日04:00；两种箱子与套装不能混用。当前持有箱的选项以客户端为准，不从历史活动推断现在仍能领取。",
+    "sourceEn": "Historical CN v9.0 承辉之星 login reward: 泣之哲人 stigma option box, called Weeping Philosopher Stigma Option in Global English v9.0. The old Chinese label 忧郁哲人圣痕自选箱 is corrected; the URL stays. CN captains at level 15 or above received one box on day 1, selecting one piece of Fenghuang of Vicissitude’s recommended stigma set. It was neither a day-7 box nor a full-set grant. The CN event ended September 24, 2026 at 04:00; this does not establish an expiry for boxes already owned. CN v9.2 旧日来客 instead offers a 星空的谱乐师 box, level 15/day 1, one piece, until January 28, 2027 at 04:00. The boxes and sets are distinct. Verify owned-box options in the client; historical listings do not imply a current claim. Global/JP dates require separate checks.",
+    "sourceJa": "中国版9.0「承辉之星」の過去ログイン報酬です。公式は「泣之哲人」聖痕選択箱、Global英語9.0はWeeping Philosopher Stigma Option。旧中国語名「忧郁哲人圣痕自选箱」を修正し、URLは維持します。中国版Lv.15以上、初日に箱1個を受け取り、「浮生·渡尘之羽」推奨聖痕から1部位を選択。7日目まで待つ箱でも全セット配布でもありません。この中国版イベントは2026年9月24日04:00に終了しましたが、所持済み箱の失効時刻は確定していません。中国版9.2「旧日来客」は別の「星空的谱乐师」箱で、Lv.15・初日・1部位選択、2027年1月28日04:00まで。箱とセットを混同せず、所持箱の選択肢はゲーム内で確認してください。Global・日本版の日程と正式訳名は別途確認が必要です。"
+  }
+]
