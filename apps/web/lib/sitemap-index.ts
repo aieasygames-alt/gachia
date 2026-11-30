@@ -1,10 +1,10 @@
-import { GAME_DEPLOYMENTS, type GameDeployment } from '@gachia/core';
+import { publicGameDeployments, type GameDeployment } from '@gachia/core';
 
 const BASE_URL = 'https://gachia.com';
 export const MAIN_SITEMAP_PATH = '/sitemaps/main/sitemap.xml';
 
 export function getSitemapPaths(
-  deployments: Record<string, GameDeployment | undefined> = GAME_DEPLOYMENTS,
+  deployments: Record<string, GameDeployment | undefined> = publicGameDeployments(),
 ): string[] {
   const paths = [MAIN_SITEMAP_PATH];
   for (const deployment of Object.values(deployments)) {

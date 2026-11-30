@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { GAME_DEPLOYMENTS } from '@gachia/core';
+import { publicGameDeployments } from '@gachia/core';
 
 const BASE_URL = 'https://gachia.com';
 
@@ -11,7 +11,7 @@ export default function robots(): MetadataRoute.Robots {
 
   const sitemaps = [
     `${BASE_URL}/sitemap.xml`,
-    ...Object.values(GAME_DEPLOYMENTS)
+    ...Object.values(publicGameDeployments())
       .filter((deployment) => deployment?.deployment === 'game' && deployment.status === 'live' && deployment.sitemapPath)
       .map((deployment) => `${BASE_URL}${deployment!.sitemapPath}`),
   ];

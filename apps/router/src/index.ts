@@ -1,19 +1,24 @@
+import { routePetitPlanet } from './petit-planet-policy';
 interface Env {
+  PETIT_PLANET_SITE?: Fetcher;
+  PETIT_PLANET_ENABLED?: string;
   MAIN_SITE: Fetcher;
   NTE_SITE?: Fetcher;
   NTE_ENABLED?: string;
+  NTE_CONTENT_ENABLED?: string;
   AZUR_PROMILIA_SITE?: Fetcher;
   AZUR_PROMILIA_ENABLED?: string;
   GENSHIN_SITE?: Fetcher;
   GENSHIN_ENABLED?: string;
   GENSHIN_FULL_CUTOVER?: string;
+  GENSHIN_CONTENT_ENABLED?: string;
+  GENSHIN_MAP_ENABLED?: string;
+  GENSHIN_MEDIA_ENABLED?: string;
   LVMENG_SITE?: Fetcher;
   LVMENG_ENABLED?: string;
   PREVIEW_MODE?: string;
   HI3_READING_SITE?: Fetcher;
   HI3_READING_ENABLED?: string;
-  PETIT_PLANET_SITE?: Fetcher;
-  PETIT_PLANET_ENABLED?: string;
   AZUR_PROMILIA_CANARY_COOKIE?: string;
   GENSHIN_CANARY_COOKIE?: string;
   GENSHIN_CANARY_TOKEN?: string;
@@ -22,17 +27,12 @@ interface Env {
 
 import { GENERATED_GAME_DEPLOYMENTS } from './generated-game-deployments';
 import { useHi3Reading } from './hi3-reading-policy';
-import { routePetitPlanet } from './petit-planet-policy';
-
-const LOCALES = new Set(['zh', 'en', 'ja']);
-const NTE_PAGES = new Set(['characters', 'guides', 'weapons', 'redeem-codes', 'version', 'items', 'disk-sets', 'tier-list', 'download', 'gacha', 'anomalies', 'build', 'teams', 'compare', 'calculator', 'events', 'merchant', 'map']);
-const NTE_DETAIL_PAGES = new Set(['characters', 'guides', 'disk-sets', 'weapons']);
-const AZUR_PROMILIA_PAGES = new Set(['characters', 'guides', 'weapons', 'tier-list', 'redeem-codes', 'kibo', 'world', 'planner', 'version', 'systems', 'travel-trace']);
-const AZUR_PROMILIA_DETAIL_PAGES = new Set(['characters', 'guides', 'weapons']);
-const GENSHIN_PAGES = new Set(['characters', 'guides', 'weapons', 'artifacts', 'items', 'redeem-codes', 'gacha', 'version', 'tier-list', 'download', 'map', 'build', 'teams', 'compare', 'calculator']);
-const GENSHIN_DETAIL_PAGES = new Set(['characters', 'guides', 'weapons', 'artifacts', 'items']);
-const LVMENG_PAGES = new Set(['characters', 'guides', 'starter-guide', 'world', 'map', 'progression', 'news', 'version', 'download', 'redeem-codes', 'faq', 'roadmap', 'launch-check']);
-const LVMENG_DETAIL_PAGES = new Set(['characters']);
+import { getRouteOwner } from '../../../packages/core/route-ownership';
+import { isGenshinContentPath, serveGenshinContent, unavailableGenshinContent } from './genshin-content';
+import { genshinMapPath } from '../../../packages/core/genshin-map';
+import { serveGenshinMap, unavailableGenshinMap } from './genshin-map';
+import { isGenshinMediaPath, serveGenshinMedia } from './genshin-media';
+import { isNteContentPath, serveNteContent, unavailableNteContent } from './nte-content';
 
 const NTE_DEPLOYMENT = GENERATED_GAME_DEPLOYMENTS.find((deployment) => deployment.id === 'nte');
 const AZUR_PROMILIA_DEPLOYMENT = GENERATED_GAME_DEPLOYMENTS.find((deployment) => deployment.id === 'azur-promilia');
@@ -47,62 +47,6 @@ function hasCanaryCookie(request: Request, expected: string | undefined, cookieN
   if (!expected) return true;
   const cookies = request.headers.get('cookie') ?? '';
   return cookies.split(';').some((part) => part.trim() === `${cookieName}=${expected}`);
-}
-
-function isNteRequest(pathname: string): boolean {
-  const segments = pathname.split('/').filter(Boolean);
-  const isLocalizedPage = LOCALES.has(segments[0] ?? '') && segments[1] === 'nte' && (
-    segments.length === 2 ||
-    (segments.length === 3 && NTE_PAGES.has(segments[2] ?? '')) ||
-    (segments.length === 4 && NTE_DETAIL_PAGES.has(segments[2] ?? ''))
-  );
-  return (
-    isLocalizedPage ||
-    (segments.length >= 2 && segments[0] === '_games' && segments[1] === 'nte') ||
-    (segments.length >= 2 && segments[0] === 'sitemaps' && segments[1] === 'nte')
-  );
-}
-
-function isAzurPromiliaRequest(pathname: string): boolean {
-  const segments = pathname.split('/').filter(Boolean);
-  const isLocalizedPage = LOCALES.has(segments[0] ?? '') && segments[1] === 'azur-promilia' && (
-    segments.length === 2 ||
-    (segments.length === 3 && AZUR_PROMILIA_PAGES.has(segments[2] ?? '')) ||
-    (segments.length === 4 && AZUR_PROMILIA_DETAIL_PAGES.has(segments[2] ?? ''))
-  );
-  return (
-    isLocalizedPage ||
-    (segments.length >= 2 && segments[0] === '_games' && segments[1] === 'azur-promilia') ||
-    (segments.length >= 2 && segments[0] === 'sitemaps' && segments[1] === 'azur-promilia')
-  );
-}
-
-function isGenshinRequest(pathname: string): boolean {
-  const segments = pathname.split('/').filter(Boolean);
-  const isLocalizedPage = LOCALES.has(segments[0] ?? '') && segments[1] === 'genshin' && (
-    segments.length === 2 ||
-    (segments.length === 3 && GENSHIN_PAGES.has(segments[2] ?? '')) ||
-    (segments.length === 4 && GENSHIN_DETAIL_PAGES.has(segments[2] ?? ''))
-  );
-  return (
-    isLocalizedPage ||
-    (segments.length >= 2 && segments[0] === '_games' && segments[1] === 'genshin') ||
-    (segments.length >= 2 && segments[0] === 'sitemaps' && segments[1] === 'genshin')
-  );
-}
-
-function isLvmengRequest(pathname: string): boolean {
-  const segments = pathname.split('/').filter(Boolean);
-  const isChinesePage = segments[0] === 'zh' && segments[1] === 'lvmeng' && (
-    segments.length === 2 ||
-    (segments.length === 3 && LVMENG_PAGES.has(segments[2] ?? '')) ||
-    (segments.length === 4 && LVMENG_DETAIL_PAGES.has(segments[2] ?? ''))
-  );
-  return (
-    isChinesePage ||
-    (segments.length >= 2 && segments[0] === '_games' && segments[1] === 'lvmeng') ||
-    (segments.length >= 2 && segments[0] === 'sitemaps' && segments[1] === 'lvmeng')
-  );
 }
 
 function requestForNteWorker(request: Request): Request {
@@ -176,9 +120,41 @@ async function fetchWithRouteMarker(worker: Fetcher, request: Request, marker: s
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
-
     const petitPlanet = await routePetitPlanet(request, env.PETIT_PLANET_ENABLED, env.PETIT_PLANET_SITE);
     if (petitPlanet) return petitPlanet;
+
+    if (isEnabled(env.NTE_CONTENT_ENABLED) && isNteContentPath(url.pathname)) {
+      if (!env.NTE_SITE || env.NTE_ENABLED === 'false') return unavailableNteContent(request);
+      const base: Pick<Fetcher, 'fetch'> = { fetch: async input => {
+        const next = input instanceof Request ? input : new Request(input);
+        if (isEnabled(env.GENSHIN_CONTENT_ENABLED) && isGenshinContentPath(new URL(next.url).pathname)) {
+          if (!env.GENSHIN_SITE || !isEnabled(env.GENSHIN_ENABLED) || !isEnabled(env.GENSHIN_FULL_CUTOVER)) return unavailableGenshinContent(next);
+          return serveGenshinContent(next, env.GENSHIN_SITE, env.MAIN_SITE);
+        }
+        return env.MAIN_SITE.fetch(next);
+      } };
+      return serveNteContent(request, env.NTE_SITE, base);
+    }
+
+    // Turning off media ownership restores Main without changing page or data ownership.
+    if (isEnabled(env.GENSHIN_MEDIA_ENABLED) && isGenshinMediaPath(url.pathname)) {
+      const owner = isEnabled(env.GENSHIN_ENABLED) && isEnabled(env.GENSHIN_FULL_CUTOVER) ? env.GENSHIN_SITE : undefined;
+      return serveGenshinMedia(request, owner);
+    }
+
+    // Public map data is a separate migration opt-in; player progress stays on Main.
+    if (isEnabled(env.GENSHIN_MAP_ENABLED) && genshinMapPath(url.pathname)) {
+      if (!env.GENSHIN_SITE || !isEnabled(env.GENSHIN_ENABLED) || !isEnabled(env.GENSHIN_FULL_CUTOVER)) return unavailableGenshinMap(request);
+      return serveGenshinMap(request, env.GENSHIN_SITE);
+    }
+
+    // This separate opt-in stays off until the new game assets and compatibility reads are accepted.
+    if (isEnabled(env.GENSHIN_CONTENT_ENABLED) && isGenshinContentPath(url.pathname)) {
+      if (!env.GENSHIN_SITE || !isEnabled(env.GENSHIN_ENABLED) || !isEnabled(env.GENSHIN_FULL_CUTOVER)) {
+        return unavailableGenshinContent(request);
+      }
+      return serveGenshinContent(request, env.GENSHIN_SITE, env.MAIN_SITE);
+    }
 
     // Preview hosts must stay out of search indexes; production keeps its existing robots file.
     if (env.PREVIEW_MODE === 'true' && url.pathname === '/robots.txt') {
@@ -207,22 +183,22 @@ export default {
       }
     }
 
-    if (env.NTE_SITE && env.NTE_ENABLED !== 'false' && isNteRequest(url.pathname)) {
+    if (env.NTE_SITE && env.NTE_ENABLED !== 'false' && getRouteOwner(url.pathname) === 'nte') {
       return fetchWithRouteMarker(env.NTE_SITE, requestForNteWorker(request), 'nte');
     }
 
-    if (isEnabled(env.AZUR_PROMILIA_ENABLED) && env.AZUR_PROMILIA_SITE && isAzurPromiliaRequest(url.pathname) && hasCanaryCookie(request, env.AZUR_PROMILIA_CANARY_COOKIE, 'gachia_azur_promilia_canary')) {
+    if (isEnabled(env.AZUR_PROMILIA_ENABLED) && env.AZUR_PROMILIA_SITE && getRouteOwner(url.pathname) === 'azur-promilia' && hasCanaryCookie(request, env.AZUR_PROMILIA_CANARY_COOKIE, 'gachia_azur_promilia_canary')) {
       return fetchWithRouteMarker(env.AZUR_PROMILIA_SITE, requestForAzurPromiliaWorker(request), 'azur-promilia');
     }
 
     const genshinCanaryToken = env.GENSHIN_CANARY_TOKEN ?? env.GENSHIN_CANARY_COOKIE;
     const genshinCanaryAllowed = isEnabled(env.GENSHIN_FULL_CUTOVER) || hasCanaryCookie(request, genshinCanaryToken, 'gachia_genshin_canary');
-    if (isEnabled(env.GENSHIN_ENABLED) && env.GENSHIN_SITE && isGenshinRequest(url.pathname) && genshinCanaryAllowed) {
+    if (isEnabled(env.GENSHIN_ENABLED) && env.GENSHIN_SITE && getRouteOwner(url.pathname) === 'genshin' && genshinCanaryAllowed) {
       return fetchWithRouteMarker(env.GENSHIN_SITE, requestForGenshinWorker(request), 'genshin');
     }
 
     const lvmengCanaryEnabled = Boolean(env.LVMENG_CANARY_COOKIE) && hasCanaryCookie(request, env.LVMENG_CANARY_COOKIE, 'gachia_lvmeng_canary');
-    if (env.LVMENG_SITE && isLvmengRequest(url.pathname) && (isEnabled(env.LVMENG_ENABLED) || lvmengCanaryEnabled)) {
+    if (env.LVMENG_SITE && getRouteOwner(url.pathname) === 'lvmeng' && (isEnabled(env.LVMENG_ENABLED) || lvmengCanaryEnabled)) {
       return fetchWithRouteMarker(env.LVMENG_SITE, requestForLvmengWorker(request), 'lvmeng');
     }
 

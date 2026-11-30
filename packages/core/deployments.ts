@@ -15,7 +15,11 @@ export type GameDeployment = {
  * Deployment inventory, not whole-game URL ownership (see route-ownership.ts).
  * Router bindings and switches are enabled only after preview verification.
  */
-export const GAME_DEPLOYMENTS: Partial<Record<GameId, GameDeployment>> = {
+export const GAME_DEPLOYMENTS: Partial<Record<GameId | 'petit-planet', GameDeployment>> = {
+  'petit-planet': {
+    deployment: 'game', worker: 'gachia-game-petit-planet',
+    assetPrefix: '/_games/petit-planet', sitemapPath: '/sitemaps/petit-planet/index.xml', status: 'live',
+  },
   genshin: {
     deployment: 'game',
     worker: 'gachia-game-genshin',

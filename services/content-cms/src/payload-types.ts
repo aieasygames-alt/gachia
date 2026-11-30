@@ -127,8 +127,12 @@ export interface Config {
     defaultIDType: number;
   };
   fallbackLocale: ('false' | 'none' | 'null') | false | null | ('zh' | 'en' | 'ja') | ('zh' | 'en' | 'ja')[];
-  globals: {};
-  globalsSelect: {};
+  globals: {
+    'homepage-settings': HomepageSetting;
+  };
+  globalsSelect: {
+    'homepage-settings': HomepageSettingsSelect<false> | HomepageSettingsSelect<true>;
+  };
   locale: 'zh' | 'en' | 'ja';
   widgets: {
     collections: CollectionsWidget;
@@ -1281,6 +1285,75 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
   batch?: T;
   updatedAt?: T;
   createdAt?: T;
+}
+/**
+ * 只编排已审核内容。保存草稿和后台 Publish 均不会切换云端首页；运行 homepage:publish 并核对回执后才算公开验收完成。星铁与星布谷地自动读取各自正式发布记录。
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "homepage-settings".
+ */
+export interface HomepageSetting {
+  id: number;
+  title?: string | null;
+  featured?:
+    | {
+        /**
+         * 从公开 /api/cms/home-feed?locale=zh 返回的正式摘要复制稳定 contentId；撤回或过期的目标不会展示。
+         */
+        contentId: string;
+        locale: 'zh' | 'en' | 'ja';
+        order: number;
+        reason: string;
+        startsAt?: string | null;
+        endsAt?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  summaries?:
+    | {
+        /**
+         * 试点为 wuwa。星铁、星布谷地、原神、异环使用云端 owner 自动摘要，无须在这里重复选择。
+         */
+        gameKey: string;
+        /**
+         * 摘要只读取 published、hold=false 的当前结构化内容；发布工具还会逐项核对公网 raw JSON 和 canonical/noindex。
+         */
+        records?: (number | ContentRecord)[] | null;
+        id?: string | null;
+      }[]
+    | null;
+  _status?: ('draft' | 'published') | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "homepage-settings_select".
+ */
+export interface HomepageSettingsSelect<T extends boolean = true> {
+  title?: T;
+  featured?:
+    | T
+    | {
+        contentId?: T;
+        locale?: T;
+        order?: T;
+        reason?: T;
+        startsAt?: T;
+        endsAt?: T;
+        id?: T;
+      };
+  summaries?:
+    | T
+    | {
+        gameKey?: T;
+        records?: T;
+        id?: T;
+      };
+  _status?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

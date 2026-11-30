@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
+import { platformMetadata } from '@/lib/platform-metadata';
 import type { SupportedLocale } from '@gachia/core';
 
-const TITLE: Record<string, string> = { zh: 'API 文档', en: 'API Documentation', ja: 'API ドキュメント' };
-const DESCRIPTION: Record<string, string> = {
+const TITLE: Record<SupportedLocale, string> = { zh: 'API 文档', en: 'API Documentation', ja: 'API ドキュメント' };
+const DESCRIPTION: Record<SupportedLocale, string> = {
   zh: 'Gachia 公开 API 文档 — 获取游戏角色、武器、材料等数据',
   en: 'Gachia public API documentation — access game character, weapon, and material data',
   ja: 'Gachia パブリック API ドキュメント — ゲームキャラ、武器、素材データにアクセス',
@@ -15,10 +16,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const locale = lang as SupportedLocale;
-  return {
-    title: TITLE[locale],
-    description: DESCRIPTION[locale],
-  };
+  return platformMetadata(locale, '/api', TITLE[locale], DESCRIPTION[locale]);
 }
 
 export default async function ApiPage({

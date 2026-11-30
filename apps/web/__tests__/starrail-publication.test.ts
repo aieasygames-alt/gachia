@@ -19,7 +19,7 @@ describe('Star Rail cloud publication', () => {
       }
     }
     expect(middleware(new NextRequest('https://gachia.com/zh/starrail/characters/seele')).headers.get('cache-control')).toContain('public');
-    expect(middleware(new NextRequest('https://gachia.com/zh/wuwa/version')).headers.get('cache-control')).toContain('public');
+    expect(middleware(new NextRequest('https://gachia.com/zh/wuwa/version')).headers.get('cache-control')).toBe('no-store');
   });
   it('accepts a complete empty withdrawal but rejects drafts, duplicate identities and other games', () => {
     expect(parseStarRailPublication({ revision: 1, docs: [] })).toEqual({ revision: 1, docs: [] });

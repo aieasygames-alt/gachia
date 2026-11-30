@@ -17,9 +17,7 @@
     "test:postgres": "tsx scripts/postgres-smoke.ts",
     "desktop": "python3 scripts/desktop.py",
     "wuwa:character": "tsx scripts/wuwa-character.ts",
-    "wuwa:character-export": "tsx scripts/wuwa-character-export.ts",
     "test:wuwa-http": "tsx scripts/wuwa-character-http.ts",
-    "test:wuwa-export-http": "tsx scripts/wuwa-character-export-http.ts",
     "test:wuwa-postgres": "tsx scripts/wuwa-character-postgres.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test --test-concurrency=2 tests/*.test.ts",
@@ -66,7 +64,8 @@
     "unified:promotion": "tsx scripts/unified-promotion.ts",
     "unified:history": "tsx scripts/unified-history.ts",
     "unified:recovery": "tsx scripts/unified-recovery.ts",
-    "unified:source": "tsx scripts/unified-source.ts"
+    "unified:source": "tsx scripts/unified-source.ts",
+    "homepage:publish": "tsx scripts/homepage-publish.ts"
   },
   "dependencies": {
     "@payloadcms/db-postgres": "3.92.1",

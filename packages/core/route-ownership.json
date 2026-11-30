@@ -117,6 +117,19 @@
         "characters"
       ],
       "mainIndexableDetails": []
+    },
+    "petit-planet": {
+      "locales": [
+        "zh"
+      ],
+      "pages": [
+        "guides",
+        "search"
+      ],
+      "details": [
+        "guides"
+      ],
+      "mainIndexableDetails": []
     }
   }
 }

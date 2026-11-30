@@ -1,8 +1,6 @@
-export const PETIT_PLANET_DEPLOYMENT = {
-  id: 'petit-planet', worker: 'gachia-game-petit-planet',
-  assetPrefix: '/_games/petit-planet', sitemapPath: '/sitemaps/petit-planet/index.xml',
-  status: 'live', binding: 'PETIT_PLANET_SITE', enabled: 'PETIT_PLANET_ENABLED',
-} as const;
+import { GENERATED_GAME_DEPLOYMENTS } from './generated-game-deployments';
+
+export const PETIT_PLANET_DEPLOYMENT = GENERATED_GAME_DEPLOYMENTS.find(game => game.id === 'petit-planet')!;
 
 export function isPetitPlanetRequest(path: string): boolean {
   return /^\/(?:zh|en|ja)\/petit-planet(?:\/|$)/.test(path) ||

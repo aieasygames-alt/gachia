@@ -6,15 +6,9 @@ import { isWuWaNewCharacter, validateWuWaNewCharacter, validateWuWaCharacterInpu
 import { exportUnifiedContent } from '../src/unified-export'
 import { exportDesktopGuides } from '../src/desktop-export'
 
-test('reserved identities cover the legacy baseline while additive identities remain valid CMS inputs', () => {
+test('reserved character identities exactly cover the current public baseline', () => {
   const rows = JSON.parse(readFileSync(new URL('../../../packages/data/games/wuwa/raw-characters.json', import.meta.url), 'utf8'))
-  assert.deepEqual([...wuwaExistingCharacterIDs].sort(), rows.filter((row: any) => !row.foundationSource).map((row: { id: string }) => row.id).sort())
-  assert.equal(new Set(rows.map((row: any) => row.id)).size, rows.length)
-  for (const row of rows.filter((row: any) => row.foundationSource)) {
-    assert(!(wuwaExistingCharacterIDs as readonly string[]).includes(row.id))
-    const input = wuwaCharacterInput()
-    validateWuWaCharacterInput({ ...input, foundation: { ...input.foundation, id: row.id } })
-  }
+  assert.deepEqual([...wuwaExistingCharacterIDs].sort(), rows.map((row: { id: string }) => row.id).sort())
 })
 
 test('new WuWa characters use independent additive provenance and never invent stats or translations', () => {

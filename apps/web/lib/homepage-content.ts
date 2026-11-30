@@ -1,4 +1,6 @@
-import type { GameId } from '@gachia/core';
+import { getHomeFeed } from './home-feed';
+import { ownerGuideHomeEntries } from './home-feed-adapters';
+import type { GameId, SupportedLocale } from '@gachia/core';
 import type { GenshinPlatformContent } from '@gachia/core/genshin-platform';
 import { getGenshinPlatformContent } from '@/lib/genshin-platform-content';
 import { getNtePlatformContent } from '@/lib/nte-platform-content';
@@ -41,9 +43,14 @@ export function composeHomepageContent(content: GenshinPlatformContent | null, n
     genshinUnavailable: content === null, version: content?.version ?? null };
 }
 
-export async function getHomepageContent() {
+export async function getHomepageContent(locale: SupportedLocale = 'zh') {
   const [genshin, nte] = await Promise.allSettled([getGenshinPlatformContent(), getNtePlatformContent()]);
-  return composeHomepageContent(genshin.status === 'fulfilled' ? genshin.value : null, new Date(), nte.status === 'fulfilled' ? nte.value : null);
+  const composition = composeHomepageContent(genshin.status === 'fulfilled' ? genshin.value : null, new Date(), nte.status === 'fulfilled' ? nte.value : null);
+  const entries = [
+    ...(genshin.status === 'fulfilled' ? ownerGuideHomeEntries('genshin', genshin.value) : []),
+    ...(nte.status === 'fulfilled' ? ownerGuideHomeEntries('nte', nte.value) : []),
+  ];
+  return { ...composition, feed: await getHomeFeed(locale, entries) };
 }
 
 export function homepageStatus(gameId: GameId, content: ReturnType<typeof composeHomepageContent>) {

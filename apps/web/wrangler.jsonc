@@ -15,13 +15,18 @@
 	},
 	"vars": {
 		"BETTER_AUTH_URL": "https://gachia.com",
-		"NEXT_PUBLIC_APP_URL": "https://gachia.com"
+		"NEXT_PUBLIC_APP_URL": "https://gachia.com",
+		"GENSHIN_CONTENT_ENABLED": "true",
+		"NTE_CONTENT_ENABLED": "true"
 	},
 	"services": [
 		{
 			"binding": "WORKER_SELF_REFERENCE",
 			"service": "gachia"
-		}
+		},
+		{ "binding": "GENSHIN_CONTENT", "service": "gachia-game-genshin" },
+		{ "binding": "NTE_CONTENT", "service": "gachia-game-nte" },
+		{ "binding": "PETIT_PLANET_CONTENT", "service": "gachia-game-petit-planet" }
 	],
 	"r2_buckets": [
 		{

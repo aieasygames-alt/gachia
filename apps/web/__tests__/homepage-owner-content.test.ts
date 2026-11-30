@@ -15,6 +15,7 @@ import middleware from '../middleware';
 it('renders current owner character names and guide summaries in the actual homepage', async () => {
   const value = genshinPlatformSchema.parse(JSON.parse(String(genshinContentAssets().files.get('platform.json'))));
   context.get.mockReturnValue({ env: { GENSHIN_CONTENT_ENABLED: 'true', GENSHIN_CONTENT: { fetch: async () => Response.json(value) } } });
+  value.data.guides.find(row => row.id === 'banner-schedule-guide')!.updatedAt = '2026-11-29';
   const render = async () => renderToStaticMarkup(await Page({ params: Promise.resolve({ lang: 'en' }) }));
   const a = await render();
   expect(a).toContain('Hu Tao');
@@ -24,7 +25,7 @@ it('renders current owner character names and guide summaries in the actual home
   expect(b).toContain('Updated owner character');
   expect(b).toContain('Updated owner summary');
   expect(b).not.toContain('Genshin v7.1 Livestream Codes');
-  expect(b).toContain('HSR Code Verification');
+  expect(b).not.toContain('HSR Code Verification');
 });
 
 it.each(['zh', 'en', 'ja'])('shows a partial outage without old Genshin facts and disables homepage caching for %s', async lang => {

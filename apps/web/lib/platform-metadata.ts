@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { LOCALES, type SupportedLocale } from '@gachia/core';
 import { buildLocalizedAlternates } from './seo-metadata';
 
-type PlatformPath = '' | '/about' | '/contact' | '/privacy' | '/terms';
+type PlatformPath = '' | '/about' | '/contact' | '/privacy' | '/terms' | '/api';
 
 export function platformMetadata(locale: SupportedLocale, path: PlatformPath, title: string, description: string): Metadata {
   const url = `https://gachia.com/${locale}${path}`;

@@ -1,3 +1,9 @@
+import { loadStarRailUpdates } from '@/lib/starrail-publication';
+import { findPublishedStarRailEntry, isLocalizedWuwaFoundation } from '@/lib/content-indexability';
+import { isStarRailCmsMaterial } from '@gachia/data/cms/starrail-materials';
+import { isStarRailCmsGuide } from '@gachia/data/cms/starrail-guides';
+import { STARRAIL_CMS_CHARACTERS } from '@gachia/data/cms/starrail-character';
+import { isStarRailCmsEquipment } from '@gachia/data/cms/starrail-equipment';
 import { GAMES, LOCALES, isMainSitemapPath } from '@gachia/core';
 import type { MetadataRoute } from 'next';
 import { getEntryUpdatedAt, hasLocalizedContent, isAniimoCharacterIndexable, isContentUnderReview } from '@/lib/seo-metadata';
@@ -6,6 +12,8 @@ import { isGuideReadable } from '@/lib/retired-pages';
 import { isRocoPublicPageUnderReview } from '@/lib/roco-public-review';
 
 const BASE_URL = 'https://gachia.com';
+// CMS withdrawals and newly approved translations must affect discovery immediately.
+export const dynamic = 'force-dynamic';
 
 // Games with real content for each category
 const CHAR_GAMES = ['starrail', 'wuwa', 'zzz', 'hi3', 'guihuan', 'ananta', 'endfield', 'sea', 'roco', 'roco-cn', 'aniimo'] as const;
@@ -35,12 +43,13 @@ const REAL_CONTENT_ROUTES: Record<string, string[]> = {
   'azur-promilia': ['characters', 'weapons', 'guides', 'systems', 'redeem-codes'],
 };
 
-type SitemapItem = { id: string };
+type SitemapItem = { id: string; foundationSource?: unknown; nameEn?: string; nameJa?: string; descriptionEn?: string };
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: MetadataRoute.Sitemap = [];
 
   for (const locale of LOCALES) {
+    const starrail = await loadStarRailUpdates(locale);
     // Home pages
     entries.push({
       url: `${BASE_URL}/${locale}`,
@@ -87,6 +96,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         const chars = await getCharactersForGame(gameId);
         for (const char of chars) {
           if (isContentUnderReview(char)) continue;
+          if (gameId === 'wuwa' && char.foundationSource && !isLocalizedWuwaFoundation(char, locale)) continue;
+          if (gameId === 'starrail' && Object.hasOwn(STARRAIL_CMS_CHARACTERS, char.id)) {
+            const slug = STARRAIL_CMS_CHARACTERS[char.id as keyof typeof STARRAIL_CMS_CHARACTERS];
+            const doc = findPublishedStarRailEntry(starrail.updates, locale, 'character', slug);
+            if (!doc || doc.characterData?.id !== char.id) continue;
+          }
           if (gameId === 'aniimo' && !isAniimoCharacterIndexable(char, locale)) continue;
           entries.push({
             url: `${BASE_URL}/${locale}/${gameId}/characters/${char.id}`,
@@ -100,6 +115,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (WEAPON_GAMES.includes(gameId as typeof WEAPON_GAMES[number])) {
         const weapons = await getWeaponsForGame(gameId);
         for (const weapon of weapons) {
+          if (gameId === 'starrail' && isStarRailCmsEquipment('weapons', weapon.id)
+            && !findPublishedStarRailEntry(starrail.updates, locale, 'equipment', weapon.id)) continue;
           entries.push({
             url: `${BASE_URL}/${locale}/${gameId}/weapons/${weapon.id}`,
             changeFrequency: 'weekly',
@@ -112,6 +129,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (GUIDE_GAMES.includes(gameId as typeof GUIDE_GAMES[number])) {
         const guides = await getGuidesForGame(gameId);
         for (const guide of guides) {
+          if (gameId === 'starrail' && isStarRailCmsGuide(guide.id)) {
+            const doc = findPublishedStarRailEntry(starrail.updates, locale, 'guide', guide.id);
+            if (doc) entries.push({ url: `${BASE_URL}/${locale}/starrail/guides/${guide.id}`, changeFrequency: 'weekly', priority: 0.7, lastModified: doc.checkedAt });
+            continue;
+          }
           if (isContentUnderReview(guide) || !isGuideReadable(gameId, guide.id, locale) || !hasLocalizedContent(guide, locale)) continue;
           const guideHints = getGuideSitemapHints(guide);
 
@@ -128,6 +150,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (ARTIFACT_GAMES.includes(gameId as typeof ARTIFACT_GAMES[number])) {
         const sets = await getArtifactsForGame(gameId);
         for (const set of sets) {
+          if (gameId === 'starrail' && isStarRailCmsEquipment('artifacts', set.id)
+            && !findPublishedStarRailEntry(starrail.updates, locale, 'equipment', set.id)) continue;
           entries.push({
             url: `${BASE_URL}/${locale}/${gameId}/artifacts/${set.id}`,
             changeFrequency: 'weekly',
@@ -176,6 +200,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (ITEM_GAMES.includes(gameId as typeof ITEM_GAMES[number])) {
         const items = await getItemsForGame(gameId);
         for (const item of items) {
+          if (gameId === 'starrail' && isStarRailCmsMaterial(item.id) && !findPublishedStarRailEntry(starrail.updates, locale, 'material', item.id)) continue;
           entries.push({
             url: `${BASE_URL}/${locale}/${gameId}/items/${item.id}`,
             changeFrequency: 'weekly',

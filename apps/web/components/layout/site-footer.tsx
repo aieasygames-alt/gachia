@@ -1,7 +1,7 @@
 import { independentGameHubs } from '@/lib/independent-game-hubs';
 import { useTranslations } from 'next-intl';
 import type { SupportedLocale } from '@gachia/core';
-import { GAMES, GAME_IDS } from '@gachia/core';
+import { publicGames } from '@gachia/core';
 import { Link } from '@/lib/i18n/navigation';
 
 interface SiteFooterProps {
@@ -28,17 +28,9 @@ export function SiteFooter({ locale }: SiteFooterProps) {
           <div>
             <h4 className="mb-2 font-semibold text-game-text">Games</h4>
             <ul className="space-y-1">
-              {independentGameHubs(locale).map(hub => <li key={hub.id}><a href={`/${hub.locale}/${hub.id}`} className="text-sm text-game-text-muted hover:text-game-primary">{hub.name}</a></li>)}
-              {GAME_IDS.map((gameId) => (
-                <li key={gameId}>
-                  <Link
-                    href={`/${gameId}` as '/'}
-                    className="text-sm text-game-text-muted hover:text-game-primary"
-                  >
-                    {GAMES[gameId].name[locale]}
-                  </Link>
-                </li>
-              ))}
+              {publicGames(locale).map(game => <li key={game.id}>
+                <Link href={`/${game.id}` as '/'} className="text-sm text-game-text-muted hover:text-game-primary">{game.name[locale]}</Link>
+              </li>)}
             </ul>
           </div>
 

@@ -1,6 +1,7 @@
 import * as migration_20261101_074512_editor_initial from './20261101_074512_editor_initial';
 import * as migration_20261105_063243_unified_content from './20261105_063243_unified_content';
 import * as migration_20261121_001218_genshin_collection_reviews from './20261121_001218_genshin_collection_reviews';
+import * as migration_20261130_025205_homepage_settings from './20261130_025205_homepage_settings';
 
 export const migrations = [
   {
@@ -16,6 +17,11 @@ export const migrations = [
   {
     up: migration_20261121_001218_genshin_collection_reviews.up,
     down: migration_20261121_001218_genshin_collection_reviews.down,
-    name: '20261121_001218_genshin_collection_reviews'
+    name: '20261121_001218_genshin_collection_reviews',
+  },
+  {
+    up: migration_20261130_025205_homepage_settings.up,
+    down: migration_20261130_025205_homepage_settings.down,
+    name: '20261130_025205_homepage_settings'
   },
 ];

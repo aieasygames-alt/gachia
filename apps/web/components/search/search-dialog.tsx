@@ -3,7 +3,7 @@
 import { hi3WeaponSearchScope } from '@/lib/hi3-weapon-scope';
 
 import { useState, useEffect, useMemo, useRef } from 'react';
-import type { SupportedLocale } from '@gachia/core';
+import { publicGame, type SupportedLocale } from '@gachia/core';
 import { isBlockedNoiseQuery } from '@/lib/keyword-governance';
 import { loadSearchDataset } from '@/lib/search-dataset';
 import { buildSearchItems, searchItems, SEARCH_QUERY_LIMIT, type SearchItem } from '@/lib/search-results';
@@ -14,21 +14,9 @@ function t(locale: SupportedLocale, zh: string, en: string) {
   return locale === 'zh' ? zh : locale === 'ja' ? zh : en;
 }
 
-const GAME_NAMES: Record<string, Record<string, string>> = {
-  genshin: { zh: '原神', en: 'Genshin', ja: '原神' },
-  starrail: { zh: '星铁', en: 'Star Rail', ja: 'スタレ' },
-  wuwa: { zh: '鸣潮', en: 'WuWa', ja: '鳴潮' },
-  nte: { zh: '异环', en: 'NTE', ja: 'NTE' },
-  zzz: { zh: '绝区零', en: 'ZZZ', ja: 'ゼンゼロ' },
-  guihuan: { zh: '归环', en: 'Guihuan', ja: '帰環' },
-  ananta: { zh: '无限大', en: 'Ananta', ja: 'アナンタ' },
-  endfield: { zh: '终末地', en: 'Endfield', ja: 'エンドフィールド' },
-  sea: { zh: '遗忘之海', en: 'Sea of Remnants', ja: 'シー・オブ・レムナンツ' },
-  skjh: { zh: '失控进化', en: 'Ashfall Evolution', ja: '失控進化' },
-  aniimo: { zh: '伊莫', en: 'Aniimo', ja: 'アニモ' },
-};
-
 const TYPE_LABELS: Record<string, Record<string, string>> = {
+  game: { zh: '游戏', en: 'Game', ja: 'ゲーム' },
+  guide: { zh: '攻略', en: 'Guide', ja: '攻略' },
   character: { zh: '角色', en: 'Character', ja: 'キャラ' },
   weapon: { zh: '武器', en: 'Weapon', ja: '武器' },
   item: { zh: '材料', en: 'Item', ja: '素材' },
@@ -153,7 +141,7 @@ export function SearchDialog({ locale, open, onClose }: {
               <div className="flex items-center gap-2">
                 <span className="min-w-0 break-words text-sm font-medium text-game-text">{r.name}</span>
                 <span className="rounded bg-game-primary/10 px-1.5 py-0.5 text-[10px] text-game-primary">
-                  {GAME_NAMES[r.gameId]?.[locale] ?? r.gameId}
+                  {publicGame(r.gameId)?.name[locale] ?? r.gameId}
                 </span>
                 <span className="rounded bg-game-surface-alt px-1.5 py-0.5 text-[10px] text-game-text-muted">
                   {TYPE_LABELS[r.type]?.[locale] ?? r.type}

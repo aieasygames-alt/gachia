@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { GAMES, type SupportedLocale } from '@gachia/core';
+import { publicGame, type SupportedLocale } from '@gachia/core';
 import { loadSearchDataset } from '@/lib/search-dataset';
 import { buildSearchItems, searchItems, SEARCH_QUERY_LIMIT, type SearchItem } from '@/lib/search-results';
 import { hi3WeaponSearchScope } from '@/lib/hi3-weapon-scope';
@@ -41,7 +41,7 @@ export function SearchPage({ locale }: { locale: SupportedLocale }) {
       <p role="status" aria-live="polite" aria-atomic="true" className="my-4 text-game-text-muted">{state === 'loading' ? labels.loading : query.length > SEARCH_QUERY_LIMIT ? labels.long : !query.trim() ? labels.hint : results.length ? `${results.length} ${labels.count}` : labels.empty}</p>}
     <ul className="space-y-3">{results.map((result) => <li key={result.id}>
       <a data-search-result href={`/${locale}${result.url}`} className="block min-w-0 rounded-lg border border-game-border bg-game-surface p-4 hover:bg-game-surface-alt focus-visible:outline focus-visible:outline-2 focus-visible:outline-game-primary">
-        <span className="break-words font-medium">{result.name}</span><span className="ml-3 text-sm text-game-text-muted">{GAMES[result.gameId]?.name[locale] ?? result.gameId}</span>
+        <span className="break-words font-medium">{result.name}</span><span className="ml-3 text-sm text-game-text-muted">{publicGame(result.gameId)?.name[locale] ?? result.gameId}</span>
         {result.nameAlt && <p className="break-words text-sm text-game-text-muted">{result.nameAlt}</p>}
         {result.gameId === 'hi3' && result.type === 'weapon' && <p data-hi3-weapon-search-scope className="mt-1 text-xs text-game-text-muted">{hi3WeaponSearchScope[locale]}</p>}
       </a>

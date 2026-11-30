@@ -1,4 +1,4 @@
-import { GAME_DEPLOYMENTS, LOCALES, getRouteOwner } from '@gachia/core';
+import { publicGame, LOCALES, getRouteOwner } from '@gachia/core';
 
 export function requiresMainDocumentNavigation(href: string, locale = 'zh'): boolean {
   if (/^https:\/\/gachia\.com\//.test(href)) href = new URL(href).pathname;
@@ -7,7 +7,7 @@ export function requiresMainDocumentNavigation(href: string, locale = 'zh'): boo
   if (!(LOCALES as readonly string[]).includes(segments[0] ?? '')) segments.unshift(locale);
   const owner = getRouteOwner('/' + segments.join('/'));
   if (owner === 'main') return false;
-  const deployment = GAME_DEPLOYMENTS[owner];
+  const deployment = publicGame(owner)?.deployment;
   // Main-owned fallback details can reuse this runtime; dedicated pages cannot.
   return deployment?.deployment === 'game' && deployment.status === 'live';
 }

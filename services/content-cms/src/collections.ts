@@ -11,7 +11,6 @@ import { assertJSON, isUnifiedRecord, validateUnifiedRecord } from './unified-co
 import { isDeepStrictEqual } from 'node:util'
 import { guardPublishedEditingWrite, isPublishedEditingOperation } from './published-editing-guard'
 import { isWuWaNewCharacter } from './wuwa-new-character'
-import { guardHi3MaterialReview } from './hi3-material-review'
 import { assertWuWaCharacterAvailable, guardWuWaCharacterWrite, wuwaCharacterEndpoints } from './wuwa-character-workflow'
 
 const hasRole = (user: unknown, roles: string[]) => {
@@ -156,8 +155,6 @@ export function collections(directory: string, options: { secureCookies?: boolea
           const next = { ...originalDoc, ...data }
           if (await guardWuWaCharacterWrite({ data, originalDoc, operation, req })) {
             // Dedicated additive provenance; never impersonates an imported file locator.
-          } else if (guardHi3MaterialReview(next, originalDoc, req.context)) {
-            if (!hasRole(req.user, ['admin', 'reviewer'])) throw new APIError('HI3 material review requires a reviewer.', 403)
           } else if (isUnifiedRecord(next) || isUnifiedRecord(originalDoc)) {
             let synchronized = false
             try { synchronized = guardPublishedEditingWrite(next, originalDoc, req.context) }

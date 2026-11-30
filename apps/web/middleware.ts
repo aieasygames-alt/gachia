@@ -387,6 +387,6 @@ export const config = {
     '/update-radar',
     '/(zh|en|ja)/:path*',
     '/(sitemap|api|privacy|terms|contact)',
-    '/(genshin|starrail|wuwa|nte|zzz|guihuan|ananta|endfield|sea|skjh|roco|roco-cn|aniimo)/:path*',
+    '/(genshin|starrail|wuwa|nte|zzz|hi3|guihuan|ananta|endfield|sea|skjh|roco|roco-cn|aniimo)/:path*',
   ],
 };

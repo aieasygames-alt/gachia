@@ -7,6 +7,7 @@ import { collections } from './collections'
 import { projectRoot } from './local-environment'
 import { cmsEnvironment } from './cms-environment'
 import { verifySourceTask } from './local-jobs'
+import { homepageSettings } from './homepage-settings'
 
 const runtime = cmsEnvironment()
 mkdirSync(runtime.directory, { recursive: true, mode: 0o700 })
@@ -18,6 +19,7 @@ export default buildConfig({
   csrf: [runtime.serverURL],
   admin: { user: 'users', importMap: { baseDir: projectRoot } },
   collections: collections(runtime.directory, { secureCookies: runtime.secureCookies, postgres: runtime.database === 'postgres' }),
+  globals: [homepageSettings],
   upload: { limits: { fileSize: 10 * 1024 * 1024 }, abortOnLimit: true },
   localization: { locales: ['zh', 'en', 'ja'], defaultLocale: 'zh', fallback: false },
   db: runtime.database === 'sqlite'

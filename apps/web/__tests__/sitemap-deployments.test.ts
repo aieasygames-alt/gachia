@@ -1,8 +1,10 @@
+import seed from '@gachia/data/cms/starrail-snapshot.json';
+vi.mock('@/lib/starrail-publication', () => ({ loadStarRailUpdates: async (locale: string) => ({ source: 'cms', updates: seed.filter(doc => doc.locale === locale) }) }));
 import { GAME_DEPLOYMENTS, getRouteOwner, isMainSitemapPath } from '@gachia/core';
 import { nteMaterials } from '@gachia/data/games/nte/items';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import sitemap from '../app/sitemaps/main/sitemap';
 import { GET } from '../app/sitemap.xml/route';
 import { getSitemapPaths, MAIN_SITEMAP_PATH } from '../lib/sitemap-index';
@@ -52,7 +54,7 @@ describe('sitemap deployment shards', () => {
     const expectedItems = ['zh', 'en', 'ja'].flatMap(locale => nteMaterials.map(item => `https://gachia.com/${locale}/nte/items/${item.id}`));
     expect(expectedItems.length).toBe(171);
     expect(urls.filter(url => new URL(url).pathname.split('/')[2] === 'nte')).toEqual([]);
-    for (const game of ['genshin', 'nte', 'azur-promilia', 'lvmeng']) {
+    for (const game of ['genshin', 'nte', 'azur-promilia', 'lvmeng', 'petit-planet']) {
       expect(urls.some(url => new URL(url).pathname.split('/')[2] === game)).toBe(false);
     }
     expect(urls).not.toContain('https://gachia.com/ja/nte/guides/untranslated');

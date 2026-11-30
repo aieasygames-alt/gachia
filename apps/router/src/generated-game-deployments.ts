@@ -12,6 +12,15 @@ export type GeneratedGameDeployment = {
 
 export const GENERATED_GAME_DEPLOYMENTS = [
   {
+    "id": "petit-planet",
+    "worker": "gachia-game-petit-planet",
+    "assetPrefix": "/_games/petit-planet",
+    "sitemapPath": "/sitemaps/petit-planet/index.xml",
+    "status": "live",
+    "binding": "PETIT_PLANET_SITE",
+    "enabled": "PETIT_PLANET_ENABLED"
+  },
+  {
     "id": "genshin",
     "worker": "gachia-game-genshin",
     "assetPrefix": "/_games/genshin",

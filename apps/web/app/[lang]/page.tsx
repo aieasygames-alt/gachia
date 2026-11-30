@@ -1,3 +1,5 @@
+import { HomeFeedCards } from '@/components/home-feed-cards';
+import { publicGames } from '@gachia/core';
 import { IndependentGameCards } from '@/components/independent-game-card';
 import { independentGameHubs } from '@/lib/independent-game-hubs';
 import { getGameRouteLabel } from '@/lib/games/registry';
@@ -388,22 +390,22 @@ export default async function LocaleHome({
   const { lang } = await params;
   const locale = lang as SupportedLocale;
   const t = (MESSAGES[locale] ?? MESSAGES.zh) as Record<string, string>;
-  const content = await getHomepageContent();
+  const content = await getHomepageContent(locale);
   const featured: typeof FEATURED = { ...FEATURED, genshin: content.featured, nte: content.nteFeatured };
-  const getStatusForGame = (gameId: keyof typeof GAMES) => homepageStatus(gameId, content);
-  const liveBanners = sortByPriority(content.banners).slice(0, 3);
-  const liveVersions = sortByPriority(content.versions).slice(0, 3);
-  const liveCodes = sortByPriority(content.codes).slice(0, 3);
-  const liveGuides = sortByPriority(content.guides).slice(0, 3);
-  const availableGameIds = locale === 'zh' ? GAME_IDS : GAME_IDS.filter((gameId) => gameId !== 'lvmeng');
+  const getStatusForGame = (gameId: keyof typeof GAMES): LiveStatus | undefined => {
+    const entry = content.feed.entries.find(row => row.gameId === gameId);
+    return entry ? (entry.status === 'current' ? 'live' : entry.status === 'scheduled' ? 'upcoming' : 'watch') : undefined;
+  };
+  const availableGameIds = publicGames(locale).flatMap(game => game.id === 'petit-planet' ? [] : [game.id]);
   const priorityGames = HOMEPAGE_PRIORITY_GAMES.filter((gameId) => availableGameIds.includes(gameId));
   const geoBrief = GEO_BRIEF[locale];
   const citationGuide = CITATION_GUIDE[locale];
 
   const orderedGames = [...priorityGames, ...availableGameIds.filter((gameId) => !priorityGames.includes(gameId))];
   const spotlightGames = orderedGames.slice(0, 5);
-  const updateFeed: HomeFeedItem[] = sortByPriority([...content.banners, ...content.versions, ...content.codes, ...content.guides]).slice(0, 8);
-  const threeGameStatus = locale === 'zh' ? THREE_GAME_STATUS_CARDS : [];
+  const homeFeed = content.feed;
+  const lastChecked = homeFeed.entries.map(row => row.verifiedAt.slice(0, 10)).sort().at(-1);
+  const feedTitles = { zh: '最新发布与核验', en: 'Recent publications and source checks', ja: '公開資料と出典確認' };
 
   return (
     <div className="container mx-auto min-w-0 max-w-full px-4 py-6 md:py-8">
@@ -488,66 +490,18 @@ export default async function LocaleHome({
             </div>
           </div>
 
-          <div className="grid min-w-0 grid-cols-1 gap-px bg-game-border md:grid-cols-2">
-            <LivePanel
-              title={HOME_COPY.currentBanners[locale]}
-              icon={<Sparkles className="h-4 w-4" aria-hidden="true" />}
-              items={liveBanners}
-              locale={locale}
-            />
-            <LivePanel
-              title={HOME_COPY.versionWatch[locale]}
-              icon={<CalendarDays className="h-4 w-4" aria-hidden="true" />}
-              items={liveVersions}
-              locale={locale}
-            />
-            <LivePanel
-              title={HOME_COPY.redeemCodes[locale]}
-              icon={<Gift className="h-4 w-4" aria-hidden="true" />}
-              items={liveCodes}
-              locale={locale}
-            />
-            <LivePanel
-              title={HOME_COPY.popularGuides[locale]}
-              icon={<TrendingUp className="h-4 w-4" aria-hidden="true" />}
-              items={liveGuides}
-              locale={locale}
-            />
+          <div className="min-w-0 p-4" data-current-home-summaries>
+            <HomeFeedCards entries={homeFeed.versions.slice(0, 4)} locale={locale} title={HOME_COPY.versionWatch[locale]} />
+            <HomeFeedCards entries={homeFeed.deadlines.slice(0, 4)} locale={locale} title={HOME_COPY.currentBanners[locale]} />
           </div>
         </div>
       </section>
 
-      {threeGameStatus.length > 0 && (
-        <div className="mb-8 space-y-4">
-          <section className="rounded-lg border border-game-border bg-game-surface p-5 md:p-6">
-            <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
-              <div>
-                <p className="text-sm font-semibold text-game-primary">内容更新状态</p>
-                <h2 className="mt-1 text-xl font-bold text-game-text">伊莫、蓝色星原与绿梦</h2>
-              </div>
-              <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-game-text-muted">
-                <Link href="/update-radar" className="hover:text-game-primary">查看更新雷达</Link>
-                <Link href="/content-verification" className="hover:text-game-primary">查看核验规则</Link>
-              </div>
-            </div>
-            <div className="grid gap-3 lg:grid-cols-3">
-              {threeGameStatus.map((item) => (
-                <Link key={item.id} href={item.href as '/'} className="group rounded-lg border border-game-border bg-game-surface-alt p-4 transition-colors hover:border-game-primary">
-                  <div className="flex items-center justify-between gap-3">
-                    <h3 className="text-base font-semibold text-game-text group-hover:text-game-primary">{item.title}</h3>
-                    <span className="rounded-full bg-game-surface px-2 py-1 text-[11px] font-semibold text-game-text-muted">
-                      {THREE_GAME_STATUS_LABELS[item.status]}
-                    </span>
-                  </div>
-                  <p className="mt-3 text-sm leading-6 text-game-text-muted">{item.summary}</p>
-                  <p className="mt-4 text-sm font-semibold text-game-primary">{item.action} <span aria-hidden="true">→</span></p>
-                </Link>
-              ))}
-            </div>
-          </section>
-          <ThreeGameNextStep />
-        </div>
-      )}
+      <HomeFeedCards entries={homeFeed.recent} locale={locale} title={homeFeed.title ?? feedTitles[locale]} empty />
+      <HomeFeedCards entries={homeFeed.featured} locale={locale} title={{ zh: '编辑精选', en: 'Editor picks', ja: '編集部のおすすめ' }[locale]} />
+      {homeFeed.unavailable.length > 0 && <p role="status" className="mb-6 text-sm text-game-text-muted">{
+        { zh: '部分已发布摘要暂不可用，请从游戏入口查看正文。', en: 'Some publication summaries are temporarily unavailable. Browse the game pages for details.', ja: '一部の公開要約を取得できません。各ゲームのページをご確認ください。' }[locale]
+      }</p>}
 
       {/* Stats Section */}
       <section className="mb-8 grid grid-cols-2 gap-3 md:grid-cols-4">
@@ -555,7 +509,7 @@ export default async function LocaleHome({
           { value: t.statsCharacters },
           { value: t.statsWeapons },
           { value: t.statsGuides },
-          { value: `${GAME_IDS.length + independentGameHubs(locale).length} ${t.statsGamesLabel ?? 'Games'}` },
+          { value: `${publicGames(locale).length} ${t.statsGamesLabel ?? 'Games'}` },
         ].map((stat) => (
           <div
             key={stat.value}
@@ -571,7 +525,7 @@ export default async function LocaleHome({
           {HOME_COPY.priorityGames[locale]}
         </h2>
         <span className="text-sm text-game-text-muted">
-          {HOME_COPY.updated[locale]} {formatDate(LIVE_UPDATED_AT, locale)}
+          {lastChecked ? `${{ zh: '来源核验', en: 'Source checked', ja: '出典確認' }[locale]} ${formatDate(lastChecked, locale)}` : ''}
         </span>
       </div>
 
@@ -641,31 +595,6 @@ export default async function LocaleHome({
             </article>
           );
         })}
-      </section>
-
-      <section className="mb-10 rounded-lg border border-game-border bg-game-surface p-4 md:p-5">
-        <div className="mb-4 flex items-center gap-2 text-xl font-bold text-game-text">
-          <Gamepad2 className="h-5 w-5 text-game-primary" aria-hidden="true" />
-          {HOME_COPY.liveFeed[locale]}
-        </div>
-        <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
-          {updateFeed.map((item) => {
-            const game = GAMES[item.gameId];
-            return (
-              <Link
-                key={`${item.gameId}-${item.href}-${localizeText(item.title, locale)}`}
-                href={item.href as '/'}
-                className="flex items-center gap-3 rounded-md border border-game-border bg-game-surface-alt/60 p-3 transition-colors hover:border-game-primary"
-              >
-                <span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: game.theme.primary }} />
-                <span className="min-w-0 flex-1 truncate text-sm font-semibold text-game-text">
-                  {localizeText(item.title, locale)}
-                </span>
-                <span className="hidden shrink-0 text-xs text-game-text-muted sm:inline">{game.name[locale]}</span>
-              </Link>
-            );
-          })}
-        </div>
       </section>
 
       {/* Featured Characters per Game */}

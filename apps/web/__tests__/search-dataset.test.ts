@@ -2,98 +2,57 @@ import { afterEach, expect, it, vi } from 'vitest';
 
 afterEach(() => { vi.unstubAllGlobals(); vi.restoreAllMocks(); vi.resetModules(); });
 const valid = { hi3: { characters: [{ id: 'one', name: 'One', nameAlt: '' }] } };
-
-it.each(['http', 'json', 'shape', 'network'])('evicts %s failures and recovers on retry', async (kind) => {
-  const fetcher = vi.fn().mockImplementationOnce(() => {
-    if (kind === 'network') return Promise.reject(new Error('offline'));
-    return Promise.resolve(kind === 'http' ? new Response('', { status: 503 }) : new Response(kind === 'json' ? '{broken' : '{"hi3":{"characters":[{}]}}'));
-  }).mockResolvedValue(new Response(JSON.stringify(valid)));
+const projection = () => ({ games: [], guides: [], excluded: [] });
+function install(staticFetch: (url: string, options: RequestInit) => Response | Promise<Response>, live = vi.fn().mockImplementation(() => Response.json(projection()))) {
+  const fetcher = vi.fn(async (url: string, options: RequestInit) => url.startsWith('/api/search/') ? live(url, options) : staticFetch(url, options));
   vi.stubGlobal('fetch', fetcher);
+  return { fetcher, live };
+}
+it.each(['http', 'json', 'shape', 'network'])('evicts static %s failures and recovers on retry', async kind => {
+  const staticFetch = vi.fn().mockImplementationOnce(() => {
+    if (kind === 'network') return Promise.reject(new Error('offline'));
+    return kind === 'http' ? new Response('', { status: 503 }) : new Response(kind === 'json' ? '{broken' : '{"hi3":{"characters":[{}]}}');
+  }).mockImplementation(() => Response.json(valid));
+  install(staticFetch);
   const { loadSearchDataset } = await import('@/lib/search-dataset');
   await expect(loadSearchDataset('zh')).rejects.toThrow();
   await expect(loadSearchDataset('zh')).resolves.toEqual(valid);
-  expect(fetcher).toHaveBeenCalledTimes(2);
+  expect(staticFetch).toHaveBeenCalledTimes(2);
 });
-
-it('deduplicates in-flight and successful requests by locale and applies a timeout', async () => {
-  const fetcher = vi.fn().mockImplementation(() => Promise.resolve(new Response(JSON.stringify(valid))));
-  vi.stubGlobal('fetch', fetcher);
+it('shares static requests across concurrent loads and caches only static content', async () => {
+  const staticFetch = vi.fn().mockImplementation(() => Response.json(valid));
+  const { live } = install(staticFetch);
   const { loadSearchDataset } = await import('@/lib/search-dataset');
-  const first = loadSearchDataset('en');
-  expect(loadSearchDataset('en')).toBe(first);
-  await first;
-  expect(loadSearchDataset('en')).toBe(first);
-  await loadSearchDataset('ja');
-  expect(fetcher).toHaveBeenCalledTimes(2);
-  expect(fetcher.mock.calls[0]?.[1].signal).toBeInstanceOf(AbortSignal);
-  expect(fetcher.mock.calls[0]?.[1].cache).toBe('no-store');
+  await Promise.all([loadSearchDataset('en'), loadSearchDataset('en')]);
+  expect(staticFetch).toHaveBeenCalledTimes(1); expect(live).toHaveBeenCalledTimes(1);
+  await loadSearchDataset('en');
+  expect(staticFetch).toHaveBeenCalledTimes(1); expect(live).toHaveBeenCalledTimes(2);
+  expect(staticFetch.mock.calls[0]?.[1].signal).toBeInstanceOf(AbortSignal);
 });
-
-it('refreshes successful data on the next load after its bounded cache expires', async () => {
+it('refreshes static data after TTL while reading live withdrawals on each open', async () => {
   const clock = vi.spyOn(Date, 'now').mockReturnValue(1000);
-  const updated = { genshin: { characters: [{ id: 'new', name: 'New', nameAlt: '' }] } };
-  const fetcher = vi.fn().mockResolvedValueOnce(Response.json(valid)).mockResolvedValueOnce(Response.json(updated));
-  vi.stubGlobal('fetch', fetcher);
+  const staticFetch = vi.fn().mockImplementation(() => Response.json(valid));
+  const live = vi.fn().mockImplementationOnce(() => Response.json(projection())).mockImplementation(() => Response.json({ ...projection(), excluded: ['/hi3/characters/one'] }));
+  install(staticFetch, live);
   const { loadSearchDataset, SEARCH_DATASET_TTL_MS } = await import('@/lib/search-dataset');
-  const first = loadSearchDataset('zh');
-  await first;
-  clock.mockReturnValue(1000 + SEARCH_DATASET_TTL_MS - 1);
-  expect(loadSearchDataset('zh')).toBe(first);
+  expect((await loadSearchDataset('zh')).hi3?.characters).toHaveLength(1);
+  expect((await loadSearchDataset('zh')).hi3?.characters).toHaveLength(0);
+  expect(staticFetch).toHaveBeenCalledTimes(1);
   clock.mockReturnValue(1000 + SEARCH_DATASET_TTL_MS);
-  const next = loadSearchDataset('zh');
-  expect(next).not.toBe(first);
-  expect(loadSearchDataset('zh')).toBe(next);
-  await expect(next).resolves.toEqual(updated);
-  expect(fetcher).toHaveBeenCalledTimes(2);
+  await loadSearchDataset('zh'); expect(staticFetch).toHaveBeenCalledTimes(2);
 });
-
-it('does not create duplicate requests when an in-flight load crosses the cache duration', async () => {
-  const clock = vi.spyOn(Date, 'now').mockReturnValue(1000);
-  let accept!: (response: Response) => void;
-  const fetcher = vi.fn().mockImplementation(() => new Promise<Response>(resolve => { accept = resolve; }));
-  vi.stubGlobal('fetch', fetcher);
-  const { loadSearchDataset, SEARCH_DATASET_TTL_MS } = await import('@/lib/search-dataset');
-  const first = loadSearchDataset('zh');
-  clock.mockReturnValue(1000 + SEARCH_DATASET_TTL_MS + 1);
-  expect(loadSearchDataset('zh')).toBe(first);
-  accept(Response.json(valid));
-  await first;
-  expect(loadSearchDataset('zh')).toBe(first);
-  expect(fetcher).toHaveBeenCalledTimes(1);
-});
-
-it('does not retain an expired successful index after refresh fails', async () => {
-  const clock = vi.spyOn(Date, 'now').mockReturnValue(1000);
-  const fetcher = vi.fn().mockResolvedValueOnce(Response.json(valid)).mockRejectedValueOnce(new Error('unavailable'))
-    .mockResolvedValueOnce(Response.json(valid));
-  vi.stubGlobal('fetch', fetcher);
-  const { loadSearchDataset, SEARCH_DATASET_TTL_MS } = await import('@/lib/search-dataset');
-  await loadSearchDataset('zh');
-  clock.mockReturnValue(1000 + SEARCH_DATASET_TTL_MS);
-  await expect(loadSearchDataset('zh')).rejects.toThrow('unavailable');
+it('fails closed if live indexing eligibility is unavailable, then retries without stale results', async () => {
+  const staticFetch = vi.fn().mockImplementation(() => Response.json(valid));
+  install(staticFetch, vi.fn().mockResolvedValueOnce(new Response('', { status: 503 })).mockImplementation(() => Response.json(projection())));
+  const { loadSearchDataset } = await import('@/lib/search-dataset');
+  await expect(loadSearchDataset('zh')).rejects.toThrow('eligibility');
   await expect(loadSearchDataset('zh')).resolves.toEqual(valid);
-  expect(fetcher).toHaveBeenCalledTimes(3);
+  expect(staticFetch).toHaveBeenCalledTimes(1);
 });
-
-it('shares an in-flight failure without evicting another locale and deduplicates retry', async () => {
-  let rejectRequest!: (reason: Error) => void;
-  const failure = new Error('offline');
-  const fetcher = vi.fn()
-    .mockImplementationOnce(() => new Promise<Response>((_resolve, reject) => { rejectRequest = reject; }))
-    .mockImplementation(() => Promise.resolve(new Response(JSON.stringify(valid))));
-  vi.stubGlobal('fetch', fetcher);
+it('discovers Chinese Petit Planet guides and rejects cross-owner links', async () => {
+  const staticFetch = vi.fn().mockImplementation(() => Response.json(valid));
+  install(staticFetch, vi.fn().mockImplementation(() => Response.json({ ...projection(), guides: [{ gameId: 'petit-planet', id: 'gameplay-overview', name: '玩法一览', nameAlt: '星布谷地', type: 'guide', url: '/petit-planet/guides/gameplay-overview' }] })));
   const { loadSearchDataset } = await import('@/lib/search-dataset');
-  const first = loadSearchDataset('zh');
-  expect(loadSearchDataset('zh')).toBe(first);
-  const rejected = expect(first).rejects.toBe(failure);
-  const english = loadSearchDataset('en');
-  await english;
-  rejectRequest(failure);
-  await rejected;
-  expect(loadSearchDataset('en')).toBe(english);
-  const retry = loadSearchDataset('zh');
-  expect(retry).not.toBe(first);
-  expect(loadSearchDataset('zh')).toBe(retry);
-  await expect(retry).resolves.toEqual(valid);
-  expect(fetcher).toHaveBeenCalledTimes(3);
+  expect((await loadSearchDataset('zh'))['petit-planet']?.discovery?.[0]?.name).toBe('玩法一览');
+  await expect(loadSearchDataset('en')).rejects.toThrow('Unsafe discovery');
 });

@@ -14,7 +14,7 @@ describe('shared path ownership', () => {
   });
   it('pins the Router dispatch matrix after moving NTE material details', async () => {
     const paths = new Set<string>();
-    for (const [game, rule] of Object.entries(routes.games)) {
+    for (const [game, rule] of Object.entries(routes.games).filter(([game]) => game !== 'petit-planet')) {
       for (const locale of ['zh', 'en', 'ja', 'fr']) {
         paths.add(`/${locale}/${game}`);
         for (const section of [...new Set([...rule.pages, ...rule.details, 'unknown'])]) {
@@ -30,6 +30,13 @@ describe('shared path ownership', () => {
     // retain the locale and other-game boundaries.
     const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(matrix));
     expect([...new Uint8Array(digest)].map(byte => byte.toString(16).padStart(2, '0')).join('')).toBe('adeaedc93c6201685ffae1912c880088d19bac0070e5c5649f1c6ed62318ab10');
+  });
+
+  it('preserves the Chinese-only Petit Planet owner boundary', () => {
+    expect(getRouteOwner('/zh/petit-planet/guides/gameplay-overview')).toBe('petit-planet');
+    expect(isMainSitemapPath('/zh/petit-planet/guides/gameplay-overview')).toBe(false);
+    expect(getRouteOwner('/en/petit-planet/guides/gameplay-overview')).toBe('main');
+    expect(isMainSitemapPath('/en/petit-planet/guides/gameplay-overview')).toBe(false);
   });
 
   it('does not turn arbitrary Main fallbacks into indexable pages', () => {

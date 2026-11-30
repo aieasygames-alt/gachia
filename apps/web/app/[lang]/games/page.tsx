@@ -1,5 +1,5 @@
 import { IndependentGameCards } from '@/components/independent-game-card';
-import { GAMES, GAME_IDS, LOCALES } from '@gachia/core';
+import { publicGames, LOCALES } from '@gachia/core';
 import type { Metadata } from 'next';
 import { Link } from '@/lib/i18n/navigation';
 import { buildLocalizedAlternates } from '@/lib/seo-metadata';
@@ -19,6 +19,6 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 export default async function GamesPage({ params }: { params: Promise<{ lang: string }> }) {
   const locale = (await params).lang as keyof typeof copy;
   const text = copy[locale] ?? copy.zh;
-  const gameIds = locale === 'zh' ? GAME_IDS : GAME_IDS.filter((gameId) => gameId !== 'lvmeng');
-  return <div className="container mx-auto max-w-6xl px-4 py-12"><div className="mb-8"><p className="text-sm font-semibold uppercase text-game-primary">Gachia</p><h1 className="mt-2 text-3xl font-black text-game-text">{text.title}</h1><p className="mt-3 text-game-text-muted">{text.description}</p></div><div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"><IndependentGameCards locale={locale} directory />{gameIds.map((gameId) => <Link key={gameId} href={`/${gameId}` as '/'} className="rounded-lg border border-game-border bg-game-surface p-5 transition-colors hover:border-game-primary"><h2 className="font-bold text-game-text">{GAMES[gameId].name[locale as 'zh' | 'en' | 'ja']}</h2></Link>)}</div></div>;
+  const games = publicGames(locale);
+  return <div className="container mx-auto max-w-6xl px-4 py-12"><div className="mb-8"><p className="text-sm font-semibold uppercase text-game-primary">Gachia</p><h1 className="mt-2 text-3xl font-black text-game-text">{text.title}</h1><p className="mt-3 text-game-text-muted">{text.description}</p></div><div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{games.map((game) => <Link key={game.id} href={`/${game.id}` as '/'} className="rounded-lg border border-game-border bg-game-surface p-5 transition-colors hover:border-game-primary"><h2 className="font-bold text-game-text">{game.name[locale]}</h2></Link>)}</div></div>;
 }

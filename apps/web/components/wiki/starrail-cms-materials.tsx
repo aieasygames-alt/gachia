@@ -1,3 +1,4 @@
+import { findPublishedStarRailEntry } from '@/lib/content-indexability';
 import { cache } from 'react';
 import type { SupportedLocale } from '@gachia/core';
 import { STARRAIL_CMS_MATERIALS, isStarRailCmsMaterial } from '@gachia/data/cms/starrail-materials';
@@ -12,7 +13,7 @@ const copy = {
 };
 export const loadStarRailMaterials = cache(async (locale: SupportedLocale) => {
   const result = await loadStarRailUpdates(locale);
-  return result.updates.filter(d => d.locale === locale && d.kind === 'material' && isStarRailCmsMaterial(d.slug));
+  return result.updates.filter(d => isStarRailCmsMaterial(d.slug) && findPublishedStarRailEntry(result.updates, locale, 'material', d.slug) === d);
 });
 export async function starRailMaterialMetadata(locale: SupportedLocale, id: string) {
   const doc = (await loadStarRailMaterials(locale)).find(d => d.slug === id);

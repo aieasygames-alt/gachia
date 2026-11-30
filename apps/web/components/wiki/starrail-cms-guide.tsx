@@ -1,3 +1,4 @@
+import { findPublishedStarRailEntry } from '@/lib/content-indexability';
 import type { SupportedLocale } from '@gachia/core';
 import { isCommunityStarRailSource } from '@gachia/data/cms/starrail-updates';
 import { STARRAIL_CMS_GUIDES } from '@gachia/data/cms/starrail-guides';
@@ -6,7 +7,7 @@ import { Link } from '@/lib/i18n/navigation';
 
 export async function loadStarRailGuide(locale: SupportedLocale, slug: string) {
   const result = await loadStarRailUpdates(locale);
-  return result.updates.find(doc => doc.locale === locale && doc.kind === 'guide' && doc.slug === slug) ?? null;
+  return findPublishedStarRailEntry(result.updates, locale, 'guide', slug);
 }
 
 export async function starRailGuideMetadata(locale: SupportedLocale, slug: keyof typeof STARRAIL_CMS_GUIDES) {

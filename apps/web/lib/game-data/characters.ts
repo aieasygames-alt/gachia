@@ -1,3 +1,4 @@
+import { isLocalizedWuwaFoundation } from '../content-indexability';
 import type { GameId, SupportedLocale } from '@gachia/core';
 import { getCharacterIdsFromManifest } from './manifests';
 import { getGenshinPlatformContent } from '../genshin-platform-content';
@@ -235,7 +236,7 @@ export async function getCharacterMetaData(
         elementLabel: labelFromId(character.element),
         weaponLabel: character.weaponType,
         foundationSource: character.foundationSource,
-        localizedFoundation: locale === 'zh' || Boolean((locale === 'ja' ? character.nameJa : character.nameEn) && character.descriptionEn),
+        localizedFoundation: isLocalizedWuwaFoundation(character, locale),
         tierRank: character.tierRank,
       };
     }
