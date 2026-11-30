@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { LOCALES } from '@gachia/core';
+import { LOCALES, publicGames } from '@gachia/core';
 import type { SupportedLocale } from '@gachia/core';
 import { Link } from '@/lib/i18n/navigation';
 import { buildLocalizedAlternates } from '@/lib/seo-metadata';
@@ -34,16 +34,7 @@ export default async function SitemapPage({
   const { lang } = await params;
   const locale = lang as SupportedLocale;
 
-  const games = [
-    { id: 'genshin', name: { zh: '原神', en: 'Genshin Impact', ja: '原神' } },
-    { id: 'starrail', name: { zh: '崩坏：星穹铁道', en: 'Honkai: Star Rail', ja: '崩壊：スターレイル' } },
-    { id: 'wuwa', name: { zh: '鸣潮', en: 'Wuthering Waves', ja: '鳴潮' } },
-    { id: 'nte', name: { zh: '无限暖暖', en: 'Infinity Nikki', ja: '無限ニキ' } },
-    { id: 'zzz', name: { zh: '绝区零', en: 'Zenless Zone Zero', ja: 'ゼンレスゾーンゼロ' } },
-    { id: 'guihuan', name: { zh: '归环', en: 'Guihuan', ja: '帰環' } },
-    { id: 'sea', name: { zh: '遗忘之海', en: 'Sea of Remnants', ja: 'シー・オブ・レムナンツ' } },
-    { id: 'skjh', name: { zh: '失控进化', en: 'Ashfall Evolution', ja: '失控進化' } },
-  ];
+  const games = publicGames(locale);
 
   const categories: { key: string; label: Record<string, string> }[] = [
     { key: 'characters', label: { zh: '角色图鉴', en: 'Characters', ja: 'キャラクター' } },
@@ -60,6 +51,7 @@ export default async function SitemapPage({
     { key: 'disk-sets', label: { zh: '光盘套装', en: 'Disk Sets', ja: 'ディスク' } },
     { key: 'redeem-codes', label: { zh: '兑换码', en: 'Redeem Codes', ja: '交換コード' } },
     { key: 'gacha', label: { zh: '祈愿', en: 'Gacha', ja: 'ガチャ' } },
+    { key: 'search', label: { zh: '站内搜索', en: 'Search', ja: '検索' } },
     { key: 'anomalies', label: { zh: '异象', en: 'Anomalies', ja: 'アノマリー' } },
   ];
 
@@ -69,8 +61,8 @@ export default async function SitemapPage({
   ];
 
   const sitePages: { key: string; label: Record<string, string> }[] = [
-    { key: `${locale}/sitemap`, label: { zh: '网站地图', en: 'Sitemap', ja: 'サイトマップ' } },
-    { key: `${locale}/contact`, label: { zh: '联系我们', en: 'Contact', ja: 'お問い合わせ' } },
+    { key: 'sitemap', label: { zh: '网站地图', en: 'Sitemap', ja: 'サイトマップ' } },
+    { key: 'contact', label: { zh: '联系我们', en: 'Contact', ja: 'お問い合わせ' } },
   ];
 
   return (
@@ -103,7 +95,7 @@ export default async function SitemapPage({
                 {locale === 'zh' ? '总览' : locale === 'ja' ? '概要' : 'Overview'}
               </Link>
             </li>
-            {categories.map((cat) => (
+            {categories.filter(cat => game.modules.includes(cat.key)).map((cat) => (
               <li key={cat.key}>
                 <Link href={`/${game.id}/${cat.key}` as '/'} className="text-game-text-muted hover:text-game-primary">
                   {cat.label[locale]}
