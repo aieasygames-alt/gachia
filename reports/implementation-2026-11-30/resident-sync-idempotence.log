@@ -1,0 +1,11 @@
+
+> gachia-content-cms@0.0.0 homepage:publish /Users/robert/Library/Application Support/GachiaCMS/releases/20261130-homepage-27a65c6faef5/services/content-cms
+> tsx scripts/homepage-publish.ts
+
+{
+  "status": "plan",
+  "pin": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "writes": [],
+  "contentPromoted": false,
+  "websiteChanged": false
+}

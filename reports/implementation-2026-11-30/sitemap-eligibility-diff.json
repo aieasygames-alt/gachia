@@ -1,0 +1,923 @@
+{
+  "oldCount": 4518,
+  "newCount": 4418,
+  "removed": [
+    {
+      "url": "https://gachia.com/en/starrail/characters/acheron",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/characters/silver-wolf-lv999",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/characters/sparxie",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/guides/boss-strategy-guide",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/guides/endgame-cycle-guide",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/guides/endgame-modes-guide",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/guides/farming-route-guide",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/guides/planar-sphere-guide",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/artifexs-cyberheart",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/artifexs-gyreheart",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/artifexs-module",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/borisin-teeth",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/countertemporal-shot",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/credit",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/destined-expiration",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/dream-collection-plan",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/dream-element",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/dream-fire",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/endurance-of-bronze",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/extinguished-acorn",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/fiery-spirit",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/flower-of-eternity",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/heaven-incinerator",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/immortal-flower",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/immortal-leaf",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/immortal-scionette",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/key-of-inspiration",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/key-of-knowledge",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/key-of-wisdom",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/kindled-acorn",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/lifeless-blade",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/lupitoxin-sawteeth",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/meteoric-bullet",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/moon-rage-fang",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/oath-of-steel",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/safeguard-of-amber",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/scorched-acorn",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/seed-of-abundance",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/shattered-blade",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/sprout-of-life",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/starfire-essence",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/items/worldbreaker-blade",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/weapons/along-the-passing-shore",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/weapons/brighter-than-the-sun",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/weapons/day-one-of-my-new-life",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/weapons/fine-fruit",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/weapons/indelible-promise",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/weapons/shattered-home",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/weapons/she-already-shut-her-eyes",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/weapons/trend-of-the-universal-market",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/starrail/weapons/welcome-to-the-cosmic-city",
+      "status": 308,
+      "location": "/en/starrail/weapons/welcome-to-the-galactic-city",
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/en/wuwa/characters/lili",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/characters/acheron",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/characters/silver-wolf-lv999",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/characters/sparxie",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/artifexs-cyberheart",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/artifexs-gyreheart",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/artifexs-module",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/borisin-teeth",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/countertemporal-shot",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/credit",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/destined-expiration",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/dream-collection-plan",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/dream-element",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/dream-fire",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/endurance-of-bronze",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/extinguished-acorn",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/fiery-spirit",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/flower-of-eternity",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/heaven-incinerator",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/immortal-flower",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/immortal-leaf",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/immortal-scionette",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/key-of-inspiration",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/key-of-knowledge",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/key-of-wisdom",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/kindled-acorn",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/lifeless-blade",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/lupitoxin-sawteeth",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/meteoric-bullet",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/moon-rage-fang",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/oath-of-steel",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/safeguard-of-amber",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/scorched-acorn",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/seed-of-abundance",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/shattered-blade",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/sprout-of-life",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/starfire-essence",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/items/worldbreaker-blade",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/weapons/along-the-passing-shore",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/weapons/brighter-than-the-sun",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/weapons/day-one-of-my-new-life",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/weapons/fine-fruit",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/weapons/indelible-promise",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/weapons/shattered-home",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/weapons/she-already-shut-her-eyes",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/weapons/trend-of-the-universal-market",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/starrail/weapons/welcome-to-the-cosmic-city",
+      "status": 308,
+      "location": "/ja/starrail/weapons/welcome-to-the-galactic-city",
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/ja/wuwa/characters/lili",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "noindex, follow"
+      ],
+      "noindex": true
+    },
+    {
+      "url": "https://gachia.com/zh/starrail/weapons/welcome-to-the-cosmic-city",
+      "status": 308,
+      "location": "/zh/starrail/weapons/welcome-to-the-galactic-city",
+      "robots": [
+        "index, follow"
+      ],
+      "noindex": false
+    }
+  ],
+  "added": [],
+  "allRemovedNoindex": false,
+  "removedGroups": {
+    "en/starrail/characters": 3,
+    "en/starrail/guides": 5,
+    "en/starrail/items": 34,
+    "en/starrail/weapons": 9,
+    "en/wuwa/characters": 1,
+    "ja/starrail/characters": 3,
+    "ja/starrail/items": 34,
+    "ja/starrail/weapons": 9,
+    "ja/wuwa/characters": 1,
+    "zh/starrail/weapons": 1
+  },
+  "noindexRemoved": 99,
+  "redirectRemoved": 3,
+  "allRemovedIneligible": true
+}

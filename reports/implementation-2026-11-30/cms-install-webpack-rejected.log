@@ -1,0 +1,10 @@
+Combined local backup created: /Users/robert/Library/Application Support/GachiaCMS/backups/20261130T032832Z-b62d70
+{"passed": true, "counts": "1|2984|6", "mediaFiles": 6, "backup": "20261130T032832Z-b62d70", "databaseVerificationFormat": "pg-json-rows-v1", "scope": "isolated PostgreSQL restore and media extraction; no live replacement"}
+Traceback (most recent call last):
+  File "/Volumes/Work/Projects/gachia-discovery-homepage-20261130/reports/implementation-2026-11-30/install-cms.py", line 39, in <module>
+    switch(newcfg,new_agent);verify();assert old_table_snapshot(cfg,names)==baseline
+  File "/Volumes/Work/Projects/gachia-discovery-homepage-20261130/reports/implementation-2026-11-30/install-cms.py", line 18, in switch
+    desktop.start('payload');desktop.wait_cms()
+  File "/Users/robert/Library/Application Support/GachiaCMS/desktop.py", line 196, in wait_cms
+    raise RuntimeError('CMS did not become ready; inspect private logs.')
+RuntimeError: CMS did not become ready; inspect private logs.

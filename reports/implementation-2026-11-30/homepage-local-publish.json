@@ -1,0 +1,19 @@
+{
+  "status": "public_projection_verified",
+  "pin": "cdd83e9de2317382737f1c442d1a5026f466c94716952ae199b63bb1b14dfc9d",
+  "results": [
+    {
+      "ok": true,
+      "source": "wuwa",
+      "revision": 1,
+      "sourceRevision": 1796008406739
+    },
+    {
+      "ok": true,
+      "source": "@settings",
+      "revision": 1,
+      "sourceRevision": 1796008406739
+    }
+  ],
+  "verifiedAt": "2026-11-30T03:18:45.714Z"
+}

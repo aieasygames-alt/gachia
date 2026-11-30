@@ -1,0 +1,113 @@
+{
+  "checks": [
+    {
+      "url": "https://gachia.com/hi3/characters",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/characters",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/characters/fenghuang-of-vicissitude",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/characters/fenghuang-of-vicissitude",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/characters/senadina-astralop",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/characters/senadina-astralop",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/download",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/download",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/guides",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/guides",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/guides/new-returning-captain-route",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/guides/new-returning-captain-route",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/guides/v9-0-official-update-guide",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/guides/v9-0-official-update-guide",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/guides/v9-0-resource-returnee-checklist",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/guides/v9-0-resource-returnee-checklist",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/items",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/items",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/items/ether-fuel",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/items/ether-fuel",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/items/honkai-shard",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/items/honkai-shard",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/items/source-prism",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/items/source-prism",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/items/weeping-philosopher-stigma-option",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/items/weeping-philosopher-stigma-option",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/version",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/version",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/weapons",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/weapons",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/weapons/vermillion-liuli",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/weapons/vermillion-liuli",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/weapons/vermillion-liuli-full-burn",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/weapons/vermillion-liuli-full-burn",
+      "targetStatus": 200
+    },
+    {
+      "url": "https://gachia.com/hi3/weapons/volatile-sparkler",
+      "legacyStatus": 301,
+      "localizedTarget": "/zh/hi3/weapons/volatile-sparkler",
+      "targetStatus": 200
+    }
+  ],
+  "allRedirectToLivePages": true
+}

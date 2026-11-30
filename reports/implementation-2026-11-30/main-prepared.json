@@ -1,0 +1,21 @@
+{
+  "artifactDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130/release-private/main-v2",
+  "baselineVersion": "e83fc5d3-26d8-4075-937e-6cec03159ea2",
+  "baselineModuleSHA256": "6b6593209c32241324c932dc6c1cd1b24c1db2bb6fde6f7cad30516a7d8f5168",
+  "moduleSHA256": "477a4b04330f96108b6575f31a9be69b218b7bb20fc17b82a8bdb0d305b8abdf",
+  "moduleBytes": 12953556,
+  "limitBytes": 67108864,
+  "configSHA256": "5a049567b381c2df4cfd06f1403218c8264921af4b7c397afb749d8b89931244",
+  "staticRetention": {
+    "retained": 1880,
+    "copied": 1849,
+    "allCollisionsIdentical": true
+  },
+  "tool": {
+    "version": "4.148.0",
+    "bin": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130/node_modules/.pnpm/wrangler@4.148.0_@cloudflare+workers-types@5.20261006.1_@types+node@25.6.0/node_modules/wrangler/bin/wrangler.js",
+    "cli": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130/node_modules/.pnpm/wrangler@4.148.0_@cloudflare+workers-types@5.20261006.1_@types+node@25.6.0/node_modules/wrangler/wrangler-dist/cli.js",
+    "binSHA256": "780661a508810f3b65786895b1ca9aacbc4f55d329ae6b8c1e49ec8433569f77",
+    "cliSHA256": "028a1b0d560594692aa44bda69079d700617164bf7d4de93a4ba3aa5b401ff1c"
+  }
+}

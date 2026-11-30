@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "homeFeedRevisions": {
+    "settings": 1,
+    "wuwa": 1,
+    "starrail": 1795744084773,
+    "petit-planet": 4
+  },
+  "featuredCount": 1,
+  "cmsSummaryVisibleOnPublicHomepage": true,
+  "newMainBuildAfterSummarySync": false,
+  "ownerPublicationsPreserved": {
+    "starrail": {
+      "revision": 1795744084773,
+      "docs": 79,
+      "unchanged": true
+    },
+    "petit-planet": {
+      "revision": 4,
+      "docs": 6,
+      "unchanged": true
+    }
+  }
+}

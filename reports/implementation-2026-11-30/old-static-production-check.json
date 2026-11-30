@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "url": "https://gachia.com/_next/static/css/184abcb05771b732.css",
+      "unchanged": true
+    },
+    {
+      "url": "https://gachia.com/_next/static/css/3653f925a59c3f23.css",
+      "unchanged": true
+    },
+    {
+      "url": "https://gachia.com/_next/static/-kOkrq8oEq348KnedWLC9/_buildManifest.js",
+      "unchanged": true
+    },
+    {
+      "url": "https://gachia.com/_next/static/-kOkrq8oEq348KnedWLC9/_ssgManifest.js",
+      "unchanged": true
+    },
+    {
+      "url": "https://gachia.com/_next/static/-yKEeGfWOwW-MHX2qIlXJ/_buildManifest.js",
+      "unchanged": true
+    }
+  ]
+}

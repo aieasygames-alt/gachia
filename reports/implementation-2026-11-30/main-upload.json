@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "versionId": "7e2192ee-9dd3-453d-9e10-37b2a7baec20",
+  "previewOrigin": "https://7e2192ee-gachia.aieasygames.workers.dev",
+  "moduleSHA256": "477a4b04330f96108b6575f31a9be69b218b7bb20fc17b82a8bdb0d305b8abdf",
+  "moduleProof": {
+    "path": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130/release-private/main-v2/main-upload-1/module-proof/receipt.json",
+    "pin": "d29eb8a6d59a332163e52db6bbc91536ae138dc148d403643827c3edbe6626df"
+  },
+  "bindingsPreserved": true,
+  "addedBindings": [
+    "PETIT_PLANET_CONTENT",
+    "HOME_FEED_PUBLISH_TOKEN"
+  ],
+  "trafficMutation": false
+}

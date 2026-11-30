@@ -1,0 +1,8 @@
+{
+  "localWorker4340": "stopped",
+  "probeCMS3140": "stopped",
+  "candidateCMS3141": "stopped",
+  "probeDatabase": "cms_probe_homepage_20261130 removed",
+  "residentCMS3100": "healthy",
+  "reportsContainPublishSecret": false
+}

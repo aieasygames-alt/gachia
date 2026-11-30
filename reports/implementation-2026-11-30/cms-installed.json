@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "app": "/Users/robert/Library/Application Support/GachiaCMS/releases/20261130-homepage-27a65c6faef5/services/content-cms",
+  "previousApp": "/Users/robert/Library/Application Support/GachiaCMS/releases/20261128-wuwa-character-v7-e74f42b4c4ef/services/content-cms",
+  "sourceCommit": "27a65c6faef5c6bd9ce2a0a2771fdcdcb25a845c",
+  "applicationManifest": "/Users/robert/Library/Application Support/GachiaCMS/releases/20261130-homepage-27a65c6faef5/application-manifest.json",
+  "manifestSHA256": "8f1e75b94b9adf9aaf60772cfd7c9caa08e98f5434dd352e964ba55bce03a25d",
+  "backup": "/Users/robert/Library/Application Support/GachiaCMS/backups/20261130T033404Z-dc022e",
+  "backupRestore": "passed",
+  "existingTablesPreserved": 52,
+  "existingRowsAndColumnsUnchanged": true,
+  "mediaUnchanged": true,
+  "additiveMigration": "20261130_025205_homepage_settings",
+  "previousAppRecoveryRehearsed": true,
+  "contentWrites": 0
+}

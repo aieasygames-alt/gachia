@@ -1,0 +1,11 @@
+{
+  "status": "packaged",
+  "manifest": "/Users/robert/Library/Application Support/GachiaCMS/releases/20261130-homepage-27a65c6faef5/application-manifest.json",
+  "manifestSHA256": "20786f18c3b0058eb2497c5d85e91dce2843df62cbe7e93752da1235663a34a9",
+  "sourceCommit": "27a65c6faef5c6bd9ce2a0a2771fdcdcb25a845c",
+  "applicationFiles": 618,
+  "releaseFiles": 362,
+  "unchangedDependencyEntries": 43788,
+  "databaseMigration": "rehearsed on complete isolated PostgreSQL clone",
+  "residentUnchanged": true
+}

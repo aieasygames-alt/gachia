@@ -1,0 +1,4 @@
+[11:28:40] [32mINFO[39m: [36mReading migration files from /Users/robert/Library/Application Support/GachiaCMS/releases/20261130-homepage-27a65c6faef5/services/content-cms/src/migrations[39m
+[11:28:40] [32mINFO[39m: [36mMigrating: 20261130_025205_homepage_settings[39m
+[11:28:40] [32mINFO[39m: [36mMigrated:  20261130_025205_homepage_settings (51ms)[39m
+[11:28:40] [32mINFO[39m: [36mDone.[39m

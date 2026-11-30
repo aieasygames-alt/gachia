@@ -1,0 +1,279 @@
+{
+  "deployment": {
+    "id": "92c346f7-c0ae-4259-a811-7c729ac9aed3",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "aieasygames@gmail.com",
+    "annotations": {
+      "workers/message": "Fix index eligibility, HI3 legacy redirects and CMS-powered homepage discovery",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "7e2192ee-9dd3-453d-9e10-37b2a7baec20",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-30T03:42:19.995965Z"
+  },
+  "version": {
+    "id": "7e2192ee-9dd3-453d-9e10-37b2a7baec20",
+    "number": 1100,
+    "metadata": {
+      "created_on": "2026-11-30T03:37:55.444428Z",
+      "source": "wrangler",
+      "author_id": "3a7c299ef441611896bb25058f41782a",
+      "author_email": "aieasygames@gmail.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/triggered_by": "version_upload"
+    },
+    "resources": {
+      "script": {
+        "etag": "41279c3cea6a7e193d7adb3e897c55d55816467faa0c0e1bce6464de994b5fa8",
+        "handlers": [
+          "fetch"
+        ],
+        "named_handlers": [
+          {
+            "name": "BucketCachePurge",
+            "handlers": [
+              "class"
+            ]
+          },
+          {
+            "name": "DOQueueHandler",
+            "handlers": [
+              "class"
+            ]
+          },
+          {
+            "name": "DOShardedTagCache",
+            "handlers": [
+              "class"
+            ]
+          }
+        ],
+        "last_deployed_from": "wrangler"
+      },
+      "script_runtime": {
+        "assets": {
+          "headers": {
+            "version": 2,
+            "rules": {
+              "/_next/static/*": {
+                "set": {
+                  "cache-control": "public,max-age=31536000,immutable"
+                },
+                "unset": []
+              },
+              "/data-client/tier-list-wuwa.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/endfield/raw-guides.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/endfield/raw-weapons.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/hi3/raw-astral-ops.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/hi3/raw-characters.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/hi3/raw-guides.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/hi3/raw-materials.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/hi3/raw-stigma-sets.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/hi3/raw-weapons.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/wuwa/raw-character-profiles.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/wuwa/raw-characters.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/wuwa/raw-guides.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/wuwa/raw-weapons.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/zzz/raw-characters.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/zzz/raw-drive-discs.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/zzz/raw-guides.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/zzz/raw-redeem-codes.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              },
+              "/data/zzz/raw-weapons.json": {
+                "set": {
+                  "cache-control": "no-store"
+                },
+                "unset": []
+              }
+            }
+          },
+          "raw_headers": "/_next/static/*\n  Cache-Control: public,max-age=31536000,immutable\n\n/data/zzz/raw-characters.json\n  Cache-Control: no-store\n/data/zzz/raw-weapons.json\n  Cache-Control: no-store\n/data/zzz/raw-drive-discs.json\n  Cache-Control: no-store\n/data/zzz/raw-guides.json\n  Cache-Control: no-store\n/data/zzz/raw-redeem-codes.json\n  Cache-Control: no-store\n\n/data/wuwa/raw-guides.json\n  Cache-Control: no-store\n\n/data/wuwa/raw-characters.json\n  Cache-Control: no-store\n/data/wuwa/raw-weapons.json\n  Cache-Control: no-store\n/data-client/tier-list-wuwa.json\n  Cache-Control: no-store\n\n/data/wuwa/raw-character-profiles.json\n  Cache-Control: no-store\n\n/data/endfield/raw-guides.json\n  Cache-Control: no-store\n\n/data/endfield/raw-weapons.json\n  Cache-Control: no-store\n\n/data/hi3/raw-guides.json\n  Cache-Control: no-store\n\n/data/hi3/raw-characters.json\n  Cache-Control: no-store\n/data/hi3/raw-astral-ops.json\n  Cache-Control: no-store\n/data/hi3/raw-weapons.json\n  Cache-Control: no-store\n\n/data/hi3/raw-stigma-sets.json\n  Cache-Control: no-store\n\n/data/hi3/raw-materials.json\n  Cache-Control: no-store\n",
+          "serve_directly": true,
+          "raw_run_worker_first": false,
+          "base_path": "/"
+        },
+        "compatibility_date": "2026-07-08",
+        "compatibility_flags": [
+          "nodejs_compat"
+        ],
+        "usage_model": "standard"
+      },
+      "bindings": [
+        {
+          "name": "ASSETS",
+          "type": "assets"
+        },
+        {
+          "name": "BETTER_AUTH_SECRET",
+          "type": "secret_text"
+        },
+        {
+          "name": "BETTER_AUTH_URL",
+          "text": "https://gachia.com",
+          "type": "plain_text"
+        },
+        {
+          "database_id": "80421efb-73f7-471f-897a-c4929af3bf4d",
+          "id": "80421efb-73f7-471f-897a-c4929af3bf4d",
+          "name": "DB",
+          "type": "d1"
+        },
+        {
+          "environment": "production",
+          "name": "GENSHIN_CONTENT",
+          "service": "gachia-game-genshin",
+          "type": "service"
+        },
+        {
+          "name": "GENSHIN_CONTENT_ENABLED",
+          "text": "true",
+          "type": "plain_text"
+        },
+        {
+          "name": "GOOGLE_CLIENT_ID",
+          "type": "secret_text"
+        },
+        {
+          "name": "GOOGLE_CLIENT_SECRET",
+          "type": "secret_text"
+        },
+        {
+          "name": "HOME_FEED_PUBLISH_TOKEN",
+          "type": "secret_text"
+        },
+        {
+          "bucket_name": "gachia-images",
+          "name": "IMAGES",
+          "type": "r2_bucket"
+        },
+        {
+          "name": "INDEXNOW_AUTH_TOKEN",
+          "type": "secret_text"
+        },
+        {
+          "name": "NEXT_PUBLIC_APP_URL",
+          "text": "https://gachia.com",
+          "type": "plain_text"
+        },
+        {
+          "environment": "production",
+          "name": "NTE_CONTENT",
+          "service": "gachia-game-nte",
+          "type": "service"
+        },
+        {
+          "name": "NTE_CONTENT_ENABLED",
+          "text": "true",
+          "type": "plain_text"
+        },
+        {
+          "environment": "production",
+          "name": "PETIT_PLANET_CONTENT",
+          "service": "gachia-game-petit-planet",
+          "type": "service"
+        },
+        {
+          "name": "STARRAIL_PUBLISH_TOKEN",
+          "type": "secret_text"
+        },
+        {
+          "environment": "production",
+          "name": "WORKER_SELF_REFERENCE",
+          "service": "gachia",
+          "type": "service"
+        }
+      ]
+    }
+  }
+}

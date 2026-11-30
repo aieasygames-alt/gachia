@@ -1,0 +1,9 @@
+
+ RUN  v4.1.12 /Volumes/Work/Projects/gachia-discovery-homepage-20261130/apps/web
+
+
+ Test Files  17 passed (17)
+      Tests  97 passed (97)
+   Start at  11:17:16
+   Duration  2.11s (transform 5.66s, setup 0ms, import 8.52s, tests 2.87s, environment 1ms)
+

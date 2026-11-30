@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const origin='http://127.0.0.1:3140';
+const privateFile=fs.readFileSync('/Users/robert/Library/Application Support/GachiaCMS/initial-admin.txt','utf8');
+const login=await fetch(origin+'/api/users/login',{method:'POST',headers:{'content-type':'application/json',origin},body:JSON.stringify({email:privateFile.match(/^Email: (.+)$/m)?.[1],password:privateFile.match(/^Password: (.+)$/m)?.[1]})});
+if(!login.ok)throw Error('Isolated CMS login failed '+login.status);
+const jwt=(await login.json()).token;
+const response=await fetch(origin+'/api/globals/homepage-settings?locale=zh',{method:'POST',headers:{'content-type':'application/json',authorization:'JWT '+jwt,origin},body:JSON.stringify({_status:'published',title:'最新发布与核验',featured:[{contentId:'petit-planet:guide:gameplay-overview',locale:'zh',order:0,reason:'从官方玩法展示了解游玩方向。'}],summaries:[{gameKey:'wuwa',records:[2532]}]})});
+if(!response.ok)throw Error('Isolated homepage settings failed '+response.status+' '+(await response.text()).slice(0,200));
+console.log('Approved homepage settings in isolated CMS clone');
+const config=new URL('./runtime/publish-local.json',import.meta.url);fs.writeFileSync(config,JSON.stringify({origin:'http://127.0.0.1:4340',publishToken:'local-home-token'}),{mode:0o600});

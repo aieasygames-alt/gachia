@@ -1,0 +1,13 @@
+
+> @gachia/router@0.0.1 test /Volumes/Work/Projects/gachia-discovery-homepage-20261130/apps/router
+> vitest run
+
+
+ RUN  v4.1.12 /Volumes/Work/Projects/gachia-discovery-homepage-20261130/apps/router
+
+
+ Test Files  9 passed (9)
+      Tests  211 passed (211)
+   Start at  11:11:48
+   Duration  464ms (transform 570ms, setup 0ms, import 1.35s, tests 488ms, environment 1ms)
+

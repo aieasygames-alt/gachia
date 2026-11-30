@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "sitemapUrls": 4418,
+  "confirmedNoindexConflictsRemoved": 18,
+  "checks": [
+    {
+      "path": "/hi3",
+      "status": 301,
+      "location": "http://localhost:4340/zh/hi3"
+    },
+    {
+      "path": "/hi3/characters",
+      "status": 301,
+      "location": "http://localhost:4340/zh/hi3/characters"
+    },
+    {
+      "path": "/hi3/characters/herrscher-of-origin?from=gsc",
+      "status": 301,
+      "location": "http://localhost:4340/zh/hi3/characters/herrscher-of-origin?from=gsc"
+    },
+    {
+      "path": "/zh",
+      "status": 200,
+      "bytes": 252093
+    },
+    {
+      "path": "/en",
+      "status": 200,
+      "bytes": 226485
+    },
+    {
+      "path": "/ja",
+      "status": 200,
+      "bytes": 225472
+    },
+    {
+      "path": "/zh/api",
+      "canonical": true
+    },
+    {
+      "path": "/en/api",
+      "canonical": true
+    },
+    {
+      "path": "/ja/api",
+      "canonical": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "petitPlanetShard": true
+    },
+    {
+      "path": "/robots.txt",
+      "petitPlanetShard": true
+    },
+    {
+      "path": "search/zh",
+      "games": 16,
+      "guides": 11
+    },
+    {
+      "path": "search/en",
+      "games": 14,
+      "guides": 0
+    },
+    {
+      "path": "search/ja",
+      "games": 14,
+      "guides": 0
+    }
+  ]
+}

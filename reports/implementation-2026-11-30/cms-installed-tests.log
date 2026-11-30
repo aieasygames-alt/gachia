@@ -1,0 +1,58 @@
+[⣷] Pulling schema from database...
+[2K[1G[✓] Pulling schema from database...
+▶ editorial publication lifecycle protects approved revisions
+  ✔ omitted status must not inherit published approval (18.940708ms)
+  ✔ hold changes without a draft must not alter approved eligibility (8.798ms)
+  ✔ explicit unpublish also requires a reviewer (16.255167ms)
+  ✔ bulk and local-access-override unpublish attempts also require a reviewer (7.710584ms)
+  ✔ editors can create drafts but cannot create published records (5.644375ms)
+  ✔ a draft flag cannot authorize publication, even with a local access override (15.741125ms)
+  ✔ saving localized drafts preserves the approved export until a reviewer publishes again (22.711417ms)
+  ✔ reviewers can explicitly hold or unpublish without activating a public release (16.187291ms)
+  ✔ authenticated editors create new drafts, reviewers approve, identity stays immutable (34.375792ms)
+  ✔ NTE new-guide drafts enforce game binding, uniqueness, live locks and reviewer approval; release stays gated (64.359125ms)
+✔ editorial publication lifecycle protects approved revisions (3633.627209ms)
+[⣷] Pulling schema from database...
+[2K[1G[✓] Pulling schema from database...
+✔ real Payload global isolates drafts, reviewer approval and public access (3435.96675ms)
+✔ CMS approval does not bypass exact public content verification (10.427875ms)
+✔ homepage settings must be approved and canonical pages must allow indexing (1.052375ms)
+[⣷] Pulling schema from database...
+[2K[1G[✓] Pulling schema from database...
+▶ real Payload adapter: editorial boundaries and fidelity
+  ✔ login works; bad credentials fail (132.771917ms)
+  ✔ anonymous reads and self-escalation are denied (3.879ms)
+  ✔ stable identity is unique and relationships preserve the region (6.924291ms)
+  ✔ missing translations do not silently fall back (8.5615ms)
+  ✔ editors cannot publish; reviewers can, without activating any website (11.853833ms)
+  ✔ version history is retained (6.727541ms)
+  ✔ active edit locks block updates and restores, including explicit override attempts (55.23ms)
+  ✔ explicit multi-record transactions really roll back and commit (8.967542ms)
+  ✔ media remains private and persists to the isolated directory (9.954083ms)
+  ✔ legacy intake resumes without duplicates, preserves revisions, and denies all editorial writes (65.282542ms)
+  ✔ custom first-user registration endpoint precedes the builtin (1.514208ms)
+✔ real Payload adapter: editorial boundaries and fidelity (3729.280583ms)
+✔ real installed application verification: none (127.748542ms)
+✔ real installed application verification: settings (73.638375ms)
+✔ real installed application verification: linked-settings (70.676583ms)
+✔ real installed application verification: pin (66.566542ms)
+✔ real installed application verification: manifest-path (61.478292ms)
+✔ real installed application verification: commit (74.242958ms)
+✔ real installed application verification: build (78.588333ms)
+✔ real installed application verification: source (89.827458ms)
+✔ real installed application verification: missing-source (87.9115ms)
+✔ real installed application verification: application (96.764458ms)
+✔ real installed application verification: release (111.611834ms)
+✔ real installed application verification: empty-release (60.863417ms)
+✔ real installed application verification: array-files (85.212833ms)
+✔ real installed application verification: traversal (122.717042ms)
+✔ real installed application verification: digest (59.012292ms)
+✔ real installed application verification: late-change (117.984583ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4959.206875

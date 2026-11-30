@@ -1,0 +1,4 @@
+[11:11:27] [32mINFO[39m: [36mReading migration files from /Volumes/Work/Projects/gachia-discovery-homepage-20261130/services/content-cms/src/migrations[39m
+[11:11:27] [32mINFO[39m: [36mMigrating: 20261130_025205_homepage_settings[39m
+[11:11:27] [32mINFO[39m: [36mMigrated:  20261130_025205_homepage_settings (46ms)[39m
+[11:11:27] [32mINFO[39m: [36mDone.[39m
