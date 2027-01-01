@@ -84,15 +84,15 @@ export async function verifyDiscovery(value, app, directory) {
               const description = await page.locator('meta[name="description"]').getAttribute('content');
               for (const property of ['og:description', 'twitter:description']) assert.equal(await page.locator(`meta[${property.startsWith('og:') ? 'property' : 'name'}="${property}"]`).getAttribute('content'), description);
             }
-            if (path === '/zh' || path === '/zh/update-radar') {
-              const card = page.locator('a[href="/zh/azur-promilia/travel-trace"]').first();
-              assert((await card.innerText()).includes(path === '/zh' ? '测试已结束' : '进入旅迹测试核验台'));
-            }
             if (path === '/zh') {
-              const choice = page.getByRole('radio', { name: /蓝色星原/ });
-              await choice.click();
-              assert.equal(await choice.getAttribute('aria-checked'), 'true');
-              assert.equal(await page.getByRole('link', { name: /打开行动页/ }).getAttribute('href'), '/zh/azur-promilia/travel-trace');
+              assert((await page.locator('a[href="/zh/azur-promilia"]').count()) > 0, '/zh: missing azur-promilia hub link');
+              assert((await page.locator('a[href="/zh/petit-planet"]').count()) > 0, '/zh: missing petit-planet hub link');
+              assert((await page.locator('a[href="/zh/update-radar"]').count()) > 0, '/zh: missing update-radar link');
+            }
+            if (path === '/zh/update-radar') {
+              assert.equal((await page.locator('h1').innerText()).trim(), '游戏更新雷达', '/zh/update-radar: unexpected h1');
+              assert((await page.locator('a[href="/zh/azur-promilia"]').count()) > 0, '/zh/update-radar: missing azur-promilia link');
+              assert((await page.locator('a[href="/zh/content-verification"]').count()) > 0, '/zh/update-radar: missing content-verification link');
             }
           } else if (id) {
             const guide = raw.find(entry => entry.id === id);
