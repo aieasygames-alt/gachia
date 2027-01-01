@@ -11,10 +11,20 @@
 | 层级 | 发布机制 | 适用范围 | 生效方式 |
 | --- | --- | --- | --- |
 | **T1 — D1 即时推送（已接入 `cms:publish`）** | 常驻 `3100` PG → `pnpm cms:publish` → Cloudflare D1 `/api/cms/*` | `starrail`（`starrail-updates`，79 条）、`petit-planet`（game ID 17，12 条）、`homepage`（`homepage-settings` 全局摘要） | 秒级生效，无需重新部署 Worker |
-| **T2 — 仓库导出 + Worker 部署** | CMS 导出 / 审查 → `packages/data` 或独立游戏包 → GitHub Actions / Worker 发布 | `genshin`、`nte`、`azur-promilia`、`lvmeng` 及主站托管的高频游戏（如 `zzz`、`wuwa`、`ananta`、`roco` 等） | 需走 CI 构建与 Worker 发布 |
+| **T1.5 — 阶段 2 通用 D1 动态更新（代码已就绪，待部署切换）** | 常驻 `3100` PG（`game-live-updates`）→ `pnpm cms:publish` → `/api/cms/live/[gameId]` | `zzz`、`wuwa`（首批试点），可扩展 `endfield`、`hi3`（版本 / 卡池 / 活动 / 兑换码） | 部署主站 + 执行 D1 迁移后秒级生效 |
+| **T2 — 仓库导出 + Worker 部署** | CMS 导出 / 审查 → `packages/data` 或独立游戏包 → GitHub Actions / Worker 发布 | `genshin`、`nte`、`azur-promilia`、`lvmeng` 及主站托管的高频游戏（如 `ananta`、`roco` 等） | 需走 CI 构建与 Worker 发布 |
 | **T3 — 静态 / 按需维护** | 按版本公告或核验批次更新源码数据 | 其余低频、预热或仅维护基础档案的游戏 | 随批次合入与发布 |
 
-> 当前 `starrail`、`petit-planet`、`homepage` 的发布脚本已全部收拢到 `pnpm cms:publish`；公众请求永远不会访问本机 `127.0.0.1:3100`。
+> 当前 `plan --target all` 仅覆盖已上线投产的 3 个 T1 目标（`starrail`、`homepage`、`petit-planet`）；`zzz` / `wuwa` / `endfield` / `hi3` 可显式通过 `--target <gameId>` 调用。公众请求永远不会访问本机 `127.0.0.1:3100`。
+
+## 1.1 阶段 2（`game-live-updates`）上线切换清单
+
+在正式启用 `zzz` / `wuwa` / `endfield` / `hi3` 的 D1 免部署直推前，需按顺序完成以下操作：
+1. 在 Cloudflare D1 执行增量迁移 [0008_game_live_updates.sql](../packages/db/src/migrations/0008_game_live_updates.sql)（仅新建 `cms_game_live_publication` 表，无破坏性操作）。
+2. 为目标游戏配置发布密钥（Worker Secret 与本机 `0600` 配置文件）：`ZZZ_PUBLISH_TOKEN` / `WUWA_PUBLISH_TOKEN` / `ENDFIELD_PUBLISH_TOKEN` / `HI3_PUBLISH_TOKEN`（或通用 `LIVE_UPDATES_PUBLISH_TOKEN`）。
+3. 部署包含 `/api/cms/live/[gameId]` 与 `GameLiveUpdates` 的主站 Worker（未配置 D1 数据时自动降级为不渲染，不影响现有静态快照）。
+4. 将常驻 `3100` CMS 升级至包含 `game-live-updates` 增量迁移的新 release。
+5. 使用 `pnpm cms:publish plan --target zzz` 与 `pnpm cms:publish apply --target zzz --pin <sha256>` 完成首条真实推送与回读校验。
 
 ## 2. 常驻 3100 CMS 生命周期
 

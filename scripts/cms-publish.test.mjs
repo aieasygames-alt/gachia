@@ -235,6 +235,43 @@ describe('runCmsPublish', () => {
     ])
   })
 
+  it('supports Stage 2 live-updates targets (zzz, wuwa) without expanding plan --target all', async () => {
+    const calls = []
+    const deps = {
+      repoRoot: '/repo',
+      healthCheck: async () => ({ ok: true, status: 200 }),
+      fsOps: {
+        existsSync: (p) => p === '/tmp',
+        mkdirSync: () => {},
+        readFileSync: () => '',
+        statSync: () => ({ mode: 0o600 }),
+      },
+      execRunner: (cmd, args, opts) => {
+        calls.push({ args, cwd: opts.cwd })
+        return { status: 0, stdout: JSON.stringify({ status: 'plan', pin: PIN_C, localCount: 1 }), stderr: '' }
+      },
+    }
+    const planOut = await runCmsPublish(parseCliArgs(['plan', '--target', 'zzz']), deps)
+    assert.equal(planOut.target, 'zzz')
+    assert.equal(planOut.pin, PIN_C)
+    assert.deepEqual(calls[0].args, [
+      'scripts/live-publish.ts',
+      '--game', 'zzz',
+      '--require-live-diff', 'true',
+    ])
+    assert.equal(calls[0].cwd, '/repo/services/content-cms')
+
+    await runCmsPublish(parseCliArgs(['apply', '--target', 'wuwa', '--pin', PIN_A, '--receipt', '/tmp/wuwa.json']), deps)
+    assert.deepEqual(calls[1].args, [
+      'scripts/live-publish.ts',
+      '--game', 'wuwa',
+      '--require-live-diff', 'true',
+      '--apply', 'true',
+      '--pin', PIN_A,
+      '--receipt', '/tmp/wuwa.json',
+    ])
+  })
+
   it('reports file permissions without reading secret contents in status mode', async () => {
     let readCalledWithSecret = false
     const out = await runCmsPublish(parseCliArgs(['status']), {

@@ -6,6 +6,8 @@ import { dirname, isAbsolute, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 export const TARGETS = Object.freeze(['starrail', 'homepage', 'petit-planet'])
+export const LIVE_TARGETS = Object.freeze(['zzz', 'wuwa', 'endfield', 'hi3'])
+export const ALL_TARGETS = Object.freeze([...TARGETS, ...LIVE_TARGETS])
 export const DEFAULT_CMS_ORIGIN = 'http://127.0.0.1:3100'
 export const DEFAULT_CMS_DIR = join(homedir(), 'Library/Application Support/GachiaCMS')
 export const PRIVATE_FILES = Object.freeze([
@@ -31,8 +33,8 @@ export const REPO_ROOT = resolve(SCRIPT_DIR, '..')
 const USAGE = [
   'Usage:',
   '  cms-publish.mjs status [--cms-origin http://127.0.0.1:3100]',
-  '  cms-publish.mjs plan --target <starrail|homepage|petit-planet|all> [--origin <url>] [--cms-origin <url>] [--allow-empty true]',
-  '  cms-publish.mjs apply --target <starrail|homepage|petit-planet> --pin <64-hex-sha256> [--receipt <abs-path>] [--origin <url>] [--cms-origin <url>] [--allow-empty true]',
+  '  cms-publish.mjs plan --target <starrail|homepage|petit-planet|zzz|wuwa|endfield|hi3|all> [--origin <url>] [--cms-origin <url>] [--allow-empty true]',
+  '  cms-publish.mjs apply --target <starrail|homepage|petit-planet|zzz|wuwa|endfield|hi3> --pin <64-hex-sha256> [--receipt <abs-path>] [--origin <url>] [--cms-origin <url>] [--allow-empty true]',
   '  cms-publish.mjs backup [--verify true]',
 ].join('\n')
 
@@ -115,7 +117,7 @@ export function parseCliArgs(argv) {
     : false
 
   if (command === 'plan') {
-    if (target !== 'all' && !TARGETS.includes(target)) {
+    if (target !== 'all' && !ALL_TARGETS.includes(target)) {
       throw usageError(`Invalid --target for plan: ${target}`)
     }
     return {
@@ -131,7 +133,7 @@ export function parseCliArgs(argv) {
   if (target === 'all') {
     throw usageError('Refusing --target all for apply; review and apply one target at a time.')
   }
-  if (!TARGETS.includes(target)) {
+  if (!ALL_TARGETS.includes(target)) {
     throw usageError(`Invalid --target for apply: ${target}`)
   }
   const pin = opts.get('--pin')
@@ -171,7 +173,7 @@ export function buildNextApplyCommand(target, pin, options = {}) {
 }
 
 export function normalizePlanOutput(target, raw, options = {}) {
-  if (!TARGETS.includes(target)) {
+  if (!ALL_TARGETS.includes(target)) {
     throw new Error(`Unknown target: ${target}`)
   }
   if (!raw || typeof raw !== 'object') {
@@ -262,6 +264,18 @@ function targetCommandSpec(target, opts) {
       args,
       cwd: contentCmsDir,
       env: { ...env, HOMEPAGE_CMS_ORIGIN: cmsOrigin },
+    }
+  }
+
+  if (LIVE_TARGETS.includes(target)) {
+    const args = ['scripts/live-publish.ts', '--game', target, '--require-live-diff', 'true', ...common]
+    if (cmsOrigin !== DEFAULT_CMS_ORIGIN) args.push('--cms-origin', cmsOrigin)
+    if (mode === 'apply') args.push('--apply', 'true', '--pin', pin, '--receipt', receiptPath)
+    return {
+      command: tsxBin,
+      args,
+      cwd: contentCmsDir,
+      env: { ...env, LIVE_CMS_ORIGIN: cmsOrigin },
     }
   }
 

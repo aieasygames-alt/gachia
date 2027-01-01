@@ -68,6 +68,7 @@
     "homepage:publish": "tsx scripts/homepage-publish.ts",
     "starrail:import-4320": "tsx scripts/starrail-import-4320.ts",
     "starrail:publish": "tsx scripts/starrail-publish.ts",
+    "live:publish": "tsx scripts/live-publish.ts",
     "cms:publish": "node ../../scripts/cms-publish.mjs"
   },
   "dependencies": {

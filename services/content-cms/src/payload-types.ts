@@ -76,6 +76,7 @@ export interface Config {
     'draft-merge-decisions': DraftMergeDecision;
     'merge-workflow-events': MergeWorkflowEvent;
     'starrail-updates': StarrailUpdate;
+    'game-live-updates': GameLiveUpdate;
     'migration-records': MigrationRecord;
     'migration-batches': MigrationBatch;
     'migration-sources': MigrationSource;
@@ -112,6 +113,7 @@ export interface Config {
     'draft-merge-decisions': DraftMergeDecisionsSelect<false> | DraftMergeDecisionsSelect<true>;
     'merge-workflow-events': MergeWorkflowEventsSelect<false> | MergeWorkflowEventsSelect<true>;
     'starrail-updates': StarrailUpdatesSelect<false> | StarrailUpdatesSelect<true>;
+    'game-live-updates': GameLiveUpdatesSelect<false> | GameLiveUpdatesSelect<true>;
     'migration-records': MigrationRecordsSelect<false> | MigrationRecordsSelect<true>;
     'migration-batches': MigrationBatchesSelect<false> | MigrationBatchesSelect<true>;
     'migration-sources': MigrationSourcesSelect<false> | MigrationSourcesSelect<true>;
@@ -597,6 +599,62 @@ export interface StarrailUpdate {
   _status?: ('draft' | 'published') | null;
 }
 /**
+ * 阶段 2 通用 D1 动态更新集合（zzz / wuwa / endfield / hi3）。保存草稿和后台 Publish 均不会自动推送线上；运行 live:publish 或 cms:publish 并核对回执后才算上线。
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "game-live-updates".
+ */
+export interface GameLiveUpdate {
+  id: number;
+  contentKey?: string | null;
+  gameId: 'zzz' | 'wuwa' | 'endfield' | 'hi3';
+  locale: 'zh' | 'en' | 'ja';
+  slug: string;
+  kind: 'version' | 'banner' | 'event' | 'redeem-code';
+  title: string;
+  summary: string;
+  region: string;
+  checkedAt: string;
+  currentVersion?: string | null;
+  releaseDate?: string | null;
+  /**
+   * 必填 JSON：{ code, status: "active" | "expired" | "unverified", rewards, expiresAt? }。
+   */
+  codeData?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  /**
+   * 可选 JSON：{ startsAt?, endsAt?, timezoneNote? }。
+   */
+  window?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  facts: {
+    text: string;
+    id?: string | null;
+  }[];
+  boundary: string;
+  sources: {
+    url: string;
+    id?: string | null;
+  }[];
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
  * Complete candidate batch manifests; no active website pointer.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -863,6 +921,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'starrail-updates';
         value: number | StarrailUpdate;
+      } | null)
+    | ({
+        relationTo: 'game-live-updates';
+        value: number | GameLiveUpdate;
       } | null)
     | ({
         relationTo: 'users';
@@ -1154,6 +1216,41 @@ export interface StarrailUpdatesSelect<T extends boolean = true> {
   releaseDate?: T;
   characterData?: T;
   eventSchedule?: T;
+  facts?:
+    | T
+    | {
+        text?: T;
+        id?: T;
+      };
+  boundary?: T;
+  sources?:
+    | T
+    | {
+        url?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "game-live-updates_select".
+ */
+export interface GameLiveUpdatesSelect<T extends boolean = true> {
+  contentKey?: T;
+  gameId?: T;
+  locale?: T;
+  slug?: T;
+  kind?: T;
+  title?: T;
+  summary?: T;
+  region?: T;
+  checkedAt?: T;
+  currentVersion?: T;
+  releaseDate?: T;
+  codeData?: T;
+  window?: T;
   facts?:
     | T
     | {

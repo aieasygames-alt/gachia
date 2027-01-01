@@ -15,6 +15,9 @@ import { getHi3ArchiveMetadata, Hi3VersionArchive } from './hi3-version-archive'
 import { OfficialUpdates } from '@/components/wiki/official-updates';
 import { StarRailUpdates } from '@/components/wiki/starrail-updates';
 import { loadStarRailUpdates } from '@/lib/starrail-publication';
+import { isLiveUpdateGame } from '@gachia/data/cms/live-updates';
+import { loadGameLiveUpdates } from '@/lib/game-live-publication';
+import { GameLiveUpdates } from '@/components/wiki/game-live-updates';
 
 const BASE_URL = 'https://gachia.com';
 
@@ -1684,6 +1687,9 @@ export default async function VersionHubPage({
   const starrailUpdates = gameId === 'starrail'
     ? await loadStarRailUpdates(locale)
     : undefined;
+  const gameLiveUpdates = isLiveUpdateGame(gameId)
+    ? await loadGameLiveUpdates(gameId, locale)
+    : undefined;
   const baseSnapshot = getVersionSnapshot(gameId);
   const cmsVersion = starrailUpdates?.source === 'cms'
     ? starrailUpdates.updates.filter(update => update.kind === 'version')
@@ -1739,6 +1745,9 @@ export default async function VersionHubPage({
 
       <OfficialUpdates gameId={gameId} locale={locale} />
       {starrailUpdates && <StarRailUpdates result={starrailUpdates} locale={locale} />}
+      {gameLiveUpdates && gameLiveUpdates.updates.length > 0 && (
+        <GameLiveUpdates updates={gameLiveUpdates.updates} locale={locale} />
+      )}
       {versionSnapshot && (
         <section className="mb-8 rounded-2xl border border-game-border bg-game-surface p-5">
           <div className="mb-4 flex flex-wrap items-start justify-between gap-4">
