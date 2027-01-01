@@ -75,6 +75,7 @@ export interface Config {
     'draft-merge-proposals': DraftMergeProposal;
     'draft-merge-decisions': DraftMergeDecision;
     'merge-workflow-events': MergeWorkflowEvent;
+    'starrail-updates': StarrailUpdate;
     'migration-records': MigrationRecord;
     'migration-batches': MigrationBatch;
     'migration-sources': MigrationSource;
@@ -110,6 +111,7 @@ export interface Config {
     'draft-merge-proposals': DraftMergeProposalsSelect<false> | DraftMergeProposalsSelect<true>;
     'draft-merge-decisions': DraftMergeDecisionsSelect<false> | DraftMergeDecisionsSelect<true>;
     'merge-workflow-events': MergeWorkflowEventsSelect<false> | MergeWorkflowEventsSelect<true>;
+    'starrail-updates': StarrailUpdatesSelect<false> | StarrailUpdatesSelect<true>;
     'migration-records': MigrationRecordsSelect<false> | MigrationRecordsSelect<true>;
     'migration-batches': MigrationBatchesSelect<false> | MigrationBatchesSelect<true>;
     'migration-sources': MigrationSourcesSelect<false> | MigrationSourcesSelect<true>;
@@ -536,6 +538,65 @@ export interface MigrationRecord {
   createdAt: string;
 }
 /**
+ * 星穹铁道动态更新（原 4320 独立后台已并入）。保存草稿和后台 Publish 均不会自动推送线上；运行 starrail:publish 并核对回执后才算上线。
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "starrail-updates".
+ */
+export interface StarrailUpdate {
+  id: number;
+  contentKey?: string | null;
+  gameId: 'starrail';
+  locale: 'zh' | 'en' | 'ja';
+  slug: string;
+  kind: 'version' | 'banner' | 'event' | 'character' | 'guide' | 'equipment' | 'material';
+  title: string;
+  summary: string;
+  region: string;
+  checkedAt: string;
+  currentVersion?: string | null;
+  releaseDate?: string | null;
+  /**
+   * 独立角色页与材料计算器共用。技能按已注册角色结构校验：普通角色四项、欢愉角色五项；六次晋阶和十三个节点须完整。无数据的角色资料可留空。
+   */
+  characterData?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  /**
+   * 日历与正文一起发布。按国服公告填写日期、条件和来源；更新后开放、版本期间和未公告截止分别记录，不猜测维护完成时间或时区。留空的条目只显示正文。
+   */
+  eventSchedule?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  facts: {
+    text: string;
+    id?: string | null;
+  }[];
+  boundary: string;
+  sources: {
+    /**
+     * 官方文章须核对官方作者。已审核的社区详情页会在主站标为第三方资料；正文须写明版本、等级范围和冲突项。
+     */
+    url: string;
+    id?: string | null;
+  }[];
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
  * Complete candidate batch manifests; no active website pointer.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -798,6 +859,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'editorial-drafts';
         value: number | EditorialDraft;
+      } | null)
+    | ({
+        relationTo: 'starrail-updates';
+        value: number | StarrailUpdate;
       } | null)
     | ({
         relationTo: 'users';
@@ -1070,6 +1135,41 @@ export interface MergeWorkflowEventsSelect<T extends boolean = true> {
   replacement?: T;
   updatedAt?: T;
   createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "starrail-updates_select".
+ */
+export interface StarrailUpdatesSelect<T extends boolean = true> {
+  contentKey?: T;
+  gameId?: T;
+  locale?: T;
+  slug?: T;
+  kind?: T;
+  title?: T;
+  summary?: T;
+  region?: T;
+  checkedAt?: T;
+  currentVersion?: T;
+  releaseDate?: T;
+  characterData?: T;
+  eventSchedule?: T;
+  facts?:
+    | T
+    | {
+        text?: T;
+        id?: T;
+      };
+  boundary?: T;
+  sources?:
+    | T
+    | {
+        url?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

@@ -6,6 +6,7 @@ import { reviewCollections } from './review-collections'
 import { genshinReviewCollections } from './genshin-review-collections'
 import { draftMergeCollections } from './draft-merge-collections'
 import { mergeWorkflowEvents } from './merge-workflow-events'
+import { starrailUpdatesCollection } from './starrail-updates-collection'
 import { isDesktopNewGuide, validateDesktopNewGuideIdentity } from './desktop-new-guide'
 import { assertJSON, isUnifiedRecord, validateUnifiedRecord } from './unified-content'
 import { isDeepStrictEqual } from 'node:util'
@@ -26,6 +27,7 @@ export function collections(directory: string, options: { secureCookies?: boolea
     ...genshinReviewCollections(),
     ...draftMergeCollections(),
     mergeWorkflowEvents(),
+    starrailUpdatesCollection(),
     {
       slug: 'migration-records', lockDocuments: false,
       admin: { useAsTitle: 'stableKey', defaultColumns: ['gameKey', 'family', 'legacyId', 'mappingLevel'], description: 'Immutable migration candidates; not the editorial source or public content.' },
