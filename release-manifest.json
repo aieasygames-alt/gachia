@@ -7,12 +7,12 @@
     "gachia": {
       "role": "main",
       "sourcePath": "apps/web",
-      "versionId": "569e23c5-1785-4a48-a669-ca55e62c41be",
-      "previousVersionId": "5f11e8c5-ee25-4f64-ad22-b030fb0e0b50",
-      "deploymentId": "3766b38f-6753-4f09-96ac-4cd62b5c631c",
+      "versionId": "19d0f2bb-1baa-45fa-b3a6-11efcb761960",
+      "previousVersionId": "569e23c5-1785-4a48-a669-ca55e62c41be",
+      "deploymentId": "b5a386fc-626b-4cdb-be27-72ff4e9fb147",
       "trafficPercent": 100,
-      "releaseDate": "2026-12-04",
-      "note": "ZZZ 3.4 B11e batch; includes 11-30 homepage CMS/discovery, Ananta v1-v22, Roco v1-v22",
+      "releaseDate": "2027-01-01",
+      "note": "Stage 2 generic D1 live-updates (/api/cms/live/[gameId]) for zzz/wuwa/endfield/hi3; 3100 CMS upgraded",
       "receiptPath": "reports/zzz-anniversary-guides-2026-12-04/release.json"
     },
     "gachia-router": {
@@ -108,7 +108,7 @@
       "port": 3100,
       "database": "postgresql",
       "sourcePath": "services/content-cms",
-      "installedRelease": "20270101-starrail-merge-06927a54",
+      "installedRelease": "20270101-stage2-live-a6b14bb3",
       "games": 17,
       "totalRecords": 3019,
       "starrailUpdates": 79,
