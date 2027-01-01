@@ -92,6 +92,8 @@ export interface ZzzCharacter {
   image: string;
   availableAtLaunch: boolean;
   acquisitionMethod: string;
+  acquisitionMethodEn?: string;
+  acquisitionMethodJa?: string;
   status: string;
   cvZh?: string;
   cvJp?: string;
@@ -119,17 +121,22 @@ export interface ZzzWeapon {
   rank: 'S' | 'A' | 'B';
   specialty: string;
   specialtyEn: string;
-  baseAtk: number;
+  baseAtk?: number;
+  baseDef?: number;
   substat: string;
   substatEn: string;
+  substatJa?: string;
   substatValue: string;
   effectName: string;
   effectNameEn: string;
+  effectNameJa?: string;
   effectDescription: string;
   effectDescriptionEn: string;
+  effectDescriptionJa?: string;
   howToObtain: string;
   howToObtainZh: string;
   howToObtainEn: string;
+  howToObtainJa?: string;
   signatureCharacter?: string;
   status: string;
 }
@@ -143,6 +150,26 @@ export interface ZzzMaterial {
   type: string;
   rarity: number;
   source: string;
+  nameJa?: string;
+  sourceEn?: string;
+  sourceJa?: string;
+  usage?: string;
+  usageEn?: string;
+  usageJa?: string;
+  unlock?: string;
+  unlockEn?: string;
+  unlockJa?: string;
+  reviewNote?: string;
+  reviewNoteEn?: string;
+  reviewNoteJa?: string;
+  reviewScope?: 'name-acquisition-and-use';
+  checkedAt?: string;
+  currentVersion?: string;
+  calculatorReview?: 'pending';
+  communityCharacters?: string[];
+  communitySource?: string;
+  officialSources?: Record<SupportedLocale, string>;
+  image?: string;
 }
 
 // --- Drive Disc Types ---
@@ -157,8 +184,14 @@ export interface ZzzDriveDisc {
   pieces: number;
   setDescription2pc: string;
   setDescription2pcEn: string;
+  setDescription2pcJa?: string;
   setDescription4pc: string;
   setDescription4pcEn: string;
+  setDescription4pcJa?: string;
+  howToObtain?: string;
+  howToObtainEn?: string;
+  howToObtainJa?: string;
+  buildReview?: 'pending';
   bestFor: string[];
   characters: string[];
   image: string;

@@ -99,9 +99,9 @@ const OFFICIAL_STATUS_NOTES: Partial<Record<GameId, Record<SupportedLocale, stri
     ja: '帰環の正式リリース日が公式発表されていない場合、公式サイト、ストア、公式コミュニティ告知を基準にしてください。',
   },
   ananta: {
-    zh: '无限大正式公测日期和商业模式细节如未最终公布，请以官网、预注册页和官方公告为准。',
-    en: 'If Ananta has not finalized its release date or monetization details, use the official site, preregistration page, and official notices as the source of truth.',
-    ja: 'Anantaの正式リリース日や収益モデルが未確定の場合、公式サイト、事前登録ページ、公式告知を基準にしてください。',
+    zh: '11月30日核验：官网宣布2027年1月15日全球上线，Steam已可加入愿望单；商店日期显示存在差异，准确区服开服、预载及账号规则另核。',
+    en: 'Checked November 30: the official sites announce January 15, 2027 and Steam wishlisting is live. Store dates differ; verify regional opening, preload and account rules separately.',
+    ja: '11月30日確認：公式配信日は2027年1月15日、Steamウィッシュリスト公開。ストアの日付表示に差があり、地域別開始時刻・事前DL・アカウント規則は別途確認。',
   },
 };
 
@@ -230,12 +230,12 @@ const VERSION_COPY: Partial<Record<GameId, HubCopy>> = {
     guideIds: ['999-nights-mode-guide', 'shinku-iroi-pull-plan', 'v1-2-999-nights-guide'],
   },
   zzz: {
-    title: { zh: '3.3版本现状与3.4预约', en: 'CN Version Status and v3.4 Reservation', ja: '中国版3.3の現況と3.4事前登録' }, description: ZZZ_CURRENT.summary,
-    highlights: { zh: ['国服3.3.0', '10月21日更新', '3.4预约', '兑换码待复核'], en: ['CN v3.3.0', 'October 21 update', 'v3.4 reservation', 'Code verification'], ja: ['中国版3.3.0', '10月21日更新', '3.4事前登録', 'コード再確認'] },
+    title: ZZZ_CURRENT.title, description: ZZZ_CURRENT.summary,
+    highlights: { zh: ['国服3.4.0', '12月2日更新', '免费知更鸟', '活动截止'], en: ['CN v3.4.0', 'December 2 update', 'Free Robin', 'Event deadlines'], ja: ['中国版3.4.0', '12月2日更新', '知更鳥無料配布', 'イベント期限'] },
     kicker: { zh: '国服版本状态', en: 'CN version status', ja: '中国版の現況' },
     freshness: ZZZ_CURRENT.summary,
     faq: [{ question: { zh: '现在应该看哪个版本？', en: 'Which version is current?', ja: '現在のバージョンは？' }, answer: ZZZ_CURRENT.summary }],
-    guideIds: ['v3-3-special-program-prep-guide', 'banner-schedule-guide', 'v3-2-livestream-recap-expired-codes'],
+    guideIds: ['v3-4-version-guide', 'banner-schedule-guide', 'v3-3-special-program-prep-guide'],
   },
   guihuan: {
     title: { zh: '测试 / 公测时间线专题', en: 'Test & Release Timeline Hub', ja: 'テスト・リリース時期特集' },
@@ -284,7 +284,7 @@ const VERSION_COPY: Partial<Record<GameId, HubCopy>> = {
     guideIds: ['test-recruit-international-download-faq', 'official-release-company-faq', 'test-release-timeline-guide'],
   },
   ananta: {
-    title: { zh: '预注册 / 无抽卡 FAQ', en: 'Preregistration / No-Gacha FAQ', ja: '事前登録 / ガチャなしFAQ' },
+    title: { zh: '上线日期 / Steam预约', en: 'Release Date / Steam Wishlist', ja: '配信日 / Steamウィッシュリスト' },
     description: {
       zh: '整理官网、预注册、无抽卡、测试资格、公测时间、网易/塔菲和都市开放世界玩法等重点问题。',
       en: 'A hub for official site, preregistration, no-gacha model, test access, release timing, NetEase/Taffy, and urban open-world gameplay.',
@@ -297,9 +297,9 @@ const VERSION_COPY: Partial<Record<GameId, HubCopy>> = {
     },
     kicker: { zh: '预约入口', en: 'Pre-registration entry', ja: '事前登録入口' },
     freshness: {
-      zh: '预约、下载和战斗系统相关内容持续更新。',
-      en: 'Preregistration, download, and combat coverage is refreshed here.',
-      ja: '事前登録、DL、戦闘の情報を継続更新しています。',
+      zh: '11月30日核验官网、Steam、PS商店与DLSS 4.5公告。',
+      en: 'Official sites, Steam, PS and the DLSS 4.5 notice checked November 30.',
+      ja: '11月30日に公式・Steam・PS・DLSS 4.5告知を確認。',
     },
     faq: [
       {
@@ -309,9 +309,9 @@ const VERSION_COPY: Partial<Record<GameId, HubCopy>> = {
           ja: 'Anantaで今いちばん見るべきものは？',
         },
         answer: {
-          zh: '先看预注册与无抽卡 FAQ，确认官方状态后再看下载、战斗系统和新都市探索。',
-          en: 'Start with preregistration and no-gacha FAQ, then check download, combat, and Nova City exploration.',
-          ja: 'まず事前登録とガチャなしFAQを確認し、その後DL、戦闘、新都市探索へ進んでください。',
+          zh: '先看上线日期FAQ与Steam愿望单，再核对地区下载和预下载状态；旧图鉴数值尚待复核。',
+          en: 'Start with the release/Steam FAQ, then regional download and preload status. Old database stats require revalidation.',
+          ja: 'まず配信日・Steam FAQを確認し、地域別DLと事前DLを確認。旧図鑑数値は再検証が必要です。',
         },
       },
       {
@@ -327,7 +327,7 @@ const VERSION_COPY: Partial<Record<GameId, HubCopy>> = {
         },
       },
     ],
-    guideIds: ['gameplay-city-no-gacha-comparison-faq', 'release-date-beta-pc-faq', 'preregistration-no-gacha-guide'],
+    guideIds: ['release-date-beta-pc-faq', 'download-install-guide', 'version-roadmap-guide'],
   },
   endfield: {
     "title": {
@@ -504,63 +504,75 @@ const VERSION_COPY: Partial<Record<GameId, HubCopy>> = {
     guideIds: ['official-pc-download-faq', 'first-2-hours-starter-route', 'base-location-anti-raid-plan'],
   },
   roco: {
-    title: { zh: '国际服测试信息 / 来源复核', en: 'Global Test Information / Source Review', ja: '国際版テスト情報 / 出典再確認' },
-    description: {
-      zh: '国际服测试日期、报名、平台与规则仍待独立核实。旧 Steam 来源对应其他游戏，已撤回其确认支持；查看来源复核与国服资料适用范围。',
-      en: 'Global test dates, signup, platforms and rules still need independent verification. The old Steam source identifies another game and its confirmation is withdrawn. Review source and region scope before acting.',
-      ja: '国際版テストの日程・応募・対応機種・ルールは独立した確認待ちです。旧Steam出典は別のゲームを示すため、確認根拠を撤回。出典と地域の適用範囲をご確認ください。',
+    "title": {
+        "zh": "测试已结束 / 正式发售待公布",
+        "en": "CBT Ended / Global Release TBA",
+        "ja": "テスト終了 / 正式配信日未定"
     },
-    highlights: {
-      zh: ['来源复核', '日程待核实', '区服范围'],
-      en: ['Source review', 'Schedule unverified', 'Region scope'],
-      ja: ['出典再確認', '日程未確認', '地域の適用範囲'],
+    "description": {
+        "zh": "Quack Quack Test已于2026年11月16日02:30 UTC结束；10月27日为开测日。12月1日核对的Steam仍显示Coming soon，PlayStation发售日期待定。查看已核对的测试时间线、预约与平台入口。",
+        "en": "The Quack Quack Test ended November 16, 2026 at 02:30 UTC after starting October 27. Steam still said Coming soon on December 1; PlayStation had no determined release date. Read the sourced timeline, access and platform guides.",
+        "ja": "クワックテストは10月27日に開始し、2026年11月16日11:30（日本時間）に終了。12月1日のSteamはComing soon、PlayStationは発売日未定です。日程・事前登録・機種情報をご確認ください。"
     },
-    kicker: { zh: '测试信息待核实', en: 'Test information unverified', ja: 'テスト情報未確認' },
-    freshness: {
-      zh: '2026-10-24 编辑纠错：撤回缺乏独立证据的确定日程，不是测试取消公告。旧攻略中的重复表述仍待复核，不能相互作为证明。',
-      en: 'Editorial correction, October 24, 2026: definite schedules lacking independent evidence are withdrawn. This is not a cancellation notice. Repeated claims in older guides remain under review and cannot corroborate one another.',
-      ja: '2026年10月24日の編集訂正：独立した根拠のない確定日程を撤回しました。中止告知ではありません。旧ガイドの重複記述は再確認中で、相互に証明する根拠にはできません。',
+    "highlights": {
+        "zh": [
+            "11月16日测试结束",
+            "正式发售日待定",
+            "官方平台入口"
+        ],
+        "en": [
+            "CBT ended November 16",
+            "Release date TBA",
+            "Official store links"
+        ],
+        "ja": [
+            "11月16日テスト終了",
+            "正式配信日未定",
+            "公式ストア"
+        ]
     },
-    faq: [
-      {
-        question: {
-          zh: '国际服 CBT 什么时候开、怎么报名、什么时候截止？',
-          en: 'When is the global CBT, how do I sign up, and when does it close?',
-          ja: '国際CBTはいつ始まり、どう申し込む？応募はいつまで？',
+    "kicker": {
+        "zh": "官方公告核对",
+        "en": "Official notices checked",
+        "ja": "公式告知を確認"
+    },
+    "freshness": {
+        "zh": "2026年12月1日核对官方英日开始、结束公告与商店；日期和平台已限定到具体测试。角色、完整机制与未来规则仍分批核验。",
+        "en": "Checked December 1, 2026 against official English/Japanese start and conclusion notices and stores. Dates and platforms are test-specific; roster, full mechanics and future rules remain under review.",
+        "ja": "2026年12月1日に公式英日開始・終了告知とストアを確認。日程・機種は対象テストに限定し、キャラ・全機能・将来ルールは順次確認します。"
+    },
+    "faq": [
+        {
+            "question": {
+                "zh": "国际服现在能参加测试或正式游玩吗？",
+                "en": "Can I join the test or play the global release now?",
+                "ja": "今、国際版テストや正式版で遊べますか？"
+            },
+            "answer": {
+                "zh": "这轮Quack Quack Test已于11月16日02:30 UTC结束。12月1日Steam仍为Coming soon，PlayStation发售日待定；预约和商店愿望单不等于已获测试资格或可以游玩。",
+                "en": "This Quack Quack Test ended November 16 at 02:30 UTC. On December 1 Steam still said Coming soon and PlayStation had no determined release date. Registration and wishlists do not grant access.",
+                "ja": "クワックテストは11月16日11:30（日本時間）に終了。12月1日のSteamはComing soon、PlayStationは発売日未定。事前登録・ウィッシュリストだけでは参加できません。"
+            }
         },
-        answer: {
-          zh: '本页暂不提供已确认的开测、报名和截止时间。先核对官方公告的游戏身份、区服、发布日期和时区；旧 Steam 链接与本站旧攻略不能证明这些日程。',
-          en: 'This page currently provides no confirmed test, signup or deadline dates. Check the game identity, region, publication date and time zone of an official notice. The old Steam link and our older guides do not establish that schedule.',
-          ja: '本ページでは現在、確認済みの開始・応募・締切日を掲載していません。公式告知のゲーム名・地域・公開日・時差を確認してください。旧Steamリンクや旧ガイドでは日程を証明できません。',
-        },
-      },
-      {
-        question: {
-          zh: '撤回来源是否意味着测试取消？',
-          en: 'Does withdrawing the source mean the test is cancelled?',
-          ja: '出典の撤回はテスト中止を意味しますか？',
-        },
-        answer: {
-          zh: '不意味着取消。原引用的 Steam App ID 对应其他游戏，只能说明该引用不能证明洛克测试信息。测试名称、平台、资格、删档与内购规则仍需独立核实。',
-          en: 'No. The cited Steam App ID identifies another game, which only establishes that this citation cannot verify Roco test information. The test name, platforms, eligibility, wipe and purchase rules still need independent verification.',
-          ja: 'いいえ。引用したSteam App IDが別のゲームを示すため、この引用ではRocoのテスト情報を証明できないという意味です。名称・対応機種・資格・データ削除・課金ルールは独立した確認が必要です。',
-        },
-      },
-      {
-        question: {
-          zh: '首测前最值得准备什么？',
-          en: 'What should I prepare before the CBT?',
-          ja: 'CBT前に何を準備すべき？',
-        },
-        answer: {
-          zh: '先确认适用区服与可验证的官方公告。不要按旧攻略付款、安装客户端或安排测试；国服技能和数值也不能直接当作国际服规则。',
-          en: 'First confirm the region and a verifiable official notice. Do not pay, install clients or schedule testing based on older guides; CN skills and stats do not directly establish global rules either.',
-          ja: 'まず対象地域と検証できる公式告知を確認してください。旧ガイドを根拠に支払い・インストール・参加計画をしないでください。中国版のスキル・数値も国際版のルールを直接証明しません。',
-        },
-      },
+        {
+            "question": {
+                "zh": "测试进度和限定奖励如何处理？",
+                "en": "What happens to test progress and earned rewards?",
+                "ja": "テストの進行と限定特典はどうなりますか？"
+            },
+            "answer": {
+                "zh": "测试进度不继承，结束公告约定30天后删除数据，12月1日不能据此声称已经删除。已获得的限定奖励在正式上线后用同一测试账号领取，详细方法后续公布。",
+                "en": "Progress does not carry over. The conclusion notice schedules deletion 30 days after closure, not proof it was complete on December 1. Earned rewards require the same test account after launch; details will follow.",
+                "ja": "進行は引き継がれず、終了30日後にデータ削除予定です。12月1日の削除完了を意味しません。獲得済み特典は正式配信後に同じ参加アカウントで受け取り、詳細は続報待ちです。"
+            }
+        }
     ],
-    guideIds: [],
-  },
+    "guideIds": [
+        "roco-kingdom-release-date-guide",
+        "cbt-registration-guide",
+        "platforms-and-download-guide"
+    ]
+},
   'roco-cn': {
     title: { zh: '国服上线后 / 图鉴与兑换码专题', en: 'CN Live / Codes and Encyclopedia Hub', ja: '中国版配信中 / 図鑑とコード特集' },
     description: {

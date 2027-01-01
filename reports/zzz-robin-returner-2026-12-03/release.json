@@ -1,0 +1,94 @@
+{
+  "status": "published_and_verified",
+  "batch": "B02",
+  "checkedAt": "2026-12-03T08:30:17.560Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "05a29d47-a6ad-4d19-b924-55c0eb32867e",
+  "deploymentId": "8d053f47-95ef-4f45-8043-df8cbae95d5e",
+  "trafficPercentage": 100,
+  "previousVersion": "965739b4-5493-4753-af46-a1a2a472a13a",
+  "moduleSHA256": "757f92c5174aaac2ba072c6569fd5fe2398b278cad8325826c47037b4237c8cb",
+  "configSHA256": "f2bf60bbe340e9ac3181e88ed0c5081156a41e6e5ff90ff8a0bca4f63662f09b",
+  "cms": {
+    "status": "passed",
+    "beforeRecords": 3002,
+    "totalRecords": 3003,
+    "zzzRecords": 212,
+    "untouchedRecords": 3000,
+    "untouchedZzzRecords": 209,
+    "reviewedAndPublished": [
+      2759,
+      3002,
+      3003
+    ],
+    "bothDraftAndFormalViewsVerified": true,
+    "all17GamesUnchanged": true,
+    "existingIdentitiesAndSourcesPreserved": true
+  },
+  "export": {
+    "status": "passed",
+    "guides": 33,
+    "existingGuidesEdited": 2,
+    "newGuides": 1,
+    "other30GuidesUnchanged": true,
+    "rawMirrorsMatch": true,
+    "updatedCmsRecordIds": [
+      2759,
+      3002,
+      3003
+    ],
+    "currentProjectionSourceUnchanged": 3002,
+    "mirroredZzzDataToOriginalWorktree": true
+  },
+  "source": {
+    "files": 3631,
+    "changed": 7,
+    "otherRawFilesUnchanged": 90,
+    "allDataManifestsUnchanged": true
+  },
+  "staticRetention": {
+    "retained": 2074,
+    "copied": 1950,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 8,
+      "tests": 42,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 124,
+      "assets": 39,
+      "contentResourceChecks": 175,
+      "cacheChecks": 315
+    },
+    "production": {
+      "pages": 124,
+      "assets": 39,
+      "contentResourceChecks": 175,
+      "cacheChecks": 315
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed",
+    "japaneseBody": "English fallback, noindex and excluded from sitemap"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "CN eligibility and event dates are not a Global server timetable",
+    "No live account claim, linking/unlinking, duplicate conversion or optimal build testing claimed",
+    "Legacy teamComps-to-pull-candidates logic remains B03",
+    "Japanese article body uses English fallback; no complete Japanese translation claimed"
+  ],
+  "nextBatch": "B03: remove unreviewed legacy team gaps from automatic pull candidates, including existing localStorage migration",
+  "gitCommit": false,
+  "gitPush": false
+}

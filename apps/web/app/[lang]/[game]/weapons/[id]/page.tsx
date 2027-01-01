@@ -1,3 +1,5 @@
+import { AnantaWeaponReview, anantaWeaponMetadata } from '@/components/wiki/ananta-weapon-review';
+import { getAnantaWeaponById, isReviewedAnantaWeapon } from '@gachia/data/games/ananta/weapons';
 import { Hi3FenghuangSources } from '@/components/wiki/hi3-fenghuang-sources';
 import { Hi3CN92GearLinks, Hi3CN92GearSources } from '@/components/wiki/hi3-cn92-gear-sources';
 import { Hi3CN92Source } from '@/components/wiki/hi3-cn92-source';
@@ -263,6 +265,10 @@ export async function generateMetadata({
   const { lang, game, id } = await params;
   const locale = lang as SupportedLocale;
   const gameId = game as GameId;
+  if (gameId === 'ananta') {
+    const weapon = getAnantaWeaponById(id);
+    if (weapon && isReviewedAnantaWeapon(weapon)) return anantaWeaponMetadata(locale, weapon);
+  }
   if (gameId === 'starrail' && isStarRailCmsEquipment('weapons', id)) return starRailEquipmentMetadata(locale, 'weapons', starRailCmsEquipmentCanonicalId('weapons', id)!);
   if (gameId === 'roco') return rocoWeaponReviewMetadata(id, locale) ?? {};
   const gameName = GAMES[gameId]?.name[locale] ?? '';
@@ -342,6 +348,10 @@ export default async function WeaponDetailPage({
   const { lang, game, id } = await params;
   const locale = lang as SupportedLocale;
   const gameId = game as GameId;
+  if (gameId === 'ananta') {
+    const weapon = getAnantaWeaponById(id);
+    if (weapon && isReviewedAnantaWeapon(weapon)) return <AnantaWeaponReview locale={locale} weapon={weapon} />;
+  }
   if (gameId === 'starrail' && isStarRailCmsEquipment('weapons', id)) {
     const canonical = starRailCmsEquipmentCanonicalId('weapons', id)!;
     if (canonical !== id) permanentRedirect(`/${locale}/starrail/weapons/${canonical}`);

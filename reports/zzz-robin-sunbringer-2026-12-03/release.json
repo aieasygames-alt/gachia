@@ -1,0 +1,84 @@
+{
+  "status": "published_and_verified",
+  "batch": "B04",
+  "checkedAt": "2026-12-03T10:53:41.661Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "0275d686-296c-4a39-9946-464caaf8aa64",
+  "deploymentId": "d3dcc6f8-687c-41ad-a827-abda09cc10d7",
+  "trafficPercentage": 100,
+  "previousVersion": "69b6f8f0-8cab-44ab-9c07-1103049a62a4",
+  "moduleSHA256": "df955ad416fe35b6c7ebb3b4560662551ff27942747ceedd9c2bab669690274c",
+  "configSHA256": "0087b6de289143e52260bdfce2d4c36e961433cf2fc470ddb67a7903953d1cf4",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3005,
+    "zzzRecords": 214,
+    "characters": 64,
+    "cmsRecordIds": [
+      2970,
+      3004,
+      3005
+    ],
+    "newRecords": 2,
+    "existingRecordsEdited": 1,
+    "other3002RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true
+  },
+  "source": {
+    "files": 3637,
+    "changed": 22,
+    "baselineDataJsonFiles": 193,
+    "unrelated187JsonFilesUnchanged": true,
+    "targeted4Indexes": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2083,
+    "copied": 1977,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 4,
+      "tests": 32,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 133,
+      "assets": 40,
+      "contentResourceChecks": 187,
+      "cacheChecks": 336
+    },
+    "production": {
+      "pages": 133,
+      "assets": 40,
+      "contentResourceChecks": 187,
+      "cacheChecks": 336
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed",
+    "basicProfilesAndMappings": "candidate/browser and current-content checks passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Full skills, builds, team recommendations and material quantities for the new characters remain unreviewed; no unsupported values published",
+    "Existing material-calculator route remains unavailable; its new-character guard was type-checked, not publicly browser-tested",
+    "Legacy team compositions and existing budget-model assumptions were not reverified",
+    "No real game-account claim, ownership or pull tested",
+    "No responsive viewport override performed in this batch"
+  ],
+  "nextBatch": "B05: verify and intake current-channel W-Engines 蜃炎梦火 and 星韵流彩, level60 stats and complete1star passive conditions",
+  "gitCommit": false,
+  "gitPush": false
+}

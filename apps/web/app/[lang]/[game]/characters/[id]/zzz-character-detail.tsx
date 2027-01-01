@@ -137,7 +137,7 @@ function ZzzCharacterDetail({ char, locale }: { char: ZzzCharacter; locale: Supp
               {locale === 'zh' ? '获取方式' : 'Acquisition'}:{' '}
               {char.acquisitionMethod === 'limited-banner' ? (locale === 'zh' ? '限定卡池' : 'Limited Banner') :
                char.acquisitionMethod === 'standard' ? (locale === 'zh' ? '常驻卡池' : 'Standard Banner') :
-               char.acquisitionMethod === 'free' ? (locale === 'zh' ? '免费获取' : 'Free') : char.acquisitionMethod}
+               char.acquisitionMethod === 'free' ? (locale === 'zh' ? '免费获取' : 'Free') : localeStr(char.acquisitionMethod, char.acquisitionMethodEn, locale, char.acquisitionMethodJa)}
             </span>
           </div>
           {char.tierReason && (
@@ -145,6 +145,20 @@ function ZzzCharacterDetail({ char, locale }: { char: ZzzCharacter; locale: Supp
           )}
         </div>
       </div>
+
+      {['vivian-banshee', 'ju-fufu'].includes(char.id) && (
+        <section className="mb-6 rounded-lg border border-game-border bg-game-surface p-4">
+          <h2 className="mb-2 font-semibold">{locale === 'zh' ? '3.4潜能更新' : locale === 'ja' ? '3.4 潜在能力の更新' : 'v3.4 Potential update'}</h2>
+          <p className="mb-2 text-sm text-game-text-muted">{locale === 'zh'
+            ? '已核读官方机制图：查看潜能解锁、新机制与固定队伍试玩条件。图示带开发中提示，完整倍率和正式客户端实测仍待核。'
+            : locale === 'ja'
+              ? '中国版公式画像から解放・変更点・固定編成のお試し条件を整理。画像は開発中表記で、全倍率と正式クライアント実測は未確認です。'
+              : 'Read the CN official graphic review for progression, new mechanics and fixed-team trial rules. The graphics carry a development notice; full values and released-client tests remain unverified.'}</p>
+          <Link href="/zzz/guides/v3-4-vivian-ju-fufu-potential-guide" className="text-sm text-game-primary underline">
+            {locale === 'zh' ? '薇薇安与橘福福潜能指南' : locale === 'ja' ? 'ヴィヴィアン・橘福福の潜在能力ガイド' : 'Vivian & Ju Fufu Potential guide'}
+          </Link>
+        </section>
+      )}
 
       {review && (
         <div className="mb-6 rounded-lg border border-game-border bg-game-surface p-4 text-sm text-game-text-muted">

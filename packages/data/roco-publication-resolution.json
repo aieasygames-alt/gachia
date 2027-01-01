@@ -15,8 +15,10 @@
       "path": "roco/raw-guides.json",
       "previousHoldSha256": "0b2ca41b4e51ea1f6e5b100dca9531795e2962c140d474a0d5de980a75263268",
       "archive": "reports/content-integrity/archive/s2-14/guides.json",
-      "activeSha256": "63484e7b9405095cdca050e1b4735673dee92d59057469d3637a90919d01b44a",
-      "reason": "All 30 records reviewed as editorial corrections or archival notices only; no official facts, implemented features or site development commitments approved."
+      "activeSha256": "26d80bf5a808bda7e78c69e3c8847ee47ce688b45d17ce66410795b6f1a106b1",
+      "reason": "Batch seventeen: correct the boss-token name from 恶魔狼的信物 to 恶魔狼王的信物 in the existing comparison guide, one occurrence in each locale, after checking the current CN source. Other 29 guides, protected identities, dates, source metadata, archive and noindex policy preserved. No international-client test implied.",
+      "previousActiveSha256": "4f0239f545ca9c44a088ec108c7797f16247c64661aa8c20baec27032c07ac51",
+      "contentReviewDocument": "reports/roco-update-v17-2026-12-02/review-decision.md"
     }
   ],
   "assets": [

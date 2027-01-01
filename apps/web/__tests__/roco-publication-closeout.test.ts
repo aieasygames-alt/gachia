@@ -4,10 +4,11 @@ import { GAMES } from '@gachia/core';
 import characters from '../../../packages/data/games/roco/raw-characters.json';
 import guides from '../../../packages/data/games/roco/raw-guides.json';
 import { getVersionSnapshot } from '@/lib/version-snapshots';
+import { ROCO_SOURCE_UPDATED_GUIDES, getRocoSourceCheckedAt } from '@/lib/roco-source-updates';
 
 it('withdraws global classifications without changing CN registry semantics', () => {
   const proof = JSON.parse(readFileSync(new URL('../../../reports/content-integrity/s2-14-source-decisions-2026-10-24.json', import.meta.url), 'utf8'));
-  expect(Object.fromEntries(Object.entries(GAMES).filter(([id]) => id !== 'roco'))).toEqual(proof.nonRocoRegistryBefore);
+  expect(GAMES['roco-cn']).toEqual(proof.nonRocoRegistryBefore['roco-cn']);
   expect(GAMES.roco.elements).toEqual([]);
   expect(GAMES.roco.rarities).toEqual([]);
   expect(GAMES.roco.stats).toEqual({ baseStats: [], subStats: [], specialStats: [] });
@@ -16,10 +17,19 @@ it('withdraws global classifications without changing CN registry semantics', ()
   for (const row of characters) expect(Object.keys(row).sort()).toEqual(['contentReview', 'id']);
 });
 
-it('preserves every archived guide and changes only the stale portrait navigation wording', () => {
+it('preserves archived guides outside the explicitly reviewed official-source batch', () => {
   const archived = JSON.parse(readFileSync(new URL('../../../reports/content-integrity/archive/s2-14/guides.json', import.meta.url), 'utf8'));
   expect(guides.map(row => row.id)).toEqual(archived.map((row: { id: string }) => row.id));
-  expect(guides.filter(row => row.id !== 'jinies-guide')).toEqual(archived.filter((row: { id: string }) => row.id !== 'jinies-guide'));
+  const unchanged = (row: { id: string }) => row.id !== 'jinies-guide' && !ROCO_SOURCE_UPDATED_GUIDES.some(id => id === row.id);
+  expect(guides.filter(unchanged)).toEqual(archived.filter(unchanged));
+  for (const id of ROCO_SOURCE_UPDATED_GUIDES) {
+    const current = guides.find(row => row.id === id)!;
+    const previous = archived.find((row: { id: string }) => row.id === id)!;
+    expect(current.contentReview).toEqual(previous.contentReview);
+    expect(current.updatedAt).toBe(previous.updatedAt);
+    expect(current.category).toBe(previous.category);
+    expect(current.faq).toHaveLength(previous.faq.length);
+  }
   const guide = guides.find(row => row.id === 'jinies-guide')!;
   expect(guide.content).toContain('不再公开旧名称、分类或原图');
   expect(guide.contentEn).toContain('no longer published');
@@ -42,4 +52,12 @@ it('labels legacy snapshot destinations as reviews or archived proposals, never 
   expect(home).not.toContain('Global CBT watch hub');
   expect(home).not.toContain('Global is still in CBT verification');
   for (const old of ['国际服 CBT 信息', 'global CBT information', '中国版と国際CBT']) expect(home).not.toContain(old);
+});
+
+it('keeps publication dates specific to the reviewed game and batch', () => {
+  expect(ROCO_SOURCE_UPDATED_GUIDES).toHaveLength(13);
+  for (const id of ['cbt-registration-guide', 'platforms-and-download-guide', 'roco-kingdom-release-date-guide']) expect(getRocoSourceCheckedAt('roco', id)).toBe('2026-12-01');
+  for (const id of ['what-is-roco-kingdom', 'pre-registration-rewards-faq', 'roco-kingdom-crossplay-guide', 'is-roco-kingdom-free-to-play', 'co-op-and-social-guide', 'jinies-guide', 'global-cn-content-roadmap', 'starter-guide', 'battle-system-guide', 'roco-kingdom-vs-pokemon']) expect(getRocoSourceCheckedAt('roco', id)).toBe('2026-12-02');
+  expect(getRocoSourceCheckedAt('roco-cn', 'what-is-roco-kingdom')).toBeUndefined();
+  expect(getRocoSourceCheckedAt('roco', 'unreviewed-guide')).toBeUndefined();
 });

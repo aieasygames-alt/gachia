@@ -1,0 +1,81 @@
+{
+  "status": "published_and_verified",
+  "batch": "B10",
+  "checkedAt": "2026-12-04T02:27:33.528Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "6c8405ab-8535-4d69-a1be-bcbd98ec83ea",
+  "deploymentId": "d9710dc6-9508-4d9a-a42e-fb9968f36aff",
+  "trafficPercentage": 100,
+  "previousVersion": "3954b8ed-988b-48cd-8fa2-5f483df2a4a5",
+  "moduleSHA256": "4c4fe01362013af812c3a323011a473b9000d3a6b5c05d178b6464da5cbe3ed3",
+  "configSHA256": "54295d793c59810f679fd398394ed18ca0b5cb7aa6abe93be4f2ebd814b35304",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3015,
+    "zzzRecords": 224,
+    "guides": 37,
+    "cmsRecordIds": [
+      3015,
+      3002
+    ],
+    "newRecords": 1,
+    "existingRecordsEdited": 1,
+    "other3013RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true
+  },
+  "source": {
+    "files": 3647,
+    "changed": 5,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 191,
+    "allSearchIndexesUnchanged": true,
+    "allOtherGameSearchAndGamesIndexUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2125,
+    "copied": 2000,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 6,
+      "tests": 45,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 172,
+      "assets": 42,
+      "contentResourceChecks": 232,
+      "cacheChecks": 408
+    },
+    "production": {
+      "pages": 172,
+      "assets": 42,
+      "contentResourceChecks": 232,
+      "cacheChecks": 408
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Official CN/EN/JA written rules reviewed; no released-client per-stage testing or optimal lineup claim.",
+    "Full trial roster, S thresholds, Heat rates/cooldowns, bond values, shop prices/odds, reset granularity and reward totals remain unverified.",
+    "CN/EN 05:59 UTC+8 and JA06:59 JST checked; no auction seconds precision imported. B01–B09 and B07 disabled estimates/legacy test debt retained."
+  ],
+  "nextBatch": "B11首批: v3-0-version-guide历史归档与错误奖励／角色定位清理；材料计算器债务另列跟进",
+  "gitCommit": false,
+  "gitPush": false
+}

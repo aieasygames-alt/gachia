@@ -1,4 +1,4 @@
-import { expect, it } from 'vitest';
+import { expect, it, vi } from 'vitest';
 import { ROCO_REVIEWED_ROUTES, ROCO_PUBLIC_REVIEW, ROCO_LIST_REVIEW, isRocoPublicPageUnderReview, rocoPublicReviewMetadata } from '@/lib/roco-public-review';
 import { getTierListGroups } from '@/lib/game-data/tier-lists';
 import sitemap from '@/app/sitemaps/main/sitemap';
@@ -40,3 +40,9 @@ it.each(['zh', 'en', 'ja'] as const)('keeps list copy explicit about legacy entr
     expect(copy.description).not.toMatch(/officially revealed|October playtest|10 月首测|公式公開済み/);
   }
 });
+
+// Unit calls have no Next request; production request handling stays real.
+vi.mock('next/server', async importOriginal => ({
+  ...await importOriginal<typeof import('next/server')>(),
+  connection: async () => {},
+}));

@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-02T14:36:27.488548+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    1523,
+    2998,
+    2999
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "a044ce9d-5d65-4aa6-95aa-e385d0ac08fa",
+  "baselineVersion": "d6e7d5e5-fdca-4f4e-8011-613fba027066",
+  "moduleSHA256": "70e991a5165202a26a9eb57dfca4fcc987f927374598e24aeeb182fdf9460d07",
+  "httpChecksPerEnvironment": 259,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 6,
+  "candidateBrowserNavigations": 6,
+  "productionBrowserPages": 6,
+  "productionBrowserNavigations": 6,
+  "otherCMSRecordsUnchanged": 2996,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 90,
+  "otherRocoGuidesUnchanged": 29,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Vargyr and Duckiji Fluffy Form: ten extra self-learned move descriptions, covering 13 candidates per profile across the eight-row selected table and five supplements; situational choices; boss-token name corrected in Vargyr evolution and the comparison guide; CN-reference scope in all three languages",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "status": "published_and_verified",
+  "batch": "B08",
+  "checkedAt": "2026-12-03T14:27:02.131Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "4d171326-dd9c-4ce8-9cdc-de9af020b2c8",
+  "deploymentId": "f2cebb1a-41cc-4954-a4f4-951ac7f1bcaf",
+  "trafficPercentage": 100,
+  "previousVersion": "23c82672-0018-4863-bc64-718b94e9b178",
+  "moduleSHA256": "109264a4680b091bedb999989988d9dbd952b5df8f792c3b38d1f3512e8d0282",
+  "configSHA256": "d02517d94b3e76560daafd392e27b1fe4c0624338795776f62ef74fcb5512127",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3013,
+    "zzzRecords": 222,
+    "guides": 35,
+    "cmsRecordIds": [
+      3013,
+      3002
+    ],
+    "newRecords": 1,
+    "existingRecordsEdited": 1,
+    "other3011RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true
+  },
+  "source": {
+    "files": 3647,
+    "changed": 6,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 191,
+    "allSearchIndexesUnchanged": true,
+    "allOtherGameSearchAndGamesIndexUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2121,
+    "copied": 1996,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 6,
+      "tests": 45,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 166,
+      "assets": 42,
+      "contentResourceChecks": 226,
+      "cacheChecks": 396
+    },
+    "production": {
+      "pages": 166,
+      "assets": 42,
+      "contentResourceChecks": 226,
+      "cacheChecks": 396
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Official CN mechanics graphics1–5 are visually reviewed and source-linked; they carry a development-version notice. Released-client retesting, full rank values, cooldowns, durations and upgrade costs remain unverified.",
+    "English/Japanese are editorial translations of CN material; Chinese skill names retained for comparison. Global schedules and official localized skill names are not asserted.",
+    "Fixed trial teams/equipment do not establish a tested best team or tier list; showcased Kafka is not currently featured on December3.",
+    "B07 calculator route and legacy test debt remain documented in the B07 report; character numerical mappings were not changed."
+  ],
+  "nextBatch": "B09: 拍卖大亨入门指南，核参与条件、常驻系统与限时奖励边界",
+  "gitCommit": false,
+  "gitPush": false
+}

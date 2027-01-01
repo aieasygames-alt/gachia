@@ -1,4 +1,5 @@
 import { isStarRailCmsMaterial } from '@gachia/data/cms/starrail-materials';
+import { AnantaMaterialReview, anantaMaterialMetadata } from '@/components/wiki/ananta-material-review';
 import { StarRailCmsMaterialCards } from '@/components/wiki/starrail-cms-materials';
 import { serializeJsonLd } from '@/lib/jsonld-script';
 import { notFound } from 'next/navigation';
@@ -135,6 +136,7 @@ export async function generateMetadata({
   const { lang, game } = await params;
   const locale = lang as SupportedLocale;
   const gameId = game as GameId;
+  if (gameId === 'ananta') return anantaMaterialMetadata(locale);
   if (gameId === 'genshin') return { robots: { index: false, follow: false } };
   if (gameId === 'roco') notFound();
   const gameName = GAMES[gameId]?.name[locale];
@@ -184,6 +186,7 @@ export default async function ItemsPage({
   const gameId = game as GameId;
   if (gameId === 'genshin' || gameId === 'roco') notFound();
   const locale = lang as SupportedLocale;
+  if (gameId === 'ananta') return <AnantaMaterialReview locale={locale} />;
   const gameConfig = GAMES[gameId];
   const gameName = gameConfig?.name[locale] ?? '';
 
@@ -238,11 +241,6 @@ export default async function ItemsPage({
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} />
       </div>
     );
-  }
-
-  if (gameId === 'ananta') {
-    const content = await AnantaItemsPage({ locale, gameId });
-    return <>{content}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} /></>;
   }
 
   if (gameId === 'guihuan') {
@@ -526,6 +524,10 @@ async function ZzzItemsPage({ locale, gameId }: { locale: SupportedLocale; gameI
       <p className="mb-6 max-w-3xl text-sm leading-relaxed text-game-text-muted">
         {getItemIntro('zzz', locale)}
       </p>
+      <section className="mb-6 rounded-lg border border-game-border bg-game-surface p-4">
+        <Link href="/zzz/guides/v3-4-materials-farming-guide" className="font-semibold text-game-primary underline">{locale === 'zh' ? '3.4新材料与知更鸟补给路线' : locale === 'ja' ? '3.4新素材・ロビン補給ルート' : 'v3.4 material sources and Robin supply route'}</Link>
+        <p className="mt-2 text-sm leading-6 text-game-text-muted">{locale === 'zh' ? '新增劫日凶刃、劣梦残纱的来源与核心技用途已核；阶段数量与解锁前置未完整核验，暂不接入新角色计算。原35条旧材料本批未重审。' : locale === 'ja' ? '新素材2種の入手先とコアスキル用途を確認。段階別の数量と開放前提は未確認のため新キャラの計算には未接続。旧35件は今回未再確認です。' : 'Two new Core Skill material sources are reviewed. Stage costs and unlock prerequisites remain incomplete, so new-agent calculator integration stays disabled. The older 35 entries were not re-audited.'}</p>
+      </section>
       <section className="mb-6 grid gap-2 md:grid-cols-3">
         {links.map((link) => (
           <Link key={link.href} href={link.href as '/'} className="rounded-md border border-game-border bg-game-surface p-3 transition-colors hover:border-game-primary">
@@ -539,64 +541,6 @@ async function ZzzItemsPage({ locale, gameId }: { locale: SupportedLocale; gameI
         const list = grouped[type];
         if (!list || list.length === 0) return null;
         const typeLabel = ZZZ_TYPE_LABELS[type]?.[locale] ?? type;
-        return (
-          <section key={type} className="mb-8">
-            <h2 className="mb-4 text-lg font-semibold text-game-text">{typeLabel} ({list.length})</h2>
-            <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-              {list.map((mat) => (
-                <Link key={mat.id} href={`/${gameId}/items/${mat.id}`} className="block rounded-lg border border-game-border bg-game-surface p-3 transition-colors hover:border-game-primary">
-                  <div className="mb-1 flex items-center gap-2">
-                    <h3 className="text-sm font-semibold text-game-text">{mat.name}</h3>
-                  </div>
-                  <div className="mb-1 flex items-center gap-2">
-                    <span className="text-xs text-game-text-muted">{typeLabel}</span>
-                    <span className="text-xs" style={{ color: RARITY_COLORS[mat.rarity] || '#888' }}>{'★'.repeat(mat.rarity)}</span>
-                  </div>
-                  <p className="text-xs text-game-text-muted line-clamp-2">{mat.source}</p>
-                </Link>
-              ))}
-            </div>
-          </section>
-        );
-      })}
-    </div>
-  );
-}
-
-// --- Ananta Items ---
-
-const ANANTA_TYPE_LABELS: Record<string, Record<string, string>> = {
-  guide: { zh: '触发者指南', en: 'Trigger Guide', ja: 'トリガーガイド' },
-  'chaos-exp': { zh: '混沌经验', en: 'Chaos EXP', ja: 'カオスEXP' },
-  ascension: { zh: '突破材料', en: 'Ascension', ja: '昇格素材' },
-  'boss-material': { zh: 'Boss材料', en: 'Boss Material', ja: 'ボス素材' },
-  'skill-material': { zh: '技能材料', en: 'Skill Material', ja: 'スキル素材' },
-  'local-specialty': { zh: '区域特产', en: 'Local Specialty', ja: '地域特産品' },
-  permit: { zh: '许可', en: 'Permit', ja: '許可証' },
-  currency: { zh: '货币', en: 'Currency', ja: '通貨' },
-};
-
-async function AnantaItemsPage({ locale, gameId }: { locale: SupportedLocale; gameId: string }) {
-  const materials = await getItemListData(gameId as GameId, locale);
-  const grouped = groupByType(materials);
-  const typeOrder = ['guide', 'chaos-exp', 'ascension', 'boss-material', 'skill-material', 'local-specialty', 'permit', 'currency'];
-
-  return (
-    <div>
-      <h1 className="mb-2 text-2xl font-bold" style={{ color: GAMES.ananta.theme.primary }}>
-        {CATEGORY_LABELS.items?.[locale] ?? 'Items'}
-      </h1>
-      <p className="mb-6 text-sm text-game-text-muted">
-        {locale === 'zh' ? `共 ${materials.length} 种材料` : locale === 'ja' ? `${materials.length} 種の素材` : `${materials.length} Materials`}
-      </p>
-      <p className="mb-6 max-w-3xl text-sm leading-relaxed text-game-text-muted">
-        {getItemIntro('ananta', locale)}
-      </p>
-
-      {typeOrder.map((type) => {
-        const list = grouped[type];
-        if (!list || list.length === 0) return null;
-        const typeLabel = ANANTA_TYPE_LABELS[type]?.[locale] ?? type;
         return (
           <section key={type} className="mb-8">
             <h2 className="mb-4 text-lg font-semibold text-game-text">{typeLabel} ({list.length})</h2>

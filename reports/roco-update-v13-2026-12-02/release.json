@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-02T10:17:04.316214+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    2998,
+    2999
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "1c2f52c9-d9f3-442f-8a05-6d6a1e346d82",
+  "baselineVersion": "7f3fae9d-13bb-4a82-b4b5-9f19b7a5867b",
+  "moduleSHA256": "923844f23ef069f5f3d149cfdf406860ab828cdfadc63910c5438c7848ff516b",
+  "httpChecksPerEnvironment": 259,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 6,
+  "candidateBrowserNavigations": 6,
+  "productionBrowserPages": 6,
+  "productionBrowserNavigations": 6,
+  "otherCMSRecordsUnchanged": 2997,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 91,
+  "otherRocoGuidesUnchanged": 30,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Two additive CN-scoped community profiles: Vargyr and Duckiji Fluffy Form, eight selected skills each, acquisition, boss transformation and editorial training analysis; automatic stat bands are not global PvP ranks",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

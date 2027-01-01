@@ -1,5 +1,7 @@
 'use client';
 
+import { ZZZ_ELEMENTS, ZZZ_ELEMENT_COLORS, ZZZ_ELEMENT_NAMES, getZzzSpecialtyLabel } from '@gachia/data/games/zzz/display';
+
 
 
 import { useState, useMemo, useEffect, type ReactNode } from 'react';
@@ -155,31 +157,6 @@ function withNextSteps(content: ReactNode, locale: SupportedLocale, links: NextS
 // ZZZ Build Recommender
 // =====================================================================
 
-const ZZZ_ELEMENTS = ['physical', 'fire', 'ice', 'electric', 'ether', 'auric-ink', 'honed-edge', 'wind', 'lumen'] as const;
-const ZZZ_ELEMENT_COLORS: Record<string, string> = {
-  physical: '#9ca3af', fire: '#ef4444', ice: '#67e8f9', electric: '#8b5cf6', ether: '#a855f7',
-  'auric-ink': '#d4a017', 'honed-edge': '#c0c0c0', wind: '#6ee7b7', lumen: '#ff92bc',
-};
-const ZZZ_ELEMENT_NAMES: Record<string, Record<string, string>> = {
-  physical: { zh: '物理', en: 'Physical', ja: '物理' },
-  fire: { zh: '火', en: 'Fire', ja: '炎' },
-  ice: { zh: '冰', en: 'Ice', ja: '氷' },
-  electric: { zh: '电', en: 'Electric', ja: '電気' },
-  ether: { zh: '以太', en: 'Ether', ja: 'エーテル' },
-  'auric-ink': { zh: '玄墨', en: 'Auric Ink', ja: '墨韻' },
-  'honed-edge': { zh: '凛刃', en: '凛刃 (CN)', ja: '凛刃（中国版）' },
-  wind: { zh: '风', en: 'Wind', ja: '風' },
-  lumen: { zh: '流明', en: '流明 (CN)', ja: '流明（中国版）' },
-};
-const ZZZ_SPECIALTY_LABELS: Record<string, Record<string, string>> = {
-  attack: { zh: '强攻', en: 'Attack', ja: '強攻' },
-  stun: { zh: '击破', en: 'Stun', ja: '撃破' },
-  anomaly: { zh: '异常', en: 'Anomaly', ja: '異常' },
-  support: { zh: '支援', en: 'Support', ja: '支援' },
-  defense: { zh: '防护', en: 'Defense', ja: '防護' },
-  rupture: { zh: '命破', en: 'Rupture', ja: '突撃' },
-};
-
 // --- Guihuan Constants ---
 
 const GUIHUAN_ELEMENTS = ['flame', 'frost', 'thunder', 'gale', 'radiance', 'void'] as const;
@@ -301,11 +278,12 @@ export function ZzzBuildRecommender({ locale }: { locale: SupportedLocale }) {
                   <div className="flex gap-1 text-xs text-game-text-muted">
                     <span>{getZzzCharacterRankLabel(selectedChar, locale)}</span>
                     <span>·</span>
-                    <span>{ZZZ_SPECIALTY_LABELS[selectedChar.specialtyEn]?.[locale] ?? selectedChar.specialtyEn}</span>
+                    <span>{getZzzSpecialtyLabel(selectedChar.specialtyEn, locale)}</span>
                   </div>
                 </div>
               </div>
               <div className="space-y-2 text-sm">
+                {!selectedChar.recommendedBuild.bestWeapon && !selectedChar.recommendedBuild.bestDriveDisc ? <p className="text-sm text-game-text-muted">{t(locale, '配装尚未核验，暂不提供音擎、驱动盘或词条推荐。', 'Build not reviewed; W-Engine, Drive Disc and stat recommendations are pending.', 'ビルド未確認。Wエンジン・ディスク・ステータスの推奨は準備中です。')}</p> : <>
                 <BuildInfoRow label={t(locale, '最佳音擎', 'Best W-Engine', 'ベストWエンジン')} value={locale === 'zh' ? selectedChar.recommendedBuild.bestWeapon : selectedChar.recommendedBuild.bestWeaponEn} />
                 {selectedChar.recommendedBuild.alternativeWeapons.length > 0 && (
                   <BuildInfoRow label={t(locale, '备选', 'Alt', '代替')} value={selectedChar.recommendedBuild.alternativeWeapons.join(', ')} />
@@ -313,6 +291,7 @@ export function ZzzBuildRecommender({ locale }: { locale: SupportedLocale }) {
                 <BuildInfoRow label={t(locale, '驱动盘', 'Drive Disc', 'ドライブディスク')} value={locale === 'zh' ? selectedChar.recommendedBuild.bestDriveDisc : selectedChar.recommendedBuild.bestDriveDiscEn} />
                 <BuildInfoRow label={t(locale, '主属性', 'Main Stats', 'メインステータス')} value={Object.values(locale === 'zh' ? selectedChar.recommendedBuild.mainStats : selectedChar.recommendedBuild.mainStatsEn).join(' / ')} />
                 <BuildInfoRow label={t(locale, '副属性', 'Sub Stats', 'サブステータス')} value={(locale === 'zh' ? selectedChar.recommendedBuild.subStatPriority : selectedChar.recommendedBuild.subStatPriorityEn).join(' > ')} />
+                </>}
               </div>
               <div className="mt-4 flex flex-wrap gap-3 border-t border-game-border pt-3 text-sm"><Link href="/zzz/weapons" className="font-semibold text-game-primary hover:text-game-accent">{t(locale, '核对音擎替代方案', 'Check W-Engine alternatives', 'Wエンジン代替を確認')}</Link><Link href="/zzz/drive-discs" className="font-semibold text-game-primary hover:text-game-accent">{t(locale, '评估驱动盘词条', 'Evaluate Drive Disc stats', 'ディスク詞条を評価')}</Link></div>
             </div>

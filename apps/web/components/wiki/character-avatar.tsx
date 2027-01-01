@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { ZZZ_ELEMENT_COLORS } from '@gachia/data/games/zzz/display';
 
 const ELEMENT_COLORS: Record<string, string> = {
   pyro: '#ef4444', hydro: '#3b82f6', electro: '#8b5cf6',
@@ -23,7 +24,7 @@ interface CharacterAvatarProps {
 
 export function CharacterAvatar({ src, alt, element, className }: CharacterAvatarProps) {
   const [failed, setFailed] = useState(false);
-  const bgColor = (element && ELEMENT_COLORS[element]) || '#6b7280';
+  const bgColor = (element && (ELEMENT_COLORS[element] ?? ZZZ_ELEMENT_COLORS[element])) || '#6b7280';
 
   if (!src || failed) {
     return (

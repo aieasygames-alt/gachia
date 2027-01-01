@@ -1,3 +1,4 @@
+import { AnantaWeaponReview, anantaWeaponMetadata } from '@/components/wiki/ananta-weapon-review';
 import { StarRailCmsEquipmentCards } from '@/components/wiki/starrail-cms-equipment';
 import { isStarRailCmsEquipment } from '@gachia/data/cms/starrail-equipment';
 import { GAMES, CATEGORY_LABELS, LOCALES } from '@gachia/core';
@@ -97,6 +98,7 @@ export async function generateMetadata({
   const { lang, game } = await params;
   const locale = lang as SupportedLocale;
   const gameId = game as GameId;
+  if (gameId === 'ananta') return anantaWeaponMetadata(locale);
   if (gameId === 'genshin') return { robots: { index: false, follow: false } };
   if (gameId === 'roco') return rocoPublicReviewMetadata('weapons', locale);
   const gameName = GAMES[gameId]?.name[locale];
@@ -108,6 +110,8 @@ export async function generateMetadata({
 
   const title = gameId === 'hi3'
     ? hi3WeaponMetadata(locale).title
+    : gameId === 'zzz'
+      ? (locale === 'zh' ? '绝区零音擎图鉴 — 属性、被动条件与获取方式' : locale === 'ja' ? 'ゼンゼロ音動機図鑑 — 性能・発動条件・入手方法' : 'Zenless Zone Zero W-Engines — Stats, Effects & Sources')
     : locale === 'zh'
     ? `${gameName}武器图鉴 — 外观法杖Wiki、特效与获取方式`
     : locale === 'ja'
@@ -141,6 +145,7 @@ export default async function WeaponsPage({
   const gameId = game as GameId;
   if (gameId === 'genshin') notFound();
   const locale = lang as SupportedLocale;
+  if (gameId === 'ananta') return <AnantaWeaponReview locale={locale} />;
   if (gameId === 'roco') return <RocoPublicReviewPage route="weapons" locale={locale} />;
   const gameConfig = GAMES[gameId];
   const gameName = gameConfig?.name[locale] ?? '';
@@ -228,7 +233,7 @@ const WUWA_WEAPON_NEXT_STEPS: NextStepLink[] = [
 ];
 
 const ZZZ_WEAPON_NEXT_STEPS: NextStepLink[] = [
-  { href: '/zzz/version', title: { zh: '先看 3.3 观察入口', en: 'Start with the v3.3 watch hub', ja: 'v3.3観察入口へ' }, description: { zh: '3.3 观察、3.2 回顾、卡池和热词都在这里', en: 'v3.3 watch items, v3.2 recap, banners, and hot topics live here', ja: 'v3.3観察、v3.2回顧、バナー、注目トピックを確認' } },
+  { href: '/zzz/version', title: { zh: '查看3.4当前版本', en: 'Open the current v3.4 hub', ja: '現在のVer.3.4特集へ' }, description: { zh: '核对挽昼、知更鸟、当前音擎频道与活动期限', en: 'Check Sunbringer, Robin, current W-Engine channels and event deadlines', ja: 'サンブリンガー、ロビン、開催中の音動機チャンネルとイベント期限を確認' } },
   { href: '/zzz/characters', title: { zh: '继续看代理人图鉴', en: 'Browse agents', ja: '代理人図鑑へ' }, description: { zh: '按代理人反查音擎适配和毕业配置', en: 'Match W-Engines to the right agents', ja: '代理人ごとの適性を確認' } },
   { href: '/zzz/drive-discs', title: { zh: '看驱动盘图鉴', en: 'Browse drive discs', ja: 'ドライブディスクへ' }, description: { zh: '把驱动盘套装和成型思路补齐', en: 'Complete disc sets and build paths', ja: 'セット効果と完成形を整理' } },
 ];
@@ -337,8 +342,8 @@ function WeaponCard({ weapon, locale, gameId }: { weapon: WeaponCardEntry; local
       <div className="mb-2 flex flex-wrap items-center gap-2">
         <span className="text-base font-bold" style={{ color: rankColor }}>{weapon.rankLabel}</span>
         <h3 className="min-w-0 break-words font-semibold text-game-text">
-          {gameId === 'hi3' ? (
-            <Link href={`/hi3/weapons/${weapon.id}`} className="hover:text-game-primary focus-visible:outline-2 focus-visible:outline-game-primary">
+          {gameId === 'hi3' || gameId === 'zzz' ? (
+            <Link href={`/${gameId}/weapons/${weapon.id}`} className="hover:text-game-primary focus-visible:outline-2 focus-visible:outline-game-primary">
               {weapon.name}
             </Link>
           ) : weapon.name}

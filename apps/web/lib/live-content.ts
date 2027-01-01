@@ -103,19 +103,11 @@ export const LIVE_BANNERS: LiveBanner[] = [
   },
   {
     gameId: 'roco',
-    title: {
-      zh: 'Roco Global 测试信息待核实',
-      en: 'Roco Global Test Information Unverified',
-      ja: 'Roco Global テスト情報未確認',
-    },
-    summary: {
-      zh: '撤回旧 Steam 来源支持：其 App ID 对应其他游戏。测试日程、报名和规则尚待独立核实，不代表测试取消。',
-      en: 'The old Steam source is withdrawn: its App ID identifies another game. Test timing, signup and rules need independent verification; this is not a cancellation notice.',
-      ja: '旧Steam出典を撤回：App IDは別のゲームを示します。日程・応募・ルールは独立した確認待ちであり、中止告知ではありません。',
-    },
+    title: {"zh": "洛克国际服测试已结束，正式发售待公布", "en": "Roco Global CBT Ended; Release Date TBA", "ja": "ロコ国際版テスト終了・正式配信日未定"},
+    summary: {"zh": "Quack Quack Test于11月16日结束，12月1日Steam仍为Coming soon。12月2日累计更新10篇，新增与《宝可梦 朱／紫》本篇的探索、平台、朋友联机与战斗模式对比；连同首批共13篇。", "en": "The Quack Quack Test ended November 16; Steam said Coming soon on December 1. December 2 adds ten guides, now including an official-source comparison with the Scarlet/Violet base games. Thirteen sourced guides in total.", "ja": "クワックテストは11月16日終了。12月1日のSteamはComing soon。12月2日に10記事更新。今回はポケモンSV本編との公式資料比較を追加し、最初の3記事と合わせ計13記事です。"},
     href: '/roco/version',
     status: 'watch',
-    updatedAt: '2026-10-24',
+    updatedAt: '2026-12-02',
     priority: 3,
   },
 ];
@@ -162,19 +154,11 @@ export const LIVE_VERSION_UPDATES: LiveVersionUpdate[] = [
   },
   {
     gameId: 'roco',
-    title: {
-      zh: 'Roco Global 测试来源复核',
-      en: 'Roco Global Test Source Review',
-      ja: 'Roco Global テスト出典の再確認',
-    },
-    summary: {
-      zh: '旧测试日期不再作为已确认日程。报名、平台、资格与删档规则需要匹配正确游戏的独立官方证据。',
-      en: 'The old test date is no longer a confirmed schedule. Signup, platforms, eligibility and wipe rules need independent official evidence for the correct game.',
-      ja: '旧テスト日は確認済み日程として扱いません。応募・対応機種・資格・データ削除ルールは正しいゲームの独立した公式根拠が必要です。',
-    },
+    title: {"zh": "洛克国际服测试已结束，正式发售待公布", "en": "Roco Global CBT Ended; Release Date TBA", "ja": "ロコ国際版テスト終了・正式配信日未定"},
+    summary: {"zh": "Quack Quack Test于11月16日结束，12月1日Steam仍为Coming soon。12月2日累计更新10篇，新增与《宝可梦 朱／紫》本篇的探索、平台、朋友联机与战斗模式对比；连同首批共13篇。", "en": "The Quack Quack Test ended November 16; Steam said Coming soon on December 1. December 2 adds ten guides, now including an official-source comparison with the Scarlet/Violet base games. Thirteen sourced guides in total.", "ja": "クワックテストは11月16日終了。12月1日のSteamはComing soon。12月2日に10記事更新。今回はポケモンSV本編との公式資料比較を追加し、最初の3記事と合わせ計13記事です。"},
     href: '/roco/version',
     status: 'watch',
-    updatedAt: '2026-10-24',
+    updatedAt: '2026-12-02',
     priority: 5,
   },
   {
@@ -322,18 +306,10 @@ export const LIVE_CODE_SUMMARIES: LiveCodeSummary[] = [
 export const LIVE_GUIDES: LiveGuideLink[] = [
   {
     gameId: 'roco',
-    title: {
-      zh: 'Roco Kingdom 测试信息核验状态',
-      en: 'Roco Kingdom Test Verification Status',
-      ja: 'Roco Kingdom テスト情報の確認状況',
-    },
-    summary: {
-      zh: '先查看来源撤回说明。旧报名攻略仍待复核，不应据此安排测试、付款或下载客户端。',
-      en: 'Read the source-withdrawal notice first. The old signup guide is still under review; do not use it to schedule testing, pay or download a client.',
-      ja: 'まず出典撤回の説明を確認してください。旧応募ガイドは再確認中であり、参加計画・支払い・クライアントDLの根拠にしないでください。',
-    },
+    title: {"zh": "洛克国际服测试已结束，正式发售待公布", "en": "Roco Global CBT Ended; Release Date TBA", "ja": "ロコ国際版テスト終了・正式配信日未定"},
+    summary: {"zh": "Quack Quack Test于11月16日结束，12月1日Steam仍为Coming soon。12月2日累计更新10篇，新增与《宝可梦 朱／紫》本篇的探索、平台、朋友联机与战斗模式对比；连同首批共13篇。", "en": "The Quack Quack Test ended November 16; Steam said Coming soon on December 1. December 2 adds ten guides, now including an official-source comparison with the Scarlet/Violet base games. Thirteen sourced guides in total.", "ja": "クワックテストは11月16日終了。12月1日のSteamはComing soon。12月2日に10記事更新。今回はポケモンSV本編との公式資料比較を追加し、最初の3記事と合わせ計13記事です。"},
     href: '/roco/version',
-    updatedAt: '2026-10-24',
+    updatedAt: '2026-12-02',
     priority: 1,
   },
   {

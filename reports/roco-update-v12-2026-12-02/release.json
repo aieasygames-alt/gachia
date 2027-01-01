@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-02T09:57:59.069883+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    2996,
+    2997
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "7f3fae9d-13bb-4a82-b4b5-9f19b7a5867b",
+  "baselineVersion": "495f1ef6-8449-4692-b9f4-4ce8343fbce9",
+  "moduleSHA256": "2d3d1ed3f92b459cef14111df6b27ee59f3e2f80e92c99fa373c1dd635edbedf",
+  "httpChecksPerEnvironment": 259,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 6,
+  "candidateBrowserNavigations": 6,
+  "productionBrowserPages": 6,
+  "productionBrowserNavigations": 6,
+  "otherCMSRecordsUnchanged": 2995,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 91,
+  "otherRocoGuidesUnchanged": 30,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Two additive official global Vargyr and Duckiji profiles; six-member directory and source-attributed basic facts, no new mechanics or competitive rank assigned",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

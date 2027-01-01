@@ -1,3 +1,5 @@
+import { AnantaCharacterReview } from '@/components/wiki/ananta-character-review';
+import { isAnantaProfileReviewed } from '@gachia/data/games/ananta/characters';
 import { GAMES, LOCALES, CATEGORY_LABELS } from '@gachia/core';
 
 import { ChevronRight } from 'lucide-react';
@@ -255,5 +257,6 @@ function AnantaCharacterDetail({ char, locale }: { char: AnantaCharacter; locale
 export function AnantaCharacterDetailPage({ id, locale }: { id: string; locale: SupportedLocale }) {
   const char = getAnantaCharacterById(id);
   if (!char) notFound();
+  if (isAnantaProfileReviewed(char)) return <AnantaCharacterReview locale={locale} character={char} />;
   return <AnantaCharacterDetail char={char} locale={locale} />;
 }

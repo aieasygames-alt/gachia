@@ -45,12 +45,12 @@ describe('banner intent panels', () => {
     expect(starrail?.links[0]?.description.zh).not.toContain('4.4');
   });
 
-  it('keeps ZZZ banner intent aligned to the verified CN phase and reservation deadlines', () => {
+  it('keeps ZZZ banner intent aligned to the live CN v3.4 channels and free-claim boundaries', () => {
     const zzz = BANNER_INTENT_PANELS.zzz;
 
-    expect(zzz?.summary.zh).toContain('12月1日14:59');
-    expect(zzz?.summary.en).toContain('December 1 at 14:59');
-    expect(zzz?.checks.zh[1]).toContain('网页预约');
+    expect(zzz?.summary.zh).toContain('1月12日14:59');
+    expect(zzz?.summary.en).toContain('January 12 at 14:59');
+    expect(zzz?.checks.zh[1]).toContain('知更鸟免费领取');
     expect(zzz?.checks.en[2]).toContain('owned-team gap');
   });
 });

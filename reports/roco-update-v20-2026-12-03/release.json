@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-03T03:33:46.791083+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    2992,
+    2993,
+    2994,
+    2995
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "24aca52c-fa65-4d37-bce4-12e010749aea",
+  "baselineVersion": "ab967e29-b45a-48f6-b7b0-ea7eeec71b04",
+  "moduleSHA256": "48089dc18b2ec57c3019bd9f3c50638962de6b514008b29b8dcf6b67a7e3c9a0",
+  "httpChecksPerEnvironment": 259,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 12,
+  "candidateBrowserNavigations": 12,
+  "productionBrowserPages": 12,
+  "productionBrowserNavigations": 12,
+  "otherCMSRecordsUnchanged": 2995,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 91,
+  "otherRocoGuidesUnchanged": 30,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Twenty CN-source skill-stone learning entries and four bloodline examples; acquisition fields only; original acquisition and 61 self-learned moves retained",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

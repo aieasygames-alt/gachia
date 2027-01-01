@@ -17,7 +17,7 @@ export async function generateMetadata({
   const gameConfig = GAMES[gameId];
   const gameName = locale === 'zh' ? gameConfig.name.zh : locale === 'ja' ? (gameConfig.name.ja ?? gameConfig.name.en) : gameConfig.name.en;
   const title = gameId === 'zzz'
-    ? locale === 'zh' ? '绝区零配队模拟器 — 最佳队伍、代理人搭配与 Team Builder' : locale === 'ja' ? 'ZZZ パーティ編成 — おすすめチームと Team Builder' : 'ZZZ Team Builder — Best Teams, Team Comps & Agent Synergy'
+    ? locale === 'zh' ? '绝区零角色池与旧阵容参考 — 配队条件核对' : locale === 'ja' ? 'ZZZ 手持ちと旧編成 — 編成条件の確認' : 'ZZZ Roster and Legacy Teams — Check Team Conditions'
     : gameId === 'skjh'
     ? locale === 'zh' ? `${gameName} 小队分工模拟器` : locale === 'ja' ? `${gameName} チーム役割シミュレーター` : `${gameName} Squad Role Simulator`
     : locale === 'zh' ? `${gameName} 配队模拟器` : locale === 'ja' ? `${gameName} パーティ編成` : `${gameName} Team Builder`;
@@ -28,10 +28,10 @@ export async function generateMetadata({
     title,
     description: gameId === 'zzz'
       ? locale === 'zh'
-        ? '绝区零配队模拟器，整理 ZZZ 最佳队伍、代理人协同、强攻/击破/异常/支援搭配、当前版本主流配队和新手队伍。'
+        ? '记录已拥有的绝区零代理人，对照待复核旧阵容成员，检查角色定位与配队条件。缺位不自动成为抽取建议。'
         : locale === 'ja'
-          ? 'ZZZ パーティ編成。おすすめチーム、エージェント相性、強攻/撃破/異常/支援、現在版本の編成を確認。'
-          : 'ZZZ team builder for best teams, agent synergy, Attack/Stun/Anomaly/Support comps, current meta teams, F2P teams, and version-ready team planning.'
+          ? 'ZZZの所持エージェントと未再検証の旧編成を照合し、役割と編成条件を確認。不足枠を調律推奨には変換しません。'
+          : 'Track owned ZZZ agents and compare legacy team members awaiting review. Check roles and team conditions; missing members do not automatically become pull advice.'
       : gameId === 'wuwa'
       ? locale === 'zh' ? '鸣潮三人队名单规划：选择、更换和移除共鸣者，核对属性与角色资料。' : locale === 'ja' ? '鳴潮の3人編成メモ。共鳴者の選択・変更・削除と属性を確認。' : 'Plan a three-Resonator WuWa roster. Select, replace and remove characters; review attributes and profiles.'
       : gameId === 'skjh'

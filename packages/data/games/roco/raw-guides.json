@@ -1055,731 +1055,731 @@
   },
   {
     "id": "global-cn-content-roadmap",
-    "title": "国服与国际服资料差异核验清单",
-    "titleEn": "CN and Global Content Verification Checklist",
-    "titleJa": "中国版と国際版の資料差分・確認チェックリスト",
-    "category": "version",
-    "categoryZh": "版本攻略",
-    "categoryEn": "Version Guide",
-    "categoryJa": "バージョンガイド",
-    "summary": "国服资料不能直接证明国际服版本、数值或运营规则。本页保留跨服对照的方法，撤回未经独立核实的上线与测试前提；不是官方路线图。",
-    "summaryEn": "CN data does not establish global versions, values or operating rules. This page retains a comparison method while withdrawing unverified launch and test assumptions. It is not an official roadmap.",
-    "summaryJa": "中国版の資料だけでは国際版のバージョン、数値、運営ルールを証明できません。未確認の配信・テスト前提を撤回し、比較方法を残します。公式ロードマップではありません。",
-    "content": "## 跨服对照应记录什么\n\n- 逐项记录游戏名称、发行地区、公告 URL、公告日期与对应客户端版本，不要只写“官网确认”。\n- 把语言、平台、账号互通、角色数值和赛季安排分开查证；同名角色也不能自动共用技能或种族值。\n- 将已实装、测试中、产品建议和待核实分栏；上线后若干天的规划只能作为编辑建议，不能写成承诺。\n\n## 如何推进后续资料\n\n先获得可复核的国际服证据，再建立适用范围；没有依据的字段保持待核实，不从国服补值。",
-    "contentEn": "## What to record when comparing regions\n\n- Record the game identity, release region, announcement URL, publication date and client version separately. “Officially confirmed” without a reproducible citation is insufficient.\n- Verify languages, platforms, account sharing, character values and seasons independently. A matching character name does not establish identical skills or base stats.\n- Separate implemented features, tests, editorial proposals and unknowns. Plans for the first weeks after a launch are suggestions, not delivery commitments.\n\n## How to expand the reference\n\nObtain reproducible global evidence before setting its scope. Leave unsupported fields unverified rather than filling them from CN data.",
-    "contentJa": "## 地域間比較で記録する項目\n\n- ゲーム名、対象地域、告知URL、公開日、クライアント版を別々に記録してください。再確認できる引用のない「公式確認済み」だけでは不十分です。\n- 言語、対応機種、アカウント共有、キャラクター数値、シーズンを個別に確認します。同名でもスキルや種族値の一致は証明できません。\n- 実装済み、テスト中、編集上の提案、未確認を区分してください。配信後の運営案は提案であり、実施の約束ではありません。\n\n## 今後の資料整備\n\n再確認できる国際版の根拠を得てから適用範囲を定めます。不明な項目を中国版の値で埋めないでください。",
+    "faq": [
+      {
+        "answer": "No such conclusion is supported. Check site, region, version and event terms separately. The concluded global test required a selected Level Infinite account; shared franchise identity does not establish CN seasons, stats or migration rules for global.",
+        "answerJa": "同じシリーズだけでは判断できません。公式サイト・地域・版・条件を個別に確認します。終了済み国際テストは当選Level Infiniteアカウントが必要で、中国版シーズン・数値・移行を流用できません。",
+        "answerZh": "不能据此判断。两边应分别核对官网、地区、版本和活动条件；已结束国际服测试要求获选的Level Infinite账号。国服赛季、角色数值及账号迁移不能由同系列名称推出。",
+        "question": "Can I use CN events or accounts as global rules?",
+        "questionJa": "中国版イベントやアカウントを国際版へそのまま使えますか？",
+        "questionZh": "国服已有活动或账号，国际服是否可以直接沿用？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这些信息已经官方核实了吗？",
-        "question": "Is this officially verified information?",
-        "questionJa": "公式確認済みの情報ですか？",
-        "answerZh": "不是。本页是编辑纠错与核验清单，缺乏独立依据的确定断言已撤回；不代表测试取消，也不能作为报名、付款或下载依据。",
-        "answer": "No. This is an editorial correction and verification checklist. Definite claims lacking independent support are withdrawn. It is not a cancellation notice or a basis for signup, payment or downloading.",
-        "answerJa": "いいえ。編集訂正と確認リストです。独立した根拠のない断定を撤回しました。中止告知でも、応募・支払い・DLの根拠でもありません。"
-      }
-    ],
+    "title": "国服与国际服怎么区分？官网、账号、语言与版本资料",
+    "content": "## 先认清两个官网\n\n[国际服官网](https://rocokingdom.com/)使用Roco Kingdom名称，英文、日文介绍以Carosia／カロシア和Jinies／ジニ称呼世界与伙伴；[国服官网](https://rocom.qq.com/)标题为《洛克王国：世界》。国际官网也提供国服站点链接。两者属于同一系列的不同地区资料入口，读攻略时先确认所指版本。\n\n12月2日取得的国服首页标题带有「圣龙宝藏赛季」，国际服新闻则保留Quack Quack Test结束公告。这个差异只能说明两边页面的宣传范围不同，不能据此替国际服安排同名赛季、精灵上线顺序或领奖时间。首页里的登录、奖励与成功弹窗模板也不证明任何账号已完成操作。\n\n## 国际服一侧已经确认什么？\n\n| 项目 | 国际服官方资料的适用范围 | 看国服攻略时需要另查 |\n| --- | --- | --- |\n| 时间 | Quack Quack Test于2026年11月16日结束；正式发售日待后续公告 | 国服赛季或活动日期不能变成国际服日期 |\n| 账号 | 该轮测试须用获得资格的Level Infinite账号 | 国服账号能否绑定、迁移或共用资格 |\n| 语言 | 该轮测试支持英语和日语 | 正式版完整语言及不同地区支持情况 |\n| 平台与进度 | 该轮测试为PC/mobile，FAQ确认两端数据共享 | 主机测试、跨区组队和跨商店权益各自规则 |\n| 精灵与机制 | 官网展示及官方玩法介绍可独立引用 | 同名精灵的技能、数值、进化和培养成本是否一致 |\n\n以上测试规则来自[官方FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct)，时间以较新的[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)为准。全球介绍列Windows PC、PlayStation、Xbox、iOS、Android为计划平台，但不能把正式版平台宣传等同于已结束测试的平台范围。完整说明见[平台与下载](/zh/roco/guides/platforms-and-download-guide)和[跨平台账号边界](/zh/roco/guides/roco-kingdom-crossplay-guide)。\n\n## 怎么使用国服攻略才不容易看错？\n\n国服视频可以帮助认识作品，但操作建议应带上区服、客户端版本、发布日期、玩法模式和原始出处。遇到相似精灵名称时，继续核对官方名称与具体技能，不能仅凭名字或图片就认定国际服数值相同。国服兑换码、奖励、商店与季票也各有适用条件，不能直接搬到国际服账号。\n\n国际服测试进度不继承未来版本；这不等于官方确认国服账号可以迁入或不能迁入。当前没有足够资料确认两地区账号、角色或购买迁移规则，应等待独立公告。公告安排测试结束30天后删除数据，不据此断言12月2日已经删除。\n\n想先准备国际服，可继续看[新手准备](/zh/roco/guides/starter-guide)，再看[战斗系统介绍](/zh/roco/guides/battle-system-guide)。2026年12月2日核对英日全球介绍、FAQ、结束公告与国服首页；未测试两地区账号互通，也未全面核对国服当前赛季机制。",
+    "summary": "12月2日核对：国际服官网为rocokingdom.com，国服《洛克王国：世界》官网为rocom.qq.com。国际服已结束测试的账号、英日语言和PC/mobile条件有独立FAQ；国服活动、数值和更新节奏不能直接套用。",
+    "titleEn": "CN and Global Roco Kingdom: Sites, Accounts, Languages and Version Scope",
+    "titleJa": "中国版と国際版の見分け方：公式サイト・アカウント・言語・版",
+    "category": "version",
+    "contentEn": "## Start with the two official sites\n\nThe [global site](https://rocokingdom.com/) uses Roco Kingdom, Carosia and Jinies in English, with カロシア and ジニ in Japanese. The [CN site](https://rocom.qq.com/) identifies the title as 洛克王国：世界; the global homepage also links to that domain. Check which regional version a guide describes before following its instructions.\n\nThe CN homepage retrieved December 2 carries the season title 圣龙宝藏, while the global news includes the Quack Quack Test conclusion. Those are different page scopes, not evidence of a matching global season, creature release order or reward date. Login, reward and success-dialog templates do not establish that an account completed an action.\n\n## What is established on the global side?\n\n| Topic | Scope of global official information | What CN guides cannot establish |\n| --- | --- | --- |\n| Timing | Quack Quack Test ended November 16, 2026; release date awaits a later announcement | Global dates from CN seasons or events |\n| Account | That test required the Level Infinite account selected for access | CN account linking, transfers or shared eligibility |\n| Languages | That test supported English and Japanese | Final language availability by region |\n| Platforms and saves | That test used PC/mobile and shared data across them | Console testing, cross-region parties or cross-store entitlements |\n| Jinies and mechanics | Official showcases and feature descriptions can be cited separately | Identical skills, stats, evolutions or training costs |\n\nTest conditions come from the [FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct); the newer [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) supplies the end date. The global announcement lists Windows PC, PlayStation, Xbox, iOS and Android as intended platforms, which is broader than that test's availability. Read [platforms](/en/roco/guides/platforms-and-download-guide) and [cross-platform account scope](/en/roco/guides/roco-kingdom-crossplay-guide).\n\n## How to read a CN guide usefully\n\nCN footage can introduce the game, but actionable advice needs a region, client version, publication date, mode and original source. Similar names or artwork do not establish identical global skills or values. Codes, rewards, shops and passes also require their own regional conditions.\n\nGlobal test progress does not carry over to future versions. That statement neither approves nor rules out CN account migration: separate regional account, character and purchase-transfer terms remain unconfirmed. Deletion is scheduled 30 days after the test end; this does not establish completed deletion on December 2.\n\nContinue with [beginner preparation](/en/roco/guides/starter-guide) and [combat concepts](/en/roco/guides/battle-system-guide). Checked December 2, 2026 against official EN/JA announcements, FAQ, conclusion notice and CN homepage. Regional account interoperability and the full current CN season were not tested.",
+    "contentJa": "## まず公式サイトを区別\n\n[国際版サイト](https://rocokingdom.com/)はRoco Kingdomを案内し、英語ではCarosia/Jinies、日本語ではカロシア/ジニと呼びます。[中国版公式](https://rocom.qq.com/)のタイトルは『洛克王国：世界』で、国際版トップにも同ドメインへのリンクがあります。攻略を読む前に地域と対象版を確認してください。\n\n12月2日取得の中国版トップは「圣龙宝藏」シーズンを掲げ、国際版ニュースにはクワックテスト終了告知があります。中国版の表示から国際版の同名シーズン、ジニ追加順、特典日程を決めることはできません。ページ内のログイン・特典・成功ダイアログも、アカウントで実行済みという証拠ではありません。\n\n## 国際版について確認できる範囲\n\n| 項目 | 国際版公式資料の範囲 | 中国版攻略から判断できないこと |\n| --- | --- | --- |\n| 日程 | 2026年11月16日テスト終了、正式配信日は続報待ち | 中国版イベント日程からの国際版開催日 |\n| アカウント | 当選したLevel Infiniteアカウントでテスト参加 | 中国版アカウント連携・移行・資格共有 |\n| 言語 | 同テストは英語・日本語対応 | 正式版の全言語と地域別提供 |\n| 機種と進行 | 同テストはPC/モバイル間でデータ共有 | コンソールテスト・地域間参加・購入権利移行 |\n| ジニと機能 | 公式展示と紹介を個別に引用可能 | スキル・数値・進化・育成費用の同一性 |\n\nテスト条件は[公式FAQ](https://rocokingdom.com/ja/news/detail/?id=znurhprswirr9pk38ca86uct)、終了日時は新しい[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)が根拠です。グローバル紹介の予定機種はWindows PC、PlayStation、Xbox、iOS、Androidですが、テスト対象機種と同義ではありません。[機種案内](/ja/roco/guides/platforms-and-download-guide)と[機種間プレイの範囲](/ja/roco/guides/roco-kingdom-crossplay-guide)も参照できます。\n\n## 中国版攻略を読むときのポイント\n\n映像で作品を知ることはできますが、操作や育成の助言には地域、クライアント版、公開日、モード、一次資料が必要です。似た名前や画像だけで国際版のスキル・数値を確定せず、コード・特典・ショップ・パスも地域別条件を確認します。\n\n国際テストの進行は将来版へ引継ぎ不可です。これは中国版アカウントの移行可否まで確定する文言ではありません。地域間のアカウント・キャラ・購入移行は個別の続報が必要です。終了30日後のデータ削除予定も、12月2日の削除完了を意味しません。\n\n次は[初心者の準備](/ja/roco/guides/starter-guide)、[バトルの概要](/ja/roco/guides/battle-system-guide)へ。2026年12月2日に公式英日紹介・FAQ・終了告知・中国版トップを確認。地域間アカウント動作や中国版シーズン全体は検証していません。",
+    "serpTitle": {
+      "en": "CN and Global Roco Kingdom: Sites, Accounts, Languages and Version Scope",
+      "ja": "中国版と国際版の見分け方：公式サイト・アカウント・言語・版",
+      "zh": "国服与国际服怎么区分？官网、账号、语言与版本资料"
+    },
+    "summaryEn": "Checked December 2: rocokingdom.com is the global site and rocom.qq.com identifies the CN title 洛克王国：世界. The concluded global test has its own account, EN/JA language and PC/mobile rules; CN events, stats and schedules do not establish global terms.",
+    "summaryJa": "12月2日確認。国際版はrocokingdom.com、中国版『洛克王国：世界』はrocom.qq.com。終了済み国際テストのアカウント・英日対応・PC/モバイル条件は専用FAQで確認し、中国版イベントや数値を流用しません。",
     "updatedAt": "2026-10-07",
+    "categoryEn": "Version Guide",
+    "categoryJa": "バージョンガイド",
+    "categoryZh": "版本攻略",
     "quickFacts": {
-      "zh": [
-        "国服资料不能直接证明国际服版本、数值或运营规则。本页保留跨服对照的方法，撤回未经独立核实的上线与测试前提；不是官方路线图。"
-      ],
       "en": [
-        "CN data does not establish global versions, values or operating rules. This page retains a comparison method while withdrawing unverified launch and test assumptions. It is not an official roadmap."
+        "Checked December 2: rocokingdom.com is the global site and rocom.qq.com identifies the CN title 洛克王国：世界. The concluded global test has its own account, EN/JA language and PC/mobile rules; CN events, stats and schedules do not establish global terms."
       ],
       "ja": [
-        "中国版の資料だけでは国際版のバージョン、数値、運営ルールを証明できません。未確認の配信・テスト前提を撤回し、比較方法を残します。公式ロードマップではありません。"
+        "12月2日確認。国際版はrocokingdom.com、中国版『洛克王国：世界』はrocom.qq.com。終了済み国際テストのアカウント・英日対応・PC/モバイル条件は専用FAQで確認し、中国版イベントや数値を流用しません。"
+      ],
+      "zh": [
+        "12月2日核对：国际服官网为rocokingdom.com，国服《洛克王国：世界》官网为rocom.qq.com。国际服已结束测试的账号、英日语言和PC/mobile条件有独立FAQ；国服活动、数值和更新节奏不能直接套用。"
       ]
     },
-    "serpTitle": {
-      "zh": "国服与国际服资料差异核验清单",
-      "en": "CN and Global Content Verification Checklist",
-      "ja": "中国版と国際版の資料差分・確認チェックリスト"
+    "contentReview": {
+      "scope": "editorial_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "国服资料不能直接证明国际服版本、数值或运营规则。本页保留跨服对照的方法，撤回未经独立核实的上线与测试前提；不是官方路线图。",
-      "en": "CN data does not establish global versions, values or operating rules. This page retains a comparison method while withdrawing unverified launch and test assumptions. It is not an official roadmap.",
-      "ja": "中国版の資料だけでは国際版のバージョン、数値、運営ルールを証明できません。未確認の配信・テスト前提を撤回し、比較方法を残します。公式ロードマップではありません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_withdrawal_not_official_confirmation"
+      "en": "Checked December 2: rocokingdom.com is the global site and rocom.qq.com identifies the CN title 洛克王国：世界. The concluded global test has its own account, EN/JA language and PC/mobile rules; CN events, stats and schedules do not establish global terms.",
+      "ja": "12月2日確認。国際版はrocokingdom.com、中国版『洛克王国：世界』はrocom.qq.com。終了済み国際テストのアカウント・英日対応・PC/モバイル条件は専用FAQで確認し、中国版イベントや数値を流用しません。",
+      "zh": "12月2日核对：国际服官网为rocokingdom.com，国服《洛克王国：世界》官网为rocom.qq.com。国际服已结束测试的账号、英日语言和PC/mobile条件有独立FAQ；国服活动、数值和更新节奏不能直接套用。"
     }
   },
   {
     "id": "cbt-registration-guide",
-    "title": "国际服测试报名信息核验清单",
-    "titleEn": "Global Test Signup Verification Checklist",
-    "category": "version",
-    "categoryZh": "版本攻略",
-    "categoryEn": "Version Guide",
-    "summary": "旧报名日期、资格查询、问卷与邀请规则缺乏可独立复核的依据，已撤回。本页只说明安全核验步骤，不表示报名正在开放或测试取消。",
-    "summaryEn": "The old signup dates, eligibility checks, questionnaire and invitation rules lack independently reproducible support and are withdrawn. This is a safety checklist, not an announcement that signup is open or a test is cancelled.",
-    "content": "## 报名之前先确认\n\n- 核对公告是否属于正确游戏、区服和测试批次，保存原始 URL 与发布日期。旧 Steam 引用对应其他游戏，不能作为报名依据。\n- 分别确认报名起止时间、时区、资格发放方式和所需平台；不要把预约成功当作获得测试资格。\n- 不要依据旧攻略提交身份证明、付款或安装客户端。邀请链接也需要确认来源和适用活动。\n\n## 资格与后续安排\n\n只有获得可核实公告后才能写确定日程；资格邮件与下载入口应分别核验，缺一项就保留待核实。",
-    "contentEn": "## Before attempting signup\n\n- Match the announcement to the correct game, region and test batch. Preserve its original URL and publication date. The old Steam citation identifies another game and cannot establish signup rules.\n- Check the signup window, time zone, eligibility distribution and platforms separately. Pre-registration is not itself proof of beta access.\n- Do not submit identity documents, pay or install clients based on the older guide. Referral links also need a verified issuer and event scope.\n\n## Eligibility and next steps\n\nPublish a definite schedule only after obtaining reproducible evidence. Verify eligibility messages and download destinations separately; leave missing information unverified.",
+    "faq": [
+      {
+        "answer": "No. The Quack Quack Test ended November 16, 2026 at 02:30 UTC. Pre-registration is separate from test selection; future recruitment requires a new announcement.",
+        "answerJa": "いいえ。クワックテストは2026年11月16日11:30（日本時間）に終了しました。事前登録と当選は別で、次回募集は新しい告知をお待ちください。",
+        "answerZh": "不能。Quack Quack Test已于2026年11月16日02:30 UTC结束；预约与测试资格不同，后续招募时间须等新公告。",
+        "question": "Does pre-registration grant access to the global test now?",
+        "questionJa": "今から事前登録すれば国際版テストに参加できますか？",
+        "questionZh": "现在预约就能参加国际服测试吗？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这些信息已经官方核实了吗？",
-        "question": "Is this officially verified information?",
-        "questionJa": "公式確認済みの情報ですか？",
-        "answerZh": "不是。本页是编辑纠错与核验清单，缺乏独立依据的确定断言已撤回；不代表测试取消，也不能作为报名、付款或下载依据。",
-        "answer": "No. This is an editorial correction and verification checklist. Definite claims lacking independent support are withdrawn. It is not a cancellation notice or a basis for signup, payment or downloading.",
-        "answerJa": "いいえ。編集訂正と確認リストです。独立した根拠のない断定を撤回しました。中止告知でも、応募・支払い・DLの根拠でもありません。"
-      }
-    ],
+    "title": "国际服测试已结束：预约、测试资格与后续通知",
+    "content": "## 现在还能参加这次测试吗？\n\n不能按旧流程加入已结束的 Quack Quack Test。官方[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)写明：2026年11月16日02:30（UTC+0），即北京时间10:30、东京时间11:30，关闭服务器，此后无法登录。截至2026年12月1日本页核对时，已读取的官网公告列表没有提供下一轮测试日期；请以后续公告为准。\n\n## 预约成功不等于获得测试资格\n\n[历史测试FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct)说明，当时需要登录 Level Infinite 账号、完成游戏预约，再提交测试问卷。资格综合考虑地区、平台、设备和问卷等条件；预约并非自动入选。官网现在仍保留 PRE-REGISTER 和 CHECK TEST ACCESS 入口，这些按钮不证明旧测试仍开放，也不保证新测试资格。\n\n历史英文FAQ将资格查询起点写为10月22日，日文FAQ写为10月23日；这是当期语言版本的差异，不能拼成新一轮统一报名日程。本页不据此发布新的报名截止时间。\n\n## 已参加测试的玩家要保留什么？\n\n保留参与测试的同一账号及原始资格邮件。结束公告说明测试限定奖励在正式上线后领取，具体领取方法另行公告；进度不继承到未来版本。公告约定测试结束30天后删除数据，这不表示12月1日已完成删除。不要购买、租借或转让测试资格，历史FAQ明确禁止这些行为。\n\n## 下一步\n\n从[国际官网](https://rocokingdom.com/)查看后续招募。查看[测试时间与发售状态](/zh/roco/guides/roco-kingdom-release-date-guide)或[平台入口](/zh/roco/guides/platforms-and-download-guide)。本页依据2026年12月1日可获取的官方英文、日文公告核对；未登录申请、未安装客户端，不能据此推断未公布的新测试规则。",
+    "summary": "12月1日核对官方结束公告：Quack Quack Test已于11月16日结束。预约、历史测试资格与新一轮招募是三件事；目前不能按旧报名流程加入已结束的测试。",
+    "titleEn": "Global CBT Has Ended: Pre-registration, Access and Next Updates",
+    "titleJa": "国際版CBT終了：事前登録・参加資格・今後の案内",
+    "category": "version",
+    "contentEn": "## Can I still join this test?\n\nThe Quack Quack Test has ended. The official [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) set server closure for November 16, 2026 at 02:30 UTC, equivalent to 10:30 in China and 11:30 in Japan. Players cannot log in after closure. The official news list checked on December 1 did not supply a date for the next test; follow later announcements.\n\n## Pre-registration is separate from beta access\n\nThe [historical test FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct) described signing into a Level Infinite account, pre-registering and submitting the recruitment questionnaire. Selection considered region, platform, device and responses; pre-registration did not guarantee access. PRE-REGISTER and CHECK TEST ACCESS buttons retained on the website do not establish that the closed test is still available or guarantee future access.\n\nThe English FAQ listed October 22 for access checks, while the Japanese FAQ listed October 23. These are historical localized differences, not a new universal signup schedule. No new recruitment deadline is asserted here.\n\n## What should former participants keep?\n\nKeep the same test account and original invitation email. The conclusion notice says earned test-exclusive rewards can be claimed after official launch, with claim details to follow. Test progress will not carry over. Its deletion schedule is 30 days after the test ends; this does not establish completed deletion on December 1. The test FAQ prohibits sharing, renting, selling or transferring access.\n\n## Next step\n\nWatch the [global website](https://rocokingdom.com/) for new recruitment. Read the [test and release timeline](/en/roco/guides/roco-kingdom-release-date-guide) or [platform guide](/en/roco/guides/platforms-and-download-guide). Checked December 1, 2026 against official English and Japanese notices. No application, account login or client test was performed; future rules remain subject to new notices.",
+    "contentJa": "## 今回のテストにまだ参加できますか？\n\nクワックテストは終了しています。公式[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)による終了日時は2026年11月16日02:30（UTC+0）、日本時間11:30です。サーバー停止後はログインできません。12月1日に確認した公式ニュース一覧には次回テストの日程は掲載されていませんでした。今後の告知をご確認ください。\n\n## 事前登録とテスト当選は別です\n\n[過去のテストFAQ](https://rocokingdom.com/ja/news/detail/?id=znurhprswirr9pk38ca86uct)では、Level Infiniteアカウントでログインし、事前登録後に募集アンケートへ回答する手順が案内されていました。資格は地域・機種・端末・回答などを考慮して付与され、登録だけで参加は保証されません。現在も残るPRE-REGISTERとCHECK TEST ACCESSのボタンは、終了済みテストの再開や次回当選を意味しません。\n\n資格確認の開始日は英語FAQで10月22日、日本語FAQで10月23日と異なります。当時の言語別情報であり、次回の共通募集日程や締切として使うことはできません。\n\n## 参加した方が保管するもの\n\n参加時と同じアカウントと招待メールを保管してください。限定特典は正式リリース後に受け取れますが、方法と時期は今後の告知で案内されます。進行データは引き継がれません。データ削除は終了30日後という告知上の予定であり、12月1日に削除済みという意味ではありません。資格の共有・貸与・販売・譲渡は禁止されています。\n\n## 次の案内\n\n[国際版公式サイト](https://rocokingdom.com/ja/)で新たな募集を確認してください。[日程と正式配信の状況](/ja/roco/guides/roco-kingdom-release-date-guide)と[対応機種](/ja/roco/guides/platforms-and-download-guide)も参照できます。2026年12月1日に英語・日本語の公式告知を確認しました。応募やログイン、クライアント実測は行っていません。未発表の次回ルールは断定しません。",
+    "serpTitle": {
+      "en": "Global CBT Has Ended: Pre-registration, Access and Next Updates",
+      "ja": "国際版CBT終了：事前登録・参加資格・今後の案内",
+      "zh": "国际服测试已结束：预约、测试资格与后续通知"
+    },
+    "summaryEn": "Checked December 1: the official conclusion notice ended the Quack Quack Test on November 16. Pre-registration, access to that test and recruitment for a future test are separate. The old application process does not grant access now.",
+    "summaryJa": "12月1日に公式終了告知を確認。クワックテストは11月16日に終了しました。事前登録、過去の参加資格、今後の募集は別です。旧応募手順で終了済みテストには参加できません。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Version Guide",
+    "categoryZh": "版本攻略",
     "quickFacts": {
-      "zh": [
-        "旧报名日期、资格查询、问卷与邀请规则缺乏可独立复核的依据，已撤回。本页只说明安全核验步骤，不表示报名正在开放或测试取消。"
-      ],
       "en": [
-        "The old signup dates, eligibility checks, questionnaire and invitation rules lack independently reproducible support and are withdrawn. This is a safety checklist, not an announcement that signup is open or a test is cancelled."
+        "Checked December 1: the official conclusion notice ended the Quack Quack Test on November 16. Pre-registration, access to that test and recruitment for a future test are separate. The old application process does not grant access now."
       ],
       "ja": [
-        "旧応募日程、資格照会、アンケート、招待ルールは独立して再確認できる根拠がなく撤回しました。安全確認の手順であり、応募開始やテスト中止の告知ではありません。"
+        "12月1日に公式終了告知を確認。クワックテストは11月16日に終了しました。事前登録、過去の参加資格、今後の募集は別です。旧応募手順で終了済みテストには参加できません。"
+      ],
+      "zh": [
+        "12月1日核对官方结束公告：Quack Quack Test已于11月16日结束。预约、历史测试资格与新一轮招募是三件事；目前不能按旧报名流程加入已结束的测试。"
       ]
     },
-    "serpTitle": {
-      "zh": "国际服测试报名信息核验清单",
-      "en": "Global Test Signup Verification Checklist",
-      "ja": "国際版テスト応募情報の確認チェックリスト"
+    "contentReview": {
+      "scope": "editorial_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "旧报名日期、资格查询、问卷与邀请规则缺乏可独立复核的依据，已撤回。本页只说明安全核验步骤，不表示报名正在开放或测试取消。",
-      "en": "The old signup dates, eligibility checks, questionnaire and invitation rules lack independently reproducible support and are withdrawn. This is a safety checklist, not an announcement that signup is open or a test is cancelled.",
-      "ja": "旧応募日程、資格照会、アンケート、招待ルールは独立して再確認できる根拠がなく撤回しました。安全確認の手順であり、応募開始やテスト中止の告知ではありません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "国際版テスト応募情報の確認チェックリスト",
-    "summaryJa": "旧応募日程、資格照会、アンケート、招待ルールは独立して再確認できる根拠がなく撤回しました。安全確認の手順であり、応募開始やテスト中止の告知ではありません。",
-    "contentJa": "## 応募前に確認すること\n\n- 告知が正しいゲーム、対象地域、テスト回のものか確認し、元URLと公開日を保存してください。旧Steam引用は別のゲームを示し、応募の根拠にはなりません。\n- 応募期間、時差、資格配布方法、対応機種を個別に確認します。事前登録の完了だけでテスト資格を得たとは判断できません。\n- 旧ガイドを根拠に身分証の提出、支払い、クライアント導入をしないでください。紹介リンクも発行元と対象活動の確認が必要です。\n\n## 資格と今後の案内\n\n再確認できる根拠を得てから確定日程を掲載します。資格通知とDL先を別々に確認し、不明な項目は未確認のまま残してください。"
+      "en": "Checked December 1: the official conclusion notice ended the Quack Quack Test on November 16. Pre-registration, access to that test and recruitment for a future test are separate. The old application process does not grant access now.",
+      "ja": "12月1日に公式終了告知を確認。クワックテストは11月16日に終了しました。事前登録、過去の参加資格、今後の募集は別です。旧応募手順で終了済みテストには参加できません。",
+      "zh": "12月1日核对官方结束公告：Quack Quack Test已于11月16日结束。预约、历史测试资格与新一轮招募是三件事；目前不能按旧报名流程加入已结束的测试。"
+    }
   },
   {
     "id": "starter-guide",
-    "title": "国际服初始精灵选择：证据核验清单",
-    "titleEn": "Global Starter Choice: Evidence Checklist",
-    "category": "starter",
-    "categoryZh": "新手入门",
-    "categoryEn": "Starter",
-    "summary": "旧文的初始阵容、战斗定位、满资质和好友世界补抓承诺缺乏独立国际服依据，现予撤回。本页不推荐先选或培养哪只精灵。",
-    "summaryEn": "Earlier starter identities, combat roles, full-aptitude claims and friend-world catching promises lacked independent global support and are withdrawn. This page does not recommend which creature to pick or build.",
-    "content": "## 选择建议需要哪些证据\n\n- 先核对当前国际服版本是否有初始选择，以及具体可选对象。本站保留的名字和六条导航记录不能证明官方名单或数量。\n- 分别验证属性、数值、资质、技能、进化与后续获取条件；国服同名或相似形象不代表规则相同。\n- 比较培养成本、关卡环境与可重复实测后再给建议。未知表现不能自动排成 A 级或当作零值。\n\n## 在核实之前\n\n不要按旧“稳定续航、快速开荒、随时补抓”说法投入资源。缺乏依据不证明这些对象或机制不存在。",
-    "contentEn": "## Evidence needed for a recommendation\n\n- Verify whether the relevant global version has a starter choice and which options it offers. Legacy names and six navigation records cannot establish an official list or total.\n- Check types, values, aptitude, skills, evolution and later acquisition separately. CN names or similar artwork do not establish identical rules.\n- Compare investment costs, content conditions and reproducible play tests before recommending a choice. Unknown performance must not default to A or zero.\n\n## Before verification\n\nDo not invest based on the old sustain, fast-start or catch-later promises. Missing support does not prove the creatures or mechanics do not exist.",
+    "faq": [
+      {
+        "answer": "No. Six showcases are not a starter list, and the test-pass choice restriction applies to that pass. Final options, later access, skills and training costs need separate rules. The test is closed.",
+        "answerJa": "できません。展示6体は初期候補一覧ではなく、パスの変更不可も当該テストの条件です。正式版候補・入手経路・スキル・育成費用は個別確認が必要で、テストは終了しています。",
+        "answerZh": "不能。六只官网展示不是初始可选名单，测试季票选定不可更换也只适用于该轮季票。正式版候选、后续获取、技能和培养成本仍需独立规则；现在测试已结束。",
+        "question": "Do showcases or the test pass establish a final starter recommendation?",
+        "questionJa": "公式展示やテストパスから正式版の最初のジニを推奨できますか？",
+        "questionZh": "官网展示精灵或测试季票选择，能直接当作正式版初始推荐吗？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这是已核实的国际服规则吗？",
-        "question": "Are these verified global rules?",
-        "questionJa": "確認済みの国際版規則ですか？",
-        "answerZh": "不是。这是编辑纠错和核验条件，旧确定断言已撤回；没有新取得的独立国际服证据，不能作为实装、培养或付费依据，也不是取消公告。",
-        "answer": "No. This is an editorial correction and a set of verification conditions. Earlier definite claims are withdrawn; no new independent global evidence was obtained. This is not proof of implementation, investment or payment advice, or a cancellation notice.",
-        "answerJa": "いいえ。編集訂正と確認条件です。旧断定を撤回し、新しい独立した国際版根拠は取得していません。実装、育成、購入の根拠でも中止告知でもありません。"
-      }
-    ],
+    "title": "国际服新手先做什么？开服前准备与初始精灵选择边界",
+    "content": "## 现在还能进入游戏吗？\n\n[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)确认Quack Quack Test于2026年11月16日02:30 UTC（北京10:30、东京11:30）结束，所有测试活动同时结束，关服后无法登录。12月2日核对的官方新闻未给出新增正式发售日期。旧招募问卷、Launcher或TestFlight流程不能当作现在入场的方法。\n\n## 等待新公告时，先完成这四步\n\n1. **认准国际服入口**：从[国际官网](https://rocokingdom.com/)查看消息；[国服与国际服对照](/zh/roco/guides/global-cn-content-roadmap)说明两边资料范围。\n2. **确定想用的平台**：全球介绍列PC、主机和移动端；已结束测试只有PC/iOS/Android。商店产品页不等于已开放服务，下载与配置以[平台说明](/zh/roco/guides/platforms-and-download-guide)为准。\n3. **保管自己的账号信息**：[测试FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct)要求使用获选Level Infinite账号，资格不可转让。预约不等于获选；参加过测试也不代表等级、背包或精灵会继承。正式版绑定方式等待新规则。\n4. **先了解伙伴与战斗概念**：[官网精灵展示](/zh/roco/guides/jinies-guide)有六组英日名称；[战斗介绍](/zh/roco/guides/battle-system-guide)说明官方确认的策略回合制PvP及相性、编成定位。\n\n这些是资料准备步骤，不是当前可执行的游戏内开荒路线。历史测试配置也不自动成为正式版配置。\n\n## 初始精灵该选谁？\n\n本次官方资料不足以确认正式版初始可选名单、选择界面、能否更换、后续捕获渠道和培养成本，因此不提供最强开局、稳定续航或随时补抓等推荐。官网展示六只不等于初始六选一；相似国服名称或旧视频也不能证明规则相同。\n\nFAQ第24问说Season Roco Pass选定Jini后不可更换，其上下文是该轮测试季票，不能扩大成正式版初始选择规则。测试季票当时免费且该测试已结束，详见[商业模式与测试季票](/zh/roco/guides/is-roco-kingdom-free-to-play)。\n\n## 参加过测试的玩家需要注意什么？\n\n结束公告说明测试进度不继承未来版本，数据安排结束30天后删除；本页不声称12月2日已完成删除。已达标的测试限定奖励将在正式上线后按后续公告领取，并要求使用原测试账号。不要把这类特典当作角色、等级或库存继承；[预约名片与测试奖励](/zh/roco/guides/pre-registration-rewards-faq)列出具体区别。\n\n等新测试或正式规则公布后，再核对初始对象、技能说明、资源获取、选择可逆性和对应玩法，补带版本的入门路线。2026年12月2日核对官方英日介绍、FAQ与结束公告；未运行客户端或验证任何开荒队伍。",
+    "summary": "12月2日核对：测试已结束，正式发售日期待公布。新玩家可先确认官方入口、平台与账号范围，认识官网展示精灵；官方资料尚不足以推荐正式版初始选择、开荒配队或培养路线。",
+    "titleEn": "Roco Kingdom Beginner Preparation: Availability, Accounts and Starter Choices",
+    "titleJa": "国際版初心者の準備：配信状況・アカウント・最初のジニ",
+    "category": "starter",
+    "contentEn": "## Can I enter the game now?\n\nThe [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) closed the Quack Quack Test and all its events November 16, 2026 at 02:30 UTC. Players cannot log in after server closure. The official news retrieved December 2 supplied no new release date. Old recruitment, Launcher and TestFlight steps are not current entry instructions.\n\n## Four useful preparation steps\n\n1. **Use the global information source:** start at the [official website](https://rocokingdom.com/). The [CN/global guide](/en/roco/guides/global-cn-content-roadmap) explains regional scope.\n2. **Choose an intended platform:** the global announcement lists PC, consoles and mobile; that test used PC/iOS/Android. Listings are not open servers. Check [platforms and requirements](/en/roco/guides/platforms-and-download-guide).\n3. **Keep your own account details secure:** the [test FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct) required the selected Level Infinite account and prohibited transferring access. Pre-registration is not selection, and test participation does not preserve levels, inventory or Jinies. Final binding rules need a new announcement.\n4. **Learn the cast and combat concepts:** the [official showcases](/en/roco/guides/jinies-guide) pair six EN/JA names. The [combat overview](/en/roco/guides/battle-system-guide) covers the described turn-based PvP, matchups and team-building focus.\n\nThese are information-preparation steps, not a currently playable opening route. Historical test requirements are not automatically final system requirements.\n\n## Which starter should I choose?\n\nThe checked sources do not establish a final starter list, selection screen, reversibility, later catching access or training cost. They cannot support a best starter, sustain build or catch-later promise. Six website showcases do not mean a six-way starter choice, and similar CN names or old footage do not establish the same rules.\n\nFAQ Q24 says the Jini selected for the Season Roco Pass cannot be changed. Its context is that test pass, not every initial selection in the final game. The pass was free in the concluded test; see [free-to-play and test-pass scope](/en/roco/guides/is-roco-kingdom-free-to-play).\n\n## What should former testers retain?\n\nThe end notice says test progress will not carry over and schedules deletion 30 days after closure; it does not establish completed deletion on December 2. Earned test-exclusive rewards are to be claimed after official launch under later instructions using the original test account. Those rewards do not establish character, level or inventory carryover. Read [namecard and test rewards](/en/roco/guides/pre-registration-rewards-faq).\n\nWhen new rules arrive, verify starter options, skills, resource paths, reversibility and mode before following a versioned opening route. Checked December 2, 2026 against official EN/JA introductions, FAQ and conclusion notice. No client or opening-team test was performed.",
+    "contentJa": "## 今からゲームに入れますか？\n\n[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)は2026年11月16日11:30（日本時間）にクワックテストと全イベントが終了し、その後ログイン不可と説明しています。12月2日取得のニュースに新たな正式配信日はありません。古い募集・Launcher・TestFlightの手順は現在の参加方法ではありません。\n\n## 続報を待つ間にできる4つの準備\n\n1. **国際版の情報源を確認**：[公式サイト](https://rocokingdom.com/ja/)を起点にし、[中国版との区別](/ja/roco/guides/global-cn-content-roadmap)を確認します。\n2. **希望機種を考える**：紹介はPC・コンソール・モバイルを予定していますが、終了済みテストはPC/iOS/Androidでした。ストア掲載はサービス開始の証拠ではありません。[機種案内](/ja/roco/guides/platforms-and-download-guide)へ。\n3. **自分のアカウント情報を保管**：[FAQ](https://rocokingdom.com/ja/news/detail/?id=znurhprswirr9pk38ca86uct)は当選Level Infiniteアカウントの使用と資格譲渡禁止を説明しています。事前登録は当選と同義ではなく、参加してもレベル・持ち物・ジニの引継ぎはありません。正式版の連携方法は続報待ちです。\n4. **ジニと戦闘の概要を知る**：[公式展示](/ja/roco/guides/jinies-guide)で6体の英日名、[バトル紹介](/ja/roco/guides/battle-system-guide)でターン制PvP・相性・編成の説明を確認できます。\n\nこれは情報収集の手順であり、今プレイできる序盤ルートではありません。テスト動作環境も正式版の要件とは限りません。\n\n## 最初のジニは誰を選べばよい？\n\n確認済み資料だけでは正式版の初期候補、選択画面、変更可否、後の捕獲経路、育成費用を確定できません。最強の初期選択、安定回復、後で必ず捕獲できるといった推奨はできません。公式展示6体を初期6択と読み替えず、中国版の似た名前や古い映像だけでも判断しません。\n\n英語FAQ第24問の「選んだジニは変更不可」は、そのテストのSeason Roco Passについての説明です。正式版すべての初期選択へ広げられません。同テストのパスは無料でしたが既に終了しています。[料金とテストパス](/ja/roco/guides/is-roco-kingdom-free-to-play)へ。\n\n## テスト参加者が覚えておきたいこと\n\nテスト進行は将来版へ引継ぎ不可で、終了30日後にデータ削除予定です。12月2日の削除完了を断定しません。条件達成済みの限定特典は正式配信後、参加時と同じアカウントで続報に従って受け取る予定であり、キャラ・レベル・所持品の引継ぎとは別です。[事前登録名刺とテスト特典](/ja/roco/guides/pre-registration-rewards-faq)を確認してください。\n\n新規則が出たら初期候補、スキル、資源の入手、選択変更、対象モードを確認してから版を明記した手順を追加します。2026年12月2日に公式英日紹介・FAQ・終了告知を確認。クライアントや序盤編成の実測は行っていません。",
+    "serpTitle": {
+      "en": "Roco Kingdom Beginner Preparation: Availability, Accounts and Starter Choices",
+      "ja": "国際版初心者の準備：配信状況・アカウント・最初のジニ",
+      "zh": "国际服新手先做什么？开服前准备与初始精灵选择边界"
+    },
+    "summaryEn": "Checked December 2: the test is closed and release timing awaits announcement. New players can check official sites, platform/account scope and Jini showcases; the available sources do not support final starter rankings, opening teams or training routes.",
+    "summaryJa": "12月2日確認。テストは終了し正式配信日は続報待ち。公式窓口・機種・アカウントと展示ジニを先に確認できますが、正式版の最初の選択・序盤編成・育成順の推奨資料は不足しています。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Starter",
+    "categoryZh": "新手入门",
     "quickFacts": {
-      "zh": [
-        "旧文的初始阵容、战斗定位、满资质和好友世界补抓承诺缺乏独立国际服依据，现予撤回。本页不推荐先选或培养哪只精灵。"
-      ],
       "en": [
-        "Earlier starter identities, combat roles, full-aptitude claims and friend-world catching promises lacked independent global support and are withdrawn. This page does not recommend which creature to pick or build."
+        "Checked December 2: the test is closed and release timing awaits announcement. New players can check official sites, platform/account scope and Jini showcases; the available sources do not support final starter rankings, opening teams or training routes."
       ],
       "ja": [
-        "旧スターターの同一性、戦闘役割、最高資質、友人世界での捕獲には独立した国際版根拠がなく、撤回しました。選択や育成の推奨は掲載しません。"
+        "12月2日確認。テストは終了し正式配信日は続報待ち。公式窓口・機種・アカウントと展示ジニを先に確認できますが、正式版の最初の選択・序盤編成・育成順の推奨資料は不足しています。"
+      ],
+      "zh": [
+        "12月2日核对：测试已结束，正式发售日期待公布。新玩家可先确认官方入口、平台与账号范围，认识官网展示精灵；官方资料尚不足以推荐正式版初始选择、开荒配队或培养路线。"
       ]
     },
-    "serpTitle": {
-      "zh": "国际服初始精灵选择：证据核验清单",
-      "en": "Global Starter Choice: Evidence Checklist",
-      "ja": "国際版スターター選択：根拠確認リスト"
+    "contentReview": {
+      "scope": "editorial_mechanics_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "旧文的初始阵容、战斗定位、满资质和好友世界补抓承诺缺乏独立国际服依据，现予撤回。本页不推荐先选或培养哪只精灵。",
-      "en": "Earlier starter identities, combat roles, full-aptitude claims and friend-world catching promises lacked independent global support and are withdrawn. This page does not recommend which creature to pick or build.",
-      "ja": "旧スターターの同一性、戦闘役割、最高資質、友人世界での捕獲には独立した国際版根拠がなく、撤回しました。選択や育成の推奨は掲載しません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_mechanics_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "国際版スターター選択：根拠確認リスト",
-    "summaryJa": "旧スターターの同一性、戦闘役割、最高資質、友人世界での捕獲には独立した国際版根拠がなく、撤回しました。選択や育成の推奨は掲載しません。",
-    "contentJa": "## 推奨に必要な根拠\n\n- 対象の国際版に初期選択があるか、何を選べるかを確認します。過去の名前や六件のナビは公式一覧・総数の証明ではありません。\n- 属性、値、資質、スキル、進化、後の入手を別々に確認します。中国版の同名や似た画像から規則の一致は判断できません。\n- 育成費用、攻略条件、再現可能な実測を比較してから推奨します。不明な性能をAやゼロで補わないでください。\n\n## 確認できるまで\n\n旧継戦、速攻、後日捕獲の約束で資源を投入しないでください。根拠不足は対象や仕組みの不存在を意味しません。"
+      "en": "Checked December 2: the test is closed and release timing awaits announcement. New players can check official sites, platform/account scope and Jini showcases; the available sources do not support final starter rankings, opening teams or training routes.",
+      "ja": "12月2日確認。テストは終了し正式配信日は続報待ち。公式窓口・機種・アカウントと展示ジニを先に確認できますが、正式版の最初の選択・序盤編成・育成順の推奨資料は不足しています。",
+      "zh": "12月2日核对：测试已结束，正式发售日期待公布。新玩家可先确认官方入口、平台与账号范围，认识官网展示精灵；官方资料尚不足以推荐正式版初始选择、开荒配队或培养路线。"
+    }
   },
   {
     "id": "what-is-roco-kingdom",
-    "title": "Roco Kingdom 游戏信息核验：世界、精灵与玩法",
-    "titleEn": "Roco Kingdom Game Information: What Needs Verification",
-    "category": "starter",
-    "categoryZh": "新手入门",
-    "categoryEn": "Starter",
-    "summary": "此前关于精灵数量、世界设定、免费模式、平台和测试的确定表述暂不作为已核实事实。本页列出了解游戏时应分别核验的项目。",
-    "summaryEn": "Earlier definite claims about creature counts, world design, free-to-play terms, platforms and tests are not treated as verified facts. This page lists the separate checks needed to understand the product.",
-    "content": "## 先建立产品身份\n\n- 先确认游戏名称、开发或发行主体、地区版本和公告出处；不要以商店链接的名称尾缀代替 App ID 身份。\n- 精灵名称、数量、捕捉方式与战斗机制应各有可复核出处。宣传片展示不等于完整功能清单，也不证明所有地区已实装。\n- 区分单机、联机、测试体验与正式版规则；不要从同类游戏或国服体验推导国际服设定。\n\n## 了解玩法的可靠顺序\n\n先核对实际适用版本与客户端，再整理有依据的玩法条目。本文不承诺首发数量、免费游玩或特定平台支持。",
-    "contentEn": "## Establish the product identity first\n\n- Check the game name, developer or publisher, region and announcement source. A name appended to a store URL does not replace App ID identity verification.\n- Creature names, counts, acquisition methods and battle rules each need reproducible support. A trailer is not a complete feature list or proof of implementation in every region.\n- Separate solo play, multiplayer, test experience and release rules. Similar games and CN experience do not establish global settings.\n\n## A reliable order for learning about gameplay\n\nVerify the applicable version and client before documenting supported mechanics. This page promises no launch roster size, free-to-play terms or platform support.",
+    "faq": [
+      {
+        "answer": "No. Over 400 is a product-description claim, not a verified count for the concluded test. This site retains six legacy identities needing individual checks; they are not a confirmed roster or a basis for rankings.",
+        "answerJa": "異なります。400種以上は公式製品紹介の数字です。終了済みテストの全種数を示すものではなく、本站の6件も個別に身元確認が必要な過去記録です。確定陣容や強さの根拠にはしません。",
+        "answerZh": "400多种来自官方产品介绍，不代表已结束测试完整开放数量。本站六条仅是尚待逐项核对身份的历史记录，不能用来推断已确认阵容、缺失数量或精灵强度。",
+        "question": "Does the 400-plus announcement mean the site has a verified complete roster?",
+        "questionJa": "公式の400種以上と本站の過去6件は同じものですか？",
+        "questionZh": "官方说400多种精灵，为什么本站只有六条历史记录？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这些信息已经官方核实了吗？",
-        "question": "Is this officially verified information?",
-        "questionJa": "公式確認済みの情報ですか？",
-        "answerZh": "不是。本页是编辑纠错与核验清单，缺乏独立依据的确定断言已撤回；不代表测试取消，也不能作为报名、付款或下载依据。",
-        "answer": "No. This is an editorial correction and verification checklist. Definite claims lacking independent support are withdrawn. It is not a cancellation notice or a basis for signup, payment or downloading.",
-        "answerJa": "いいえ。編集訂正と確認リストです。独立した根拠のない断定を撤回しました。中止告知でも、応募・支払い・DLの根拠でもありません。"
-      }
-    ],
+    "title": "Roco Kingdom是什么游戏？国际服世界、精灵与玩法介绍",
+    "content": "## 先了解这是什么游戏\n\n[官方全球介绍](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)把Roco Kingdom定位为多人开放世界精灵收集游戏，由Morefun Studios开发与发行。冒险舞台是Carosia（日文官方称「カロシア」），玩家探索不同环境，发现、捕捉和培养称为Jinies（日文「ジニ」）的生物，再与它们一起战斗。它是洛克王国系列的开放世界新作，不是旧网页游戏的国际服客户端。\n\n本页讲国际服公开介绍；国服与国际服的账号、活动、语言、时间表和数值不能直接互套。官方介绍里回顾的中国市场玩家数也不是国际服当前人数，本页不据此推算国际服活跃规模。\n\n## 官方介绍了哪些玩法？\n\n- **探索与收集**：官方宣传400多种Jinies，分布于不同栖息地，并描述同种个体的身高、体型与体重差异。这是产品介绍口径，不代表已结束测试完整开放400多种，也不代表本站六条历史记录就是完整或确认阵容。\n- **养成与战斗**：捕捉、培养、组成队伍；官方英文介绍明确提到策略回合制PvP。本页尚未核实完整属性表、伤害倍率、最强队伍或培养成本，不给出替代数值。\n- **和朋友一起玩**：介绍提到共同探索、共骑、家园装饰、种田与互访。它说明官方介绍了这些功能，不等于每个平台、每个地区或每轮测试都已开放全部功能。\n\n## 哪些是宣传，哪些是测试规则？\n\n官方全球介绍宣传PC、主机与移动端跨平台游玩；已结束的Quack Quack Test则只列PC/iOS/Android。[开测公告](https://rocokingdom.com/news/detail/?id=snl4lsbqxsohduk3n4z8t170)与[FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct)确认该测试PC/mobile共享进度，使用获选的Level Infinite账号，测试数据不继承到未来版本。正式版跨平台联机、跨平台进度、跨区账号和购买继承要分别确认，详见[跨平台说明](/zh/roco/guides/roco-kingdom-crossplay-guide)。\n\n日文全球介绍称基本游玩免费，英文介绍宣传不依赖Pay-to-Win的PvP设计。这些是官方定位与设计表述，不能由此推导所有道具免费、没有任何付费系统或已经实测付费平衡。测试无内购也不能替代正式版付费规则。\n\n## 现在能玩吗？先看当前状态\n\n[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)确认测试于2026年11月16日02:30 UTC（北京时间10:30、东京11:30）结束。12月2日取得的公告列表没有新增正式上线日期；全球介绍仍将日期留待后续公布。不要把10月27日测试开始时间当成正式发售日。\n\n下一步可看[测试与发售时间线](/zh/roco/guides/roco-kingdom-release-date-guide)、[官方平台入口](/zh/roco/guides/platforms-and-download-guide)及[奖励与资格](/zh/roco/guides/pre-registration-rewards-faq)。本页2026年12月2日核对官方英日全球介绍、开测与结束公告、FAQ；未运行客户端，不作为完整机制评测。",
+    "summary": "12月2日核对官方全球介绍：Roco Kingdom由Morefun Studios开发发行，以Carosia开放世界、Jinies收集养成和策略回合制PvP为核心。400多种是官方介绍口径，不是本站已核实图鉴；国际服测试已结束。",
+    "titleEn": "What Is Roco Kingdom? World, Jinies and Global Gameplay",
+    "titleJa": "Roco Kingdomとは？カロシア・ジニ・国際版の遊び方",
+    "category": "starter",
+    "contentEn": "## The game in one paragraph\n\nThe [global announcement](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63) presents Roco Kingdom as a multiplayer open-world creature collector developed and published by Morefun Studios. Players explore Carosia, discover creatures called Jinies in different habitats, catch and train them, and battle together. It is a new open-world entry in the Roco Kingdom franchise, not a global client for the original browser game.\n\nThis guide covers the global product. CN account rules, events, languages, schedules and statistics do not automatically apply. Player figures quoted in the announcement describe the Chinese market or franchise history; they are not current global player counts.\n\n## What gameplay does the official introduction describe?\n\n- **Exploration and collection:** the announcement advertises over 400 Jinies and variation in individual height, size and weight. This is the product's stated feature scope, not proof that the concluded test included every species or that this site's six legacy records form a verified roster.\n- **Training and combat:** catch Jinies, develop a team and engage in strategic turn-based PvP. Exact class multipliers, damage formulas, optimal teams and training costs have not been verified here.\n- **Playing with friends:** shared exploration, co-riding, home decorating, farming and home visits are described. Their inclusion in an announcement does not confirm availability on every platform, region or test build.\n\n## Product descriptions and test rules are different\n\nThe announcement describes cross-platform play across PC, console and mobile. The concluded Quack Quack Test listed PC/iOS/Android only. Its [launch notice](https://rocokingdom.com/news/detail/?id=snl4lsbqxsohduk3n4z8t170) and [FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct) confirmed PC/mobile shared progress using the selected Level Infinite account, with a data wipe and no carryover to future versions. Crossplay, cross-progression, cross-region accounts and purchase transfers require separate confirmation; see the [cross-platform guide](/en/roco/guides/roco-kingdom-crossplay-guide).\n\nThe Japanese introduction describes a free-to-play model, while the English announcement describes PvP without pay-to-win mechanics. These are official positioning and design statements, not evidence that every item is free, that no paid systems exist, or that monetization balance has been independently tested. No purchases during a test does not establish the final commercial rules.\n\n## Can I play now?\n\nThe [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) closed the test on November 16, 2026 at 02:30 UTC. The official list retrieved December 2 supplied no new launch date; the global introduction leaves it for a later announcement. October 27 was a test start, not a confirmed release date.\n\nContinue with the [timeline](/en/roco/guides/roco-kingdom-release-date-guide), [platform entry points](/en/roco/guides/platforms-and-download-guide) or [reward eligibility](/en/roco/guides/pre-registration-rewards-faq). Checked December 2, 2026 against official EN/JA announcements and the FAQ. No client was run; this is not a complete mechanics review.",
+    "contentJa": "## どんなゲームですか？\n\n[グローバル展開の公式紹介](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)では、Morefun Studiosが開発・配信するオープンワールド・モンスター収集RPGと説明されています。舞台はカロシア。異なる生息環境で「ジニ」と出会い、捕まえ、育て、ともに戦います。旧ブラウザゲームの国際向けクライアントではなく、シリーズのオープンワールド新作として紹介されています。\n\n本ページの対象は国際版です。中国版のアカウント・イベント・言語・日程・数値をそのまま適用しません。紹介記事の中国市場やシリーズ累計の人数は、国際版の現在のプレイヤー数ではありません。\n\n## 公式が紹介した遊び\n\n- **探索・収集**：400種以上のジニや、同種でも身長・体格・体重が異なると紹介しています。製品紹介上の規模であり、終了したテストに全種が登場した証明でも、当サイトの過去6件が確認済み図鑑という意味でもありません。\n- **育成・バトル**：ジニを捕獲・育成し、チームを組み、戦略的なターン制PvPに挑みます。相性倍率、ダメージ式、最強編成、育成費用の全体は本ページでは検証していません。\n- **友達と過ごす**：共同探索、二人乗り、ホームの装飾・訪問、農作が紹介されています。全機種・全地域・各テストですべて利用できると断定する資料ではありません。\n\n## 紹介された機能とテストのルール\n\n公式紹介はPC・コンソール・モバイルのクロスプレイを掲げていますが、終了したクワックテストの対象はPC/iOS/Androidでした。[開始告知](https://rocokingdom.com/ja/news/detail/?id=snl4lsbqxsohduk3n4z8t170)と[FAQ](https://rocokingdom.com/ja/news/detail/?id=znurhprswirr9pk38ca86uct)では当選したLevel Infiniteアカウントを使い、PCとモバイルで進行を共有すると説明しています。テストデータは以降の版へ引き継ぎません。クロスプレイ・進行共有・地域間アカウント・購入履歴の移行は別の確認事項です。[機種と進行共有の説明](/ja/roco/guides/roco-kingdom-crossplay-guide)をご確認ください。\n\n日本語の紹介は基本プレイ無料、英語の紹介はPay-to-Winに頼らないPvPと説明しています。公式の方針であって、全アイテム無料、課金要素なし、課金バランス実測済みという意味ではありません。テスト中の購入不可から正式版の全ルールを推定しません。\n\n## 今すぐ遊べますか？\n\n[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)により、テストは2026年11月16日11:30（日本時間）に終了しています。12月2日取得の一覧では新たな正式配信日はなく、グローバル紹介も後日発表としています。10月27日はテスト開始日です。\n\n[日程](/ja/roco/guides/roco-kingdom-release-date-guide)、[機種・DL](/ja/roco/guides/platforms-and-download-guide)、[特典の条件](/ja/roco/guides/pre-registration-rewards-faq)へ進めます。2026年12月2日に公式英日紹介・開始/終了告知・FAQを確認。クライアント実測や全機能評価は行っていません。",
+    "serpTitle": {
+      "en": "What Is Roco Kingdom? World, Jinies and Global Gameplay",
+      "ja": "Roco Kingdomとは？カロシア・ジニ・国際版の遊び方",
+      "zh": "Roco Kingdom是什么游戏？国际服世界、精灵与玩法介绍"
+    },
+    "summaryEn": "Checked December 2: Morefun Studios presents an open-world creature collector set in Carosia, with Jinies to catch and train and strategic turn-based PvP. Its 400-plus claim is an official feature description, not a verified site roster; the global test has ended.",
+    "summaryJa": "12月2日確認。Morefun Studiosが展開する、カロシアを舞台としたオープンワールド・モンスター収集RPGです。ジニの捕獲・育成と戦略的なターン制PvPが紹介されています。400種以上は公式紹介の数字であり、本站の検証済み図鑑件数ではありません。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Starter",
+    "categoryZh": "新手入门",
     "quickFacts": {
-      "zh": [
-        "此前关于精灵数量、世界设定、免费模式、平台和测试的确定表述暂不作为已核实事实。本页列出了解游戏时应分别核验的项目。"
-      ],
       "en": [
-        "Earlier definite claims about creature counts, world design, free-to-play terms, platforms and tests are not treated as verified facts. This page lists the separate checks needed to understand the product."
+        "Checked December 2: Morefun Studios presents an open-world creature collector set in Carosia, with Jinies to catch and train and strategic turn-based PvP. Its 400-plus claim is an official feature description, not a verified site roster; the global test has ended."
       ],
       "ja": [
-        "精霊数、世界設定、無料モデル、対応機種、テストについての旧断定は、確認済みの事実として扱いません。製品を知るための確認項目を分けて整理します。"
+        "12月2日確認。Morefun Studiosが展開する、カロシアを舞台としたオープンワールド・モンスター収集RPGです。ジニの捕獲・育成と戦略的なターン制PvPが紹介されています。400種以上は公式紹介の数字であり、本站の検証済み図鑑件数ではありません。"
+      ],
+      "zh": [
+        "12月2日核对官方全球介绍：Roco Kingdom由Morefun Studios开发发行，以Carosia开放世界、Jinies收集养成和策略回合制PvP为核心。400多种是官方介绍口径，不是本站已核实图鉴；国际服测试已结束。"
       ]
     },
-    "serpTitle": {
-      "zh": "Roco Kingdom 游戏信息核验：世界、精灵与玩法",
-      "en": "Roco Kingdom Game Information: What Needs Verification",
-      "ja": "Roco Kingdomのゲーム情報確認：世界・精霊・遊び方"
+    "contentReview": {
+      "scope": "editorial_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "此前关于精灵数量、世界设定、免费模式、平台和测试的确定表述暂不作为已核实事实。本页列出了解游戏时应分别核验的项目。",
-      "en": "Earlier definite claims about creature counts, world design, free-to-play terms, platforms and tests are not treated as verified facts. This page lists the separate checks needed to understand the product.",
-      "ja": "精霊数、世界設定、無料モデル、対応機種、テストについての旧断定は、確認済みの事実として扱いません。製品を知るための確認項目を分けて整理します。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "Roco Kingdomのゲーム情報確認：世界・精霊・遊び方",
-    "summaryJa": "精霊数、世界設定、無料モデル、対応機種、テストについての旧断定は、確認済みの事実として扱いません。製品を知るための確認項目を分けて整理します。",
-    "contentJa": "## まず製品の同一性を確認\n\n- ゲーム名、開発・販売元、地域版、告知元を確認します。ストアURL末尾の名称だけではApp IDの同一性を証明できません。\n- 精霊名、数、入手方法、戦闘ルールにはそれぞれ再確認できる根拠が必要です。映像は完全な機能一覧や全地域での実装証明ではありません。\n- ソロ、マルチ、テスト体験、正式版のルールを分け、類似作品や中国版の体験から国際版の仕様を推測しないでください。\n\n## 遊び方を調べる順序\n\n対象バージョンとクライアントを確認してから根拠のある仕組みを整理します。初期精霊数、無料条件、対応機種を約束する資料ではありません。"
+      "en": "Checked December 2: Morefun Studios presents an open-world creature collector set in Carosia, with Jinies to catch and train and strategic turn-based PvP. Its 400-plus claim is an official feature description, not a verified site roster; the global test has ended.",
+      "ja": "12月2日確認。Morefun Studiosが展開する、カロシアを舞台としたオープンワールド・モンスター収集RPGです。ジニの捕獲・育成と戦略的なターン制PvPが紹介されています。400種以上は公式紹介の数字であり、本站の検証済み図鑑件数ではありません。",
+      "zh": "12月2日核对官方全球介绍：Roco Kingdom由Morefun Studios开发发行，以Carosia开放世界、Jinies收集养成和策略回合制PvP为核心。400多种是官方介绍口径，不是本站已核实图鉴；国际服测试已结束。"
+    }
   },
   {
     "id": "platforms-and-download-guide",
-    "title": "国际服平台与下载信息核验清单",
-    "titleEn": "Global Platforms and Downloads Verification Checklist",
-    "category": "version",
-    "categoryZh": "版本攻略",
-    "categoryEn": "Version Guide",
-    "summary": "旧平台清单、商店安排和测试下载条件尚未独立核实，已撤回确定表述。本页不提供已验证的客户端安装入口。",
-    "summaryEn": "The earlier platform lineup, store plans and beta download conditions have not been independently verified. Definite claims are withdrawn. This page provides no verified client installation destination.",
-    "content": "## 按平台分别检查\n\n- 确认对应区服、操作系统、设备要求、商店发行主体与 App ID；一个平台的公告不自动覆盖其他平台。\n- 区分商店愿望单、预注册、测试资格、预下载和正式可玩状态，不把“有页面”写成“可下载游玩”。\n- 不要使用旧错误 Steam 链接、第三方安装包或付费售卖资格的链接。先核验来源，再判断是否需要下载。\n\n## 下载前的最后一步\n\n对照官方来源中的版本、发布日期和完整下载域名；不能核实就停止安装，不以本文代替安全认证。",
-    "contentEn": "## Check each platform separately\n\n- Match the region, operating system, device requirements, store publisher and App ID. An announcement for one platform does not automatically cover others.\n- Distinguish wishlists, pre-registration, beta eligibility, preloads and playable release status. A store page is not proof that a client is available to play.\n- Do not use the old wrong-game Steam link, third-party packages or paid access offers. Verify the issuer before deciding whether to download.\n\n## The final check before downloading\n\nCompare version, publication date and complete download domain with a reproducible official source. Stop installation when verification is missing; this page is not a security certification.",
+    "faq": [
+      {
+        "answer": "No. On December 1 Steam said Coming soon and PlayStation had no determined release date. The October–November PC/iOS/Android test has ended; listings do not grant a public download or current beta access.",
+        "answerJa": "そうとは限りません。12月1日のSteamはComing soon、PlayStationは発売日未定。PC/iOS/Androidの10〜11月テストは終了しており、ストア掲載は一般配信や参加資格を意味しません。",
+        "answerZh": "不能这样判断。12月1日Steam标注Coming soon，PlayStation发售日期待定；10—11月PC/iOS/Android测试已结束，商店页不等于公开下载或当前测试资格。",
+        "question": "Can I play now because Steam, PS5 and Xbox listings exist?",
+        "questionJa": "Steam・PS5・Xboxのページがあれば今すぐ遊べますか？",
+        "questionZh": "有Steam、PS5和Xbox页面就能马上玩吗？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这些信息已经官方核实了吗？",
-        "question": "Is this officially verified information?",
-        "questionJa": "公式確認済みの情報ですか？",
-        "answerZh": "不是。本页是编辑纠错与核验清单，缺乏独立依据的确定断言已撤回；不代表测试取消，也不能作为报名、付款或下载依据。",
-        "answer": "No. This is an editorial correction and verification checklist. Definite claims lacking independent support are withdrawn. It is not a cancellation notice or a basis for signup, payment or downloading.",
-        "answerJa": "いいえ。編集訂正と確認リストです。独立した根拠のない断定を撤回しました。中止告知でも、応募・支払い・DLの根拠でもありません。"
-      }
-    ],
+    "title": "国际服平台与下载：正确商店入口、测试客户端与发售状态",
+    "content": "## 正确的平台入口\n\n从[国际官网](https://rocokingdom.com/)进入商店，可交叉核对以下地址：\n\n- [Steam：Roco Kingdom，App 4821880](https://store.steampowered.com/app/4821880/Roco_Kingdom/)。12月1日页面标注Coming soon，开发与发行均为Morefun Studios。\n- [PlayStation商店](https://store.playstation.com/en-us/concept/10020216)。页面列有PS5，发售日期待定，可加入愿望单。\n- [Xbox商店](https://www.xbox.com/en-US/games/store/roco-kingdom/9P7J5L9GS038)。页面提供游戏介绍与愿望单提示；不能据此推断已开服。\n- 官网还链接Epic Games Store。本次直读被403阻挡，因此不单独认证其商店内容或可用地区。\n\n旧攻略引用过其他游戏的Steam ID，不能继续沿用。以上链接来自当前游戏官网，核验日为2026年12月1日。不同地区的商店可见性、账号与下载权限仍以用户所在地区和官方通知为准。\n\n## 已结束测试的客户端是什么？\n\n[开测公告](https://rocokingdom.com/news/detail/?id=snl4lsbqxsohduk3n4z8t170)列出的测试平台是PC、iOS、Android，支持英文与日文；没有把PS5或Xbox列为本轮测试平台。[历史FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct)的下载方式分别为PC Launcher、Google Play测试版、iOS TestFlight邀请，且需要获选的Level Infinite账号。这些是历史测试渠道，不能当作当前公开下载教程。[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)已确认11月16日关服。\n\n## 跨平台与配置要分版本\n\n开测公告确认本次测试PC与移动端共享进度，但测试删档，不继承到未来版本。商店中的跨平台介绍也不能证明PS5/Xbox参与过这轮测试，或所有平台具有相同账号及购买继承规则。\n\nFAQ里的45GB（PC）与30GB（手机）是本轮测试的预留空间要求，不作为正式版安装体积或最终配置。正式下载、上线日及后续测试配置仍等新通知。\n\n## 接下来做什么？\n\n可收藏商店或[查看测试时间线](/zh/roco/guides/roco-kingdom-release-date-guide)。本页未登录商店、未下载或运行客户端，也未核验全部地区可用性。",
+    "summary": "12月1日核验官网直链：Steam 4821880、PS5与Xbox商店已可查看，页面存在不等于已能下载游玩。10—11月测试仅含PC/iOS/Android，现已结束。",
+    "titleEn": "Global Platforms and Downloads: Stores, Test Clients and Release Status",
+    "titleJa": "国際版の機種とDL：正しいストア・テスト版・配信状況",
+    "category": "version",
+    "contentEn": "## Verified platform entry points\n\nThe [global website](https://rocokingdom.com/) links these stores:\n\n- [Steam: Roco Kingdom, App 4821880](https://store.steampowered.com/app/4821880/Roco_Kingdom/). On December 1 it said Coming soon and named Morefun Studios as developer and publisher.\n- [PlayStation](https://store.playstation.com/en-us/concept/10020216) lists PS5, a wishlist option and an undetermined release date.\n- [Xbox](https://www.xbox.com/en-US/games/store/roco-kingdom/9P7J5L9GS038) provides the game description and wishlist messaging. This does not establish live service availability.\n- The site also links Epic Games Store. Our direct request returned 403, so that store's contents and regional availability were not independently verified here.\n\nAn older guide cited another game's Steam ID. Use the current official-site destinations above, checked December 1, 2026. Store visibility, accounts and download permissions can vary by region and announcement.\n\n## What clients did the concluded test use?\n\nThe [launch notice](https://rocokingdom.com/news/detail/?id=snl4lsbqxsohduk3n4z8t170) lists PC, iOS and Android with English and Japanese. It does not list PS5 or Xbox for that test. The [historical FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct) describes PC Launcher, a Google Play test build and an iOS TestFlight invitation, requiring the Level Infinite account selected for access. These are historical test channels, not current public download instructions. The [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) closed the test on November 16.\n\n## Keep cross-platform and requirements scoped\n\nPC/mobile progress sharing was confirmed for this test. Progress is wiped and does not carry into future versions. Broader store descriptions do not establish that consoles joined this test or that account and purchase transfers work identically across every platform.\n\nThe FAQ's 45GB PC and 30GB mobile storage figures are test requirements, not final release installation sizes or final hardware specifications. Future tests, final downloads and launch timing require new notices.\n\n## Next step\n\nWishlist where available or read the [test timeline](/en/roco/guides/roco-kingdom-release-date-guide). No store account was accessed and no client was downloaded or run. Not all regions were checked.",
+    "contentJa": "## 確認した公式ストアへの入口\n\n[国際版公式サイト](https://rocokingdom.com/ja/)から次のストアへリンクしています。\n\n- [Steam：Roco Kingdom、App 4821880](https://store.steampowered.com/app/4821880/Roco_Kingdom/)。12月1日はComing soonと表示され、開発・販売元はMorefun Studiosでした。\n- [PlayStation](https://store.playstation.com/en-us/concept/10020216)はPS5、ウィッシュリスト、発売日未定の表示があります。\n- [Xbox](https://www.xbox.com/en-US/games/store/roco-kingdom/9P7J5L9GS038)には作品紹介とウィッシュリストの案内があります。サービス開始の証明ではありません。\n- 公式サイトにはEpic Games Storeへのリンクもありますが、今回の直接取得は403だったため内容や地域対応は個別確認できていません。\n\n旧ガイドの別作品のSteam IDは利用しません。上記は2026年12月1日に公式サイトとの相互対応を確認した入口です。地域ごとの表示、アカウント、DL権限は現地ストアと公式案内をご確認ください。\n\n## 終了したテストのクライアント\n\n[開始告知](https://rocokingdom.com/ja/news/detail/?id=snl4lsbqxsohduk3n4z8t170)の対象はPC/iOS/Androidで、英語・日本語に対応していました。PS5/Xboxは本テストの対象一覧にありません。[過去のFAQ](https://rocokingdom.com/ja/news/detail/?id=znurhprswirr9pk38ca86uct)ではPC Launcher、Google Playテスト版、iOS TestFlight招待を使い、当選したLevel Infiniteアカウントが必要でした。これは過去のテスト経路であり、現在の一般DL手順ではありません。[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)で11月16日のサーバー停止が案内されています。\n\n## クロスプレイと動作環境の適用範囲\n\n本テストではPCとモバイル間のデータ共有が告知されましたが、データは削除され次の版へ引き継がれません。ストアの説明から、コンソールが本テストに参加した、全機種でアカウントや購入履歴を同じように移せる、と判断することはできません。\n\nFAQのPC45GB・モバイル30GBは本テストの空き容量要件であり、正式版の容量や最終動作環境ではありません。次回テスト、正式DL、開始日は続報が必要です。\n\n## 次の手順\n\n利用可能なストアでウィッシュリストを登録するか、[テスト日程](/ja/roco/guides/roco-kingdom-release-date-guide)を参照してください。ストアへのログイン、DL、クライアント実測は行っておらず、全地域の対応も未確認です。",
+    "serpTitle": {
+      "en": "Global Platforms and Downloads: Stores, Test Clients and Release Status",
+      "ja": "国際版の機種とDL：正しいストア・テスト版・配信状況",
+      "zh": "国际服平台与下载：正确商店入口、测试客户端与发售状态"
+    },
+    "summaryEn": "Checked December 1: the official site links Steam App 4821880, PS5 and Xbox listings. A store listing does not establish a playable download. The concluded October–November test supported PC/iOS/Android.",
+    "summaryJa": "12月1日確認：公式からSteam App 4821880、PS5、Xboxのページにリンクしています。掲載は配信開始を意味しません。終了済みの10〜11月テストはPC/iOS/Android向けでした。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Version Guide",
+    "categoryZh": "版本攻略",
     "quickFacts": {
-      "zh": [
-        "旧平台清单、商店安排和测试下载条件尚未独立核实，已撤回确定表述。本页不提供已验证的客户端安装入口。"
-      ],
       "en": [
-        "The earlier platform lineup, store plans and beta download conditions have not been independently verified. Definite claims are withdrawn. This page provides no verified client installation destination."
+        "Checked December 1: the official site links Steam App 4821880, PS5 and Xbox listings. A store listing does not establish a playable download. The concluded October–November test supported PC/iOS/Android."
       ],
       "ja": [
-        "旧対応機種一覧、ストア展開、テストDL条件は独立した確認がなく、断定を撤回しました。本ページは検証済みクライアント導入先を提供しません。"
+        "12月1日確認：公式からSteam App 4821880、PS5、Xboxのページにリンクしています。掲載は配信開始を意味しません。終了済みの10〜11月テストはPC/iOS/Android向けでした。"
+      ],
+      "zh": [
+        "12月1日核验官网直链：Steam 4821880、PS5与Xbox商店已可查看，页面存在不等于已能下载游玩。10—11月测试仅含PC/iOS/Android，现已结束。"
       ]
     },
-    "serpTitle": {
-      "zh": "国际服平台与下载信息核验清单",
-      "en": "Global Platforms and Downloads Verification Checklist",
-      "ja": "国際版の対応機種とダウンロード・確認チェックリスト"
+    "contentReview": {
+      "scope": "editorial_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "旧平台清单、商店安排和测试下载条件尚未独立核实，已撤回确定表述。本页不提供已验证的客户端安装入口。",
-      "en": "The earlier platform lineup, store plans and beta download conditions have not been independently verified. Definite claims are withdrawn. This page provides no verified client installation destination.",
-      "ja": "旧対応機種一覧、ストア展開、テストDL条件は独立した確認がなく、断定を撤回しました。本ページは検証済みクライアント導入先を提供しません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "国際版の対応機種とダウンロード・確認チェックリスト",
-    "summaryJa": "旧対応機種一覧、ストア展開、テストDL条件は独立した確認がなく、断定を撤回しました。本ページは検証済みクライアント導入先を提供しません。",
-    "contentJa": "## 機種ごとに確認\n\n- 地域版、OS、端末条件、ストア販売元、App IDを照合してください。ある機種の告知が他機種にも適用されるとは限りません。\n- ウィッシュリスト、事前登録、資格、事前DL、実際に遊べる状態を分けます。ページの存在だけでプレイ可能とは判断できません。\n- 旧Steamの別作品リンク、第三者配布パッケージ、有料資格販売を利用しないでください。先に発行元を確認します。\n\n## 導入直前の確認\n\n検証できる公式出典でバージョン、公開日、DL先の完全なドメインを照合します。確認できなければ導入を止めてください。本文は安全認証ではありません。"
+      "en": "Checked December 1: the official site links Steam App 4821880, PS5 and Xbox listings. A store listing does not establish a playable download. The concluded October–November test supported PC/iOS/Android.",
+      "ja": "12月1日確認：公式からSteam App 4821880、PS5、Xboxのページにリンクしています。掲載は配信開始を意味しません。終了済みの10〜11月テストはPC/iOS/Android向けでした。",
+      "zh": "12月1日核验官网直链：Steam 4821880、PS5与Xbox商店已可查看，页面存在不等于已能下载游玩。10—11月测试仅含PC/iOS/Android，现已结束。"
+    }
   },
   {
     "id": "jinies-guide",
-    "title": "国际服精灵图鉴：身份与机制核验清单",
-    "titleEn": "Global Creature Codex: Identity and Mechanics Checklist",
-    "category": "gameplay",
-    "categoryZh": "玩法攻略",
-    "categoryEn": "Gameplay",
-    "summary": "旧文的精灵总数、元素数量、血统、特殊形态、行为和捕捉工具断言现予撤回。六条历史资料入口不等于已确认的实装图鉴。",
-    "summaryEn": "Earlier claims about creature totals, element counts, Bloodline, special forms, behavior and capture tools are withdrawn. Six legacy entries are not a confirmed implemented codex.",
-    "content": "## 图鉴条目应逐项确认\n\n- 每条记录应附对应区服、版本、来源原文与官方名称；不能凭翻译、媒体转述或国服图鉴确认国际服身份。\n- 分别核对属性、形象、行为、获取地点及捕捉条件，不从预告片的一段画面推导完整机制。\n- 数量、元素分类、血统和特殊形态都需要独立证据。没有核实条目不代表数量为零，也不代表内容不存在。\n\n## 阅读本站记录时\n\n此处仅保留历史 URL 标识，不再公开旧名称、分类或原图；这不是官方身份认证。本页不提供已确认的捕捉清单或养成路线。",
-    "contentEn": "## Verify each codex field\n\n- Attach region, version, source excerpt and official name to each record. Translations, press retellings and CN codex entries cannot establish global identity.\n- Verify types, appearance, behavior, locations and catching conditions separately. One trailer scene does not establish a complete mechanic.\n- Totals, element classifications, Bloodline and special forms each require evidence. An unverified entry is neither a zero count nor proof of nonexistence.\n\n## Reading legacy records\n\nOnly legacy URL identifiers remain; earlier names, classifications and artwork are no longer published. This is not official identity certification. This page provides no verified catching list or progression route.",
+    "faq": [
+      {
+        "answer": "Use it to choose a profile and understand documented CN conditions. Ordinary levels and boss items are separate records; full global prerequisites and availability remain unverified. Official identity, CN mechanics and editorial analysis have different scopes. Six showcases do not verify every legacy URL.",
+        "answerJa": "詳細を選び、中国版資料の条件を理解するために使えます。レベル進化と首領化道具は別の記録で、国際版の全前提・現行入手可否は未確認。公式同一性・中国版仕様・編集考察は範囲が異なり、展示6体が過去URLすべてを認定するわけではありません。",
+        "answerZh": "可用来选择详情、理解国服来源记载的条件，但普通等级进化和首领化道具是不同记录，国际服完整前提与当前可得性仍待核。官网身份、国服机制与编辑分析各有范围，六只展示也不等于历史URL全部核实。",
+        "question": "Can I use this comparison as a current global evolution or claim checklist?",
+        "questionJa": "この表を国際版の現行進化・受取手順として使えますか？",
+        "questionZh": "能把本表直接当作国际服当前进化和领取清单吗？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这是已核实的国际服规则吗？",
-        "question": "Are these verified global rules?",
-        "questionJa": "確認済みの国際版規則ですか？",
-        "answerZh": "不是。这是编辑纠错和核验条件，旧确定断言已撤回；没有新取得的独立国际服证据，不能作为实装、培养或付费依据，也不是取消公告。",
-        "answer": "No. This is an editorial correction and a set of verification conditions. Earlier definite claims are withdrawn; no new independent global evidence was obtained. This is not proof of implementation, investment or payment advice, or a cancellation notice.",
-        "answerJa": "いいえ。編集訂正と確認条件です。旧断定を撤回し、新しい独立した国際版根拠は取得していません。実装、育成、購入の根拠でも中止告知でもありません。"
-      }
-    ],
+    "title": "国际服六只精灵对照：进化条件、培养方向与详情导航",
+    "content": "## 六只伙伴怎么查：先分清资料范围\n\n这里比较的是国际官网展示的Sparka、Cerulla、Meevy、Dimo、Vargyr、Duckiji六只伙伴，不是全图鉴。官网用于确认英日身份、属性标签、体型与简介；下方进化和培养机制来自2026年12月2日已核对的国服BiliWiki与社区资料，国际服当前规则仍待逐项验证。培养方向是编辑分析，不是国际服实测配队或强度排序。\n\n| 英文名与详情 | 官网日文名 | 官网属性标签 |\n| --- | --- | --- |\n| [Sparka](/zh/roco/characters/sparka) | スパーカ | Fire / 炎 |\n| [Cerulla](/zh/roco/characters/cerulla) | ポワワ | Water / 水 |\n| [Meevy](/zh/roco/characters/meevy) | ニャーブ | Flora / 草 |\n| [Dimo](/zh/roco/characters/dimo) | ディーモ | Light / 光 |\n| [Vargyr](/zh/roco/characters/vargyr) | デモルガ | Havoc / 悪 |\n| [Duckiji](/zh/roco/characters/duckiji) | ダッキージ | Common / ノーマル |\n\n官网英日名称按同一展示key核对，国服名称只用于标识机制出处。[英文官网](https://rocokingdom.com/#page3)与[日文官网](https://rocokingdom.com/ja/#page3)可交叉查阅。Duckiji本页仅采用与官网0.65–0.94m、14.6–17.6kg及简介对应的蓬松形态；社区默认yajiji页是“燃了鸭”，不能混用。\n\n## 进化条件对照：等级进化与道具首领化分开看\n\n以下均为国服来源记载。等级进化不等于自动取得首领形态；表内道具只是来源明确列出的首领化线索，不代表已核实可在哪个阶段直接使用。国际服道具入手、完整使用前提与形态切换条件须另查，不能把“未列普通等级进化”读成“绝不进化”。括号英文为社区用名。\n\n| 伙伴 | 普通等级进化记载 | 另列的首领化道具与目标 |\n| --- | --- | --- |\n| Sparka（火花） | Lv.16焰火Flarya → Lv.36火神Pyreon | 熔炼之火 → 烈火战神（Blazion） |\n| Cerulla（水蓝蓝） | Lv.16波波拉Popora → Lv.36水灵Sharlene | 命运钥匙 → 圣水守护（Mariselle） |\n| Meevy（喵喵） | Lv.16喵呜Mintail → Lv.32魔力猫Meodow | 阳光罐头 → 叶冕魔力猫（Meollow）；月光罐头 → 武斗酷猫（Sylverox） |\n| Dimo（迪莫） | 来源未列普通等级进化 | 至尊光戒 → 圣光迪莫；原初之草／火／水 → 圣草／圣火／圣水迪莫 |\n| Vargyr（恶魔狼） | 来源未列普通等级进化 | 恶魔狼王的信物 → 恶魔狼王（Vargheim） |\n| Duckiji（蓬松的样子） | 来源未列普通等级进化 | 金色传说 → 鸭吉吉国王 |\n\nVargyr英文社区页的“无进化”段落与其首领进化图互相矛盾，Duckiji蓬松页的进化图又串入燃了鸭；本表采用国服页面明确记载的道具路线，未据这些英文段落推断额外条件。\n\n## 培养方向对照：先看触发，再看输出类型\n\n下面是根据国服机制整理的起步思路。详情中的技能是不同等级的候选池，不能把全部节选技能当作一套同时携带的配置，也没有据此指定国际服开局必选或最优队伍。\n\n| 伙伴 | 可以研究的方向 | 容易误读的条件 |\n| --- | --- | --- |\n| Sparka | 助燃在使用火系技能后双攻+20%；火苗回能、吹火逐次增威力，考虑火系物理持续进攻 | 力量增效本身是普通系状态技，不会凭这次强化触发助燃 |\n| Cerulla | 浸润在使用水系技能后全技能能耗-1；考虑水系魔法与能量循环 | 魔法增效不直接触发水系特性；水泡盾的额外魔攻强化要求应对攻击，不推断能耗下限 |\n| Meevy | 氧循环在使用草系技能后回复10%生命；考虑草系续航与回能 | 普通系抓挠不能触发草系特性；酶浓度调整的额外恢复有应对条件 |\n| Dimo | 特性要求造成克制伤害，再获得攻防速+20%和2能量；先看对手属性再选打击面 | 光球、棘突可考虑魔法路线；火焰箭、潮涌是物理招式，不能享受魔攻强化 |\n| Vargyr | 悲悯每名力竭队友提供双攻+30%；研究物理收尾、吸血与回复干扰 | 趁火打劫须击败目标才增长连击；不把主动牺牲队友视为通用最优策略 |\n| Duckiji（蓬松） | 挺起胸脯提高所携带1能耗技能的威力50%；研究低耗物理进攻 | 表中威力是基础值；状态／防御技不变成伤害技；见招拆招要求上回合使用状态技，防御类别不能直接代替 |\n\n第三方种族值自动分档未计入特性、能量、技能组合或胜率，本页不据其给六只排国际服PvP名次。请按自己想研究的方向进入详情，核对技能等级、基础威力、能耗、应对条件及原始来源。\n\n## 获取记录怎么用，以及接下来读哪里\n\nSparka、Cerulla、Meevy的新版国服Wiki列出风眠省魔法手册第一章必修课程的精灵果实，以及限时回流活动蛋；英文社区简写为初始伙伴选择。Dimo英文库仅记“通过剧情获得”，没有已核实的可复现领取节点。Vargyr有山地区域、图鉴果实与首领蛋记录，Duckiji蓬松有山林／河岸分布、图鉴果实与活动蛋记录。它们是不同区服和版本的来源记载，不能合并成国际服当前领取步骤、坐标或掉落概率。\n\n建议查阅顺序：先选一个上表方向 → 打开对应详情核技能与进化条件 → 再对照国际服实际版本确认是否可用。开服与平台状态看[新手准备](/zh/roco/guides/starter-guide)、[平台与下载](/zh/roco/guides/platforms-and-download-guide)和[测试日历](/zh/roco/events)。Quack Quack Test已于2026年11月16日结束；本次12月2日核对未取得新的正式发售日期，不把历史测试与国服资料写成现在可领取。\n\n### 本表的机制来源与核对方式\n\n[BiliWiki火花](https://wiki.biligame.com/nrc/火花)、[水蓝蓝](https://wiki.biligame.com/nrc/水蓝蓝)、[喵喵](https://wiki.biligame.com/nrc/喵喵)、[迪莫](https://wiki.biligame.com/nrc/迪莫)、[恶魔狼](https://wiki.biligame.com/nrc/恶魔狼)、[鸭吉吉蓬松形态](https://wiki.biligame.com/nrc/鸭吉吉（蓬松的样子）)是国服机制来源。各详情还附社区英文术语、来源修订与分档方法。2026-12-02为取证日期，不是客户端版号；Wiki页面修订不冻结嵌入模板，完整抓取证据另存发布报告。本页将已有六只资料汇总，没有新增客户端实测结论。\n\n[官方全球介绍](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)宣传400多种Jinies，官网六只是样本。历史记录仍不再公开旧名称、分类或原图；官网Meevy不自动等同旧URL“meewee”，名字接近、数量相同或素材文件名不能代替身份核对。\n",
+    "summary": "汇总六只官网伙伴的进化等级、首领化道具、培养触发条件与详情入口。机制采用标明范围的国服社区资料，Duckiji仅蓬松形态；不作为国际服现行获取步骤或实战排名。",
+    "titleEn": "Six Global Jini Profiles: Evolution and Training Comparison",
+    "titleJa": "公式展示6体の比較：進化条件・育成方向・詳細ガイド",
+    "category": "gameplay",
+    "contentEn": "## Comparing six partners: start with the source scope\n\nThis page compares the six Jinies showcased on the global website: Sparka, Cerulla, Meevy, Dimo, Vargyr and Duckiji. It is not a full codex. Official pages establish names, type labels, sizes and descriptions. Evolution and training mechanics below summarize CN BiliWiki and fan references checked on December 2, 2026; current global mechanics remain unverified. Training directions are editorial analysis, not globally tested teams or rankings.\n\n| Profile and English name | Official Japanese name | Official type labels |\n| --- | --- | --- |\n| [Sparka](/en/roco/characters/sparka) | スパーカ | Fire / 炎 |\n| [Cerulla](/en/roco/characters/cerulla) | ポワワ | Water / 水 |\n| [Meevy](/en/roco/characters/meevy) | ニャーブ | Flora / 草 |\n| [Dimo](/en/roco/characters/dimo) | ディーモ | Light / 光 |\n| [Vargyr](/en/roco/characters/vargyr) | デモルガ | Havoc / 悪 |\n| [Duckiji](/en/roco/characters/duckiji) | ダッキージ | Common / ノーマル |\n\nNames are paired by the same showcase key on the [English](https://rocokingdom.com/#page3) and [Japanese](https://rocokingdom.com/ja/#page3) official pages. Chinese names identify the mechanics sources. Duckiji here means Fluffy Form, whose 0.65–0.94 m, 14.6–17.6 kg and description match the official showcase. The fan database’s default yajiji page is Quackaboom and must not be mixed into it.\n\n## Evolution comparison: levels and boss transformations are separate\n\nAll entries below are CN source records. A level evolution does not automatically award a boss form. Listed items are documented transformation leads, not proof of the stage at which they can be used. Global item access, full prerequisites and form switching remain unverified. “No ordinary level evolution listed” does not mean no transformation exists. English transformation names are fan terminology.\n\n| Partner | Ordinary level evolution listed | Separately listed boss item and target |\n| --- | --- | --- |\n| Sparka | Lv.16 Flarya → Lv.36 Pyreon | 熔炼之火 → 烈火战神 (Blazion) |\n| Cerulla | Lv.16 Popora → Lv.36 Sharlene | 命运钥匙 → 圣水守护 (Mariselle) |\n| Meevy | Lv.16 Mintail → Lv.32 Meodow | 阳光罐头 → 叶冕魔力猫 (Meollow); 月光罐头 → 武斗酷猫 (Sylverox) |\n| Dimo | No ordinary level evolution listed | 至尊光戒 → 圣光迪莫; 原初之草 / 火 / 水 → 圣草 / 圣火 / 圣水迪莫 |\n| Vargyr | No ordinary level evolution listed | 恶魔狼王的信物 → 恶魔狼王 (Vargheim) |\n| Duckiji (Fluffy Form) | No ordinary level evolution listed | 金色传说 → 鸭吉吉国王 (King Duckiji) |\n\nThe English Vargyr page contradicts itself between “no evolution” and a boss-evolution chain. The English Fluffy Duckiji chain starts with Quackaboom. This table uses the explicit CN item records and does not infer extra requirements from those inconsistent English sections.\n\n## Training comparison: check triggers and damage categories\n\nThese are starting points based on CN mechanics. Skills on each detail page are candidates from different levels, not one simultaneously equipped set. No global starter recommendation or optimal team is assigned.\n\n| Partner | Direction to investigate | Condition to check |\n| --- | --- | --- |\n| Sparka | Fire skills trigger Fuel the Flames for both attacks +20%; Sparkflame recovers energy and Fire Puff scales, suggesting sustained physical Fire attacks | Power Surge is a Normal status move; its setup action does not itself trigger the Fire trait |\n| Cerulla | Water skills trigger Saturation for all skill costs -1, supporting Water magic and energy cycling | Magic Boost does not directly trigger the Water trait; Bubble Shield’s extra magic setup needs an attack counter; no cost floor is established |\n| Meevy | Grass skills trigger Oxygen Cycle for 10% health recovery, suggesting sustain and energy cycling | Normal Scratch does not trigger the Grass trait; Enzyme Tuning has a conditional extra recovery |\n| Dimo | Super-effective damage triggers attack/defense/speed +20% and 2 energy; choose coverage around the opponent | Light Orb and Thornspike support a magic route; Flame Arrow and Tidal Surge are physical and do not benefit from magic-attack setup |\n| Vargyr | Compassion grants both attacks +30% per exhausted ally, suggesting physical cleanup, lifesteal and healing disruption | Pillage needs a knockout to increase its hits; deliberately sacrificing allies is not a universal optimal strategy |\n| Duckiji (Fluffy) | Stand Tall adds 50% power to carried cost-1 skills, suggesting low-cost physical attacks | Listed power is base power; status/defense skills do not become damaging attacks; Reactive Strike needs a previous-turn status move, not simply a defense move |\n\nAutomatic stat-total bands ignore traits, energy, skill combinations and win rates. They do not supply global PvP placements for these six. Open the relevant profile to inspect levels, base power, energy, counter conditions and original sources.\n\n## Reading acquisition records and choosing the next page\n\nCurrent CN pages for Sparka, Cerulla and Meevy list fruit from required courses in chapter 1 of the Fengmian Province handbook and limited returnee eggs; the English fan database summarizes them as starter choices. Dimo’s English entry only says story acquisition, without a verified reproducible claim step. Vargyr has mountain-area, codex-fruit and boss-egg records. Fluffy Duckiji has forest/riverbank, codex-fruit and event-egg records. These source-specific regions and versions do not combine into a current global claim route, coordinates or drop rate.\n\nSuggested reading order: pick a direction above, inspect that profile’s skills and evolution, then verify availability against your actual global build. For access and platforms, read [beginner preparation](/en/roco/guides/starter-guide), [platform availability](/en/roco/guides/platforms-and-download-guide) and the [test calendar](/en/roco/events). The Quack Quack Test ended November 16, 2026. The December 2 check supplies no new release date or current claim promise.\n\n### Mechanics sources and checking method\n\nCN mechanics come from BiliWiki’s [Sparka](https://wiki.biligame.com/nrc/火花), [Cerulla](https://wiki.biligame.com/nrc/水蓝蓝), [Meevy](https://wiki.biligame.com/nrc/喵喵), [Dimo](https://wiki.biligame.com/nrc/迪莫), [Vargyr](https://wiki.biligame.com/nrc/恶魔狼) and [Fluffy Duckiji](https://wiki.biligame.com/nrc/鸭吉吉（蓬松的样子）) pages. Detail pages also link fan English terms, revisions and ranking methodology. December 2 is a capture date, not a client build; wiki revisions do not freeze transcluded templates, so full captures are archived in release evidence. This is a synthesis of the existing six profiles, with no new client testing.\n\nThe [official global introduction](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63) advertises over 400 Jinies; six showcases remain a sample. Legacy names, classifications and artwork are no longer published. Official Meevy is not automatically the legacy URL “meewee”; similar names, counts and asset filenames do not establish identity.\n",
+    "contentJa": "## 6体の比較：まず資料の範囲を確認\n\n国際公式サイトが展示するSparka、Cerulla、Meevy、Dimo、Vargyr、Duckijiの比較です。全図鑑ではありません。公式サイトで英日名・属性ラベル・体格・紹介文を確認し、下の進化・育成仕様は2026年12月2日に確認した中国版BiliWikiとファン資料から整理しました。国際版の現行仕様との一致は未確認です。育成方向は編集部の考察で、国際版の実証済み編成や順位ではありません。\n\n| 詳細と英語名 | 公式日本語名 | 公式属性ラベル |\n| --- | --- | --- |\n| [Sparka](/ja/roco/characters/sparka) | スパーカ | Fire / 炎 |\n| [Cerulla](/ja/roco/characters/cerulla) | ポワワ | Water / 水 |\n| [Meevy](/ja/roco/characters/meevy) | ニャーブ | Flora / 草 |\n| [Dimo](/ja/roco/characters/dimo) | ディーモ | Light / 光 |\n| [Vargyr](/ja/roco/characters/vargyr) | デモルガ | Havoc / 悪 |\n| [Duckiji](/ja/roco/characters/duckiji) | ダッキージ | Common / ノーマル |\n\n[英語公式](https://rocokingdom.com/#page3)と[日本語公式](https://rocokingdom.com/ja/#page3)の同じ展示keyで対応を確認。中国語名は仕様の出典を識別するための表記です。Duckijiは公式の身長0.65–0.94m・体重14.6–17.6kg・紹介文と一致する蓬松形態のみを扱います。ファンDB既定のyajijiは燃了鸭なので混用しません。\n\n## 進化条件：レベル進化と道具による首領化を区別\n\n以下は中国版資料の記録です。レベル到達で首領形態を自動入手できるわけではありません。道具は資料に明記された手掛かりで、どの進化段階で使用できるかまで確認したものではありません。国際版の道具入手・全使用条件・形態変更条件は未確認です。「通常レベル進化の掲載なし」は「一切進化しない」という意味ではありません。英語の形態名はファン表記です。\n\n| ジニ | 掲載された通常レベル進化 | 別に記載された首領化の道具と対象 |\n| --- | --- | --- |\n| Sparka | Lv.16 Flarya → Lv.36 Pyreon | 熔炼之火 → 烈火战神（Blazion） |\n| Cerulla | Lv.16 Popora → Lv.36 Sharlene | 命运钥匙 → 圣水守护（Mariselle） |\n| Meevy | Lv.16 Mintail → Lv.32 Meodow | 阳光罐头 → 叶冕魔力猫（Meollow）；月光罐头 → 武斗酷猫（Sylverox） |\n| Dimo | 通常レベル進化の掲載なし | 至尊光戒 → 圣光迪莫；原初之草／火／水 → 圣草／圣火／圣水迪莫 |\n| Vargyr | 通常レベル進化の掲載なし | 恶魔狼王的信物 → 恶魔狼王（Vargheim） |\n| Duckiji（蓬松形態） | 通常レベル進化の掲載なし | 金色传说 → 鸭吉吉国王（King Duckiji） |\n\n英語Vargyrページの「進化なし」と首領進化図は矛盾し、英語の蓬松Duckijiページの図は燃了鸭から始まります。本表は中国版ページの明記を採用し、これらの英語記述から追加条件を推定しません。\n\n## 育成方向：発動条件と攻撃種別を先に見る\n\n中国版仕様から考える出発点です。各詳細の技は異なるレベルの候補で、全技を同時に装備する構成ではありません。国際版の初期必須選択や最適パーティーを指定していません。\n\n| ジニ | 検討できる方向 | 誤解しやすい条件 |\n| --- | --- | --- |\n| Sparka | 火技使用後に助燃で物理・魔法攻撃+20%。火苗の回復と吹火の成長を使う火物理継続攻撃 | 力量增效は普通属性の状態技で、その使用自体では助燃を発動しない |\n| Cerulla | 水技使用後に浸润で全技消費-1。水魔法とエネルギー循環を検討 | 魔法增效は水特性を直接発動しない。水泡盾の追加魔攻強化は攻撃対応が条件で、消費下限も未確認 |\n| Meevy | 草技使用後に氧循环でHP10%回復。草技の継戦・回復を検討 | 普通属性の抓挠では草特性が発動しない。酶浓度调整の追加回復にも対応条件がある |\n| Dimo | 有利相性のダメージ後に攻防速+20%とエネルギー2回復。相手を見て技属性を選ぶ | 光球・棘突は魔法型の候補。火焰箭・潮涌は物理技なので魔攻強化の対象ではない |\n| Vargyr | 悲悯は力尽きた味方ごとに両攻撃+30%。物理の締め役、吸収、回復妨害を検討 | 趁火打劫は撃破後に連撃増加。味方を意図的に倒させる万能戦法ではない |\n| Duckiji（蓬松） | 挺起胸脯で装備した消費1技の威力+50%。低消費物理攻撃を検討 | 表は基本威力。状態・防御技がダメージ技に変わるわけではない。见招拆招は前ターンの状態技が条件で、防御技とは区別 |\n\n能力合計による自動分類は特性・消費・構成・勝率を考慮しません。本ページはそれを国際版PvP順位に置き換えません。関心のある方向から詳細へ進み、習得レベル・基本威力・消費・対応条件と原資料を確認してください。\n\n## 入手記録の読み方と次のページ\n\n中国版のSparka・Cerulla・Meevy資料は風眠省魔法手帳第1章の必修課程の果実と期間限定復帰卵を掲載し、英語ファンDBは初期選択と要約しています。Dimoの英語DBはストーリー入手のみで、再現可能な受取地点は未確認。Vargyrには山地・図鑑果実・首領卵、蓬松Duckijiには山林／河岸・図鑑果実・イベント卵の記録があります。区服・版の異なる記録を、国際版の現行受取手順・位置・確率として合成しません。\n\nおすすめの確認順は、上表で方向を選ぶ → 個別詳細で技と進化条件を見る → 実際の国際版で利用可能か確認する、です。[初心者の準備](/ja/roco/guides/starter-guide)、[機種と配信状況](/ja/roco/guides/platforms-and-download-guide)、[テスト日程](/ja/roco/events)もご覧ください。Quack Quack Testは2026年11月16日に終了。12月2日の確認で新しい正式配信日は得ていません。\n\n### 仕様の出典と確認方法\n\n中国版仕様はBiliWikiの[火花](https://wiki.biligame.com/nrc/火花)、[水蓝蓝](https://wiki.biligame.com/nrc/水蓝蓝)、[喵喵](https://wiki.biligame.com/nrc/喵喵)、[迪莫](https://wiki.biligame.com/nrc/迪莫)、[恶魔狼](https://wiki.biligame.com/nrc/恶魔狼)、[鸭吉吉・蓬松形態](https://wiki.biligame.com/nrc/鸭吉吉（蓬松的样子）)を参照。個別詳細にはファン英語表記、改訂番号、分類方法へのリンクもあります。2026-12-02は取得日でクライアント版番号ではなく、改訂番号は埋め込みテンプレートを固定しないため全文証拠を公開報告に保存しています。本ページは既存6体の整理で、新たなクライアント実測ではありません。\n\n[公式グローバル紹介](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)は400種以上を紹介し、公式展示6体はサンプルです。過去記録の旧名称・分類・原画像は公開しません。公式Meevyと過去URL「meewee」を自動で対応させず、件数・似た名前・素材名だけで同一性を確定しません。\n",
+    "serpTitle": {
+      "en": "Six Global Jini Profiles: Evolution and Training Comparison",
+      "ja": "公式展示6体の比較：進化条件・育成方向・詳細ガイド",
+      "zh": "国际服六只精灵对照：进化条件、培养方向与详情导航"
+    },
+    "summaryEn": "Compare six official showcases by level evolution, boss items and training triggers, with profile links. Mechanics use scoped CN references; Duckiji is Fluffy Form only. No current global claim route or battle ranking is asserted.",
+    "summaryJa": "公式展示6体のレベル進化・首領化道具・育成の発動条件と詳細入口を比較。仕様は範囲を明記した中国版資料で、Duckijiは蓬松形態のみ。国際版の現行入手手順・実戦順位ではありません。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Gameplay",
+    "categoryZh": "玩法攻略",
     "quickFacts": {
-      "zh": [
-        "旧文的精灵总数、元素数量、血统、特殊形态、行为和捕捉工具断言现予撤回。六条历史资料入口不等于已确认的实装图鉴。"
-      ],
       "en": [
-        "Earlier claims about creature totals, element counts, Bloodline, special forms, behavior and capture tools are withdrawn. Six legacy entries are not a confirmed implemented codex."
+        "Compare six official showcases by level evolution, boss items and training triggers, with profile links. Mechanics use scoped CN references; Duckiji is Fluffy Form only. No current global claim route or battle ranking is asserted."
       ],
       "ja": [
-        "旧精霊総数、属性数、血統、特殊形態、行動、捕獲道具の断定を撤回しました。過去六件の記録は実装済み公式図鑑ではありません。"
+        "公式展示6体のレベル進化・首領化道具・育成の発動条件と詳細入口を比較。仕様は範囲を明記した中国版資料で、Duckijiは蓬松形態のみ。国際版の現行入手手順・実戦順位ではありません。"
+      ],
+      "zh": [
+        "汇总六只官网伙伴的进化等级、首领化道具、培养触发条件与详情入口。机制采用标明范围的国服社区资料，Duckiji仅蓬松形态；不作为国际服现行获取步骤或实战排名。"
       ]
     },
-    "serpTitle": {
-      "zh": "国际服精灵图鉴：身份与机制核验清单",
-      "en": "Global Creature Codex: Identity and Mechanics Checklist",
-      "ja": "国際版図鑑：同一性と仕組みの確認リスト"
+    "contentReview": {
+      "scope": "editorial_mechanics_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "旧文的精灵总数、元素数量、血统、特殊形态、行为和捕捉工具断言现予撤回。六条历史资料入口不等于已确认的实装图鉴。",
-      "en": "Earlier claims about creature totals, element counts, Bloodline, special forms, behavior and capture tools are withdrawn. Six legacy entries are not a confirmed implemented codex.",
-      "ja": "旧精霊総数、属性数、血統、特殊形態、行動、捕獲道具の断定を撤回しました。過去六件の記録は実装済み公式図鑑ではありません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_mechanics_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "国際版図鑑：同一性と仕組みの確認リスト",
-    "summaryJa": "旧精霊総数、属性数、血統、特殊形態、行動、捕獲道具の断定を撤回しました。過去六件の記録は実装済み公式図鑑ではありません。",
-    "contentJa": "## 図鑑項目ごとの確認\n\n- 地域、版、出典原文、公式名を記録します。訳名、媒体の再説明、中国版図鑑で国際版の同一性は証明できません。\n- 属性、外見、行動、出現地、捕獲条件を個別に確認します。映像の一場面から仕組み全体を推定しません。\n- 総数、属性分類、血統、特殊形態には個別の根拠が必要です。未確認はゼロや不存在を意味しません。\n\n## 過去記録を読むとき\n\n過去のURL識別子のみを残し、旧名称・分類・原画像は公開しません。公式の同一性認定ではありません。確認済み捕獲一覧や育成ルートは掲載しません。"
+      "en": "Compare six official showcases by level evolution, boss items and training triggers, with profile links. Mechanics use scoped CN references; Duckiji is Fluffy Form only. No current global claim route or battle ranking is asserted.",
+      "ja": "公式展示6体のレベル進化・首領化道具・育成の発動条件と詳細入口を比較。仕様は範囲を明記した中国版資料で、Duckijiは蓬松形態のみ。国際版の現行入手手順・実戦順位ではありません。",
+      "zh": "汇总六只官网伙伴的进化等级、首领化道具、培养触发条件与详情入口。机制采用标明范围的国服社区资料，Duckiji仅蓬松形态；不作为国际服现行获取步骤或实战排名。"
+    }
   },
   {
     "id": "battle-system-guide",
-    "title": "国际服战斗系统：规则与数值核验清单",
-    "titleEn": "Global Battle System: Rules and Values Checklist",
-    "category": "gameplay",
-    "categoryZh": "玩法攻略",
-    "categoryEn": "Gameplay",
-    "summary": "旧回合规则、技能槽位、体力条、克制提示、血统覆盖与竞技等级标准化断言现予撤回。本页不再将未核实规则用于战斗教学。",
-    "summaryEn": "Earlier turn rules, skill slots, stamina, matchup hints, Bloodline overrides and normalized competitive levels are withdrawn. Unverified rules are no longer presented as combat instruction here.",
-    "content": "## 重建战斗资料的条件\n\n- 记录客户端版本、区服、玩法与证据来源，把预告展示、测试实测和正式规则分开。\n- 技能数量、行动顺序、体力消耗与恢复、换人、属性克制和提示界面需逐项验证，不能从国服照搬。\n- 竞技匹配、等级或装备调整需要对应模式的规则与可复现测试；未知数值不填零，个例不扩展为全部玩法。\n\n## 实测与发布边界\n\n先验证条件，再提供带版本的操作建议。旧强度榜和互相引用的攻略不能补足缺失的国际服证据。",
-    "contentEn": "## Conditions for rebuilding battle information\n\n- Record client version, region, mode and evidence source. Distinguish trailer demonstrations, beta observations and release rules.\n- Verify skill counts, action order, stamina costs and recovery, switching, type interactions and interface hints individually rather than copying CN rules.\n- Competitive matchmaking, level or gear adjustments need mode-specific rules and reproducible tests. Unknown values are not zero, and one case does not establish every mode.\n\n## Testing and publication limits\n\nVerify conditions before publishing versioned advice. Old rankings and circular citations between our guides cannot replace missing global evidence.",
+    "faq": [
+      {
+        "answer": "Not yet. The announcement establishes turn-based PvP and a focus on matchups, Jini combinations and tactics. Full multipliers, skills, order, team restrictions and mode conditions need separate evidence; CN values cannot substitute.",
+        "answerJa": "まだできません。ターン制PvPと相性・組合せ・戦術の方向は確認できますが、倍率・スキル・行動順・編成制限・モード条件は個別資料が必要で、中国版数値を代用できません。",
+        "answerZh": "还不能。官方确认的是策略回合制PvP以及相性、精灵组合和战术方向；完整倍率、技能、行动顺序、队伍限制及模式条件仍需资料，国服数值不能直接替代。",
+        "question": "Does turn-based PvP confirmation support a full matchup chart or best team?",
+        "questionJa": "ターン制PvPの紹介で完全な相性表や最適編成を出せますか？",
+        "questionZh": "官方说回合制PvP，是否已经能给完整克制表和最优配队？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这是已核实的国际服规则吗？",
-        "question": "Are these verified global rules?",
-        "questionJa": "確認済みの国際版規則ですか？",
-        "answerZh": "不是。这是编辑纠错和核验条件，旧确定断言已撤回；没有新取得的独立国际服证据，不能作为实装、培养或付费依据，也不是取消公告。",
-        "answer": "No. This is an editorial correction and a set of verification conditions. Earlier definite claims are withdrawn; no new independent global evidence was obtained. This is not proof of implementation, investment or payment advice, or a cancellation notice.",
-        "answerJa": "いいえ。編集訂正と確認条件です。旧断定を撤回し、新しい独立した国際版根拠は取得していません。実装、育成、購入の根拠でも中止告知でもありません。"
-      }
-    ],
+    "title": "国际服战斗怎么玩？回合制PvP、属性相性与组队概念",
+    "content": "## 官方已经确认的战斗方向\n\n[英文全球介绍](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)在「Defeat and Outsmart Rivals」中明确写出strategic turn-based PvP battles，即策略回合制玩家对战，并提到Class matchups。[日文介绍](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)强调属性相性、Jini组合和战术。两者支持这样理解：官方希望玩家通过伙伴选择、相性和策略进行对战。\n\n全球介绍同时宣传不依赖Pay-to-Win的设计。这是官方定位，不等于本站已验证竞技平衡，也不能推出正式版所有商品免费；具体范围见[商业模式说明](/zh/roco/guides/is-roco-kingdom-free-to-play)。介绍中的PvP规则不能直接推广到所有野外遭遇、挑战和未来模式。\n\n## 三个概念先分清\n\n| 概念 | 官方介绍能支持的理解 | 仍需具体规则的部分 |\n| --- | --- | --- |\n| 回合制PvP | 玩家对战被描述为策略回合制 | 行动顺序、同时选招、速度与优先级、计时和胜负条件 |\n| 属性相性 | 官方强调Class matchups／属性相性 | 完整类型关系、倍率、双属性结算与界面提示 |\n| 精灵组合 | 多样伙伴与编成是策略方向 | 队伍人数、出场数量、换人代价、技能及资源限制 |\n\n这里解释术语范围，未补未经证实的数字。官网展示精灵的Light／光等标签可见[精灵总览](/zh/roco/guides/jinies-guide)，但一个标签不能确定打谁有效，更不能生成完整相性表。\n\n## 现在不适合照着做的战斗建议\n\n本次官方资料没有提供完整的技能数量、伤害公式、行动优先级、体力或能量消耗与恢复、换人流程、异常状态、等级统一、匹配和赛季计分规则。因此不能用国服同名技能、旧强度榜、宣传演示或缺省零值替代国际服规则，也无法保证某队伍适合开荒或竞技。\n\n如果阅读测试视频，先看区服、版本、模式、双方条件和完整过程。某一场的伤害或胜负不代表全部版本；本次没有运行客户端，也没有进行数值实测。新玩家可先看[开服前准备](/zh/roco/guides/starter-guide)。\n\n## 何时能补可执行教程？\n\n等官方公开玩法细则或获得可复核的对应版本记录后，再逐项整理技能原文、目标与消耗、行动顺序、换人、相性结算和模式条件，并标明适用版本。朋友间的共同挑战和友好对战属于[社交玩法介绍](/zh/roco/guides/co-op-and-social-guide)，不自动确立排名匹配、队伍上限或资源共享。\n\n[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)已于11月16日关闭测试与活动。12月2日取得的官方新闻未给出新增正式发售日期，本页不能当作当前排位入口。2026年12月2日核对官方英日全球介绍、FAQ和结束公告；战斗数值、克制工具与配队建议仍待独立依据。",
+    "summary": "12月2日核对：官方英文介绍明确策略回合制PvP，英日介绍强调属性相性、精灵组合与战术。完整行动顺序、技能消耗、换人规则和数值未核实，当前不能据此生成克制表、强度榜或最优配队。",
+    "titleEn": "Roco Kingdom Combat: Turn-Based PvP, Matchups and Team Concepts",
+    "titleJa": "国際版バトル紹介：ターン制PvP・属性相性・編成",
+    "category": "gameplay",
+    "contentEn": "## What combat direction is confirmed?\n\nThe [English global introduction](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63), under “Defeat and Outsmart Rivals,” explicitly describes strategic turn-based PvP battles and Class matchups. The [Japanese introduction](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63) emphasizes type interactions, Jini combinations and tactics. These support an overview of the intended strategic focus, rather than a complete rulebook.\n\nThe announcement also describes combat without pay-to-win mechanics. This is official positioning, not this site's independent balance test or proof that every final item is free; see [monetization scope](/en/roco/guides/is-roco-kingdom-free-to-play). Its PvP description does not establish identical rules for every wild encounter, challenge or future mode.\n\n## Three concepts to distinguish\n\n| Concept | What the introduction supports | Detail still needed |\n| --- | --- | --- |\n| Turn-based PvP | Strategic turn-based player battles | Action order, simultaneous choices, speed/priority, timers and victory conditions |\n| Matchups | Class matchups and type interactions matter to the stated design | Complete relationships, multipliers, dual-type resolution and interface hints |\n| Jini combinations | Varied partners and team construction are part of the strategy | Team size, active slots, switching costs, skills and resource limits |\n\nNo unsupported numbers are supplied. Labels such as Light/光 appear in the [official Jini showcases](/en/roco/guides/jinies-guide); a label alone does not establish effectiveness against another type or a full matchup chart.\n\n## Which advice is not ready to follow?\n\nThe checked sources do not supply the full skill count, damage formula, action priorities, stamina/energy costs and recovery, switching procedure, status conditions, level normalization, matchmaking or seasonal scoring. CN skills, old rankings, promotional demonstrations and zero-filled unknowns cannot establish global rules or a reliable opening/PvP team.\n\nFor test footage, identify region, client version, mode, both sides' conditions and the full sequence. One damage result or win does not apply across all versions. This site performed no client or numeric test. New players can read [pre-release preparation](/en/roco/guides/starter-guide).\n\n## What would support an actionable tutorial?\n\nOfficial mode rules or reproducible records from the relevant build would allow versioned instructions for skill text, targeting/costs, order, switching, matchups and mode conditions. Shared challenges and friendly duels are also described in the [social overview](/en/roco/guides/co-op-and-social-guide); those descriptions do not establish ranked matchmaking, party caps or resource sharing.\n\nThe [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) closed the test and its events November 16. Official news retrieved December 2 supplied no new release date, so this page is not a current ranked-play entry point. Checked December 2, 2026 against official EN/JA introductions, FAQ and conclusion notice. Combat values, matchup tools and team recommendations still need independent support.",
+    "contentJa": "## 公式が説明しているバトルの方向\n\n[英語のグローバル紹介](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)は「Defeat and Outsmart Rivals」でstrategic turn-based PvP battlesとClass matchupsを明記しています。[日本語紹介](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)も属性相性、ジニ同士の組合せ、戦術を重視しています。戦略的な対戦という方向は確認できますが、全規則が公開されたわけではありません。\n\nPay-to-Winに頼らない設計も公式の説明です。当サイトのバランス実測や正式版の全商品無料を意味せず、[料金の範囲](/ja/roco/guides/is-roco-kingdom-free-to-play)と区別します。PvPの紹介を野生との遭遇、チャレンジ、将来の全モードへそのまま広げません。\n\n## 区別したい3つの概念\n\n| 概念 | 公式紹介で確認できる方向 | 必要な具体的規則 |\n| --- | --- | --- |\n| ターン制PvP | 戦略的なターン制のプレイヤー対戦 | 行動順・同時選択・速度/優先度・制限時間・勝利条件 |\n| 属性相性 | 相性を考慮する設計 | 全相性・倍率・複合属性の処理・画面表示 |\n| ジニの組合せ | 多彩な仲間と編成が戦術に関わる | 編成人数・出場枠・交代費用・スキル・資源制限 |\n\n未確認の数字は補いません。Light/光などの公式ラベルは[ジニ紹介](/ja/roco/guides/jinies-guide)にありますが、ラベルだけで有利不利や完全な相性表を作ることはできません。\n\n## まだ実行手順にできないこと\n\nスキル数、ダメージ式、行動優先度、体力/エネルギー消費と回復、交代手順、状態異常、レベル調整、マッチング、シーズン採点の全規則は確認できません。中国版スキル、過去の順位、宣伝映像、未知をゼロとした表で国際版規則を補わず、序盤やPvPの最適編成も断定しません。\n\nテスト映像を見るときは地域、クライアント版、モード、双方の条件、一連の操作を確認します。一度のダメージや勝敗は全バージョンの結論ではありません。当サイトはクライアントや数値を実測していません。[初心者の準備](/ja/roco/guides/starter-guide)も参照できます。\n\n## 操作ガイドを追加するために\n\n公式のモード規則や対応版で再確認できる記録が得られたら、スキル原文・対象・消費、行動順、交代、相性処理、モード条件を版付きで整理します。共同チャレンジや友好的対戦は[交流紹介](/ja/roco/guides/co-op-and-social-guide)にもありますが、ランク戦・人数上限・資源共有の確定根拠ではありません。\n\n[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)は11月16日にテストとイベントを終了しています。12月2日取得のニュースに新たな正式配信日はなく、現在ランク戦へ入る手順ではありません。2026年12月2日に公式英日紹介・FAQ・終了告知を確認。戦闘数値・相性ツール・編成推奨は個別の根拠待ちです。",
+    "serpTitle": {
+      "en": "Roco Kingdom Combat: Turn-Based PvP, Matchups and Team Concepts",
+      "ja": "国際版バトル紹介：ターン制PvP・属性相性・編成",
+      "zh": "国际服战斗怎么玩？回合制PvP、属性相性与组队概念"
+    },
+    "summaryEn": "Checked December 2: the English introduction explicitly describes strategic turn-based PvP, while EN/JA copy emphasizes matchups, Jini combinations and tactics. Full action order, skill costs, switching rules and values remain unverified; this is not a matchup chart or optimal-team guide.",
+    "summaryJa": "12月2日確認。英語公式紹介は戦略的ターン制PvPを明記し、英日とも相性・ジニの組合せ・戦術を重視しています。行動順・消費・交代・数値の全規則は未確認で、相性表や最適編成の案内ではありません。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Gameplay",
+    "categoryZh": "玩法攻略",
     "quickFacts": {
-      "zh": [
-        "旧回合规则、技能槽位、体力条、克制提示、血统覆盖与竞技等级标准化断言现予撤回。本页不再将未核实规则用于战斗教学。"
-      ],
       "en": [
-        "Earlier turn rules, skill slots, stamina, matchup hints, Bloodline overrides and normalized competitive levels are withdrawn. Unverified rules are no longer presented as combat instruction here."
+        "Checked December 2: the English introduction explicitly describes strategic turn-based PvP, while EN/JA copy emphasizes matchups, Jini combinations and tactics. Full action order, skill costs, switching rules and values remain unverified; this is not a matchup chart or optimal-team guide."
       ],
       "ja": [
-        "旧ターン規則、スキル枠、スタミナ、相性表示、血統の上書き、対戦レベル標準化の断定を撤回しました。未確認の規則を戦闘手順として教えません。"
+        "12月2日確認。英語公式紹介は戦略的ターン制PvPを明記し、英日とも相性・ジニの組合せ・戦術を重視しています。行動順・消費・交代・数値の全規則は未確認で、相性表や最適編成の案内ではありません。"
+      ],
+      "zh": [
+        "12月2日核对：官方英文介绍明确策略回合制PvP，英日介绍强调属性相性、精灵组合与战术。完整行动顺序、技能消耗、换人规则和数值未核实，当前不能据此生成克制表、强度榜或最优配队。"
       ]
     },
-    "serpTitle": {
-      "zh": "国际服战斗系统：规则与数值核验清单",
-      "en": "Global Battle System: Rules and Values Checklist",
-      "ja": "国際版戦闘：規則と数値の確認リスト"
+    "contentReview": {
+      "scope": "editorial_mechanics_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "旧回合规则、技能槽位、体力条、克制提示、血统覆盖与竞技等级标准化断言现予撤回。本页不再将未核实规则用于战斗教学。",
-      "en": "Earlier turn rules, skill slots, stamina, matchup hints, Bloodline overrides and normalized competitive levels are withdrawn. Unverified rules are no longer presented as combat instruction here.",
-      "ja": "旧ターン規則、スキル枠、スタミナ、相性表示、血統の上書き、対戦レベル標準化の断定を撤回しました。未確認の規則を戦闘手順として教えません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_mechanics_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "国際版戦闘：規則と数値の確認リスト",
-    "summaryJa": "旧ターン規則、スキル枠、スタミナ、相性表示、血統の上書き、対戦レベル標準化の断定を撤回しました。未確認の規則を戦闘手順として教えません。",
-    "contentJa": "## 戦闘資料を再構築する条件\n\n- クライアント版、地域、モード、出典を記録し、映像、テスト観察、正式規則を区別します。\n- スキル数、行動順、消費と回復、交代、属性相性、UI表示を個別に確認し、中国版を転用しません。\n- 対戦マッチング、レベル、装備補正には対象モードの規則と再現試験が必要です。不明値はゼロではなく、一例を全モードに広げません。\n\n## 実測と公開の境界\n\n条件を確認した後、版を明示して操作を案内します。旧評価や本站ガイド同士の循環引用では国際版根拠を補えません。"
+      "en": "Checked December 2: the English introduction explicitly describes strategic turn-based PvP, while EN/JA copy emphasizes matchups, Jini combinations and tactics. Full action order, skill costs, switching rules and values remain unverified; this is not a matchup chart or optimal-team guide.",
+      "ja": "12月2日確認。英語公式紹介は戦略的ターン制PvPを明記し、英日とも相性・ジニの組合せ・戦術を重視しています。行動順・消費・交代・数値の全規則は未確認で、相性表や最適編成の案内ではありません。",
+      "zh": "12月2日核对：官方英文介绍明确策略回合制PvP，英日介绍强调属性相性、精灵组合与战术。完整行动顺序、技能消耗、换人规则和数值未核实，当前不能据此生成克制表、强度榜或最优配队。"
+    }
   },
   {
     "id": "co-op-and-social-guide",
-    "title": "国际服联机与社交：功能边界核验清单",
-    "titleEn": "Global Co-op and Social Features: Scope Checklist",
-    "category": "gameplay",
-    "categoryZh": "玩法攻略",
-    "categoryEn": "Gameplay",
-    "summary": "旧全平台共服、共骑、家园、种田、友好决斗和跨服好友承诺现予撤回。本页不提供已确认的组队或进度共享步骤。",
-    "summaryEn": "Earlier promises of all-platform shared servers, co-riding, homes, farming, friendly duels and cross-server friends are withdrawn. No confirmed party or shared-progression procedure is provided here.",
-    "content": "## 按功能和设备组合核验\n\n- 分别确认组队人数、设备组合、地区服务器、版本和测试资格；支持某设备不代表可以和所有设备联机。\n- 联机、进度继承、购买权益和好友关系是不同能力，需要各自条款；不从跨平台宣传概括全部互通。\n- 共骑、家园、种植、决斗和跨服交互分别记录证据与限制，不把试玩或国服玩法扩展成国际服承诺。\n\n## 与朋友计划之前\n\n不要按旧矩阵购买设备、付费或安装客户端。本站缺乏证据不是功能取消的公告，核验清单也不代表功能已实现。",
-    "contentEn": "## Verify functions and device combinations\n\n- Check party size, device pairings, region servers, version and beta eligibility separately. Device support does not imply play with every other device.\n- Multiplayer, progress carryover, purchases and friend relationships are separate capabilities with separate terms. A cross-platform label does not establish all sharing.\n- Record evidence and limits separately for co-riding, housing, farming, duels and cross-server interaction. A hands-on or CN feature is not a global promise.\n\n## Before planning with friends\n\nDo not buy hardware, pay or install clients based on the old matrix. Missing evidence here is not a cancellation announcement, and a checklist is not proof of implementation.",
+    "faq": [
+      {
+        "answer": "No. Shared exploration, co-riding, homes, farming and visits are described, but full party caps, quest synchronization, resource ownership and visitor permissions are not supplied. The test is closed.",
+        "answerJa": "確定しません。共同探索・二人乗り・ホーム・農作・訪問は紹介されていますが、人数・進行同期・資源帰属・訪問権限の全規則は未確認です。テストは終了しています。",
+        "answerZh": "尚未。官方介绍了共同探索、共骑、家园、种田和互访，但本次来源未给出完整人数、任务同步、资源归属和访客权限细则。测试已结束，不能按旧流程约朋友加入。",
+        "question": "Do co-riding and homes confirm party caps and shared-resource rules?",
+        "questionJa": "二人乗りやホーム紹介で人数上限・資源共有も確定しますか？",
+        "questionZh": "官方介绍了共骑和家园，是否已经公布组队人数与资源共享规则？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这是已核实的国际服规则吗？",
-        "question": "Are these verified global rules?",
-        "questionJa": "確認済みの国際版規則ですか？",
-        "answerZh": "不是。这是编辑纠错和核验条件，旧确定断言已撤回；没有新取得的独立国际服证据，不能作为实装、培养或付费依据，也不是取消公告。",
-        "answer": "No. This is an editorial correction and a set of verification conditions. Earlier definite claims are withdrawn; no new independent global evidence was obtained. This is not proof of implementation, investment or payment advice, or a cancellation notice.",
-        "answerJa": "いいえ。編集訂正と確認条件です。旧断定を撤回し、新しい独立した国際版根拠は取得していません。実装、育成、購入の根拠でも中止告知でもありません。"
-      }
-    ],
+    "title": "国际服能和朋友做什么？组队、共骑与家园玩法",
+    "content": "## 官方介绍了哪些朋友玩法？\n\n[国际服全球介绍](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)把Roco Kingdom描述为可以独自探索、也可与朋友组队的开放世界。英日公告提到的活动包括：\n\n- **共同探索**：一起在Carosia冒险并发现Jinies。\n- **共骑**：和朋友一起骑乘Jini；不是所有精灵都能骑或承载人数无限的保证。\n- **家园与种植**：装饰家园、种田，以及互相拜访。\n- **一起挑战和友好对战**：开发者寄语提到共同挑战与友好决斗；英文功能介绍还明确策略回合制PvP。\n\n这些是官方公开介绍中的功能方向，不代表本站已运行客户端，也不保证每个地区、平台和测试版本开放相同内容。\n\n## 组队之前，哪些细节还不能确定？\n\n本次来源没有完整列出队伍人数上限、主客机差异、任务推进是否同步、掉落分配、采集资源归属、家园访客权限、好友上限、公会系统或PvP匹配规则。本页不填“4人组队”、共享捕捉或无限互访等未经核实结论，也不把没有细则写成功能取消。\n\n共骑或共同冒险不自动证明能同时捕获同一只Jini；种田介绍也不能推出访客可以收走所有作物。等官方发布操作和权限细则后，再补可执行教程。\n\n## 跨平台一起玩和同账号进度要分开\n\n全球介绍宣传PC、主机与移动端跨平台联机；历史[测试FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct)确认的是该轮PC/mobile数据共享，使用获选的Level Infinite账号。存档共享、不同地区能否组队、好友列表、购买继承和平台账号绑定各需单独规则，详见[跨平台说明](/zh/roco/guides/roco-kingdom-crossplay-guide)。该轮测试只有PC/iOS/Android，不能由此补出主机测试或全平台同日开服。\n\n## 现在可以约朋友进入测试吗？\n\n[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)已确认11月16日02:30 UTC（北京10:30、东京11:30）结束测试与所有游戏内活动。现在不能按旧邀请、Launcher或TestFlight流程加入。测试资格不可分享、交易或转让；预约本身不是测试入场券。\n\n当前可先与朋友确认想用的平台，查看[平台入口](/zh/roco/guides/platforms-and-download-guide)和[发售状态](/zh/roco/guides/roco-kingdom-release-date-guide)，待官方新规则再安排联机。想了解伙伴可看[官网展示精灵](/zh/roco/guides/jinies-guide)。2026年12月2日核对官方英日介绍、测试FAQ与结束公告；未验证组队、家园权限或客户端互通。",
+    "summary": "12月2日核对官方介绍：国际服宣传共同探索、共骑Jini、装饰家园、种田、互访与友好对战。具体人数、任务共享、资源归属和跨区规则尚未给出完整细则；测试已结束。",
+    "titleEn": "Playing With Friends: Parties, Co-riding and Homes",
+    "titleJa": "友達と何ができる？マルチ・二人乗り・ホーム紹介",
+    "category": "gameplay",
+    "contentEn": "## What activities does the official introduction describe?\n\nThe [global announcement](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63) describes an open world that players can explore alone or with friends. Its EN/JA descriptions include:\n\n- **Shared exploration:** adventure across Carosia and discover Jinies together.\n- **Co-riding:** ride a Jini with a friend. This does not confirm every creature is rideable or unlimited passenger counts.\n- **Homes and farming:** decorate homes, grow crops and visit one another.\n- **Challenges and friendly duels:** the developer message mentions taking on challenges and friendly duels. The English feature section explicitly describes strategic turn-based PvP.\n\nThese are official feature descriptions, not a client test by this site or a guarantee of identical availability in every region, platform and test build.\n\n## Which party rules are still missing?\n\nThe checked sources do not fully specify party size caps, host/guest differences, synchronized quest progression, loot distribution, gathered-resource ownership, home visitor permissions, friend limits, guild systems or PvP matchmaking. No unsupported four-player cap, shared catching or unlimited visiting is inserted, and missing detail is not treated as cancellation.\n\nCo-riding and exploring together do not prove two players can capture the same Jini simultaneously. Farming descriptions do not establish permission to take a friend's crops. Actionable instructions need official controls and permission rules first.\n\n## Crossplay and shared saves require separate checks\n\nThe announcement describes PC/console/mobile crossplay. The [historical FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct) confirms PC/mobile data sharing in that test using the selected Level Infinite account. Saves, cross-region parties, friend lists, purchase transfers and platform account links are separate questions; see [cross-platform scope](/en/roco/guides/roco-kingdom-crossplay-guide). That test listed PC/iOS/Android, not console participation or a simultaneous all-platform launch.\n\n## Can friends join that test now?\n\nThe [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) closed the test and all in-game events November 16 at 02:30 UTC. Old invitations, Launcher and TestFlight steps are not current access instructions. Test access cannot be shared, sold or transferred, and pre-registration alone is not admission.\n\nFor now, compare intended [platforms](/en/roco/guides/platforms-and-download-guide) and the [release status](/en/roco/guides/roco-kingdom-release-date-guide), then wait for new official multiplayer rules. Meet the [officially showcased Jinies](/en/roco/guides/jinies-guide). Checked December 2, 2026 against official EN/JA introductions, test FAQ and conclusion notice. Parties, home permissions and client interoperability were not tested.",
+    "contentJa": "## 公式が紹介した友達との遊び方\n\n[グローバル紹介](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)は、一人で探索したり友達とチームを組んだりできる世界を紹介しています。英日告知で挙げられるのは次の遊びです。\n\n- **共同探索**：カロシアを冒険し、ジニを見つける。\n- **二人乗り**：友達とジニに乗って旅をする。全種類が騎乗可能、人数無制限という保証ではありません。\n- **ホームと農作**：装飾、畑づくり、お互いのホームへの訪問。\n- **チャレンジと気軽な対戦**：開発者のメッセージは共同の挑戦や友好的な対戦に言及し、英語機能紹介は戦略的なターン制PvPを明記しています。\n\nこれは公式の機能紹介であり、当サイトの実測や全地域・機種・テスト版での同一提供を保証するものではありません。\n\n## まだ必要な具体的ルール\n\n人数上限、ホストとゲストの違い、クエスト進行同期、ドロップ分配、採取資源の帰属、訪問者権限、フレンド上限、ギルド、PvPマッチングの全詳細は確認できません。「4人まで」「共同捕獲」「訪問無制限」といった値を補わず、詳細未公開を中止とも扱いません。\n\n共同探索から同一ジニの同時捕獲を保証できず、農作紹介から他人の作物を収穫できるとも判断できません。操作や権限の公式説明を得てから実行手順を追加します。\n\n## 機種間プレイとセーブ共有を区別\n\n紹介ではPC・コンソール・モバイル間のクロスプレイを掲げています。[過去のFAQ](https://rocokingdom.com/ja/news/detail/?id=znurhprswirr9pk38ca86uct)が明記するのは当選Level InfiniteアカウントでのPC・モバイルのテストデータ共有です。セーブ、地域間の参加、フレンド一覧、購入移行、機種アカウントの連携はそれぞれ確認が必要です。[クロスプレイの範囲](/ja/roco/guides/roco-kingdom-crossplay-guide)へ。テスト機種はPC/iOS/Androidで、コンソール参加や全機種同日配信の根拠ではありません。\n\n## 今から友達を誘ってテストに参加できますか？\n\n[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)は11月16日11:30（日本時間）にテストと全イベントを終了しています。古い招待・Launcher・TestFlightは現在の参加手順ではありません。資格の共有・売買・譲渡は禁止され、事前登録のみで参加できるわけでもありません。\n\n今は希望の[機種](/ja/roco/guides/platforms-and-download-guide)と[配信状況](/ja/roco/guides/roco-kingdom-release-date-guide)を確認し、新たな公式ルールを待ちます。[公式展示ジニ](/ja/roco/guides/jinies-guide)も紹介しています。2026年12月2日に英日公式紹介・テストFAQ・終了告知を確認。組隊・訪問権限・クライアント間の動作は実測していません。",
+    "serpTitle": {
+      "en": "Playing With Friends: Parties, Co-riding and Homes",
+      "ja": "友達と何ができる？マルチ・二人乗り・ホーム紹介",
+      "zh": "国际服能和朋友做什么？组队、共骑与家园玩法"
+    },
+    "summaryEn": "Checked December 2: official introductions describe exploring together, co-riding Jinies, decorating homes, farming, visiting friends and friendly duels. Party caps, quest sharing, resource ownership and regional rules still need details. The test is closed.",
+    "summaryJa": "12月2日確認。公式は共同探索、ジニへの二人乗り、ホーム装飾、農作、訪問、気軽な対戦を紹介。人数上限、クエスト共有、資源の帰属、地域間ルールの全詳細は未確認で、テストは終了済みです。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Gameplay",
+    "categoryZh": "玩法攻略",
     "quickFacts": {
-      "zh": [
-        "旧全平台共服、共骑、家园、种田、友好决斗和跨服好友承诺现予撤回。本页不提供已确认的组队或进度共享步骤。"
-      ],
       "en": [
-        "Earlier promises of all-platform shared servers, co-riding, homes, farming, friendly duels and cross-server friends are withdrawn. No confirmed party or shared-progression procedure is provided here."
+        "Checked December 2: official introductions describe exploring together, co-riding Jinies, decorating homes, farming, visiting friends and friendly duels. Party caps, quest sharing, resource ownership and regional rules still need details. The test is closed."
       ],
       "ja": [
-        "旧全機種同一サーバー、共乗り、ホーム、農作業、友好決闘、サーバー間フレンドの約束を撤回しました。確認済みの組隊・進行共有手順は掲載しません。"
+        "12月2日確認。公式は共同探索、ジニへの二人乗り、ホーム装飾、農作、訪問、気軽な対戦を紹介。人数上限、クエスト共有、資源の帰属、地域間ルールの全詳細は未確認で、テストは終了済みです。"
+      ],
+      "zh": [
+        "12月2日核对官方介绍：国际服宣传共同探索、共骑Jini、装饰家园、种田、互访与友好对战。具体人数、任务共享、资源归属和跨区规则尚未给出完整细则；测试已结束。"
       ]
     },
-    "serpTitle": {
-      "zh": "国际服联机与社交：功能边界核验清单",
-      "en": "Global Co-op and Social Features: Scope Checklist",
-      "ja": "国際版協力・交流：機能範囲の確認リスト"
+    "contentReview": {
+      "scope": "editorial_mechanics_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "旧全平台共服、共骑、家园、种田、友好决斗和跨服好友承诺现予撤回。本页不提供已确认的组队或进度共享步骤。",
-      "en": "Earlier promises of all-platform shared servers, co-riding, homes, farming, friendly duels and cross-server friends are withdrawn. No confirmed party or shared-progression procedure is provided here.",
-      "ja": "旧全機種同一サーバー、共乗り、ホーム、農作業、友好決闘、サーバー間フレンドの約束を撤回しました。確認済みの組隊・進行共有手順は掲載しません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_mechanics_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "国際版協力・交流：機能範囲の確認リスト",
-    "summaryJa": "旧全機種同一サーバー、共乗り、ホーム、農作業、友好決闘、サーバー間フレンドの約束を撤回しました。確認済みの組隊・進行共有手順は掲載しません。",
-    "contentJa": "## 機能と端末の組合せを確認\n\n- 人数、端末組合せ、地域サーバー、版、テスト資格を個別に確認します。対応端末だから全端末と遊べるとは限りません。\n- マルチ、進行引継ぎ、購入権利、フレンドは別能力で、各規約が必要です。クロス対応だけで全共有を判断しません。\n- 共乗り、住宅、栽培、決闘、サーバー間交流に個別の根拠と制限を記録します。試遊や中国版を国際版の約束に広げません。\n\n## 友人と計画する前に\n\n旧対応表で機器購入、支払い、導入をしないでください。根拠不足は中止告知ではなく、確認リストも実装証明ではありません。"
+      "en": "Checked December 2: official introductions describe exploring together, co-riding Jinies, decorating homes, farming, visiting friends and friendly duels. Party caps, quest sharing, resource ownership and regional rules still need details. The test is closed.",
+      "ja": "12月2日確認。公式は共同探索、ジニへの二人乗り、ホーム装飾、農作、訪問、気軽な対戦を紹介。人数上限、クエスト共有、資源の帰属、地域間ルールの全詳細は未確認で、テストは終了済みです。",
+      "zh": "12月2日核对官方介绍：国际服宣传共同探索、共骑Jini、装饰家园、种田、互访与友好对战。具体人数、任务共享、资源归属和跨区规则尚未给出完整细则；测试已结束。"
+    }
   },
   {
     "id": "pre-registration-rewards-faq",
-    "title": "国际服预约奖励与资格规则核验清单",
-    "titleEn": "Global Pre-registration Rewards and Eligibility Checklist",
-    "category": "version",
-    "categoryZh": "版本攻略",
-    "categoryEn": "Version Guide",
-    "summary": "预约开放状态、奖励、资格、删档、语言和付费规则仍待独立核实。已撤回旧攻略中的确定表述，不据此宣称奖励不存在或测试取消。",
-    "summaryEn": "Signup availability, rewards, access, wipes, languages and payment rules still need independent verification. Earlier definite claims are withdrawn; this is not proof that rewards do not exist or that a test is cancelled.",
-    "content": "## 预约与资格不是同一个问题\n\n- 分别核对预约活动的适用区服、时间、参与条件、奖励内容和领取渠道。不要把其他地区的福利迁移过来。\n- 确认是否另需问卷、邀请或资格筛选，并核对规则原文；本站旧攻略之间的重复表述不是独立证据。\n- 删档与奖励继承、语言与配音、付费与退款必须分别确认，不用测试惯例代替具体规则。\n\n## 在领取或提交信息之前\n\n保留完整活动出处和条件截图，不要凭未经验证的奖励承诺付款或提交敏感信息。",
-    "contentEn": "## Registration and eligibility are different questions\n\n- Verify the promotion region, dates, entry conditions, rewards and claim channel independently. Do not transfer another region’s benefits to the global release.\n- Check whether a questionnaire, invitation or selection step is required against the actual rules. Repetition between our older guides is not independent evidence.\n- Verify progress wipes and reward carryover, text and voice languages, and payments and refunds separately. General beta conventions cannot establish specific rules.\n\n## Before claiming or sharing information\n\nKeep the complete promotion source and conditions. Do not pay or disclose sensitive data based on an unverified reward promise.",
+    "faq": [
+      {
+        "answer": "No. The test and its events ended November 16. The revised cumulative requirements apply to that concluded test. Earned rewards are for after launch using the test account; instructions are pending. The pre-registration namecard is separate and grants neither test access nor task completion.",
+        "answerJa": "できません。テストとイベントは11月16日に終了しました。5日・10日は終了済みテストの累計条件です。獲得済み特典は正式配信後に参加アカウントで受け取り、方法は続報待ちです。事前登録名刺は別で、当選や課題達成を意味しません。",
+        "answerZh": "不能。测试与活动已于11月16日结束。5／10天是已结束测试的累计登录调整；已达标奖励须正式上线后使用原测试账号领取，方法待公告。官网预约名片是另一类奖励，不等于测试资格或任务达标。",
+        "question": "Can I pre-register now and complete the 5/10-day test tasks?",
+        "questionJa": "今から登録して5日・10日課題を達成できますか？",
+        "questionZh": "现在预约，还能补做5／10天任务并领测试奖励吗？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这些信息已经官方核实了吗？",
-        "question": "Is this officially verified information?",
-        "questionJa": "公式確認済みの情報ですか？",
-        "answerZh": "不是。本页是编辑纠错与核验清单，缺乏独立依据的确定断言已撤回；不代表测试取消，也不能作为报名、付款或下载依据。",
-        "answer": "No. This is an editorial correction and verification checklist. Definite claims lacking independent support are withdrawn. It is not a cancellation notice or a basis for signup, payment or downloading.",
-        "answerJa": "いいえ。編集訂正と確認リストです。独立した根拠のない断定を撤回しました。中止告知でも、応募・支払い・DLの根拠でもありません。"
-      }
-    ],
+    "title": "国际服奖励怎么领？预约名片、测试资格与5／10天条件",
+    "content": "## 先分清：预约奖励和测试限定奖励\n\n[国际官网](https://rocokingdom.com/)公开的PRE-REGISTRATION REWARD说明为「DROWSIQUACK」NAMECARD，条件文案是官网预约，并在Open Beta开始时下载游戏，以获取该专属名片。本文保留英文原名，不把它译作未经核准的宠物名称，也不写成赠送精灵、货币或兑换码。这里引用的是通用奖励说明，不是本账号预约成功或已领取证明；公测时间、地区/平台细则和具体到账方式以官方后续规则为准。\n\n另一类是参与Quack Quack Test时获得的测试限定奖励，依据[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)；不要把它们合成“只要现在预约就全领”的奖励包。\n\n## 测试任务条件改成5天与10天\n\n结束公告为较晚获资格的玩家调整了累计登录条件：\n\n- 任务1：从累计10天降为累计5天。\n- 任务2：从累计20天降为累计10天。\n\n公告同时说明，因奖励在正式上线后发放，游戏内活动界面的旧条件不会随之更新；达到调整后的条件仍可在发放时领取。不能只看旧界面就认定必须满10/20天，也不能把5/10天写成连续登录天数。结束公告本身未列完整奖励名称与数量，本页不补造道具清单。\n\n## 何时领取，用哪个账号？\n\n测试限定奖励在正式上线后领取，使用参与该测试的同一账号。具体领取方法与时间待上线相关后续公告。保管原Level Infinite账号和资格邮件；本文未查看账号任务状态，不能替个人断定已达标或已到账。\n\n测试于2026年11月16日02:30 UTC（北京10:30、东京11:30）结束，所有测试内活动同时结束，关服后不能登录。12月2日不能再加入这次测试补做5/10天任务。公告称测试数据结束30天后删除且进度不继承；这与已获得的限定奖励将在正式版领取是两件事，也不表示12月2日已完成删库。\n\n## 预约、资格、兑换码分别看\n\n[历史FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct)明确预约不保证测试资格，资格不可交易或转让。不能把预约名片当作测试邀请，也不能把TestFlight的安装兑换提示当成通用游戏礼包码。创作者活动另有审核和任务条件，不把其奖金/道具视为所有预约玩家奖励。\n\n查看[报名现状](/zh/roco/guides/cbt-registration-guide)、[发售时间线](/zh/roco/guides/roco-kingdom-release-date-guide)与[跨平台账号范围](/zh/roco/guides/roco-kingdom-crossplay-guide)。2026年12月2日核对官网通用奖励文案及英日正式公告；未登录领取、未验证个人资格，不承诺当前可领取。",
+    "summary": "12月2日核对：官网预约奖励为Drowsiquack名片；测试限定奖励的累计登录条件已下调至5／10天，须正式上线后用原测试账号领取。测试11月16日已结束，不能现在补做；两类奖励不是同一任务。",
+    "titleEn": "Global Rewards: Pre-registration Namecard and Test Eligibility",
+    "titleJa": "国際版特典の条件：事前登録名刺とテストの5日・10日",
+    "category": "version",
+    "contentEn": "## Two different reward categories\n\nThe [official website](https://rocokingdom.com/) labels its PRE-REGISTRATION REWARD as the **DROWSIQUACK NAMECARD**. Its general copy says to pre-register on the website and download the game when Open Beta launches to obtain the exclusive namecard. This is not a Jini, currency bundle or redeem code. It is general promotional information, not proof that an account registered successfully or received anything. Open Beta timing, regional/platform details and delivery procedures remain subject to official rules.\n\nTest-exclusive rewards earned during the Quack Quack Test are a separate category, covered by the [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1). Do not combine these into an unconditional package for signing up now.\n\n## The test login requirements became 5 and 10 days\n\nFor players who obtained access later, the notice changed:\n\n- Quest 1: cumulative login requirement from 10 to **5 days**.\n- Quest 2: cumulative login requirement from 20 to **10 days**.\n\nBecause distribution happens after official launch, the old requirements displayed in the test event screen were not updated. Players meeting the revised conditions remain eligible when distribution begins. These are cumulative, not consecutive, days. The conclusion notice does not provide a complete item/quantity list, so none is invented here.\n\n## When and which account?\n\nEarned test-exclusive rewards can be claimed after official launch using the **same account that participated in the test**. Instructions and timing will follow in launch announcements. Keep the Level Infinite account and original invitation email. We have not inspected individual quest completion or delivery status.\n\nThe test and all its in-game events ended November 16, 2026 at 02:30 UTC, and login became unavailable. On December 2 it is too late to join that test to finish the 5/10-day tasks. The notice schedules deletion 30 days after the test ends with no progress carryover. This is separate from claiming earned exclusive rewards after release and does not establish completed deletion on December 2.\n\n## Pre-registration, access and redeem codes are separate\n\nThe [historical FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct) does not guarantee test access for pre-registering and forbids transferring or trading access. A namecard offer is not a beta invitation; a TestFlight installation redemption prompt is not a general in-game gift code. Creator campaigns have separate eligibility and tasks; their prizes are not rewards for everyone who pre-registers.\n\nRead [access status](/en/roco/guides/cbt-registration-guide), the [release timeline](/en/roco/guides/roco-kingdom-release-date-guide) or [cross-platform account scope](/en/roco/guides/roco-kingdom-crossplay-guide). Checked December 2, 2026 against public site reward copy and official EN/JA notices. No account login, claim or personal eligibility check was performed.",
+    "contentJa": "## 事前登録とテスト特典は別です\n\n[国際版公式サイト](https://rocokingdom.com/)のPRE-REGISTRATION REWARDは「DROWSIQUACK」NAMECARDです。一般向け説明には、公式サイトで事前登録し、Open Beta開始時にゲームをダウンロードすると専用名刺を取得できる旨が記載されています。正式日本語名の未確認部分は英語表記を残し、ジニ配布・通貨セット・交換コードには読み替えません。これは汎用の特典説明であり、個人の登録成功・受領の証拠ではありません。開始時期、地域・機種条件、配布方法は公式の続報をご確認ください。\n\nクワックテスト中に獲得した限定特典は別の枠で、[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)が根拠です。「今登録すれば全部受け取れる」とまとめません。\n\n## テスト限定特典の累計ログイン条件\n\n遅れて参加資格を得た方のため、終了告知では次のように緩和しています。\n\n- クエスト1：累計10日から**5日**へ。\n- クエスト2：累計20日から**10日**へ。\n\n正式配信後に報酬を配布するため、テスト内イベント画面の条件表示は変更しないと説明しています。修正後の条件を満たせば配布時の対象になります。連続ログインではなく累計日数です。終了告知には特典の全名称・数量はなく、本ページでも補作しません。\n\n## いつ、どのアカウントで受け取る？\n\n獲得済み限定特典は正式リリース後、**テスト参加時と同じアカウント**で受け取ります。方法と時期は正式配信に関する今後の告知で案内されます。Level Infiniteアカウントと招待メールを保管してください。個人の達成・受領状況は本ページでは確認していません。\n\nテストとそのゲーム内イベントは2026年11月16日11:30（日本時間）に終了しました。12月2日に参加して5日・10日課題を追加達成することはできません。終了30日後のデータ削除と以降の版への進行引継ぎ不可は、獲得済み特典の将来受取とは別です。12月2日に削除済みとは断定しません。\n\n## 登録・当選・交換コードを分ける\n\n[過去のFAQ](https://rocokingdom.com/ja/news/detail/?id=znurhprswirr9pk38ca86uct)は登録による当選を保証せず、資格の譲渡・売買を禁じています。事前登録名刺は招待状ではありません。TestFlightのインストール用コードもゲーム内共通ギフトコードではありません。クリエイター企画には個別の審査や課題があり、賞金・アイテムを全登録者への配布としません。\n\n[参加状況](/ja/roco/guides/cbt-registration-guide)、[日程](/ja/roco/guides/roco-kingdom-release-date-guide)、[機種とアカウント](/ja/roco/guides/roco-kingdom-crossplay-guide)を参照できます。2026年12月2日に公式サイト汎用説明と英日告知を確認。ログイン・受取・個人資格の検証は行っていません。",
+    "serpTitle": {
+      "en": "Global Rewards: Pre-registration Namecard and Test Eligibility",
+      "ja": "国際版特典の条件：事前登録名刺とテストの5日・10日",
+      "zh": "国际服奖励怎么领？预约名片、测试资格与5／10天条件"
+    },
+    "summaryEn": "Checked December 2: the site advertises a Drowsiquack pre-registration namecard. Separate test-exclusive login requirements were reduced to 5/10 days, with earned rewards claimed after launch using the test account. The test ended November 16; tasks cannot be completed now.",
+    "summaryJa": "12月2日確認。公式サイトの事前登録名刺と、累計ログイン5日・10日に緩和されたテスト限定特典は別です。獲得済み特典は正式配信後に参加アカウントで受け取り、11月16日終了のテスト課題を今から達成することはできません。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Version Guide",
+    "categoryZh": "版本攻略",
     "quickFacts": {
-      "zh": [
-        "预约开放状态、奖励、资格、删档、语言和付费规则仍待独立核实。已撤回旧攻略中的确定表述，不据此宣称奖励不存在或测试取消。"
-      ],
       "en": [
-        "Signup availability, rewards, access, wipes, languages and payment rules still need independent verification. Earlier definite claims are withdrawn; this is not proof that rewards do not exist or that a test is cancelled."
+        "Checked December 2: the site advertises a Drowsiquack pre-registration namecard. Separate test-exclusive login requirements were reduced to 5/10 days, with earned rewards claimed after launch using the test account. The test ended November 16; tasks cannot be completed now."
       ],
       "ja": [
-        "応募状況、報酬、資格、データ削除、言語、支払いルールは独立した確認待ちです。旧断定を撤回しましたが、報酬の不存在や中止を証明するものではありません。"
+        "12月2日確認。公式サイトの事前登録名刺と、累計ログイン5日・10日に緩和されたテスト限定特典は別です。獲得済み特典は正式配信後に参加アカウントで受け取り、11月16日終了のテスト課題を今から達成することはできません。"
+      ],
+      "zh": [
+        "12月2日核对：官网预约奖励为Drowsiquack名片；测试限定奖励的累计登录条件已下调至5／10天，须正式上线后用原测试账号领取。测试11月16日已结束，不能现在补做；两类奖励不是同一任务。"
       ]
     },
-    "serpTitle": {
-      "zh": "国际服预约奖励与资格规则核验清单",
-      "en": "Global Pre-registration Rewards and Eligibility Checklist",
-      "ja": "国際版の事前登録報酬と資格・確認チェックリスト"
+    "contentReview": {
+      "scope": "editorial_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "预约开放状态、奖励、资格、删档、语言和付费规则仍待独立核实。已撤回旧攻略中的确定表述，不据此宣称奖励不存在或测试取消。",
-      "en": "Signup availability, rewards, access, wipes, languages and payment rules still need independent verification. Earlier definite claims are withdrawn; this is not proof that rewards do not exist or that a test is cancelled.",
-      "ja": "応募状況、報酬、資格、データ削除、言語、支払いルールは独立した確認待ちです。旧断定を撤回しましたが、報酬の不存在や中止を証明するものではありません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "国際版の事前登録報酬と資格・確認チェックリスト",
-    "summaryJa": "応募状況、報酬、資格、データ削除、言語、支払いルールは独立した確認待ちです。旧断定を撤回しましたが、報酬の不存在や中止を証明するものではありません。",
-    "contentJa": "## 登録と資格は別の問題\n\n- 活動の対象地域、期間、参加条件、報酬、受取先を個別に確認してください。他地域の特典を国際版へ移して判断しないでください。\n- アンケート、招待、選考が必要か実際の規約で確認します。本站の旧ガイド同士の重複記述は独立した根拠ではありません。\n- 進行削除と報酬引継ぎ、字幕と音声、支払いと返金を別々に確認します。一般的なテスト慣習では個別ルールを証明できません。\n\n## 受取・情報送信の前に\n\n活動の原出典と条件を保存してください。未確認の報酬を根拠に支払いや機微情報の送信をしないでください。"
+      "en": "Checked December 2: the site advertises a Drowsiquack pre-registration namecard. Separate test-exclusive login requirements were reduced to 5/10 days, with earned rewards claimed after launch using the test account. The test ended November 16; tasks cannot be completed now.",
+      "ja": "12月2日確認。公式サイトの事前登録名刺と、累計ログイン5日・10日に緩和されたテスト限定特典は別です。獲得済み特典は正式配信後に参加アカウントで受け取り、11月16日終了のテスト課題を今から達成することはできません。",
+      "zh": "12月2日核对：官网预约奖励为Drowsiquack名片；测试限定奖励的累计登录条件已下调至5／10天，须正式上线后用原测试账号领取。测试11月16日已结束，不能现在补做；两类奖励不是同一任务。"
+    }
   },
   {
     "id": "is-roco-kingdom-free-to-play",
-    "title": "国际服商业模式核验：免费、付费与公平性",
-    "titleEn": "Global Monetization Verification: Free Access, Payments and Fairness",
-    "category": "starter",
-    "categoryZh": "新手攻略",
-    "categoryEn": "Starter",
-    "summary": "旧“确认免费”“无付费优势”“精灵全部免费获取”和测试无内购的结论缺乏本批可独立复核的依据，暂予撤回。未知不等于收费或存在付费优势。",
-    "summaryEn": "The earlier confirmed-free, no-paid-advantage, all-creatures-free and no-beta-purchases conclusions lack independently reproducible support in this review and are withdrawn. Unknown does not mean paid access or pay-to-win.",
-    "content": "## 商业模式需要拆开核验\n\n- 分别确认下载价格、游玩门槛、平台订阅、内购种类、抽取机制与精灵获取方式，不能用一个“免费”概括。\n- 核对声明适用的是测试还是正式版、国服还是国际服；测试不开付费也不能证明正式版无内购。\n- 公平性需要明确竞技模式、付费道具效果与获取途径；没有证据时不承诺“无 Pay-to-Win”。\n\n## 做消费决定前\n\n以适用地区的价格、协议和退款规则为准，不用未经核实的商业承诺估算长期成本。",
-    "contentEn": "## Verify separate parts of the business model\n\n- Check download price, access requirements, platform subscriptions, purchase categories, random acquisition and creature unlock methods independently. A single “free” label cannot cover them all.\n- Identify whether a statement covers a beta or release, CN or global. A test without payments would not establish a release without purchases.\n- Fairness claims need a defined competitive mode, item effects and acquisition methods. Do not promise no pay-to-win without evidence.\n\n## Before making spending decisions\n\nUse the prices, terms and refund rules for the applicable region. Unverified commercial promises are not a reliable long-term cost estimate.",
+    "faq": [
+      {
+        "answer": "No. The official introduction describes free-to-play; the FAQ confirms no purchases and a free Season Roco Pass only in that test. Final items, pricing, passes and platform services need their own terms. That test is closed.",
+        "answerJa": "そうは判断できません。公式は基本無料を掲げ、FAQの購入不可・パス無料は当該テストの条件です。正式版商品・価格・パス・機種サービスは続報が必要で、終了済みテストの手順では今受け取れません。",
+        "answerZh": "不能这样推导。官方称基本游玩免费，测试FAQ仅确认该轮无内购及Season Roco Pass免费。正式版商品、价格、季票和平台服务须看各自后续规则；测试已结束，现在不能按旧流程领取。",
+        "question": "Does the free test pass mean all launch passes and items are free?",
+        "questionJa": "テストパスが無料なら正式版パスや全アイテムも無料ですか？",
+        "questionZh": "测试季票免费，是否代表正式版季票和所有道具也免费？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这些信息已经官方核实了吗？",
-        "question": "Is this officially verified information?",
-        "questionJa": "公式確認済みの情報ですか？",
-        "answerZh": "不是。本页是编辑纠错与核验清单，缺乏独立依据的确定断言已撤回；不代表测试取消，也不能作为报名、付款或下载依据。",
-        "answer": "No. This is an editorial correction and verification checklist. Definite claims lacking independent support are withdrawn. It is not a cancellation notice or a basis for signup, payment or downloading.",
-        "answerJa": "いいえ。編集訂正と確認リストです。独立した根拠のない断定を撤回しました。中止告知でも、応募・支払い・DLの根拠でもありません。"
-      }
-    ],
+    "title": "国际服免费吗？基本免费、测试季票与付费范围",
+    "content": "## 官方如何描述免费模式？\n\n[日文全球介绍](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)明确写「基本プレイ無料」，即基本游玩免费。英文和日文介绍均宣传不依赖Pay-to-Win的PvP设计，强调属性相性、队伍组合与策略。这里引用官方产品定位，不把它扩大成所有道具、外观、平台订阅和未来内容都免费，也不当作本站已实测付费平衡的结论。\n\n## 已结束测试：无内购，季票免费\n\n[官方测试FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct)第15问说明Quack Quack Test不开放内购；第23问说明Season Roco Pass向该测试玩家免费提供。第24问补充：为Season Roco Pass选定Jini后，不能更换。\n\n这三条适用于已结束的这一轮测试。它们不证明正式版季票免费、没有内购、付费商品没有差异，也不保证过去的精灵选择会保留到正式版。FAQ中的“所有玩家”应读作该轮测试玩家，不是所有预约者都能立即拿到季票。\n\n## 正式版还缺哪些具体规则？\n\n本次取得的国际服来源未给出完整商品清单、售价、抽取概率、付费货币、退款流程或跨商店购买继承细则。本页不提供首充建议、价格换算、抽取预算或所谓必买礼包。国服价格、旧编辑设想和测试免费条件都不能直接替代国际服正式规则。\n\n若后续官方公布付费内容，应逐项确认适用地区与平台、商品效果和免费获取途径、重复购买限制、季票周期、跨端权益及适用协议；当前不能只看“基本免费”就推算长期成本。平台商店的产品页、愿望单或预注册入口也不等于已经开服。\n\n## 现在能体验免费测试或领取季票吗？\n\n不能按旧测试流程加入。[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)确认2026年11月16日02:30 UTC（北京10:30、东京11:30）关服，测试活动同时结束。12月2日核对的官方新闻未给出新增正式发售日期。历史测试数据不继承到未来版本，公告安排结束30天后删除；本页不声称12月2日已完成删除。\n\n官网预约名片与已达标测试奖励另见[奖励说明](/zh/roco/guides/pre-registration-rewards-faq)，不要和测试季票的免费条件合成现在可领取的礼包。另可看[发售时间线](/zh/roco/guides/roco-kingdom-release-date-guide)、[平台与商店](/zh/roco/guides/platforms-and-download-guide)、[跨平台账号边界](/zh/roco/guides/roco-kingdom-crossplay-guide)。2026年12月2日核对官方英日介绍、FAQ和结束公告；未进行付费、领取或客户端测试。",
+    "summary": "12月2日核对：官方日文介绍称基本游玩免费，英日介绍宣传不依赖Pay-to-Win的战斗设计；已结束测试无内购，Season Roco Pass免费提供。这些不等于正式版所有道具或平台服务免费。",
+    "titleEn": "Is Roco Kingdom Free? Global Pricing, Test Pass and Paid Systems",
+    "titleJa": "国際版は無料？基本プレイ・テストパス・課金の範囲",
+    "category": "starter",
+    "contentEn": "## What does free-to-play mean in the official introduction?\n\nThe [Japanese global introduction](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63) explicitly says “基本プレイ無料” (free-to-play). Both EN and JA introductions describe PvP without pay-to-win mechanics, emphasizing class matchups, team combinations and strategy. These are official positioning and design statements, not proof that all items, cosmetics, platform subscriptions or future content are free, or an independent monetization-balance test.\n\n## The concluded test: no purchases and a free pass\n\nThe [official test FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct) Q15 says in-game purchases were unavailable in the Quack Quack Test. Q23 provides the Season Roco Pass to all players in that test at no cost. Q24 says the Jini selected for that pass cannot be changed.\n\nThese apply to that concluded test. They do not confirm a free launch pass, no future purchases, identical paid entitlements, or carryover of the selected Jini. “All players” here means test participants, not every person pre-registering now.\n\n## Which final rules remain unconfirmed?\n\nThe checked global sources do not supply a complete item catalog, prices, draw odds, paid currency, refund workflow or cross-store entitlement-transfer rules. CN prices, historical editorial proposals and free test conditions cannot establish final global terms. No spending plan, price conversion, draw budget or must-buy bundle is supplied here.\n\nWhen official commercial rules arrive, check region/platform, item effects and free acquisition paths, repeat-purchase limits, pass periods, cross-device entitlements and applicable terms separately. A free-to-play label alone cannot establish long-term cost. A store listing, wishlist or pre-registration entry does not establish live service availability either.\n\n## Can I join the free test or claim its pass now?\n\nThe old test is closed. The [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) ended service and all test events November 16, 2026 at 02:30 UTC. The official news retrieved December 2 supplied no new release date. Test progress does not carry over, with deletion scheduled 30 days after the end; this does not establish completed deletion on December 2.\n\nThe [pre-registration namecard and earned test rewards](/en/roco/guides/pre-registration-rewards-faq) have separate conditions; do not combine them with a free test pass into a currently claimable package. See [timing](/en/roco/guides/roco-kingdom-release-date-guide), [platforms](/en/roco/guides/platforms-and-download-guide) and [account scope](/en/roco/guides/roco-kingdom-crossplay-guide). Checked December 2, 2026 against official EN/JA introductions, FAQ and conclusion notice. No payment, claim or client test was performed.",
+    "contentJa": "## 公式の「基本プレイ無料」について\n\n[日本語のグローバル紹介](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)は基本プレイ無料と説明しています。英日紹介はPay-to-Winに頼らないPvP設計を掲げ、属性相性、ジニの組合せ、戦術を重視しています。これは公式の紹介・設計方針であり、全アイテム・外見・プラットフォームの定額サービス・将来コンテンツが無料、あるいは当サイトが課金バランスを実測済みという意味ではありません。\n\n## 終了したテスト：購入不可・パス無料\n\n[公式テストFAQ](https://rocokingdom.com/ja/news/detail/?id=znurhprswirr9pk38ca86uct)はテスト内購入を利用できず、シーズンのRoco Passをテスト参加者へ無料提供すると説明しています。パスでジニを選んだ後は変更できません。英語FAQでは第15・23・24問が該当します。\n\nこれらは終了済みクワックテストの条件です。正式版パスの無料、購入システムの不存在、有料権利の同一性、選択ジニの正式版への引継ぎまでは保証しません。「全プレイヤー」はこのテストの参加者であり、今登録すれば誰でもパスを受け取れるという意味ではありません。\n\n## 正式版で個別に確認すること\n\n今回確認した国際版資料には、全商品・価格・抽選確率・有料通貨・返金手順・ストア間購入移行の詳細はありません。中国版の価格、過去の編集提案、無料テスト条件で正式版規則を補いません。購入推奨、価格換算、抽選予算や必須パックは掲載しません。\n\n続報では地域と機種、効果と無料入手経路、購入回数、パス期間、機種間の権利と適用規約を個別に確認します。基本無料だけで継続費用を決めつけず、ストア掲載やウィッシュリストをサービス開始とも読み替えません。\n\n## 今からテストや無料パスを利用できますか？\n\n[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)により2026年11月16日11:30（日本時間）にテストとイベントは終了しました。12月2日に取得した公式ニュースでは新たな正式配信日の発表は確認できません。テスト進行は以降の版へ引継ぎ不可で、終了30日後に削除予定です。12月2日に削除済みとは断定しません。\n\n[事前登録名刺・獲得済みテスト特典](/ja/roco/guides/pre-registration-rewards-faq)は別条件です。無料テストパスと合わせて今受領可能なセットとはしません。[日程](/ja/roco/guides/roco-kingdom-release-date-guide)、[機種](/ja/roco/guides/platforms-and-download-guide)、[アカウントの範囲](/ja/roco/guides/roco-kingdom-crossplay-guide)もご覧ください。2026年12月2日に公式英日紹介・FAQ・終了告知を確認。購入・受領・クライアント実測は行っていません。",
+    "serpTitle": {
+      "en": "Is Roco Kingdom Free? Global Pricing, Test Pass and Paid Systems",
+      "ja": "国際版は無料？基本プレイ・テストパス・課金の範囲",
+      "zh": "国际服免费吗？基本免费、测试季票与付费范围"
+    },
+    "summaryEn": "Checked December 2: the Japanese introduction describes free-to-play, and official EN/JA copy describes combat without pay-to-win mechanics. The concluded test had no purchases and a free Season Roco Pass; final items and platform services need separate rules.",
+    "summaryJa": "12月2日確認。公式日本語紹介は基本プレイ無料、英日紹介はPay-to-Winに頼らない設計を掲げています。終了済みテストは購入不可・シーズンパス無料でしたが、正式版の全アイテムや機種サービス無料を意味しません。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Starter",
+    "categoryZh": "新手攻略",
     "quickFacts": {
-      "zh": [
-        "旧“确认免费”“无付费优势”“精灵全部免费获取”和测试无内购的结论缺乏本批可独立复核的依据，暂予撤回。未知不等于收费或存在付费优势。"
-      ],
       "en": [
-        "The earlier confirmed-free, no-paid-advantage, all-creatures-free and no-beta-purchases conclusions lack independently reproducible support in this review and are withdrawn. Unknown does not mean paid access or pay-to-win."
+        "Checked December 2: the Japanese introduction describes free-to-play, and official EN/JA copy describes combat without pay-to-win mechanics. The concluded test had no purchases and a free Season Roco Pass; final items and platform services need separate rules."
       ],
       "ja": [
-        "旧「無料確認済み」「有料優位なし」「全精霊を無料入手」「テスト課金なし」は本確認で独立して再検証できる根拠がなく撤回しました。未確認は有料や課金優位を意味しません。"
+        "12月2日確認。公式日本語紹介は基本プレイ無料、英日紹介はPay-to-Winに頼らない設計を掲げています。終了済みテストは購入不可・シーズンパス無料でしたが、正式版の全アイテムや機種サービス無料を意味しません。"
+      ],
+      "zh": [
+        "12月2日核对：官方日文介绍称基本游玩免费，英日介绍宣传不依赖Pay-to-Win的战斗设计；已结束测试无内购，Season Roco Pass免费提供。这些不等于正式版所有道具或平台服务免费。"
       ]
     },
-    "serpTitle": {
-      "zh": "国际服商业模式核验：免费、付费与公平性",
-      "en": "Global Monetization Verification: Free Access, Payments and Fairness",
-      "ja": "国際版の商業モデル確認：無料・課金・公平性"
+    "contentReview": {
+      "scope": "editorial_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "旧“确认免费”“无付费优势”“精灵全部免费获取”和测试无内购的结论缺乏本批可独立复核的依据，暂予撤回。未知不等于收费或存在付费优势。",
-      "en": "The earlier confirmed-free, no-paid-advantage, all-creatures-free and no-beta-purchases conclusions lack independently reproducible support in this review and are withdrawn. Unknown does not mean paid access or pay-to-win.",
-      "ja": "旧「無料確認済み」「有料優位なし」「全精霊を無料入手」「テスト課金なし」は本確認で独立して再検証できる根拠がなく撤回しました。未確認は有料や課金優位を意味しません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "国際版の商業モデル確認：無料・課金・公平性",
-    "summaryJa": "旧「無料確認済み」「有料優位なし」「全精霊を無料入手」「テスト課金なし」は本確認で独立して再検証できる根拠がなく撤回しました。未確認は有料や課金優位を意味しません。",
-    "contentJa": "## 商業モデルを分けて確認\n\n- DL価格、参加条件、機種別の定額契約、内課金の種類、抽選、精霊の入手方法を個別に確認します。「無料」の一語だけでは説明できません。\n- 発言の対象がテストか正式版か、中国版か国際版かを確認します。仮にテストで課金がなくても正式版の課金を否定する証拠にはなりません。\n- 公平性の判断には対戦モード、課金アイテムの効果、入手方法が必要です。根拠なくPay-to-Winなしと約束しないでください。\n\n## 購入を決める前に\n\n対象地域の価格、契約、返金条件を確認します。未確認の商業上の約束から長期費用を見積もらないでください。"
+      "en": "Checked December 2: the Japanese introduction describes free-to-play, and official EN/JA copy describes combat without pay-to-win mechanics. The concluded test had no purchases and a free Season Roco Pass; final items and platform services need separate rules.",
+      "ja": "12月2日確認。公式日本語紹介は基本プレイ無料、英日紹介はPay-to-Winに頼らない設計を掲げています。終了済みテストは購入不可・シーズンパス無料でしたが、正式版の全アイテムや機種サービス無料を意味しません。",
+      "zh": "12月2日核对：官方日文介绍称基本游玩免费，英日介绍宣传不依赖Pay-to-Win的战斗设计；已结束测试无内购，Season Roco Pass免费提供。这些不等于正式版所有道具或平台服务免费。"
+    }
   },
   {
     "id": "roco-kingdom-release-date-guide",
-    "title": "国际服测试与发售日信息核验清单",
-    "titleEn": "Global Test and Release Date Verification Checklist",
-    "category": "version",
-    "categoryZh": "版本攻略",
-    "categoryEn": "Version Guide",
-    "summary": "旧测试时间、报名窗口、资格日期和正式版平台承诺已撤回。本文暂不提供已确认的日程，也不把证据不足写成“官方尚未公布”。",
-    "summaryEn": "Old test timing, signup windows, eligibility dates and release-platform promises are withdrawn. This page provides no confirmed schedule and does not equate missing evidence with an official statement that nothing has been announced.",
-    "content": "## 一条日程至少核对什么\n\n- 记录原公告、游戏身份、地区、版本或测试批次、日期、时间和时区；只有日期没有时区时，不自行补成 UTC。\n- 区分公告日、报名日、资格查询、预下载、开测和正式发售。编辑更新时间不能替代任何游戏日程。\n- 旧 Steam 引用对应其他游戏，不能证明这些日期；反复引用本站旧文章也不能补足证据。\n\n## 如何订立个人计划\n\n获得可复核日程前不要据此安排休假、消费或下载。国际服时间不应从国服进度或同类游戏经验推算。",
-    "contentEn": "## What a schedule needs\n\n- Record the original notice, game identity, region, version or test batch, date, time and time zone. Do not invent UTC when a source supplies only a date.\n- Separate announcement, signup, eligibility results, preload, test start and release dates. An editorial update is none of those milestones.\n- The old Steam citation identifies another game and cannot establish these dates. Repeated links to our older articles do not fill the evidence gap.\n\n## Planning your own time\n\nDo not use this page to book leave, spend or download before obtaining a verifiable schedule. CN progress and genre conventions cannot predict global dates.",
+    "faq": [
+      {
+        "answer": "No. October 27, 2026 at 04:30 UTC began the Quack Quack Test, which ended November 16 at 02:30 UTC. Steam still said Coming soon on December 1; the checked sources do not confirm a launch date.",
+        "answerJa": "いいえ。2026年10月27日13:30（日本時間）はクワックテストの開始日時で、11月16日11:30に終了しました。12月1日のSteamはComing soonで、確認した資料に正式配信日はありません。",
+        "answerZh": "不是。2026年10月27日04:30 UTC是Quack Quack Test开始时间，该测试于11月16日02:30 UTC结束。12月1日Steam仍显示Coming soon，正式发行日期尚未由本次核对来源确认。",
+        "question": "Is October 27 the global release date?",
+        "questionJa": "10月27日は国際版の正式配信日ですか？",
+        "questionZh": "10月27日是国际服正式上线日吗？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这些信息已经官方核实了吗？",
-        "question": "Is this officially verified information?",
-        "questionJa": "公式確認済みの情報ですか？",
-        "answerZh": "不是。本页是编辑纠错与核验清单，缺乏独立依据的确定断言已撤回；不代表测试取消，也不能作为报名、付款或下载依据。",
-        "answer": "No. This is an editorial correction and verification checklist. Definite claims lacking independent support are withdrawn. It is not a cancellation notice or a basis for signup, payment or downloading.",
-        "answerJa": "いいえ。編集訂正と確認リストです。独立した根拠のない断定を撤回しました。中止告知でも、応募・支払い・DLの根拠でもありません。"
-      }
-    ],
+    "title": "国际服测试时间与发售状态：11月16日测试结束",
+    "content": "## 已确认的测试时间线\n\n- [开始公告](https://rocokingdom.com/news/detail/?id=snl4lsbqxsohduk3n4z8t170)：2026年10月27日04:30（UTC+0），即北京时间12:30、东京时间13:30。\n- [结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)：2026年11月16日02:30（UTC+0），即北京时间10:30、东京时间11:30。服务器关闭后不能登录。\n\n最初开始公告的结束时间写着待公布，后出的结束公告已经补齐。12月1日阅读旧开始公告时，应同时看结束公告，不能继续写成测试进行中。\n\n## 国际服什么时候正式上线？\n\n截至2026年12月1日核对，[Steam正确页面（4821880）](https://store.steampowered.com/app/4821880/Roco_Kingdom/)显示 Coming soon，[PlayStation商店](https://store.playstation.com/en-us/concept/10020216)显示 Release date to be determined；[全球发行公告](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)也把具体发行日期留待后续公布。因此本页不提供已经确认的全球公测或正式发售日，也不把国服上线时间当作国际服时间。\n\n## 删档、进度与测试奖励\n\n测试为删档测试，进度不继承。[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)说明游戏数据在测试结束30天后删除；12月1日尚不能据此声称删除已完成。测试限定奖励会在正式上线后领取，要求使用参与该测试的同一账号，具体领取细节后续公布。达成条件已从累计10/20天调整为5/10天；这是已结束测试的条件调整，并非当前可补做任务。\n\n## 下一轮测试与来源\n\n本次取得的官网公告列表未提供下一轮日期。查看[报名与资格说明](/zh/roco/guides/cbt-registration-guide)和[平台入口](/zh/roco/guides/platforms-and-download-guide)。核验日期：2026年12月1日；依据官方英日公告及所链接商店，未进行客户端实测。",
+    "summary": "12月1日核验：Quack Quack Test于10月27日开始、11月16日结束。Steam仍为Coming soon，PlayStation发售日期待定；测试日期不能当作正式上线日。",
+    "titleEn": "Global Test Timeline and Release Status: CBT Ended November 16",
+    "titleJa": "国際版の日程と配信状況：CBTは11月16日終了",
+    "category": "version",
+    "contentEn": "## Confirmed test timeline\n\n- [Launch notice](https://rocokingdom.com/news/detail/?id=snl4lsbqxsohduk3n4z8t170): October 27, 2026 at 04:30 UTC, or 12:30 in China and 13:30 in Japan.\n- [Conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1): November 16, 2026 at 02:30 UTC, or 10:30 in China and 11:30 in Japan. Login ends with server closure.\n\nThe original launch notice left the ending unannounced. The later conclusion notice supplies it. Read both together; this test is no longer ongoing on December 1.\n\n## When is the global release?\n\nOn December 1, 2026, the [correct Steam listing, App 4821880](https://store.steampowered.com/app/4821880/Roco_Kingdom/) said Coming soon, and [PlayStation](https://store.playstation.com/en-us/concept/10020216) said Release date to be determined. The [global announcement](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63) likewise deferred the specific release date. No confirmed global launch day is asserted here, and China's launch date does not establish the international schedule.\n\n## Wipe, progress and earned rewards\n\nTest progress does not carry over. The [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) schedules data deletion 30 days after the test ends; it does not establish that deletion was already complete on December 1. Earned test-exclusive rewards can be claimed after official launch with the same test account, with further claim instructions to follow. Login requirements were reduced from 10/20 cumulative days to 5/10 days. This adjustment belongs to the concluded test, not a current opportunity to complete those quests.\n\n## Future tests and sources\n\nThe retrieved official news list supplies no date for the next test. Read [signup and access](/en/roco/guides/cbt-registration-guide) and [platform information](/en/roco/guides/platforms-and-download-guide). Checked December 1, 2026 against official English/Japanese notices and linked stores; no client testing was performed.",
+    "contentJa": "## 確認したテスト日程\n\n- [開始告知](https://rocokingdom.com/ja/news/detail/?id=snl4lsbqxsohduk3n4z8t170)：2026年10月27日04:30（UTC+0）、日本時間13:30。\n- [終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)：2026年11月16日02:30（UTC+0）、日本時間11:30。停止後はログインできません。\n\n開始時の告知は終了日未定でしたが、後の終了告知で日時が確定しています。12月1日現在の説明に、古い「終了未定」だけを使うことはできません。\n\n## 国際版の正式配信はいつですか？\n\n2026年12月1日に[Steamの正しいページ（App 4821880）](https://store.steampowered.com/app/4821880/Roco_Kingdom/)はComing soon、[PlayStation](https://store.playstation.com/en-us/concept/10020216)はRelease date to be determinedと表示していました。[グローバル展開告知](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)でも正式開始日は後日発表です。国際版の確定配信日としてテスト日や中国版の日付を掲載しません。\n\n## データと限定特典\n\n進行データは次の版へ引き継がれません。[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)では終了30日後にデータを削除するとしており、12月1日に削除済みとは断定しません。獲得済み限定特典は正式リリース後に、テストに参加した同じアカウントで受け取ります。受取方法・時期は続報待ちです。累計ログイン条件は10日・20日から5日・10日に緩和されましたが、終了済みテストの調整であり、今から達成できる課題ではありません。\n\n## 次回テスト\n\n取得した公式ニュース一覧には次回の日程がありません。[応募・資格](/ja/roco/guides/cbt-registration-guide)と[機種情報](/ja/roco/guides/platforms-and-download-guide)をご確認ください。英語・日本語の公式告知と商店を2026年12月1日に確認しました。クライアント実測は行っていません。",
+    "serpTitle": {
+      "en": "Global Test Timeline and Release Status: CBT Ended November 16",
+      "ja": "国際版の日程と配信状況：CBTは11月16日終了",
+      "zh": "国际服测试时间与发售状态：11月16日测试结束"
+    },
+    "summaryEn": "Verified December 1: the Quack Quack Test ran from October 27 to November 16. Steam still says Coming soon and PlayStation has no determined release date. Test dates are not the global launch date.",
+    "summaryJa": "12月1日確認：クワックテストは10月27日開始、11月16日終了。SteamはComing soon、PlayStationは発売日未定です。テストの日程と正式配信日は別です。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Version Guide",
+    "categoryZh": "版本攻略",
     "quickFacts": {
-      "zh": [
-        "旧测试时间、报名窗口、资格日期和正式版平台承诺已撤回。本文暂不提供已确认的日程，也不把证据不足写成“官方尚未公布”。"
-      ],
       "en": [
-        "Old test timing, signup windows, eligibility dates and release-platform promises are withdrawn. This page provides no confirmed schedule and does not equate missing evidence with an official statement that nothing has been announced."
+        "Verified December 1: the Quack Quack Test ran from October 27 to November 16. Steam still says Coming soon and PlayStation has no determined release date. Test dates are not the global launch date."
       ],
       "ja": [
-        "旧テスト開始、応募期間、資格照会日、正式版の対応機種の約束を撤回しました。確認済み日程は掲載せず、根拠不足を「公式未発表」とも断定しません。"
+        "12月1日確認：クワックテストは10月27日開始、11月16日終了。SteamはComing soon、PlayStationは発売日未定です。テストの日程と正式配信日は別です。"
+      ],
+      "zh": [
+        "12月1日核验：Quack Quack Test于10月27日开始、11月16日结束。Steam仍为Coming soon，PlayStation发售日期待定；测试日期不能当作正式上线日。"
       ]
     },
-    "serpTitle": {
-      "zh": "国际服测试与发售日信息核验清单",
-      "en": "Global Test and Release Date Verification Checklist",
-      "ja": "国際版テスト・発売日の確認チェックリスト"
+    "contentReview": {
+      "scope": "editorial_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "旧测试时间、报名窗口、资格日期和正式版平台承诺已撤回。本文暂不提供已确认的日程，也不把证据不足写成“官方尚未公布”。",
-      "en": "Old test timing, signup windows, eligibility dates and release-platform promises are withdrawn. This page provides no confirmed schedule and does not equate missing evidence with an official statement that nothing has been announced.",
-      "ja": "旧テスト開始、応募期間、資格照会日、正式版の対応機種の約束を撤回しました。確認済み日程は掲載せず、根拠不足を「公式未発表」とも断定しません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "国際版テスト・発売日の確認チェックリスト",
-    "summaryJa": "旧テスト開始、応募期間、資格照会日、正式版の対応機種の約束を撤回しました。確認済み日程は掲載せず、根拠不足を「公式未発表」とも断定しません。",
-    "contentJa": "## 日程に必要な確認項目\n\n- 元告知、ゲーム名、地域、版またはテスト回、日付、時刻、時差を記録します。日付しかない出典にUTCを補わないでください。\n- 告知日、応募日、資格照会、事前DL、テスト開始、正式発売を区別します。編集更新日はどのゲーム日程の代わりにもなりません。\n- 旧Steam引用は別のゲームを示し、日程の根拠になりません。本站の旧記事を繰り返し引用しても不足した根拠は埋まりません。\n\n## 個人の予定を立てる前に\n\n再確認できる日程を得るまで、休暇、購入、DLの計画に使わないでください。中国版の進行や同ジャンルの慣習から国際版の日程を推算しないでください。"
+      "en": "Verified December 1: the Quack Quack Test ran from October 27 to November 16. Steam still says Coming soon and PlayStation has no determined release date. Test dates are not the global launch date.",
+      "ja": "12月1日確認：クワックテストは10月27日開始、11月16日終了。SteamはComing soon、PlayStationは発売日未定です。テストの日程と正式配信日は別です。",
+      "zh": "12月1日核验：Quack Quack Test于10月27日开始、11月16日结束。Steam仍为Coming soon，PlayStation发售日期待定；测试日期不能当作正式上线日。"
+    }
   },
   {
     "id": "roco-kingdom-vs-pokemon",
-    "title": "Roco Kingdom 与宝可梦：对比前的信息核验清单",
-    "titleEn": "Roco Kingdom and Pokemon: Verify Before Comparing",
-    "category": "gameplay",
-    "categoryZh": "玩法攻略",
-    "categoryEn": "Gameplay",
-    "summary": "旧文将未经独立核实的国际服功能、免费承诺、精灵数量与测试日期作为对比前提，本批撤回这些结论。此页提供比较方法，不是新的产品评测。",
-    "summaryEn": "The old comparison relied on unverified global features, free-access promises, roster counts and test dates. Those conclusions are withdrawn. This page is a comparison method, not a new product review.",
-    "content": "## 如何做可复核的对比\n\n- 指定两款作品的具体版本、地区和平台，不把一个系列的全部作品当作单一产品。\n- 分别比较价格、单人或联机、战斗、收集和账号进度；每一格附适用范围和来源，没有依据就写待核实。\n- 宣传片、媒体试玩和正式客户端证据分层，不把体验片段推广为所有版本的功能承诺。\n\n## 如何做选择\n\n先列自己的预算、设备和游玩方式，再核对双方已确认条件。不要依据旧“免费参加测试”或跨平台承诺决定消费。",
-    "contentEn": "## Building a reproducible comparison\n\n- Identify the exact edition, region and platform on each side. A whole franchise is not a single product with one feature set.\n- Compare pricing, solo or multiplayer access, battles, collection and account progress separately. Give each cell a source and scope; mark unsupported cells unverified.\n- Keep trailers, press hands-ons and release-client evidence distinct. A short demonstration does not promise the same features in every version.\n\n## Making a choice\n\nList your budget, device and preferred play style, then verify both products against those needs. Do not spend based on the old free-beta or cross-platform promises.",
+    "faq": [
+      {
+        "answer": "A franchise does not have one rule set. This page covers global Roco and the Scarlet/Violet base games: Roco’s test is closed and release timing awaits announcement; Scarlet/Violet has released-product information and an explicit up-to-four-player description. Check device, region and mode rather than inferring rules or quality from similar themes.",
+        "answerJa": "シリーズ全体を一つの規則と考えません。本記事は国際版とSV本編の公式説明を比較します。Rocoテストは終了し正式日は未発表、SVには発売済み商品情報と最大4人の説明があります。機種・地域・モードを確認し、題材の類似から優劣を決めません。",
+        "answerZh": "不能把整个系列视为一种玩法。本页只对比国际服与《朱／紫》本篇官方说明；国际服测试已结束、正式日期待公布，《朱／紫》有已发售商品信息及最多4人联机说明。先核对自己的设备、地区和具体模式，不由相似题材推导规则或优劣。",
+        "question": "Do Roco and Pokémon have identical rules, and which can I plan around now?",
+        "questionJa": "Rocoとポケモンは同じルールで、今遊ぶ計画を立てられますか？",
+        "questionZh": "洛克国际服和宝可梦是否玩法相同，哪款更适合现在玩？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这些信息已经官方核实了吗？",
-        "question": "Is this officially verified information?",
-        "questionJa": "公式確認済みの情報ですか？",
-        "answerZh": "不是。本页是编辑纠错与核验清单，缺乏独立依据的确定断言已撤回；不代表测试取消，也不能作为报名、付款或下载依据。",
-        "answer": "No. This is an editorial correction and verification checklist. Definite claims lacking independent support are withdrawn. It is not a cancellation notice or a basis for signup, payment or downloading.",
-        "answerJa": "いいえ。編集訂正と確認リストです。独立した根拠のない断定を撤回しました。中止告知でも、応募・支払い・DLの根拠でもありません。"
-      }
-    ],
+    "title": "洛克王国国际服与宝可梦朱紫：平台、探索、联机和战斗对比",
+    "content": "## 比较的是哪两款游戏？\n\n这里将**Roco Kingdom国际服**与**《宝可梦 朱／紫》本篇**放在一起，说明喜欢捕捉、培养和探索的玩家能从官方介绍中了解什么。《朱／紫》的资料来自日本官网，本页以中文转述；不包含《传说》、Pokémon GO、Pokémon UNITE或《朱／紫》付费追加内容的完整功能。\n\n两边当前状态不同：[国际服结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)确认Quack Quack Test已于2026年11月16日结束，12月2日取得的新闻没有新增正式发售日期；[《朱／紫》官网商品信息](https://www.pokemon.co.jp/ex/sv/ja/)标明2022年11月18日发售。本页比较官方说明，不是本站运行两款客户端后的性能或完成度评测。\n\n## 六个方面逐项看\n\n| 项目 | 洛克王国国际服 | 《宝可梦 朱／紫》本篇 |\n| --- | --- | --- |\n| 舞台与探索 | 官方介绍Carosia世界及捕捉、培养Jinies的开放世界冒险 | 官方介绍帕底亚地区的开放世界，故事没有规定推进顺序 |\n| 平台范围 | 全球介绍计划Windows PC、PlayStation、Xbox、iOS、Android；已结束测试为PC/mobile | 日本官网当前列Nintendo Switch／Nintendo Switch 2；不把这一页当其他平台版本的依据 |\n| 收费定位 | 日文全球介绍写基本游玩免费；正式商品、地区条件仍需后续说明 | 日本官网列有售价的实体／下载版；本文不比较各地实时价格或促销 |\n| 和朋友一起玩 | 全球介绍有共同探索、挑战与友好对战；未由本批资料确认人数上限 | 官方明确最多4人联机探索，支持交换与对战；互联网交流需要付费Nintendo Switch Online |\n| 战斗模式 | 英文介绍明确策略回合制PvP，英日强调相性与编成；完整规则未核实 | 官方分别介绍对战、太晶化与太晶团体战；团体战为限时4人合作，可不等待其他训练家的行动选择进行攻击 |\n| 进度与账号 | FAQ说明该轮PC/mobile测试数据共享；结束公告说明测试进度不继承未来版本 | 本文不据Roco测试规则推导《朱／紫》的存档、交换或其他作品联动规则 |\n\nRoco一列依据[全球介绍](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)、[测试FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct)和结束公告；《朱／紫》一列依据日本官网的[开放世界说明](https://www.pokemon.co.jp/ex/sv/ja/story/220803_01/)、[多人玩法与会员条件](https://www.pokemon.co.jp/ex/sv/ja/features/220803_04/)、[战斗目录](https://www.pokemon.co.jp/ex/sv/ja/battle/)及[太晶团体战规则](https://www.pokemon.co.jp/ex/sv/ja/battle/220803_01/)。平台和售价形态以官网商品信息为准，不保证任何地区商店当前可购买或联网。\n\n## 相似的地方，不能直接换成相同规则\n\n两边都介绍与生物伙伴相遇、培养和探索，但这不足以证明捕捉概率、进化、技能、属性倍率或养成成本相同。Roco官方宣传的400+也不是本站逐只核实的正式可获取图鉴，不能与宝可梦系列累计数量或《朱／紫》本篇可获取名单直接比较。\n\n“回合制”也必须带上模式。Roco英文全球介绍具体说的是PvP；《朱／紫》太晶团体战另有限制时间与无需等待他人行动选择的合作机制。不能用一个标签保证所有模式节奏相同，更不能将宝可梦的相性表移植成Jinies克制表。[Roco战斗概念](/zh/roco/guides/battle-system-guide)列出了还缺哪些规则。\n\n## 按自己的设备和游玩方式筛选\n\n- **想了解PC或手机上的捕捉冒险**：Roco的计划平台值得关注，但旧测试入口已经关闭。先看[平台与下载状态](/zh/roco/guides/platforms-and-download-guide)，等待新的开放公告。\n- **想和朋友一起探索**：《朱／紫》有官方最多4人说明及互联网会员条件；Roco有社交玩法介绍，但队伍人数、正式跨平台与地区限制仍要分别核对，见[朋友玩法](/zh/roco/guides/co-op-and-social-guide)。\n- **更在意竞技或培养细节**：先确认作品、版本与具体模式，再读对应规则。本页不足以判定哪款更平衡、内容更多、画面更好或更适合某个年龄。\n\n2026年12月2日核对Roco英日公告及宝可梦日本官网，宝可梦英文站直读返回403，未把失败页面作为依据。未实测客户端、帧率、延迟、完整图鉴或全地区服务；正式发售与功能变化应继续看各自公告。",
+    "summary": "12月2日按官方资料比较洛克王国国际服与《宝可梦 朱／紫》本篇：探索舞台、计划平台、收费定位、朋友联机与战斗模式。国际服测试已结束、正式发售待公布；不把宣传数量、国服规则或整个宝可梦系列混为同一版本。",
+    "titleEn": "Roco Kingdom Global vs Pokémon Scarlet and Violet: Platforms, Exploration and Multiplayer",
+    "titleJa": "Roco Kingdom国際版とポケモンSV：機種・探索・マルチプレイ比較",
+    "category": "gameplay",
+    "contentEn": "## Which games are being compared?\n\nThis page compares **global Roco Kingdom** with the **Pokémon Scarlet/Violet base games** for readers interested in catching, raising and exploring with creature partners. Scarlet/Violet information is translated from the official Japanese site. It does not describe the whole Pokémon franchise, Legends, Pokémon GO, Pokémon UNITE or every feature of the paid Scarlet/Violet expansion.\n\nAvailability differs. Roco’s [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) closed the Quack Quack Test November 16, 2026; official news retrieved December 2 gave no new release date. The [Scarlet/Violet product information](https://www.pokemon.co.jp/ex/sv/ja/) lists a November 18, 2022 release. This is a sourced feature overview, not a client performance or completion review.\n\n## Six areas to compare\n\n| Topic | Global Roco Kingdom | Scarlet/Violet base games |\n| --- | --- | --- |\n| World and exploration | Official copy describes open-world adventures in Carosia, catching and raising Jinies | The official site describes open-world Paldea with no prescribed story order |\n| Platforms | Intended Windows PC, PlayStation, Xbox, iOS and Android; the concluded test used PC/mobile | The Japanese site currently lists Nintendo Switch / Nintendo Switch 2; this does not establish other platform versions |\n| Payment model | Japanese global copy describes free basic play; final products and regional terms still need detail | Japanese product information lists priced packaged/download versions; live regional prices and promotions are outside scope |\n| Playing with friends | Introduction describes shared exploration, challenges and friendly duels; checked sources do not establish party caps | Official copy specifies multiplayer for up to four, exploration, trades and battles; internet interaction requires paid Nintendo Switch Online |\n| Combat modes | English copy explicitly describes strategic turn-based PvP; EN/JA emphasize matchups and teams, not a full rulebook | Official pages distinguish battles, Terastallization and Tera Raid Battles; raids are timed four-player cooperation where attacks need not wait for others to select actions |\n| Progress and accounts | FAQ confirmed PC/mobile data sharing for that test; the end notice rules out test progress carrying to future versions | Roco test terms cannot establish Scarlet/Violet save, trading or other-game linking rules |\n\nThe Roco column uses the [global introduction](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63), [test FAQ](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct) and conclusion notice. Scarlet/Violet sources are the Japanese [open-world explanation](https://www.pokemon.co.jp/ex/sv/ja/story/220803_01/), [multiplayer and membership terms](https://www.pokemon.co.jp/ex/sv/ja/features/220803_04/), [battle directory](https://www.pokemon.co.jp/ex/sv/ja/battle/) and [Tera Raid rules](https://www.pokemon.co.jp/ex/sv/ja/battle/220803_01/), plus product information for platforms and payment format. These do not guarantee current storefront or online availability in every region.\n\n## Similar themes do not establish identical rules\n\nBoth introductions describe meeting, raising and exploring with creatures. That does not establish matching catch rates, evolution, skills, type multipliers or training costs. Roco’s advertised 400+ is not a final obtainable roster independently checked by this site. It cannot be directly compared with the franchise-wide Pokémon total or an unverified Scarlet/Violet base-game roster.\n\n“Turn-based” also needs a mode. Roco’s English announcement specifically names PvP. Scarlet/Violet Tera Raids have their own timer and attacks that need not wait for other players’ action selections. One label cannot establish the same pacing across every mode, and Pokémon type charts cannot substitute for Jini matchups. Read the [Roco combat overview](/en/roco/guides/battle-system-guide) for outstanding rule questions.\n\n## Filter by your devices and preferred play\n\n- **Interested in a PC/mobile creature adventure?** Roco lists those intended platforms, but the old test is closed. Check [platform and download status](/en/roco/guides/platforms-and-download-guide) and await a new availability announcement.\n- **Want to explore with friends?** Scarlet/Violet has an explicit four-player description and internet membership condition. Roco describes social play, while final party limits, crossplay and regional terms still need separate checks; see [playing with friends](/en/roco/guides/co-op-and-social-guide).\n- **Care about competitive or training detail?** Identify the game, build and mode before following its rules. These sources cannot rank balance, content volume, graphics or age suitability.\n\nChecked December 2, 2026 against Roco EN/JA announcements and the official Japanese Pokémon site. Direct reads of the English Pokémon site returned 403 and were not used as evidence. No client, frame-rate, latency, complete-roster or all-region service test was performed. Follow each game’s announcements for release and feature changes.",
+    "contentJa": "## 比較する作品と範囲\n\nここでは**国際版Roco Kingdom**と**『ポケットモンスター スカーレット・バイオレット』本編**を比較します。ポケモン側は日本公式サイトが出典で、シリーズ全体、『Pokémon LEGENDS』、『Pokémon GO』、『Pokémon UNITE』や有料追加コンテンツの全機能をまとめた比較ではありません。\n\n公開状況も異なります。Rocoの[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)は2026年11月16日にクワックテストを終了し、12月2日取得のニュースに新たな正式配信日はありません。[ポケモンSVの商品情報](https://www.pokemon.co.jp/ex/sv/ja/)は2022年11月18日発売と記載しています。本記事は公式紹介の比較で、クライアントの性能・完成度の実測レビューではありません。\n\n## 6つの項目で比較\n\n| 項目 | Roco Kingdom国際版 | ポケモンSV本編 |\n| --- | --- | --- |\n| 舞台と探索 | カロシアでジニを捕獲・育成するオープンワールドの冒険を紹介 | パルデア地方のオープンワールドで、物語に決められた順序がないと説明 |\n| 機種 | Windows PC・PlayStation・Xbox・iOS・Androidを予定。終了済みテストはPC/モバイル | 日本公式は現在Nintendo Switch／Nintendo Switch 2を記載。他機種版の根拠にはしない |\n| 料金形態 | 日本語の国際版紹介は基本プレイ無料。正式商品・地域条件は詳細待ち | 日本の商品情報は有料のパッケージ／ダウンロード版を掲載。地域別の現在価格・割引は比較しない |\n| 友達と遊ぶ | 共同探索・チャレンジ・友好的対戦を紹介。確認資料から人数上限は確定できない | 最大4人の探索、交換、対戦を紹介。インターネット交流にはNintendo Switch Online（有料）が必要 |\n| 戦闘モード | 英語紹介は戦略的ターン制PvPを明記。英日とも相性・編成を重視するが全規則は未確認 | 対戦・テラスタル・テラレイドを個別紹介。レイドは時間制限付き4人協力で、他者の行動選択を待たず攻撃できる |\n| 進行とアカウント | FAQは当該テストのPC/モバイル間データ共有を確認。テスト進行は将来版へ引継ぎ不可 | Rocoのテスト条件からSVのセーブ・交換・他作品連携の規則を推定しない |\n\nRoco側は[国際版紹介](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)・[テストFAQ](https://rocokingdom.com/ja/news/detail/?id=znurhprswirr9pk38ca86uct)・終了告知、SV側は[オープンワールド](https://www.pokemon.co.jp/ex/sv/ja/story/220803_01/)・[マルチプレイと加入条件](https://www.pokemon.co.jp/ex/sv/ja/features/220803_04/)・[バトル一覧](https://www.pokemon.co.jp/ex/sv/ja/battle/)・[テラレイドの規則](https://www.pokemon.co.jp/ex/sv/ja/battle/220803_01/)が根拠です。機種と料金形態は商品情報に従います。全地域のストアや現在の通信可用性を保証するものではありません。\n\n## 共通テーマと個別ルールを区別\n\n両方とも生き物の仲間との出会い・育成・探索を紹介しますが、捕獲率・進化・技・相性倍率・育成費用の一致は示しません。Rocoが宣伝する400+も、当サイトが全件確認した正式版入手図鑑ではありません。ポケモン全シリーズの総数や未確認のSV本編入手数と直接比較できません。\n\n「ターン制」も対象モードの確認が必要です。Roco英語紹介はPvPを指し、SVのテラレイドには制限時間と他者の選択を待たず攻撃できる固有の協力ルールがあります。一語で全モードのテンポを同じとせず、ポケモンの相性表をジニへ移植しません。[Rocoバトル概要](/ja/roco/guides/battle-system-guide)で未確認項目を確認できます。\n\n## 機種と遊び方から考える\n\n- **PCやスマートフォンで捕獲冒険を探す場合**：Rocoは予定機種に含めていますが、過去テストは終了しました。[機種とダウンロード状況](/ja/roco/guides/platforms-and-download-guide)を読み、新しい公開案内を待ちます。\n- **友達と探索したい場合**：SVには最大4人とインターネット加入条件の公式説明があります。Rocoも交流を紹介していますが、正式版の人数・機種間プレイ・地域条件は個別確認が必要です。[友達との遊び](/ja/roco/guides/co-op-and-social-guide)へ。\n- **対戦や育成の細部を重視する場合**：作品・版・モードを特定して規則を読みます。この資料だけでバランス、内容量、画質、年齢適性の優劣は判定できません。\n\n2026年12月2日にRoco英日告知とポケモン日本公式を確認。ポケモン英語サイトの直読は403で、根拠に使用していません。クライアント、フレームレート、遅延、全図鑑、全地域サービスは実測していません。配信や機能変更は各公式の続報を確認してください。",
+    "serpTitle": {
+      "en": "Roco Kingdom Global vs Pokémon Scarlet and Violet: Platforms, Exploration and Multiplayer",
+      "ja": "Roco Kingdom国際版とポケモンSV：機種・探索・マルチプレイ比較",
+      "zh": "洛克王国国际服与宝可梦朱紫：平台、探索、联机和战斗对比"
+    },
+    "summaryEn": "Checked December 2 against official sources: compare global Roco Kingdom with the Scarlet/Violet base games across worlds, platforms, payment models, multiplayer and combat modes. Roco’s test has ended and release timing remains unannounced; roster marketing and other Pokémon games are outside this comparison.",
+    "summaryJa": "12月2日に公式資料で国際版Roco Kingdomと『ポケットモンスター スカーレット・バイオレット』本編の舞台・機種・料金形態・交流・戦闘を比較。国際テストは終了し正式配信日は続報待ち。シリーズ全体や図鑑数を一括比較しません。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Gameplay",
+    "categoryZh": "玩法攻略",
     "quickFacts": {
-      "zh": [
-        "旧文将未经独立核实的国际服功能、免费承诺、精灵数量与测试日期作为对比前提，本批撤回这些结论。此页提供比较方法，不是新的产品评测。"
-      ],
       "en": [
-        "The old comparison relied on unverified global features, free-access promises, roster counts and test dates. Those conclusions are withdrawn. This page is a comparison method, not a new product review."
+        "Checked December 2 against official sources: compare global Roco Kingdom with the Scarlet/Violet base games across worlds, platforms, payment models, multiplayer and combat modes. Roco’s test has ended and release timing remains unannounced; roster marketing and other Pokémon games are outside this comparison."
       ],
       "ja": [
-        "旧比較は未確認の国際版機能、無料の約束、精霊数、テスト日を前提にしていたため、結論を撤回しました。比較方法であり、新しい製品レビューではありません。"
+        "12月2日に公式資料で国際版Roco Kingdomと『ポケットモンスター スカーレット・バイオレット』本編の舞台・機種・料金形態・交流・戦闘を比較。国際テストは終了し正式配信日は続報待ち。シリーズ全体や図鑑数を一括比較しません。"
+      ],
+      "zh": [
+        "12月2日按官方资料比较洛克王国国际服与《宝可梦 朱／紫》本篇：探索舞台、计划平台、收费定位、朋友联机与战斗模式。国际服测试已结束、正式发售待公布；不把宣传数量、国服规则或整个宝可梦系列混为同一版本。"
       ]
     },
-    "serpTitle": {
-      "zh": "Roco Kingdom 与宝可梦：对比前的信息核验清单",
-      "en": "Roco Kingdom and Pokemon: Verify Before Comparing",
-      "ja": "Roco Kingdomとポケモン：比較前の情報確認リスト"
+    "contentReview": {
+      "scope": "editorial_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "旧文将未经独立核实的国际服功能、免费承诺、精灵数量与测试日期作为对比前提，本批撤回这些结论。此页提供比较方法，不是新的产品评测。",
-      "en": "The old comparison relied on unverified global features, free-access promises, roster counts and test dates. Those conclusions are withdrawn. This page is a comparison method, not a new product review.",
-      "ja": "旧比較は未確認の国際版機能、無料の約束、精霊数、テスト日を前提にしていたため、結論を撤回しました。比較方法であり、新しい製品レビューではありません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "Roco Kingdomとポケモン：比較前の情報確認リスト",
-    "summaryJa": "旧比較は未確認の国際版機能、無料の約束、精霊数、テスト日を前提にしていたため、結論を撤回しました。比較方法であり、新しい製品レビューではありません。",
-    "contentJa": "## 再確認できる比較の作り方\n\n- 両側の作品・版・地域・機種を指定し、シリーズ全体を単一製品として扱わないでください。\n- 価格、ソロ・マルチ、戦闘、収集、アカウント進行を個別に比較し、各項目に出典と範囲を付けます。不明なら未確認と記載します。\n- 映像、媒体の試遊、正式クライアントの根拠を区分し、一部分の体験から全版の機能を約束しないでください。\n\n## 選択する前に\n\n予算、機器、遊び方を先に整理し、両製品の確認済み条件と照合します。旧無料テスト案内や機種間共有の約束で購入を決めないでください。"
+      "en": "Checked December 2 against official sources: compare global Roco Kingdom with the Scarlet/Violet base games across worlds, platforms, payment models, multiplayer and combat modes. Roco’s test has ended and release timing remains unannounced; roster marketing and other Pokémon games are outside this comparison.",
+      "ja": "12月2日に公式資料で国際版Roco Kingdomと『ポケットモンスター スカーレット・バイオレット』本編の舞台・機種・料金形態・交流・戦闘を比較。国際テストは終了し正式配信日は続報待ち。シリーズ全体や図鑑数を一括比較しません。",
+      "zh": "12月2日按官方资料比较洛克王国国际服与《宝可梦 朱／紫》本篇：探索舞台、计划平台、收费定位、朋友联机与战斗模式。国际服测试已结束、正式发售待公布；不把宣传数量、国服规则或整个宝可梦系列混为同一版本。"
+    }
   },
   {
     "id": "roco-kingdom-crossplay-guide",
-    "title": "国际服跨平台信息核验：联机与进度互通",
-    "titleEn": "Global Cross-platform Verification: Play and Progression",
-    "category": "gameplay",
-    "categoryZh": "玩法攻略",
-    "categoryEn": "Gameplay",
-    "summary": "旧“首日全平台联机”、平台矩阵和进度共享的确定承诺暂予撤回。本文区分跨平台联机、跨平台进度与测试资格，不证明这些功能已实装。",
-    "summaryEn": "Earlier promises of day-one all-platform play, the platform matrix and shared progression are withdrawn. This page distinguishes crossplay, cross-progression and beta access; it does not prove implementation.",
-    "content": "## 互通需要分别回答的问题\n\n- 跨平台联机指不同设备是否能在同一会话游玩；跨平台进度指账号进度能否在设备间继续，两者不能互相替代。\n- 按设备组合、地区服务器和游戏版本查证，确认是否有联机限制、邀请条件或测试资格要求。\n- 购买权益、账号绑定与存档继承需要单独的条款，不从“支持跨平台”四字推导全部互通。\n\n## 与朋友一起游玩前\n\n逐人确认设备、地区与资格，再按可复核公告核对功能。不要按旧平台矩阵购买设备或安装客户端。",
-    "contentEn": "## Questions that need separate answers\n\n- Crossplay concerns whether different devices can join the same session. Cross-progression concerns continuing account progress across devices. Neither implies the other.\n- Verify each device pairing, region server and game version, including session restrictions, invitations and test eligibility.\n- Purchases, account linking and save carryover require separate terms. A cross-platform label cannot establish all forms of sharing.\n\n## Before planning with friends\n\nCheck each player’s device, region and access, then verify the feature against a reproducible announcement. Do not buy hardware or install clients based on the old matrix.",
+    "faq": [
+      {
+        "answer": "No. The test confirmed PC/mobile sharing and a wipe without carryover. Official crossplay descriptions do not supply all final account, region, save or purchase-transfer rules. Earned test rewards only have a stated same-test-account requirement after launch.",
+        "answerJa": "保証しません。テストのPC・モバイル共有とデータ引継ぎ不可が明記されています。正式版の連携・地域・セーブ・購入は別規則です。獲得済みテスト特典についてのみ、正式配信後に参加アカウントで受け取る条件があります。",
+        "answerZh": "不代表。测试只确认PC／移动端进度共享，且删档不继承。官方介绍宣传跨平台联机，但正式版账号绑定、区域、存档与购买继承需要各自规则；已获得的测试奖励仅明确正式版使用原测试账号领取。",
+        "question": "Does PC/mobile test sharing guarantee all-platform saves and purchases at launch?",
+        "questionJa": "PC・モバイル共有なら正式版の全機種でセーブや購入も引き継げますか？",
+        "questionZh": "PC与手机测试互通，是否代表正式版全平台存档和购买都继承？"
+      }
+    ],
     "tags": [
       "source-review",
       "international-scope"
     ],
-    "faq": [
-      {
-        "questionZh": "这些信息已经官方核实了吗？",
-        "question": "Is this officially verified information?",
-        "questionJa": "公式確認済みの情報ですか？",
-        "answerZh": "不是。本页是编辑纠错与核验清单，缺乏独立依据的确定断言已撤回；不代表测试取消，也不能作为报名、付款或下载依据。",
-        "answer": "No. This is an editorial correction and verification checklist. Definite claims lacking independent support are withdrawn. It is not a cancellation notice or a basis for signup, payment or downloading.",
-        "answerJa": "いいえ。編集訂正と確認リストです。独立した根拠のない断定を撤回しました。中止告知でも、応募・支払い・DLの根拠でもありません。"
-      }
-    ],
+    "title": "国际服跨平台怎么理解？联机、进度互通与账号边界",
+    "content": "## 跨平台联机和跨平台进度是两件事\n\n跨平台联机是不同设备的玩家能否一起游玩；跨平台进度是同一玩家换设备后能否继续同一存档。账号绑定、跨区服务器、购买与货币继承又是另外的问题，不能只用一个“支持互通”概括。\n\n[官方全球介绍](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)宣传PC、主机和移动端玩家可以共同冒险，并提到一起探索、共骑和社交玩法。这是官方对国际服产品的介绍，不足以确认正式版每个商店账号、地区与付费项目都能相互继承。\n\n## 已结束的Quack Quack Test确认了什么？\n\n[开测公告](https://rocokingdom.com/news/detail/?id=snl4lsbqxsohduk3n4z8t170)与[FAQ第14问](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct)确认测试PC与移动端共享游戏数据，使用获得资格的Level Infinite账号。该轮平台是PC/iOS/Android，语言为英文与日文；不包含PS5或Xbox的测试支持声明。更换设备本身不会给另一个账号发放测试资格。\n\n历史FAQ第11问还指出，Android通过Google Play测试版安装时，若Level Infinite账号不是通过Gmail注册，可能无法下载。这是该轮测试的安装限制，不应写成未来所有正式版账号必须是Gmail。当前测试已于11月16日结束，也不再将旧Launcher、Google Play测试版或TestFlight步骤当成当前可操作的转端教程。\n\n## 测试存档和奖励不能混为一谈\n\n[结束公告](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)说明进度不继承到未来版本，数据在结束30天后删除；正式上线后用同一测试账号领取已获得的限定奖励。这证明同账号领取的要求，不证明角色、等级、背包或付费货币跨版继承。测试不开放内购，因此也没有据此验证购买跨平台迁移。\n\n## 正式版还需要确认哪些规则？\n\n正式版开始前，应分别查看：平台账号如何绑定Level Infinite、各地区是否共服或可组队、跨端存档能否同步、不同商店购买/货币/订阅如何处理、主机联机所需条件。上述完整细则本次来源尚未给出；本页不提供未经核实的解绑、改区或资产迁移操作。\n\nPS5/Xbox有官方商店入口不等于已经开服，官方跨平台介绍也不等于确认所有平台首日同时推出。平台名称和入口见[下载说明](/zh/roco/guides/platforms-and-download-guide)，时间状态见[发售时间线](/zh/roco/guides/roco-kingdom-release-date-guide)，奖励条件见[奖励FAQ](/zh/roco/guides/pre-registration-rewards-faq)。2026年12月2日核对官方英日介绍、开测公告、FAQ与结束公告；未进行账号绑定或客户端互通实测。",
+    "summary": "12月2日核对：官方全球介绍宣传PC／主机／手机跨平台联机；已结束测试明确PC与移动端共享进度。正式版账号绑定、跨区与购买继承仍需独立规则，不能把测试互通当作所有平台正式承诺。",
+    "titleEn": "Global Crossplay: Multiplayer, Shared Progress and Accounts",
+    "titleJa": "国際版クロスプレイ：マルチ・進行共有・アカウントの違い",
+    "category": "gameplay",
+    "contentEn": "## Crossplay is different from shared progression\n\nCrossplay concerns players on different devices joining one another. Cross-progression concerns one player continuing the same save on another device. Account linking, regional servers, purchases and currency transfers are additional questions; one generic “supported” label cannot answer all of them.\n\nThe [global introduction](https://rocokingdom.com/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63) describes players on PC, console and mobile adventuring together, alongside shared exploration, co-riding and social features. This is an official product description, not a complete guarantee about every store account, region or paid entitlement at release.\n\n## What did the concluded Quack Quack Test confirm?\n\nThe [launch notice](https://rocokingdom.com/news/detail/?id=snl4lsbqxsohduk3n4z8t170) and [FAQ Q14](https://rocokingdom.com/news/detail/?id=znurhprswirr9pk38ca86uct) explicitly shared progress between PC and mobile using the Level Infinite account selected for access. The platforms were PC/iOS/Android, with English and Japanese. No PS5/Xbox test participation was stated. Switching devices did not grant access to a different account.\n\nHistorical FAQ Q11 also warned that an account not registered using Gmail might be unable to download the Google Play test build. That is a test installation constraint, not a rule that every final release account must use Gmail. The test ended November 16, so old Launcher, Google Play test and TestFlight instructions are not current device-switching instructions.\n\n## Save data and earned rewards are separate\n\nThe [conclusion notice](https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1) says progress does not carry into future versions, with deletion scheduled 30 days after the test. It requires the same test account to claim earned exclusive rewards after launch. This confirms an account requirement for rewards, not transfer of characters, levels, inventory or paid currency. No in-app purchases were offered during the test, so it does not verify purchase migration either.\n\n## What still needs final release rules?\n\nBefore release, check how platform accounts link to Level Infinite, regional matchmaking/server limits, save synchronization, store purchases/currency/subscriptions and console multiplayer requirements. The sources checked do not give the complete rules for these. No unverified unlinking, region-changing or asset-transfer instructions are provided here.\n\nOfficial PS5/Xbox listings do not establish live service availability. Cross-platform product descriptions do not confirm every platform launches on the same day. See [platforms](/en/roco/guides/platforms-and-download-guide), [timing](/en/roco/guides/roco-kingdom-release-date-guide) and [rewards](/en/roco/guides/pre-registration-rewards-faq). Checked December 2, 2026 against official EN/JA introductions, test launch/conclusion notices and FAQ. No account linking or client interoperability was tested.",
+    "contentJa": "## クロスプレイと進行共有は別の機能です\n\nクロスプレイは異なる機種のプレイヤーが一緒に遊べるか、進行共有は同じプレイヤーが別端末でも同じセーブを続けられるかという話です。アカウント連携、地域・サーバー、購入や通貨の引継ぎはさらに別で、「互換対応」の一言では判断できません。\n\n[公式グローバル紹介](https://rocokingdom.com/ja/news/detail/?id=m9xwms2kbmm8lyn2gc4ytf63)はPC・コンソール・モバイルの共同冒険や、探索・二人乗り・ソーシャル機能を紹介しています。製品の紹介であり、正式版のすべてのストアアカウント・地域・有料権利が移行できるという詳細規約ではありません。\n\n## 終了したテストで明記された範囲\n\n[開始告知](https://rocokingdom.com/ja/news/detail/?id=snl4lsbqxsohduk3n4z8t170)と[FAQ](https://rocokingdom.com/ja/news/detail/?id=znurhprswirr9pk38ca86uct)は当選したLevel InfiniteアカウントでPCとモバイルのデータを共有すると説明しています。対象はPC/iOS/Android、対応言語は英語・日本語でした。PS5/Xboxの本テスト参加は記載されていません。端末を変更しても別アカウントが当選するわけではありません。\n\n過去の英語FAQ第11問は、Gmail以外で登録したLevel InfiniteアカウントではGoogle Playテスト版をDLできない可能性も説明しています。そのテストの導入制約であり、正式版の全アカウントにGmailが必須とは書けません。テストは11月16日に終了しており、旧Launcher・Google Playテスト版・TestFlightを現在の機種変更手順として案内しません。\n\n## テスト進行と特典受取を分ける\n\n[終了告知](https://rocokingdom.com/ja/news/detail/?id=m0e191qz5ax1h3ipb12ahve1)はデータを終了30日後に削除し、以降のバージョンへ引き継がないと説明しています。一方、獲得済み限定特典は正式配信後に参加時と同じアカウントで受け取ります。これは特典の条件であって、ジニ・レベル・所持品・有料通貨の版間引継ぎを保証しません。テスト内購入は不可だったため、購入履歴移行の実測根拠にもなりません。\n\n## 正式版で個別に確かめること\n\n機種アカウントとLevel Infiniteの連携方法、地域・サーバーをまたぐ参加、セーブ同期、各ストアの購入・通貨・サブスクリプション、コンソールのマルチ参加条件は別々に確認が必要です。今回確認した資料には全規則がなく、未確認の連携解除・地域変更・資産移行手順は案内しません。\n\nPS5/Xboxの公式ストア掲載はサービス開始を意味せず、クロスプレイ紹介から全機種同日配信とも断定できません。[機種・DL](/ja/roco/guides/platforms-and-download-guide)、[日程](/ja/roco/guides/roco-kingdom-release-date-guide)、[特典](/ja/roco/guides/pre-registration-rewards-faq)へ進めます。2026年12月2日に公式英日紹介・開始/終了告知・FAQを確認。連携操作やクライアント間の実測は行っていません。",
+    "serpTitle": {
+      "en": "Global Crossplay: Multiplayer, Shared Progress and Accounts",
+      "ja": "国際版クロスプレイ：マルチ・進行共有・アカウントの違い",
+      "zh": "国际服跨平台怎么理解？联机、进度互通与账号边界"
+    },
+    "summaryEn": "Checked December 2: the global introduction describes PC/console/mobile crossplay; the concluded test explicitly shared PC/mobile progress. Final account linking, regions and purchase transfers need separate rules. Test progress sharing is not a universal launch guarantee.",
+    "summaryJa": "12月2日確認。公式紹介はPC・コンソール・モバイル間のクロスプレイを掲げ、終了したテストではPCとモバイルの進行共有を明記しています。正式版の連携・地域・購入移行は個別確認が必要です。",
     "updatedAt": "2026-08-27",
+    "categoryEn": "Gameplay",
+    "categoryZh": "玩法攻略",
     "quickFacts": {
-      "zh": [
-        "旧“首日全平台联机”、平台矩阵和进度共享的确定承诺暂予撤回。本文区分跨平台联机、跨平台进度与测试资格，不证明这些功能已实装。"
-      ],
       "en": [
-        "Earlier promises of day-one all-platform play, the platform matrix and shared progression are withdrawn. This page distinguishes crossplay, cross-progression and beta access; it does not prove implementation."
+        "Checked December 2: the global introduction describes PC/console/mobile crossplay; the concluded test explicitly shared PC/mobile progress. Final account linking, regions and purchase transfers need separate rules. Test progress sharing is not a universal launch guarantee."
       ],
       "ja": [
-        "旧初日全機種対応、機種別一覧、進行共有の約束を撤回しました。クロスプレイ、クロスセーブ、テスト資格を区別する資料であり、実装証明ではありません。"
+        "12月2日確認。公式紹介はPC・コンソール・モバイル間のクロスプレイを掲げ、終了したテストではPCとモバイルの進行共有を明記しています。正式版の連携・地域・購入移行は個別確認が必要です。"
+      ],
+      "zh": [
+        "12月2日核对：官方全球介绍宣传PC／主机／手机跨平台联机；已结束测试明确PC与移动端共享进度。正式版账号绑定、跨区与购买继承仍需独立规则，不能把测试互通当作所有平台正式承诺。"
       ]
     },
-    "serpTitle": {
-      "zh": "国际服跨平台信息核验：联机与进度互通",
-      "en": "Global Cross-platform Verification: Play and Progression",
-      "ja": "国際版の機種間共有確認：マルチと進行引継ぎ"
+    "contentReview": {
+      "scope": "editorial_withdrawal_not_official_confirmation",
+      "status": "needs_verification",
+      "reviewedAt": "2026-10-24"
     },
     "serpDescription": {
-      "zh": "旧“首日全平台联机”、平台矩阵和进度共享的确定承诺暂予撤回。本文区分跨平台联机、跨平台进度与测试资格，不证明这些功能已实装。",
-      "en": "Earlier promises of day-one all-platform play, the platform matrix and shared progression are withdrawn. This page distinguishes crossplay, cross-progression and beta access; it does not prove implementation.",
-      "ja": "旧初日全機種対応、機種別一覧、進行共有の約束を撤回しました。クロスプレイ、クロスセーブ、テスト資格を区別する資料であり、実装証明ではありません。"
-    },
-    "contentReview": {
-      "status": "needs_verification",
-      "reviewedAt": "2026-10-24",
-      "scope": "editorial_withdrawal_not_official_confirmation"
-    },
-    "titleJa": "国際版の機種間共有確認：マルチと進行引継ぎ",
-    "summaryJa": "旧初日全機種対応、機種別一覧、進行共有の約束を撤回しました。クロスプレイ、クロスセーブ、テスト資格を区別する資料であり、実装証明ではありません。",
-    "contentJa": "## 別々に答える必要がある問題\n\n- クロスプレイは異なる端末で同じセッションに参加できるか、クロスセーブは端末間で進行を継続できるかという問題で、一方から他方は証明できません。\n- 端末の組合せ、地域サーバー、版ごとに、参加制限、招待条件、テスト資格を確認します。\n- 購入権利、アカウント連携、セーブ引継ぎには別の規約が必要です。「クロスプラットフォーム」だけで全共有を判断しないでください。\n\n## 友人と計画する前に\n\n各自の端末、地域、資格を確認し、再検証できる告知で機能を照合します。旧機種一覧を根拠に機器購入や導入をしないでください。"
+      "en": "Checked December 2: the global introduction describes PC/console/mobile crossplay; the concluded test explicitly shared PC/mobile progress. Final account linking, regions and purchase transfers need separate rules. Test progress sharing is not a universal launch guarantee.",
+      "ja": "12月2日確認。公式紹介はPC・コンソール・モバイル間のクロスプレイを掲げ、終了したテストではPCとモバイルの進行共有を明記しています。正式版の連携・地域・購入移行は個別確認が必要です。",
+      "zh": "12月2日核对：官方全球介绍宣传PC／主机／手机跨平台联机；已结束测试明确PC与移动端共享进度。正式版账号绑定、跨区与购买继承仍需独立规则，不能把测试互通当作所有平台正式承诺。"
+    }
   }
 ]

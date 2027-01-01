@@ -1,4 +1,7 @@
+import { ZzzMaterialReview, isReviewedZzzMaterial, zzzMaterialMetadata } from '@/components/wiki/zzz-material-review';
 import { Hi3MaterialSources } from '@/components/wiki/hi3-material-sources';
+import { AnantaMaterialReview, anantaMaterialMetadata } from '@/components/wiki/ananta-material-review';
+import { getAnantaMaterialById, isReviewedAnantaMaterial } from '@gachia/data/games/ananta/items';
 import { STARRAIL_CMS_MATERIALS, isStarRailCmsMaterial } from '@gachia/data/cms/starrail-materials';
 import { StarRailCmsMaterial, starRailMaterialMetadata } from '@/components/wiki/starrail-cms-materials';
 import { serializeJsonLd } from '@/lib/jsonld-script';
@@ -279,10 +282,13 @@ export async function generateMetadata({
   const locale = lang as SupportedLocale;
   const gameId = game as GameId;
   if (gameId === 'starrail' && isStarRailCmsMaterial(id)) return starRailMaterialMetadata(locale, id);
+  const material = gameId === 'ananta' ? getAnantaMaterialById(id) : undefined;
+  if (material && isReviewedAnantaMaterial(material)) return anantaMaterialMetadata(locale, material);
   const gameName = GAMES[gameId]?.name[locale] ?? '';
 
   const data = await getItemData(gameId, id, locale);
   if (!data) return {};
+  if (gameId === 'zzz' && isReviewedZzzMaterial(data.raw)) return zzzMaterialMetadata(data.raw, locale);
   const name = data.name;
   const sourceDescription = data.source.trim();
 
@@ -383,10 +389,13 @@ export default async function ItemDetailPage({
   const locale = lang as SupportedLocale;
   const gameId = game as GameId;
   if (gameId === 'starrail' && isStarRailCmsMaterial(id)) return await StarRailCmsMaterial({ locale, id });
+  const material = gameId === 'ananta' ? getAnantaMaterialById(id) : undefined;
+  if (material && isReviewedAnantaMaterial(material)) return <AnantaMaterialReview locale={locale} material={material} />;
   const gameConfig = GAMES[gameId];
 
   const data = await getItemData(gameId, id, locale);
   if (!data) notFound();
+  if (gameId === 'zzz' && isReviewedZzzMaterial(data.raw)) return <ZzzMaterialReview material={data.raw} locale={locale} />;
   const skjhExtra = gameId === 'skjh' ? data.raw as {
     stackLimit?: number;
     acquisition?: string[];

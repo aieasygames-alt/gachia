@@ -1,4 +1,4 @@
-import { expect, it } from 'vitest';
+import { expect, it, vi } from 'vitest';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import * as jsxRuntime from 'react/jsx-runtime';
@@ -46,3 +46,9 @@ it.each(['zh', 'en', 'ja'] as const)('keeps archive and checklist list states se
   expect(urls.has(`https://gachia.com/${locale}/roco/guides`)).toBe(true);
   expect(urls.has(`https://gachia.com/${locale}/roco/version`)).toBe(true);
 });
+
+// Unit calls have no Next request; production request handling stays real.
+vi.mock('next/server', async importOriginal => ({
+  ...await importOriginal<typeof import('next/server')>(),
+  connection: async () => {},
+}));

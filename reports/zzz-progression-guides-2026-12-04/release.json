@@ -1,0 +1,83 @@
+{
+  "status": "published_and_verified",
+  "batch": "B11c",
+  "checkedAt": "2026-12-04T05:13:04.425Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "ab942cd9-d0ae-447b-93d5-628385d0dfdf",
+  "deploymentId": "1a186488-a317-4abb-b1f0-5f4ef881c23f",
+  "trafficPercentage": 100,
+  "previousVersion": "0214f165-9546-4257-8177-583149652fa3",
+  "moduleSHA256": "c1fa1216e1a1bc700bbe7618d20de539cba7a3115818b3d1c42e219e92122a62",
+  "configSHA256": "bccbf48ecacfe4cb0cd82ce64eedbc678a064fae4a756bbe69ee60c121599434",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3015,
+    "zzzRecords": 224,
+    "guides": 37,
+    "cmsRecordIds": [
+      2769,
+      2771
+    ],
+    "newRecords": 0,
+    "existingRecordsEdited": 2,
+    "other3013RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true,
+    "sourceRecordUnchanged": true,
+    "legacyHeldRecordsFirstPublished": true
+  },
+  "source": {
+    "files": 3647,
+    "changed": 6,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 191,
+    "allSearchIndexesUnchanged": true,
+    "allOtherGameSearchAndGamesIndexUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2132,
+    "copied": 2007,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 6,
+      "tests": 45,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 187,
+      "assets": 42,
+      "contentResourceChecks": 247,
+      "cacheChecks": 438
+    },
+    "production": {
+      "pages": 187,
+      "assets": 42,
+      "contentResourceChecks": 247,
+      "cacheChecks": 438
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Two legacy guides corrected into stat comparison and squad progression procedures; no optimal build, released-client damage or efficiency test established.",
+    "Existing B05/B06/B07 and B11b evidence scopes retained; no new mechanical values or complete material totals certified.",
+    "Japanese bodies fall back to English and remain noindex. Remaining B11 resource guides and B07–B10 debts stay open."
+  ],
+  "nextBatch": "B11后续: resource-farming-guide与farming-route-guide，核对来源、体力、刷新及效率断言",
+  "gitCommit": false,
+  "gitPush": false
+}

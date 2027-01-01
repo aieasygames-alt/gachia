@@ -56,9 +56,9 @@ const GAME_DESCRIPTIONS: Record<string, Record<string, string>> = {
     ja: '帰環のキャラビルド、武器データ、攻略百科をまとめ、全キャラのスキルデータ、役割、ビルド、おすすめ育成を整理。ゲームの基礎理解と現在の育成方針を素早くつかめるので、迷わず次のページへ進めます。図鑑と攻略特集も継続更新中です。',
   },
   ananta: {
-    zh: '无限大（Ananta）角色图鉴、下载入口与攻略百科，更新 2027年1月15日全球上线、PS5、PC、Android、iOS、重霄城市开放世界、no-gacha 角色获取和上线前准备信息。',
-    en: 'Ananta character database, download hub, and guides updated for the January 15, 2027 global launch, PS5, PC, Android, iOS, Chongxiao city gameplay, no-gacha character acquisition, and pre-launch planning.',
-    ja: 'Anantaのキャラ図鑑、DL入口、攻略百科を、2027年1月15日グローバル配信、PS5、PC、Android、iOS、Chongxiao都市OW、ガチャなし、配信前準備に合わせて更新。',
+    zh: '无限大（Ananta）角色图鉴、下载入口与攻略百科，更新 2027年1月15日全球上线、PS5、PC（含Steam）、Android、iOS、重霄城市开放世界、no-gacha 角色获取和上线前准备信息。',
+    en: 'Ananta character database, download hub, and guides updated for the January 15, 2027 global launch, PS5, PC (including Steam), Android, iOS, Chongxiao city gameplay, no-gacha character acquisition, and pre-launch planning.',
+    ja: 'Anantaのキャラ図鑑、DL入口、攻略百科を、2027年1月15日グローバル配信、PS5、PC（含Steam）、Android、iOS、Chongxiao都市OW、ガチャなし、配信前準備に合わせて更新。',
   },
   endfield: {
   "zh": "国服11月25日「穿越甚大蘑境与你相逢」已更新：小刻、米米诺、武陵旧水坝与阵列建设。先核邮箱资格、小刻寻访和12月活动；旧测试数值另核。",
@@ -102,9 +102,9 @@ const GAME_ABOUT: Record<string, Record<string, string>> = {
     ja: '帰環（Guihuan）は二次元オープンワールドアドベンチャーゲームです。Gachiaではキャラ図鑑、武器データベース、ビルドおすすめ、攻略百科を提供し、プレイヤーの迅速なスタートとキャラ育成をサポートします。',
   },
   ananta: {
-    zh: '无限大（Ananta，前称 Project Mugen）是网易 Naked Rain 工作室开发的都市开放世界动作游戏。官网与 gamescom 2026 信息显示，游戏计划于 2027年1月15日全球上线，平台为 PS5、PC、Android 和 iOS。Gachia 会持续整理重霄城市玩法、no-gacha 角色获取、下载配置、角色图鉴和上线前准备。',
-    en: 'Ananta (formerly Project Mugen) is an urban open-world action game by Naked Rain / NetEase. The official site and gamescom 2026 update list a January 15, 2027 global launch on PS5, PC, Android, and iOS. Gachia tracks Chongxiao city gameplay, no-gacha character acquisition, downloads, specs, characters, and pre-launch planning.',
-    ja: 'Ananta（旧Project Mugen）はNaked Rain / NetEaseの都市オープンワールドアクションゲームです。公式サイトとgamescom 2026更新では、2027年1月15日にPS5、PC、Android、iOS向けグローバル配信予定。GachiaではChongxiao都市玩法、ガチャなし、DL、環境、キャラ、配信前準備を整理します。',
+    zh: '无限大（Ananta，前称 Project Mugen）是网易 Naked Rain 工作室开发的都市开放世界动作游戏。官网与 gamescom 2026 信息显示，游戏计划于 2027年1月15日全球上线，平台为 PS5、PC（含Steam）、Android 和 iOS。Gachia 会持续整理重霄城市玩法、no-gacha 角色获取、下载配置、角色图鉴和上线前准备。',
+    en: 'Ananta (formerly Project Mugen) is an urban open-world action game by Naked Rain / NetEase. The official site and gamescom 2026 update list a January 15, 2027 global launch on PS5, PC (including Steam), Android, and iOS. Gachia tracks Chongxiao city gameplay, no-gacha character acquisition, downloads, specs, characters, and pre-launch planning.',
+    ja: 'Ananta（旧Project Mugen）はNaked Rain / NetEaseの都市オープンワールドアクションゲームです。公式サイトとgamescom 2026更新では、2027年1月15日にPS5、PC（含Steam）、Android、iOS向けグローバル配信予定。GachiaではChongxiao都市玩法、ガチャなし、DL、環境、キャラ、配信前準備を整理します。',
   },
   endfield: {
   "zh": "《明日方舟：终末地》是鹰角网络开发的3D即时策略RPG，管理员带领干员探索塔卫二。本站整理国服11月25日蘑境更新、寻访与邮件奖励；旧测试图鉴、数值和配装仍需逐条复核。",
@@ -284,8 +284,8 @@ const SPECIAL_HOME_COPY: Partial<Record<GameId, SpecialHubCopy>> = {
   zzz: {
     eyebrow: { zh: '国服版本与资源入口', en: 'CN version and resource hub', ja: '中国版・資源ガイド' },
     title: ZZZ_CURRENT.title, description: ZZZ_CURRENT.summary,
-    chips: { zh: ['国服3.3.0', '3.4预约', '兑换码待复核'], en: ['CN v3.3.0', 'v3.4 reservation', 'Code verification'], ja: ['中国版3.3.0', '3.4事前登録', 'コード確認'] },
-    cta: { zh: '查看版本与预约', en: 'Open version status', ja: 'バージョン状況を見る' },
+    chips: { zh: ['国服3.4.0', '免费知更鸟', '活动日历'], en: ['CN v3.4.0', 'Free Robin', 'Event dates'], ja: ['中国版3.4.0', '知更鳥無料配布', 'イベント期限'] },
+    cta: { zh: '查看3.4卡池与福利', en: 'Open version status', ja: 'バージョン状況を見る' },
     tracks: {
       zh: [{ title: '当前国服版本', description: ZZZ_CURRENT.summary.zh, links: [{ href: '/zzz/version', label: '版本核验' }, { href: '/zzz/redeem-codes', label: '兑换码状态' }] }],
       en: [{ title: 'CN version status', description: ZZZ_CURRENT.summary.en, links: [{ href: '/zzz/version', label: 'Version status' }, { href: '/zzz/redeem-codes', label: 'Code status' }] }],

@@ -8,7 +8,7 @@ import { IMAGE_BASE } from '../../image-base';
 export const zzzMaterials: ZzzMaterial[] = rawMaterials as unknown as ZzzMaterial[];
 
 export function getZzzMaterialName(mat: ZzzMaterial, locale: SupportedLocale): string {
-  return localeStr(mat.name, mat.nameEn, locale);
+  return localeStr(mat.name, mat.nameEn, locale, mat.nameJa);
 }
 
 export function getZzzMaterialById(id: string): ZzzMaterial | undefined {
@@ -18,10 +18,10 @@ export function getZzzMaterialById(id: string): ZzzMaterial | undefined {
 export const items: Item[] = zzzMaterials.map((m) => ({
   id: m.id,
   gameId: 'zzz' as const,
-  name: { zh: m.name, en: m.nameEn, ja: m.nameEn },
+  name: { zh: m.name, en: m.nameEn, ja: m.nameJa ?? m.nameEn },
   type: m.type,
   rarity: m.rarity,
-  description: { zh: '', en: '', ja: '' },
-  icon: `${IMAGE_BASE}/images/zzz/materials/${m.id}.webp`,
-  sources: [{ zh: m.source, en: '', ja: '' }],
+  description: { zh: m.usage ?? '', en: m.usageEn ?? '', ja: m.usageJa ?? '' },
+  icon: m.image ? m.image : `${IMAGE_BASE}/images/zzz/materials/${m.id}.webp`,
+  sources: [{ zh: m.source, en: m.sourceEn ?? '', ja: m.sourceJa ?? '' }],
 }));

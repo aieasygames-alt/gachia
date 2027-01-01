@@ -1,0 +1,733 @@
+{
+  "schemaVersion": 1,
+  "gameId": "roco",
+  "checkedAt": "2026-12-03",
+  "records": [
+    {
+      "id": 2992,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "meevy",
+        "scope": "cn-reference",
+        "trait": {
+          "en": "Oxygen Cycle: using a Grass skill restores 10% health.",
+          "ja": "酸素循環（氧循环）/ Oxygen Cycle：草属性スキル使用後、HPを10%回復。",
+          "zh": "氧循环 / Oxygen Cycle：使用草系技能后回复10%生命。"
+        },
+        "skills": [
+          {
+            "level": 1,
+            "power": 35,
+            "effect": {
+              "en": "Normal physical attack; restores 1 energy.",
+              "ja": "普通属性の物理攻撃。エネルギーを1回復。",
+              "zh": "普通系物理攻击，回复1能量。"
+            },
+            "energy": 0,
+            "nameEn": "Scratch",
+            "nameZh": "抓挠"
+          },
+          {
+            "level": 1,
+            "power": null,
+            "effect": {
+              "en": "Restores 30% health.",
+              "ja": "HPを30%回復。",
+              "zh": "回复30%生命。"
+            },
+            "energy": 2,
+            "nameEn": "Rejuvenate",
+            "nameZh": "休息回复"
+          },
+          {
+            "level": 6,
+            "power": 100,
+            "effect": {
+              "en": "Grass magic attack.",
+              "ja": "草属性の魔法攻撃。",
+              "zh": "草系魔法攻击。"
+            },
+            "energy": 3,
+            "nameEn": "Thornspike",
+            "nameZh": "棘突"
+          },
+          {
+            "level": 8,
+            "power": 80,
+            "effect": {
+              "en": "Grass physical attack; restores 5 energy.",
+              "ja": "草属性の物理攻撃。エネルギーを5回復。",
+              "zh": "草系物理攻击，回复5能量。"
+            },
+            "energy": 4,
+            "nameEn": "Vine Strangle",
+            "nameZh": "藤绞"
+          },
+          {
+            "level": 12,
+            "power": null,
+            "effect": {
+              "en": "Restores 10 energy.",
+              "ja": "エネルギーを10回復。",
+              "zh": "回复10能量。"
+            },
+            "energy": 2,
+            "nameEn": "Etiolation",
+            "nameZh": "徒长"
+          },
+          {
+            "level": 21,
+            "power": null,
+            "effect": {
+              "en": "Damage taken -80%; restores 20% health when countering an attack.",
+              "ja": "被ダメージを80%軽減。攻撃への対応時、HPを20%回復。",
+              "zh": "减伤80%；应对攻击时回复20%生命。"
+            },
+            "energy": 3,
+            "nameEn": "Enzyme Tuning",
+            "nameZh": "酶浓度调整"
+          }
+        ],
+        "source": "https://wiki.biligame.com/nrc/喵喵",
+        "ranking": {
+          "en": "The fan tier list automatically assigns base-form Meevy (stat total 370) to D. It mixes evolution stages and omits Oxygen Cycle, movesets and battle results, so it is not a global PvP rank. The training advice here is an editorial mechanics analysis.",
+          "ja": "ファン榜は基本形態の能力合計370を自動D分類。進化段階が混在し、特性・技構成・実戦成績を考慮しないため、国際版PvP順位とは扱いません。育成方針は編集部による機構分析です。",
+          "zh": "社区榜将基础形态喵喵的种族值总和370自动分为D档，只衡量能力合计，且混列进化阶段；它没有衡量氧循环、配招与实战胜率，不能解释为国际服PvP排名。当前培养建议是机制分析。"
+        },
+        "version": "CN BiliWiki · 2026-12-02 snapshot",
+        "checkedAt": "2026-12-02",
+        "evolution": {
+          "en": "Meevy → Mintail at Lv.16 → Meodow at Lv.32. The current CN wiki lists 阳光罐头 (sunlight can) for the boss form 叶冕魔力猫 (fan name Meollow), and 月光罐头 (moonlight can) for 武斗酷猫 (Sylverox). Global item acquisition and full use requirements remain unverified.",
+          "ja": "Meevy → Lv.16でMintail → Lv.32でMeodow。中国版新版Wikiでは陽光缶詰（阳光罐头）で葉冕魔力猫（ファン英名Meollow）、月光缶詰（月光罐头）で武闘酷猫（Sylverox）へ首領化。国際版の道具入手先・全使用条件は未確認です。",
+          "zh": "喵喵 Meevy → Lv.16 喵呜 Mintail → Lv.32 魔力猫 Meodow。新版国服Wiki列出：阳光罐头首领化为叶冕魔力猫（社区英文Meollow）；月光罐头首领化为武斗酷猫（Sylverox）。这里确认了道具名称，尚未核实国际服道具获取与完整使用条件。"
+        },
+        "assessment": {
+          "en": "Complete CN self-learned reference, editorial analysis checked 2026-12-03: 6 table + 10 below = 16/16. Source levels, not base-form/global learning guarantees or best sets. Numbers: base power/cost, not damage/final cost. Permanent is not cross-battle; caps/stacking/order unverified.\n\nSituation 1｜Energy: Scratch 35/0 restores 1, no Grass trigger; Vine Strangle 80/4 restores 5; Etiolation cost 2 restores 10; no pre-spend.\n\nSituation 2｜Healing: Rejuvenate cost 2 heals 30%, Normal Status; Thornspike Grass Magical 100/3 meets trait; caps unverified.\n\nSituation 3｜Defense: Enzyme Tuning Grass Defense cost 3, -80% damage; vs Attack heals 20%; no guaranteed sum with trait 10%.\n\nExtra skill 1｜Tail Sweep L7 Normal Physical 90/2; no stated energy recovery or Grass trigger.\n\nExtra skill 2｜Defense L10 Normal Defense cost 1; -70% damage, counters Attack; no Grass heal.\n\nExtra skill 3｜Chloro Beam L17 Grass Magical 120/4; compare cost with Thornspike, not raw damage gaps.\n\nExtra skill 4｜Sieve Surge L29 Grass Physical 80/3; power +75 only above 80% HP, not at 80% or from pre-credited healing.\n\nExtra skill 5｜Bloom L30 Grass Status cost 1; all-skill power +30, or +60 vs Defense; flat power, not percent/damage.\n\nExtra skill 6｜Spore L36 Grass Status cost 3; enemy gets 3 Parasite stacks; fixed damage/healing not inferred.\n\nExtra skill 7｜Cactus Spike L42 Grass Physical 150/6; high-cost Physical, not boosted by magic-only setup.\n\nExtra skill 8｜Abundance L48 Grass Status cost 3; own physical/magic attack +140%; no direct attack damage.\n\nExtra skill 9｜Photosynthesis L49 Grass Status cost 4; gain 1 Photosynthesis Mark, not direct healing/immunity.\n\nExtra skill 10｜Converging Beam L50 Grass Magical 100/7; after each other Grass skill use, own power permanently +60; not self-triggered.",
+          "ja": "自習技一覧（中国版仕様の編集部考察）：2026-12-03確認。表6技＋下10技で現資料の16/16技。出典の習得レベルであり、基本形態・国際版での習得や最適構成の保証ではありません。数値は基本威力/消費、状態・防御は消費のみ。実ダメージ・最終消費と区別し、「永久」を対戦外保存とはせず、上限・重複・処理順は未検証です。\n\n状況1｜資源：抓挠35/0は1回復、草特性なし。藤绞80/4は5、徒长は消費2で10回復。先取りなし。\n\n状況2｜回復：休息回复は消費2でHP30%、普通状態。棘突は草魔法100/3で特性条件に該当。上限未検証。\n\n状況3｜防御：酶浓度调整は草防御、消費3、80%軽減。攻撃対応時HP20%回復。特性10%と単純合算なし。\n\n追加技1｜扫尾 / Tail Sweep：Lv.7、普通物理90/2。回復記載・草特性発動なし。\n\n追加技2｜防御 / Defense：Lv.10、普通防御、消費1、70%軽減、攻撃対応。草属性回復なし。\n\n追加技3｜叶绿光束 / Chloro Beam：Lv.17、草魔法120/4。棘突と消費を比較し、威力差を実ダメージ差にしません。\n\n追加技4｜筛管奔流 / Sieve Surge：Lv.29、草物理80/3。HPが80%より高い時、今回威力+75。回復は先取りしません。\n\n追加技5｜盛开 / Bloom：Lv.30、草状態、消費1。全技威力+30、防御対応なら+60。実数であり割合・直接攻撃ではありません。\n\n追加技6｜孢子 / Spore：Lv.36、草状態、消費3。敵に寄生3層。固定ダメージや自身回復は推測しません。\n\n追加技7｜仙人掌刺击 / Cactus Spike：Lv.42、草物理150/6。高消費の物理技で魔攻のみの強化は転用しません。\n\n追加技8｜丰饶 / Abundance：Lv.48、草状態、消費3。自身物攻・魔攻+140%。直接攻撃ダメージなし。\n\n追加技9｜光合作用 / Photosynthesis：Lv.49、草状態、消費4。自身に光合印记1層。即時回復・無敵とはしません。\n\n追加技10｜光能聚集 / Converging Beam：Lv.50、草魔法100/7。他の草技使用ごとに本技威力が永久+60。自身では発動しません。",
+          "zh": "自学技能补齐（国服机制下的编辑分析）：2026-12-03核对，表中6招加下文10招，覆盖当前来源自学清单16/16。等级为来源学习等级，不承诺基础形态或国际服可学、当前可获得或最优配招。各条“威力/能耗”为基础值，不是实伤或最终消耗；状态/防御仅列能耗。“永久”不解释为跨局保存，未核上限、叠加及结算顺序不推算。\n\n情境一｜回能：抓挠35/0回复1，不触发草特性；藤绞80/4回复5，徒长耗2回复10，均草系，不预支回能。\n\n情境二｜回复：休息回复耗2回30%生命，普通状态；棘突草魔法100/3满足氧循环；不保证满血实回。\n\n情境三｜防守：酶浓度调整草防御耗3、减伤80%，应对攻击回20%生命；与特性10%不直接相加。\n\n补充技能1｜扫尾 / Tail Sweep：Lv.7，普通物理90/2，不带抓挠的回能或草特性触发。\n\n补充技能2｜防御 / Defense：Lv.10，普通防御，耗1，减伤70%，应对攻击，无草系条件回血。\n\n补充技能3｜叶绿光束 / Chloro Beam：Lv.17，草魔法120/4；与棘突比较成本，不把威力差换算为伤害差。\n\n补充技能4｜筛管奔流 / Sieve Surge：Lv.29，草物理80/3；自身生命严格大于80%时，本次威力+75，不预支特性回血。\n\n补充技能5｜盛开 / Bloom：Lv.30，草状态，耗1，全技能威力+30；应对防御改为+60。为威力数值，非百分比或直接攻击。\n\n补充技能6｜孢子 / Spore：Lv.36，草状态，耗3，敌方获得3层寄生；不直接换算为固定伤害或自身回血。\n\n补充技能7｜仙人掌刺击 / Cactus Spike：Lv.42，草物理150/6；物理高耗攻击，不套用魔攻强化收益。\n\n补充技能8｜丰饶 / Abundance：Lv.48，草状态，耗3，自身物攻和魔攻+140%，不直接造成攻击伤害。\n\n补充技能9｜光合作用 / Photosynthesis：Lv.49，草状态，耗4，自身获得1层光合印记；不将印记直接写成即时回血或无敌。\n\n补充技能10｜光能聚集 / Converging Beam：Lv.50，草魔法100/7；每次使用其他草系技能后，本技能威力永久+60，不以本招自身触发。"
+        },
+        "acquisition": {
+          "en": "The current CN wiki lists Meevy’s fruit as a reward for completing the required courses in chapter 1 of the Fengmian Province magic handbook, plus limited returnee-event eggs. The English fan database instead summarizes it as a starter choice. Neither establishes the current global acquisition route or wild coordinates.\n\nCN reference 2026-12-03: 18 stones. Source → N uses = source spirit/count, not learner prerequisites or full crafting/claim steps. Materials/drops/locations/global availability unverified; bloodline acquisition/inheritance too. Bloodline Lv.15: not every spirit. Base power/cost; EN community move names, CN bloodline names; editorial EN/JA text.\n\nSkill stone 1｜毒沼 / Poison Swamp：Poison Physical 80/2. Source: 月亮砣 → 1 uses.\n\nSkill stone 2｜腐蚀酸液 / Corrosive Acid：Poison Magical 35/2; enemy gets 2 Poison stacks. Source: 古啦多 → 1 uses.\n\nSkill stone 3｜瘴气喷射 / Miasma Spray：Poison Magical 100/3. Source: 嘟嘟锅 → 2 uses.\n\nSkill stone 4｜毒孢子 / Poison Spore：Poison Status cost 3; enemy gets 5 Poison stacks. Source: 蹦蹦花 → 2 uses.\n\nSkill stone 5｜腐化 / Corrosion：Poison Status cost 1; per enemy Poison stack: both enemy attacks -30%; cap unverified. Source: 裘卡 → 1 uses.\n\nSkill stone 6｜剧毒 / Venom：Poison Status cost 2; enemy Poison 3 stacks, or 8 vs Defense (not +8). Source: 嘟嘟锅 → 2 uses.\n\nSkill stone 7｜透射 / Piercing Shot：Light Physical 60/1. Source: 晶石蜗 → 1 uses.\n\nSkill stone 8｜天光 / Skylight：Light Magical 95/3; skill type follows weather type; extra weather damage unverified. Source: 白金独角兽 → 1 uses.\n\nSkill stone 9｜晒太阳 / Sunbask：Normal Status cost 1; dispel all enemy buffs, not own debuffs. Source: 星光狮 → 1 uses.\n\nSkill stone 10｜重击 / Heavy Strike：Normal Physical 140/2; own cost permanently +1 after each use, not -1. Source: 怒目怂猫 → 2 uses.\n\nSkill stone 11｜移花接木 / Transplant：Grass Status, cost 2; heal self for 15% Health, then retreat. This does not force an enemy retreat. Source: 九幽菇 → 1 uses.\n\nSkill stone 12｜借用 / Skill Roulette：Normal Status, cost 0; becomes a random skill from another allied spirit each turn. No chosen skill guaranteed. Source: 彩蝶鲨 → 1 uses.\n\nSkill stone 13｜应激反应 / Stress Response：Normal Status, cost 2; heal 25% Health, or 50% when countering Defense, not an extra 50%. Source: 画间沉铁兽 → 2 uses.\n\nSkill stone 14｜摇篮曲 / Lullaby：Normal Status, cost 5; all enemy skill costs +3; counter Defense: additionally interrupt and stun the enemy next turn. Source: 公平鸽 → 1 uses.\n\nSkill stone 15｜精神扰乱 / Mind Jolt：Normal Status, cost 0; all enemy skill costs +1, or +3 when countering Defense, not an extra +3. Source: 黑猫巫师 → 2 uses.\n\nSkill stone 16｜纤维化 / Fiberization：Grass Defense, cost 2, 80% damage reduction; counter Attack: own Physical Defense +70%. Source: 伊贝粉粉 → 2 uses.\n\nSkill stone 17｜斩断 / Severing Blow：Fighting Physical 70/2; counter Status: additionally interrupt the countered skill. Source: 炽心勇狮 → 2 uses.\n\nSkill stone 18｜维管束重构：Grass Magical 110/4; after own cumulative healing reaches at least 40% Health, each use can restore 3 energy. Absent from the English table; CN name retained. Accumulation window, resets and global availability unverified. Source: 铃兰夫人 → 1 uses.\n\nBloodline example | 蓄水: 水血脉 · Lv.15; Water Status cost 1; next skill cost -6; floor unverified, not permanent.",
+          "ja": "中国版新版Wikiでは風眠省魔法手帳第1章の必修課程で喵喵の果実を入手でき、期間限定の復帰イベント卵も掲載。英語ファンDBは初期パートナー選択と要約しています。国際版の現行入手手順や野生位置は確定しません。\n\n技の習得経路（中国版出典、2026-12-03確認）：下の18技は技能石。矢印後は出典の精霊名と使用回数で、習得側に同技を要求する条件や完全な製作・受取手順ではありません。素材・ドロップ・場所・国際版実装は未確認。血脈例のLv.15は指定血脈の条件で、全精霊の自動習得ではありません。血脈入手・遺伝は未確認。数値は基本威力/消費。英語技名はコミュニティ表記、血脈名は中国語を保持し、英日説明は編集翻訳です。\n\n技能石1｜毒沼 / Poison Swamp：毒物理80/2。 出典：月亮砣 → 毒沼を1回使用。\n\n技能石2｜腐蚀酸液 / Corrosive Acid：毒魔法35/2。敵に中毒2層。 出典：古啦多 → 腐蚀酸液を1回使用。\n\n技能石3｜瘴气喷射 / Miasma Spray：毒魔法100/3。 出典：嘟嘟锅 → 瘴气喷射を2回使用。\n\n技能石4｜毒孢子 / Poison Spore：毒状態、消費3。敵に中毒5層。 出典：蹦蹦花 → 毒孢子を2回使用。\n\n技能石5｜腐化 / Corrosion：毒状態、消費1。敵の中毒1層ごとに敵両攻撃-30%。上限未確認。 出典：裘卡 → 腐化を1回使用。\n\n技能石6｜剧毒 / Venom：毒状態、消費2。敵に中毒3層、防御対応なら8層に変更。追加8層ではありません。 出典：嘟嘟锅 → 剧毒を2回使用。\n\n技能石7｜透射 / Piercing Shot：光物理60/1。 出典：晶石蜗 → 透射を1回使用。\n\n技能石8｜天光 / Skylight：光魔法95/3。技属性は天候属性と同じ。天候による追加ダメージ未検証。 出典：白金独角兽 → 天光を1回使用。\n\n技能石9｜晒太阳 / Sunbask：普通状態、消費1。敵の全バフ解除。自身デバフ解除ではありません。 出典：星光狮 → 晒太阳を1回使用。\n\n技能石10｜重击 / Heavy Strike：普通物理140/2。使用ごとに本技消費が永久+1。減少ではありません。 出典：怒目怂猫 → 重击を2回使用。\n\n技能石11｜移花接木 / Transplant：草状態、消費2。自身HP15%回復後に脱離。敵の強制脱離ではありません。 出典：九幽菇 → 移花接木を1回使用。\n\n技能石12｜借用 / Skill Roulette：普通状態、消費0。毎ターン味方の別精霊の技へランダム変化。指定技の保証なし。 出典：彩蝶鲨 → 借用を1回使用。\n\n技能石13｜应激反应 / Stress Response：普通状態、消費2。自身HP25%回復、防御対応なら50%に変更。追加50%ではありません。 出典：画间沉铁兽 → 应激反应を2回使用。\n\n技能石14｜摇篮曲 / Lullaby：普通状態、消費5。敵の全技消費+3。防御対応時は追加で中断し、敵が次ターンに眩暈を得ます。 出典：公平鸽 → 摇篮曲を1回使用。\n\n技能石15｜精神扰乱 / Mind Jolt：普通状態、消費0。敵の全技消費+1、防御対応時は+3に変更。追加+3ではありません。 出典：黑猫巫师 → 精神扰乱を2回使用。\n\n技能石16｜纤维化 / Fiberization：草防御、消費2、80%軽減。攻撃対応時、自身物防+70%。 出典：伊贝粉粉 → 纤维化を2回使用。\n\n技能石17｜斩断 / Severing Blow：武物理70/2。状態対応時、対応した技を追加で中断。 出典：炽心勇狮 → 斩断を2回使用。\n\n技能石18｜维管束重构：草魔法110/4。自身の累計HP回復が40%以上になると、本技の使用ごとにエネルギー3回復可能。英語表に未掲載のため中国語名を保持。累計範囲・リセット・国際版実装未確認。 出典：铃兰夫人 → 维管束重构を1回使用。\n\n血脈例｜蓄水：水血脉 · Lv.15。水状態、消費1。次の技の消費-6。下限未確認、永続減少ではありません。",
+          "zh": "新版国服Wiki记载：完成风眠省魔法手册第一章必修课程，可获得喵喵的果实；另列限时回流活动蛋。社区英文数据库简写为初始伙伴选择。两者适用版本不同，不能据此承诺国际服当前领取路径，也不将“行踪神秘”写成野外捕捉坐标。\n\n技能学习路径（国服来源，2026-12-03核对）：以下18招标为技能石。箭头后为来源精灵及“使用N次”记载，不要求受学精灵先会本招，也不等于完整制作或领取流程。材料消耗、掉落、地点、国际服实装均未核。血脉示例的Lv.15附属于指定血脉，不是全体到15级自动学；血脉取得/遗传待核。数值为基础威力/能耗；英文技能名为社区用语，血脉沿用中文名，英日说明为编辑翻译。\n\n技能石1｜毒沼 / Poison Swamp：毒物理80/2。 来源：月亮砣 → 使用1次毒沼。\n\n技能石2｜腐蚀酸液 / Corrosive Acid：毒魔法35/2，敌方2层中毒。 来源：古啦多 → 使用1次腐蚀酸液。\n\n技能石3｜瘴气喷射 / Miasma Spray：毒魔法100/3。 来源：嘟嘟锅 → 使用2次瘴气喷射。\n\n技能石4｜毒孢子 / Poison Spore：毒状态耗3，敌方5层中毒。 来源：蹦蹦花 → 使用2次毒孢子。\n\n技能石5｜腐化 / Corrosion：毒状态耗1；敌每有1层中毒效果，敌双攻-30%，不推算上限。 来源：裘卡 → 使用1次腐化。\n\n技能石6｜剧毒 / Venom：毒状态耗2，敌3层中毒；应对防御改为8层，非额外再加8层。 来源：嘟嘟锅 → 使用2次剧毒。\n\n技能石7｜透射 / Piercing Shot：光物理60/1。 来源：晶石蜗 → 使用1次透射。\n\n技能石8｜天光 / Skylight：光魔法95/3，技能系别与天气系别相同；不据此推算天气增伤。 来源：白金独角兽 → 使用1次天光。\n\n技能石9｜晒太阳 / Sunbask：普通状态耗1，驱散敌方所有增益，不是清自身减益。 来源：星光狮 → 使用1次晒太阳。\n\n技能石10｜重击 / Heavy Strike：普通物理140/2；每次使用后，本技能能耗永久+1，非减耗。 来源：怒目怂猫 → 使用2次重击。\n\n技能石11｜移花接木 / Transplant：草状态耗2，自身回复15%生命，随后脱离；不等同强制敌方脱离。 来源：九幽菇 → 使用1次移花接木。\n\n技能石12｜借用 / Skill Roulette：普通状态耗0，每回合随机变为己方队伍其他精灵的技能，不保证指定技能。 来源：彩蝶鲨 → 使用1次借用。\n\n技能石13｜应激反应 / Stress Response：普通状态耗2，自身回复25%生命；应对防御改为50%，非额外再加50%。 来源：画间沉铁兽 → 使用2次应激反应。\n\n技能石14｜摇篮曲 / Lullaby：普通状态耗5，敌全技能能耗+3；应对防御额外打断，且敌下回合获得眩晕。 来源：公平鸽 → 使用1次摇篮曲。\n\n技能石15｜精神扰乱 / Mind Jolt：普通状态耗0，敌全技能能耗+1；应对防御改为+3，非再加3。 来源：黑猫巫师 → 使用2次精神扰乱。\n\n技能石16｜纤维化 / Fiberization：草防御耗2，减伤80%；应对攻击，自身物防+70%。 来源：伊贝粉粉 → 使用2次纤维化。\n\n技能石17｜斩断 / Severing Blow：武物理70/2；应对状态，额外打断被应对技能。 来源：炽心勇狮 → 使用2次斩断。\n\n技能石18｜维管束重构：草魔法110/4；自身累计回复至少40%生命后，每次使用本技能可回3能量。英文表缺此招，保留中文名；累计范围、重置与国际服实装未核。 来源：铃兰夫人 → 使用1次维管束重构。\n\n血脉示例｜蓄水：水血脉 · Lv.15；水状态耗1，下次使用技能能耗-6；下限未核，非永久减耗。"
+        },
+        "versionNote": {
+          "en": "Skills, evolution and items use the current CN BiliWiki pages captured on 2 December 2026, not an identified client build. The old pages are labelled S3; the new wiki includes later-season changes. These mechanics have not been cross-checked against the global test. English terms and some acquisition notes also use a fan database without a build number.",
+          "ja": "スキル・進化・道具は中国版BiliWiki新版の現行ページを参照。2026-12-02は確認日であり、クライアント版番号ではありません。旧版はS3表記、新版は後続シーズンの変更も掲載。国際版テストとの一致は未確認です。英語名と一部入手情報は版番号のないファンDBも参照。",
+          "zh": "技能、进化及道具引用新版国服 BiliWiki 的当前页面，2026-12-02为取证日期，并非客户端版号。旧版页面标为S3，新版已列后续赛季变动；所列机制尚未与国际服测试逐项交叉核实。英文名及部分获取记载另引未标客户端版本的社区数据库。"
+        },
+        "rankingSource": "https://rocokingdomworld.org/tier-list",
+        "sourceRevision": 7721,
+        "translatedSource": "https://rocokingdomworld.org/pokedex/miaomiao/"
+      }
+    },
+    {
+      "id": 2993,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "dimo",
+        "scope": "cn-reference",
+        "trait": {
+          "en": "The Best Partner: dealing super-effective damage grants attack, defense and speed +20% and restores 2 energy.",
+          "ja": "最好的伙伴 / The Best Partner：相性有利のダメージを与えた後、攻撃・防御・速度+20%、エネルギーを2回復。",
+          "zh": "最好的伙伴 / The Best Partner：造成克制伤害后，获得攻防速+20%，并回复2能量。"
+        },
+        "skills": [
+          {
+            "level": 1,
+            "power": 60,
+            "effect": {
+              "en": "Light magic attack.",
+              "ja": "光属性の魔法攻撃。",
+              "zh": "光系魔法攻击。"
+            },
+            "energy": 1,
+            "nameEn": "Flash",
+            "nameZh": "闪光"
+          },
+          {
+            "level": 7,
+            "power": null,
+            "effect": {
+              "en": "Magic attack +70%.",
+              "ja": "魔法攻撃+70%。",
+              "zh": "魔攻提高70%。"
+            },
+            "energy": 0,
+            "nameEn": "Magic Boost",
+            "nameZh": "魔法增效"
+          },
+          {
+            "level": 9,
+            "power": 80,
+            "effect": {
+              "en": "Light magic attack.",
+              "ja": "光属性の魔法攻撃。",
+              "zh": "光系魔法攻击。"
+            },
+            "energy": 2,
+            "nameEn": "Light Orb",
+            "nameZh": "光球"
+          },
+          {
+            "level": 11,
+            "power": 80,
+            "effect": {
+              "en": "Fire physical attack.",
+              "ja": "火属性の物理攻撃。",
+              "zh": "火系物理攻击。"
+            },
+            "energy": 2,
+            "nameEn": "Flame Arrow",
+            "nameZh": "火焰箭"
+          },
+          {
+            "level": 16,
+            "power": 100,
+            "effect": {
+              "en": "Grass magic attack.",
+              "ja": "草属性の魔法攻撃。",
+              "zh": "草系魔法攻击。"
+            },
+            "energy": 3,
+            "nameEn": "Thornspike",
+            "nameZh": "棘突"
+          },
+          {
+            "level": 19,
+            "power": 80,
+            "effect": {
+              "en": "Water physical attack.",
+              "ja": "水属性の物理攻撃。",
+              "zh": "水系物理攻击。"
+            },
+            "energy": 2,
+            "nameEn": "Tidal Surge",
+            "nameZh": "潮涌"
+          },
+          {
+            "level": 30,
+            "power": null,
+            "effect": {
+              "en": "At most one move of each element gains 35 power.",
+              "ja": "各属性につき最大1技の威力+35。",
+              "zh": "每种系别中至多1个技能获得威力+35。"
+            },
+            "energy": 1,
+            "nameEn": "Diffuse Reflection",
+            "nameZh": "漫反射"
+          }
+        ],
+        "source": "https://wiki.biligame.com/nrc/迪莫",
+        "ranking": {
+          "en": "The fan tier list automatically places base Dimo (stat total 582) in A. It mixes evolution stages and uses stat totals without global matchups, teams or win rates. A does not establish “best in global”; no competitive rank is assigned here.",
+          "ja": "ファン榜は基本形態の能力合計582を自動A分類。進化段階が混在し、国際版の対戦環境・編成・勝率は未評価です。Aを国際版最強という意味では使わず、実戦順位は付与しません。",
+          "zh": "社区榜把基础迪莫种族值总和582自动分为A档；该榜混列不同进化阶段，只计算基础能力总和，没有验证国际服对局、配队和胜率。A档不等于“国际服最强”，这里不赋予实战名次。"
+        },
+        "version": "CN BiliWiki · 2026-12-02 snapshot",
+        "checkedAt": "2026-12-02",
+        "evolution": {
+          "en": "The current CN wiki lists four boss transformations: 至尊光戒 → 圣光迪莫 (Divimo), 原初之草 → 圣草迪莫 (Verdimo), 原初之火 → 圣火迪莫 (Ardimo), and 原初之水 → 圣水迪莫 (Hydimo). It lists no ordinary level evolution. Global sources and full prerequisites for these items remain unverified.",
+          "ja": "中国版新版Wikiでは至尊光戒→聖光ディモ（Divimo）、原初之草→聖草ディモ（Verdimo）、原初之火→聖火ディモ（Ardimo）、原初之水→聖水ディモ（Hydimo）の4首領化を掲載。通常のレベル進化は掲載されていません。国際版の道具入手先・全使用条件は未確認です。",
+          "zh": "新版国服Wiki列出四种首领化：至尊光戒→圣光迪莫 Divimo；原初之草→圣草迪莫 Verdimo；原初之火→圣火迪莫 Ardimo；原初之水→圣水迪莫 Hydimo。未列普通等级进化；这些道具在国际服的来源与完整使用前提尚未核实。"
+        },
+        "assessment": {
+          "en": "Complete CN self-learned reference, editorial analysis checked 2026-12-03: 7 table + 12 below = 19/19. Source levels, not base-form/global learning guarantees or best sets. Numbers: base power/cost, not damage/final cost. Permanent is not cross-battle; caps/stacking/order unverified.\n\nSituation 1｜Trait: actual advantage damage gives attack/defense/speed +20%, energy +2; no pre-spend or type guarantee.\n\nSituation 2｜Class: Magic Boost cost 0, magic attack +70%; not Physical Flame Arrow/Tidal Surge; setup deals no damage.\n\nSituation 3｜Same type: Diffuse Reflection cost 1, +35 power to at most one move per type; not both Flash/Light Orb.\n\nExtra skill 1｜Fierce Crash L1 Normal Physical 65/1; type change alone does not trigger trait.\n\nExtra skill 2｜Defense L1 Normal Defense cost 1; -70% damage, counters Attack; no attack damage.\n\nExtra skill 3｜Power Surge L13 Normal Status cost 1; physical attack +100%, not magic.\n\nExtra skill 4｜Superconduction L22 Electric Magical 90/3; Surge: own cost -2, not always 1; full Surge rules unverified.\n\nExtra skill 5｜Flash Impact L27 Light Physical 100/3, unlike Magical Flash/Light Orb.\n\nExtra skill 6｜Frostclaw L32 Ice Physical 80/2; trait needs actual advantage damage.\n\nExtra skill 7｜Hot Sand L34 Ground Magical 80/2, not Physical.\n\nExtra skill 8｜Telekinetic Burst L36 Psychic Physical 80/2, not Magical.\n\nExtra skill 9｜Clear Sky L40 Light Status cost 1; Light power permanently +50%, or +100% vs Defense; not additive/weather.\n\nExtra skill 10｜Overexposure L42 Light Magical 60/3; each other-type skill used gives own power permanently +30; repeat-count rules unverified.\n\nExtra skill 11｜Light Blade L47 Light Physical 120/4; check cost and Physical class.\n\nExtra skill 12｜Refraction L48 Light Magical 50/4; other equipped types grant different effects, unlike Overexposure use; details/order unverified.",
+          "ja": "自習技一覧（中国版仕様の編集部考察）：2026-12-03確認。表7技＋下12技で現資料の19/19技。出典の習得レベルであり、基本形態・国際版での習得や最適構成の保証ではありません。数値は基本威力/消費、状態・防御は消費のみ。実ダメージ・最終消費と区別し、「永久」を対戦外保存とはせず、上限・重複・処理順は未検証です。\n\n状況1｜特性：実際の有利相性ダメージ後に攻防速+20%、エネルギー2回復。先取り・属性だけの保証なし。\n\n状況2｜分類：魔法增效は消費0、魔攻+70%。物理の火焰箭・潮涌へ転用せず、強化自体は攻撃なし。\n\n状況3｜同属性：漫反射は消費1、各属性最大1技の威力+35。闪光・光球の両方への保証なし。\n\n追加技1｜猛烈撞击 / Fierce Crash：Lv.1、普通物理65/1。属性変更だけで特性発動は保証しません。\n\n追加技2｜防御 / Defense：Lv.1、普通防御、消費1、70%軽減、攻撃対応。攻撃ダメージなし。\n\n追加技3｜力量增效 / Power Surge：Lv.13、普通状態、消費1。物攻+100%、魔攻ではありません。\n\n追加技4｜超导 / Superconduction：Lv.22、電魔法90/3。迸发時に本技消費-2。常時1ではなく全発動規則は未確認。\n\n追加技5｜闪光冲击 / Flash Impact：Lv.27、光物理100/3。魔法の闪光・光球と区別。\n\n追加技6｜冰爪 / Frostclaw：Lv.32、氷物理80/2。特性は実際の有利相性ダメージで判断。\n\n追加技7｜热砂 / Hot Sand：Lv.34、地魔法80/2。名称から物理と誤認しません。\n\n追加技8｜念力膨胀 / Telekinetic Burst：Lv.36、幻物理80/2。魔法攻撃ではありません。\n\n追加技9｜放晴 / Clear Sky：Lv.40、光状態、消費1。光技威力が永久+50%、防御対応なら+100%に変更。加算・天候変更とはしません。\n\n追加技10｜过曝 / Overexposure：Lv.42、光魔法60/3。他属性技を使用するごとに本技威力が永久+30。携帯のみではなく、同属性の重複計数は未確認。\n\n追加技11｜光刃 / Light Blade：Lv.47、光物理120/4。魔法と区別して消費4を確認。\n\n追加技12｜折射 / Refraction：Lv.48、光魔法50/4。他属性技の携帯で追加効果が変化。过曝の使用条件と区別し、効果表・重複・処理順は未検証。",
+          "zh": "自学技能补齐（国服机制下的编辑分析）：2026-12-03核对，表中7招加下文12招，覆盖当前来源自学清单19/19。等级为来源学习等级，不承诺基础形态或国际服可学、当前可获得或最优配招。各条“威力/能耗”为基础值，不是实伤或最终消耗；状态/防御仅列能耗。“永久”不解释为跨局保存，未核上限、叠加及结算顺序不推算。\n\n情境一｜特性：实际造成克制伤害后攻防速+20%、回2能量，不能预支；光系本身不保证克制。\n\n情境二｜路线：魔法增效耗0、魔攻+70%，不增益火焰箭/潮涌物理伤害；强化本身无克制伤害。\n\n情境三｜同系：漫反射耗1，每系至多1招威力+35，不能保证闪光和光球同时强化；叠加待核。\n\n补充技能1｜猛烈撞击 / Fierce Crash：Lv.1，普通物理65/1，换系本身不保证特性触发。\n\n补充技能2｜防御 / Defense：Lv.1，普通防御，耗1，减伤70%，应对攻击，不造成克制伤害。\n\n补充技能3｜力量增效 / Power Surge：Lv.13，普通状态，耗1，物攻+100%，不用来解释魔法攻击增幅。\n\n补充技能4｜超导 / Superconduction：Lv.22，电魔法90/3；迸发时本技能能耗-2，非恒定1耗；完整迸发规则未核。\n\n补充技能5｜闪光冲击 / Flash Impact：Lv.27，光物理100/3，与闪光/光球的魔法类别不同。\n\n补充技能6｜冰爪 / Frostclaw：Lv.32，冰物理80/2，按实际克制结果判断特性，不保证触发。\n\n补充技能7｜热砂 / Hot Sand：Lv.34，地魔法80/2，不能按招式名称误判为物理。\n\n补充技能8｜念力膨胀 / Telekinetic Burst：Lv.36，幻物理80/2，不是魔法攻击。\n\n补充技能9｜放晴 / Clear Sky：Lv.40，光状态，耗1，光系技能威力永久+50%；应对防御改为+100%，非两项相加，也不当作落雨式天气变更。\n\n补充技能10｜过曝 / Overexposure：Lv.42，光魔法60/3；每使用过1个其他系别技能，本技能威力永久+30。需实际使用，非仅携带；不同系别与重复次数计数未核。\n\n补充技能11｜光刃 / Light Blade：Lv.47，光物理120/4；区别于光魔法攻击，留意基础能耗4。\n\n补充技能12｜折射 / Refraction：Lv.48，光魔法50/4；携带其他系别技能提供不同附加效果。区别于过曝的“使用过”，本批不展开系别效果表、叠加及结算顺序。"
+        },
+        "acquisition": {
+          "en": "The English fan database only says “obtained through the story”; the current CN wiki does not identify a reproducible claim step. No quest name, wild location or global availability is asserted. Friendship Lv.5 and the Destined Hero medal are research tasks, not an established complete acquisition or boss-unlock procedure.\n\nCN reference 2026-12-03: 16 stones. Source → N uses = source spirit/count, not learner prerequisites or full crafting/claim steps. Materials/drops/locations/global availability unverified; bloodline acquisition/inheritance too. Bloodline Lv.15: not every spirit. Base power/cost; EN community move names, CN bloodline names; editorial EN/JA text.\n\nSkill stone 1｜气泡 / Bloop：Water Magical 100/3. Source: 嗜波螺 → 2 uses.\n\nSkill stone 2｜天洪 / Skyflood：Water Magical 150/7; counter Status: own cost permanently -6, not always cost 1. Source: 龙鱼 → 3 uses.\n\nSkill stone 3｜润泽 / Moistening Grace：Water Status cost 7; own magic attack +190%. Source: 圆号鱼 → 2 uses.\n\nSkill stone 4｜炎打 / Blazing Blow：Fire Magical 95/2; own physical defense -40%. Source: 炽心勇狮 → 2 uses.\n\nSkill stone 5｜闪燃 / Scorch Assault：Fire Physical 40/1; counter Status: this use power x4. Source: 武者鸡 → 2 uses.\n\nSkill stone 6｜怒火 / Rage：Fire Status cost 1; own both attacks +120%, both defenses -40%. Source: 火神 → 2 uses.\n\nSkill stone 7｜藤绞 / Vine Strangle：Grass Physical 80/4; restore 5 energy, not pre-spendable. Source: 针叶巡林 → 2 uses.\n\nSkill stone 8｜抽枝 / Sproutstrike：Grass Physical 90/4; counter Status: heal 50% HP and restore 5 energy, conditional. Source: 卡瓦重 → 3 uses.\n\nSkill stone 9｜氧输送 / Oxygen Infusion：Grass Status cost 2; restore 4 energy, magic attack +70%. Source: 奇丽花 → 2 uses.\n\nSkill stone 10｜电弧 / Electric Arc：Electric Physical 80/3; Surge: this use power +40; full Surge rules unverified. Source: 爵士鹿 → 1 uses.\n\nSkill stone 11｜跺地 / Stomp：Ground Physical 80/2; deals Physical Damage to the enemy. Source: 记忆石 → 1 uses.\n\nSkill stone 12｜坍缩 / Implosion：Psychic Magical 85/3; defeating an enemy grants own Magic Attack +70%. A hit alone does not trigger it. Source: 魔草巫灵 → 2 uses.\n\nSkill stone 13｜寒风吹 / Frostwind：Ice Magical 70/3; enemy Magic Defense -50%. Source: 圣代甜甜 → 1 uses.\n\nSkill stone 14｜借用 / Skill Roulette：Normal Status, cost 0; becomes a random skill from another allied spirit each turn. No chosen skill guaranteed. Source: 彩蝶鲨 → 1 uses.\n\nSkill stone 15｜有效预防 / Preemptive Guard：Normal Defense, cost 1, 50% damage reduction; counter Attack: next action priority +1. Source: 卷胡巨獭 → 2 uses.\n\nSkill stone 16｜恐吓 / Menace：Ghost Magical 80/2; deals Magic Damage to the enemy. Flavor text does not establish an energy-recovery block. Source: 海枝枝 → 1 uses.\n\nBloodline example | 折线冲击: 光血脉 · Lv.15; Light Physical 80/2.",
+          "ja": "英語ファンDBは「ストーリーで入手」とのみ記載。中国版新版Wikiにも具体的な受取段階はありません。親密度Lv.5と「命定勇者」メダルは図鑑課題であり、入手・首領化の全条件とは断定しません。\n\n技の習得経路（中国版出典、2026-12-03確認）：下の16技は技能石。矢印後は出典の精霊名と使用回数で、習得側に同技を要求する条件や完全な製作・受取手順ではありません。素材・ドロップ・場所・国際版実装は未確認。血脈例のLv.15は指定血脈の条件で、全精霊の自動習得ではありません。血脈入手・遺伝は未確認。数値は基本威力/消費。英語技名はコミュニティ表記、血脈名は中国語を保持し、英日説明は編集翻訳です。\n\n技能石1｜气泡 / Bloop：水魔法100/3。 出典：嗜波螺 → 气泡を2回使用。\n\n技能石2｜天洪 / Skyflood：水魔法150/7。状態対応時、本技消費が永久-6。常時消費1ではありません。 出典：龙鱼 → 天洪を3回使用。\n\n技能石3｜润泽 / Moistening Grace：水状態、消費7。自身魔攻+190%。 出典：圆号鱼 → 润泽を2回使用。\n\n技能石4｜炎打 / Blazing Blow：火魔法95/2。自身物防-40%。 出典：炽心勇狮 → 炎打を2回使用。\n\n技能石5｜闪燃 / Scorch Assault：火物理40/1。状態対応時、今回威力4倍。 出典：武者鸡 → 闪燃を2回使用。\n\n技能石6｜怒火 / Rage：火状態、消費1。自身両攻撃+120%、両防御-40%。 出典：火神 → 怒火を2回使用。\n\n技能石7｜藤绞 / Vine Strangle：草物理80/4。エネルギー5回復、先取り不可。 出典：针叶巡林 → 藤绞を2回使用。\n\n技能石8｜抽枝 / Sproutstrike：草物理90/4。状態対応時、HP50%とエネルギー5回復。無条件ではありません。 出典：卡瓦重 → 抽枝を3回使用。\n\n技能石9｜氧输送 / Oxygen Infusion：草状態、消費2。エネルギー4回復、魔攻+70%。 出典：奇丽花 → 氧输送を2回使用。\n\n技能石10｜电弧 / Electric Arc：電物理80/3。迸发時、今回威力+40。全発動条件未確認。 出典：爵士鹿 → 电弧を1回使用。\n\n技能石11｜跺地 / Stomp：地物理80/2。敵に物理ダメージ。 出典：记忆石 → 跺地を1回使用。\n\n技能石12｜坍缩 / Implosion：幻魔法85/3。敵を倒した場合に自身魔攻+70%。命中だけでは発動しません。 出典：魔草巫灵 → 坍缩を2回使用。\n\n技能石13｜寒风吹 / Frostwind：氷魔法70/3。敵魔防-50%。 出典：圣代甜甜 → 寒风吹を1回使用。\n\n技能石14｜借用 / Skill Roulette：普通状態、消費0。毎ターン味方の別精霊の技へランダム変化。指定技の保証なし。 出典：彩蝶鲨 → 借用を1回使用。\n\n技能石15｜有效预防 / Preemptive Guard：普通防御、消費1、50%軽減。攻撃対応時、次の行動の先手+1。 出典：卷胡巨獭 → 有效预防を2回使用。\n\n技能石16｜恐吓 / Menace：幽魔法80/2。敵に魔法ダメージ。背景台詞をエネルギー回復禁止効果とは扱いません。 出典：海枝枝 → 恐吓を1回使用。\n\n血脈例｜折线冲击：光血脉 · Lv.15。光物理80/2。",
+          "zh": "社区英文数据库仅记载“通过剧情获得”；新版国服Wiki未给出可复现的剧情领取节点。当前不补写任务名、野外坐标或国际服领取承诺。亲密度5级及“命定勇者”奖牌出现在图鉴课题中，不能直接当作完整领取或首领化条件。\n\n技能学习路径（国服来源，2026-12-03核对）：以下16招标为技能石。箭头后为来源精灵及“使用N次”记载，不要求受学精灵先会本招，也不等于完整制作或领取流程。材料消耗、掉落、地点、国际服实装均未核。血脉示例的Lv.15附属于指定血脉，不是全体到15级自动学；血脉取得/遗传待核。数值为基础威力/能耗；英文技能名为社区用语，血脉沿用中文名，英日说明为编辑翻译。\n\n技能石1｜气泡 / Bloop：水魔法100/3。 来源：嗜波螺 → 使用2次气泡。\n\n技能石2｜天洪 / Skyflood：水魔法150/7；应对状态，本技能能耗永久-6，非无条件1耗。 来源：龙鱼 → 使用3次天洪。\n\n技能石3｜润泽 / Moistening Grace：水状态耗7，自身魔攻+190%。 来源：圆号鱼 → 使用2次润泽。\n\n技能石4｜炎打 / Blazing Blow：火魔法95/2，自身物防-40%。 来源：炽心勇狮 → 使用2次炎打。\n\n技能石5｜闪燃 / Scorch Assault：火物理40/1；应对状态，本次威力4倍。 来源：武者鸡 → 使用2次闪燃。\n\n技能石6｜怒火 / Rage：火状态耗1，自身双攻+120%、双防-40%。 来源：火神 → 使用2次怒火。\n\n技能石7｜藤绞 / Vine Strangle：草物理80/4，回复5能量，不能预支回能。 来源：针叶巡林 → 使用2次藤绞。\n\n技能石8｜抽枝 / Sproutstrike：草物理90/4；应对状态，回复50%生命和5能量，不是无条件回复。 来源：卡瓦重 → 使用3次抽枝。\n\n技能石9｜氧输送 / Oxygen Infusion：草状态耗2，回复4能量、魔攻+70%。 来源：奇丽花 → 使用2次氧输送。\n\n技能石10｜电弧 / Electric Arc：电物理80/3；迸发时本次威力+40，完整迸发条件未核。 来源：爵士鹿 → 使用1次电弧。\n\n技能石11｜跺地 / Stomp：地物理80/2，对敌方精灵造成物理伤害。 来源：记忆石 → 使用1次跺地。\n\n技能石12｜坍缩 / Implosion：幻魔法85/3；若击败敌方，自身魔攻+70%，不是命中即加攻。 来源：魔草巫灵 → 使用2次坍缩。\n\n技能石13｜寒风吹 / Frostwind：冰魔法70/3，敌魔防-50%。 来源：圣代甜甜 → 使用1次寒风吹。\n\n技能石14｜借用 / Skill Roulette：普通状态耗0，每回合随机变为己方队伍其他精灵的技能，不保证指定技能。 来源：彩蝶鲨 → 使用1次借用。\n\n技能石15｜有效预防 / Preemptive Guard：普通防御耗1，减伤50%；应对攻击，下次行动先手+1。 来源：卷胡巨獭 → 使用2次有效预防。\n\n技能石16｜恐吓 / Menace：幽魔法80/2，对敌方精灵造成魔法伤害；不把背景台词当成禁止回能效果。 来源：海枝枝 → 使用1次恐吓。\n\n血脉示例｜折线冲击：光血脉 · Lv.15；光物理80/2。"
+        },
+        "versionNote": {
+          "en": "Skills, evolution and items use the current CN BiliWiki pages captured on 2 December 2026, not an identified client build. The old pages are labelled S3; the new wiki includes later-season changes. These mechanics have not been cross-checked against the global test. English terms and some acquisition notes also use a fan database without a build number.",
+          "ja": "スキル・進化・道具は中国版BiliWiki新版の現行ページを参照。2026-12-02は確認日であり、クライアント版番号ではありません。旧版はS3表記、新版は後続シーズンの変更も掲載。国際版テストとの一致は未確認です。英語名と一部入手情報は版番号のないファンDBも参照。",
+          "zh": "技能、进化及道具引用新版国服 BiliWiki 的当前页面，2026-12-02为取证日期，并非客户端版号。旧版页面标为S3，新版已列后续赛季变动；所列机制尚未与国际服测试逐项交叉核实。英文名及部分获取记载另引未标客户端版本的社区数据库。"
+        },
+        "rankingSource": "https://rocokingdomworld.org/tier-list",
+        "sourceRevision": 8186,
+        "translatedSource": "https://rocokingdomworld.org/pokedex/dimo/"
+      }
+    },
+    {
+      "id": 2994,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "sparka",
+        "scope": "cn-reference",
+        "trait": {
+          "en": "Fuel the Flames: using a Fire skill increases physical and magic attack by 20%.",
+          "ja": "助燃 / Fuel the Flames：火属性スキル使用後、物理・魔法攻撃が20%上昇。",
+          "zh": "助燃 / Fuel the Flames：使用火系技能后，物攻和魔攻提高20%。"
+        },
+        "skills": [
+          {
+            "level": 1,
+            "power": 30,
+            "effect": {
+              "en": "Fire physical attack; restores 1 energy.",
+              "ja": "火属性の物理攻撃。エネルギーを1回復。",
+              "zh": "火系物理攻击，回复1能量。"
+            },
+            "energy": 0,
+            "nameEn": "Sparkflame",
+            "nameZh": "火苗"
+          },
+          {
+            "level": 6,
+            "power": null,
+            "effect": {
+              "en": "Physical attack +100%.",
+              "ja": "物理攻撃+100%。",
+              "zh": "物攻提高100%。"
+            },
+            "energy": 1,
+            "nameEn": "Power Surge",
+            "nameZh": "力量增效"
+          },
+          {
+            "level": 8,
+            "power": 100,
+            "effect": {
+              "en": "Fire physical attack.",
+              "ja": "火属性の物理攻撃。",
+              "zh": "火系物理攻击。"
+            },
+            "energy": 3,
+            "nameEn": "Blazing Slash",
+            "nameZh": "火焰切割"
+          },
+          {
+            "level": 12,
+            "power": 50,
+            "effect": {
+              "en": "Fire physical attack; each use permanently adds 20 to this skill’s power.",
+              "ja": "火属性の物理攻撃。使用ごとに、この技の威力が永続的に20上昇。",
+              "zh": "火系物理攻击；每次使用后，该技能威力永久增加20。"
+            },
+            "energy": 1,
+            "nameEn": "Fire Puff",
+            "nameZh": "吹火"
+          }
+        ],
+        "source": "https://wiki.biligame.com/nrc/火花",
+        "ranking": {
+          "en": "The database places base-form Sparka (stat total 368) in D by an automatic stat-total rule. It mixes evolution stages and does not measure PvP results. No global competitive rank is assigned here.",
+          "ja": "同DBは基礎能力合計368の基本形態を自動D分類。進化段階が混在する能力合計順であり、PvP実績ではありません。国際版の実戦順位は付与していません。",
+          "zh": "该站把基础形态 Sparka 的种族值总和368自动分为D档。方法只看种族值总和，混列不同进化阶段，不能据此断言“火花弱”或给国际服PvP排位。当前不提供国际服实战名次。"
+        },
+        "version": "CN BiliWiki · 2026-12-02 snapshot",
+        "checkedAt": "2026-12-02",
+        "evolution": {
+          "en": "Sparka → Flarya at Lv.16 → Pyreon at Lv.36. The current CN wiki identifies 熔炼之火 as the item for the boss transformation 烈火战神 (fan name Blazion). Its global acquisition, full prerequisites and transformation rules remain unverified; this is not listed as an automatic level evolution.",
+          "ja": "Sparka → Lv.16でFlarya → Lv.36でPyreon。中国版新版Wikiは熔炼之火による烈火戦神（ファン英名Blazion）への首領化を掲載。国際版の道具入手先・全使用条件・首領化規則は未確認で、レベル到達の自動進化とは扱いません。",
+          "zh": "火花 Sparka → Lv.16 焰火 Flarya → Lv.36 火神 Pyreon。新版国服Wiki明确列出：使用熔炼之火首领化为烈火战神（社区英文Blazion）。该道具的国际服获取来源、完整使用前提与首领化规则尚未核实，不把它写成到级自动进化。"
+        },
+        "assessment": {
+          "en": "Complete CN self-learned reference, editorial analysis checked 2026-12-03: 4 table + 9 below = 13/13. Source levels, not base-form/global learning guarantees or best sets. Numbers: base power/cost, not damage/final cost. Permanent is not cross-battle; caps/stacking/order unverified.\n\nSituation 1｜Energy: Sparkflame 30/0 restores 1; Fire trait applies; no pre-spend/stack assumptions.\n\nSituation 2｜Setup: Power Surge cost 1, physical attack +100%; Normal Status, no Fire trigger.\n\nSituation 3｜Costs: Blazing Slash 100/3; Fire Puff 50/1, own power permanently +20 after use; no guaranteed KO.\n\nExtra skill 1｜Fierce Crash L1 Normal Physical 65/1; no Fire trait trigger.\n\nExtra skill 2｜Defense L10 Normal Defense cost 1; -70% damage, counters Attack; no heal/immunity.\n\nExtra skill 3｜Sunbask L17 Normal Status cost 1; dispels all enemy buffs, not own debuffs.\n\nExtra skill 4｜Rage L21 Fire Status cost 1; both attacks +120%, both defenses -40%; no direct damage.\n\nExtra skill 5｜Sustained Heat L29 Fire Magical 70/2; counter Status: next attack power x2, not this hit.\n\nExtra skill 6｜Ablaze Chariot L30 Fire Physical 140/5; check energy before choosing its high cost.\n\nExtra skill 7｜Warm Up L36 Fire Status cost 1; next attack power x2, or x4 when countering Defense, not x8.\n\nExtra skill 8｜Scorch Assault L42 Fire Physical 40/1; counter Status: this use power x4, unlike Warm Up.\n\nExtra skill 9｜Mountain Fire L48 Fire Physical 15/3; each other Fire skill use permanently doubles its power; not self-triggered.",
+          "ja": "自習技一覧（中国版仕様の編集部考察）：2026-12-03確認。表4技＋下9技で現資料の13/13技。出典の習得レベルであり、基本形態・国際版での習得や最適構成の保証ではありません。数値は基本威力/消費、状態・防御は消費のみ。実ダメージ・最終消費と区別し、「永久」を対戦外保存とはせず、上限・重複・処理順は未検証です。\n\n状況1｜資源：火苗30/0はエネルギー1回復、火特性条件に該当。先取り・重複計算なし。\n\n状況2｜強化：力量增效は消費1、物攻+100%。普通状態で火特性なし。HPを確認。\n\n状況3｜消費：火焰切割100/3、吹火50/1は使用後本技威力が永久+20。撃破保証なし。\n\n追加技1｜猛烈撞击 / Fierce Crash：Lv.1、普通物理65/1。助燃は発動しません。\n\n追加技2｜防御 / Defense：Lv.10、普通防御、消費1、70%軽減、攻撃対応。回復・無敵ではありません。\n\n追加技3｜晒太阳 / Sunbask：Lv.17、普通状態、消費1。敵の全バフ解除。自身のデバフ解除ではありません。\n\n追加技4｜怒火 / Rage：Lv.21、火状態、消費1。両攻撃+120%、両防御-40%。直接ダメージなし。\n\n追加技5｜持续高温 / Sustained Heat：Lv.29、火魔法70/2。状態対応時、次の攻撃威力2倍。今回ではありません。\n\n追加技6｜火云车 / Ablaze Chariot：Lv.30、火物理140/5。高消費のため現在エネルギーを確認。\n\n追加技7｜热身 / Warm Up：Lv.36、火状態、消費1。次の攻撃威力2倍、防御対応なら4倍に変更。8倍ではありません。\n\n追加技8｜闪燃 / Scorch Assault：Lv.42、火物理40/1。状態対応時、今回の威力4倍。次の攻撃ではありません。\n\n追加技9｜山火 / Mountain Fire：Lv.48、火物理15/3。他の火技を1回使うごとに本技威力が永久2倍。自身の使用での発動や上限は推測しません。",
+          "zh": "自学技能补齐（国服机制下的编辑分析）：2026-12-03核对，表中4招加下文9招，覆盖当前来源自学清单13/13。等级为来源学习等级，不承诺基础形态或国际服可学、当前可获得或最优配招。各条“威力/能耗”为基础值，不是实伤或最终消耗；状态/防御仅列能耗。“永久”不解释为跨局保存，未核上限、叠加及结算顺序不推算。\n\n情境一｜回能：火苗30/0回复1能量，符合助燃火系条件，不预支回复或推算叠层。\n\n情境二｜强化：力量增效耗1、物攻+100%，普通状态不触发助燃；按血线决定。\n\n情境三｜成本：火焰切割100/3；吹火50/1，每次用后本技威力永久+20；不保证击杀。\n\n补充技能1｜猛烈撞击 / Fierce Crash：Lv.1，普通物理65/1，不触发助燃。\n\n补充技能2｜防御 / Defense：Lv.10，普通防御，耗1，减伤70%，应对攻击；非回血或无敌。\n\n补充技能3｜晒太阳 / Sunbask：Lv.17，普通状态，耗1，驱散敌方全部增益，不是清自身减益。\n\n补充技能4｜怒火 / Rage：Lv.21，火状态，耗1，双攻+120%、双防-40%，无直接攻击伤害。\n\n补充技能5｜持续高温 / Sustained Heat：Lv.29，火魔法70/2；应对状态时，下次攻击技能威力翻倍，非本次。\n\n补充技能6｜火云车 / Ablaze Chariot：Lv.30，火物理140/5。威力高但基础耗5，先检查当前能量。\n\n补充技能7｜热身 / Warm Up：Lv.36，火状态，耗1；下次攻击威力2倍，应对防御改为4倍，不是2倍再乘4。\n\n补充技能8｜闪燃 / Scorch Assault：Lv.42，火物理40/1；应对状态，本次威力改为4倍，区别于热身的下次攻击。\n\n补充技能9｜山火 / Mountain Fire：Lv.48，火物理15/3；每使用1次其他火系技能，本技能威力永久翻倍；不以山火自身触发，不计算未核叠加上限。"
+        },
+        "acquisition": {
+          "en": "The current CN wiki lists Sparka’s fruit as a reward for completing the required courses in chapter 1 of the Fengmian Province magic handbook, plus limited returnee-event eggs. The English fan database summarizes Sparka as a starter choice. These source-specific records do not establish a current global claim route or wild coordinates.\n\nCN reference 2026-12-03: 14 stones. Source → N uses = source spirit/count, not learner prerequisites or full crafting/claim steps. Materials/drops/locations/global availability unverified; bloodline acquisition/inheritance too. Bloodline Lv.15: not every spirit. Base power/cost; EN community move names, CN bloodline names; editorial EN/JA text.\n\nSkill stone 1｜风矢 / Wind Arrow：Flying Physical 80/2. Source: 锤头鹳 → 1 uses.\n\nSkill stone 2｜扇风 / Gust：Flying Physical 75/3; attacking first: this use power +50%. Source: 皇家狮鹫 → 1 uses.\n\nSkill stone 3｜龙卷风 / Maelstrom：Flying Physical 70/5, Agility; counter Status: this use power x1.5. Source: 岚鸟 → 3 uses.\n\nSkill stone 4｜乘风 / Wind Strider：Flying Status cost 2; own speed +120 (flat). Source: 斑枭 → 2 uses.\n\nSkill stone 5｜诋毁 / Slander：Dark Physical 80/2. Source: 龙息帕尔 → 1 uses.\n\nSkill stone 6｜暗突袭 / Stealth Strike：Dark Physical 70/4, 50% lifesteal; counter Status: this use power x2. Source: 乌拉塔 → 2 uses.\n\nSkill stone 7｜力量吞噬 / Power Devour：Dark Status cost 4; all enemy skill power -20, own +20 (flat). Source: 罗隐 → 2 uses.\n\nSkill stone 8｜龙之利爪 / Dragon Rend：Dragon Physical 130/3; charge, 50% lifesteal; charge order unverified. Source: 翼龙 → 2 uses.\n\nSkill stone 9｜压扁 / Squash：Normal Physical 155/5. Source: 月亮砣 → 1 uses.\n\nSkill stone 10｜阻断 / Intercept：Normal Magical 75/2; counter Status: interrupt the countered skill. Source: 巨噬针鼹 → 2 uses.\n\nSkill stone 11｜锐利眼神 / Piercing Gaze：Normal Status, cost 2; enemy Physical and Magic Defense -120%; final damage not inferred. Source: 高脚鹬 → 2 uses.\n\nSkill stone 12｜复写 / Rewrite：Normal Status, cost 0; each turn becomes a random unequipped skill with cost -2. No chosen move or negative-cost rule established. Source: 咔咔鸟 → 1 uses.\n\nSkill stone 13｜精神扰乱 / Mind Jolt：Normal Status, cost 0; all enemy skill costs +1, or +3 when countering Defense (not an extra +3). Source: 黑猫巫师 → 2 uses.\n\nSkill stone 14｜伪造账单 / Forged Bill：Dark Status, cost 1, priority +1; enemy healing this turn becomes loss of twice the healing, including excess. Resolution order unverified. Source: 混乱鱿彩 → 1 uses.\n\nBloodline example | 火焰箭: 火血脉 · Lv.15; Fire Physical 80/2.",
+          "ja": "中国版新版Wikiは風眠省魔法手帳第1章の必修課程で火花の果実を入手でき、期間限定の復帰イベント卵も掲載。英語ファンDBはSparkaを初期パートナー選択と要約。国際版の現行受取手順・野生位置は確定しません。\n\n技の習得経路（中国版出典、2026-12-03確認）：下の14技は技能石。矢印後は出典の精霊名と使用回数で、習得側に同技を要求する条件や完全な製作・受取手順ではありません。素材・ドロップ・場所・国際版実装は未確認。血脈例のLv.15は指定血脈の条件で、全精霊の自動習得ではありません。血脈入手・遺伝は未確認。数値は基本威力/消費。英語技名はコミュニティ表記、血脈名は中国語を保持し、英日説明は編集翻訳です。\n\n技能石1｜风矢 / Wind Arrow：翼物理80/2。 出典：锤头鹳 → 风矢を1回使用。\n\n技能石2｜扇风 / Gust：翼物理75/3。先に攻撃すると今回威力+50%。 出典：皇家狮鹫 → 扇风を1回使用。\n\n技能石3｜龙卷风 / Maelstrom：翼物理70/5、迅捷。状態対応時、今回威力1.5倍。 出典：岚鸟 → 龙卷风を3回使用。\n\n技能石4｜乘风 / Wind Strider：翼状態、消費2。自身速度+120（実数）。 出典：斑枭 → 乘风を2回使用。\n\n技能石5｜诋毁 / Slander：悪物理80/2。 出典：龙息帕尔 → 诋毁を1回使用。\n\n技能石6｜暗突袭 / Stealth Strike：悪物理70/4、吸血50%。状態対応時、今回威力2倍。 出典：乌拉塔 → 暗突袭を2回使用。\n\n技能石7｜力量吞噬 / Power Devour：悪状態、消費4。敵の全技威力-20、自身+20（実数）。 出典：罗隐 → 力量吞噬を2回使用。\n\n技能石8｜龙之利爪 / Dragon Rend：竜物理130/3、溜め、吸血50%。溜めの処理順未確認。 出典：翼龙 → 龙之利爪を2回使用。\n\n技能石9｜压扁 / Squash：普通物理155/5。 出典：月亮砣 → 压扁を1回使用。\n\n技能石10｜阻断 / Intercept：普通魔法75/2。状態対応時、対応した技を中断。 出典：巨噬针鼹 → 阻断を2回使用。\n\n技能石11｜锐利眼神 / Piercing Gaze：普通状態、消費2。敵の物防・魔防-120%。最終ダメージは推算しません。 出典：高脚鹬 → 锐利眼神を2回使用。\n\n技能石12｜复写 / Rewrite：普通状態、消費0。毎ターン自身の未装備技へランダム変化し、その技の消費-2。指定技・負の消費は未確認。 出典：咔咔鸟 → 复写を1回使用。\n\n技能石13｜精神扰乱 / Mind Jolt：普通状態、消費0。敵の全技消費+1、防御対応時は+3に変更。追加+3ではありません。 出典：黑猫巫师 → 精神扰乱を2回使用。\n\n技能石14｜伪造账单 / Forged Bill：悪状態、消費1、先手+1。敵の当ターンのHP回復を、過剰回復分も含む回復量2倍の喪失へ変更。処理順未確認。 出典：混乱鱿彩 → 伪造账单を1回使用。\n\n血脈例｜火焰箭：火血脉 · Lv.15。火物理80/2。",
+          "zh": "新版国服Wiki记载：完成风眠省魔法手册第一章必修课程，可获得火花的果实；另列“重逢契约”限时回流活动蛋。社区英文数据库将 Sparka 简写为初始伙伴选择。这些是各来源的区服与版本记载，尚不能合成为国际服当前领取步骤；页面“行踪神秘”不提供野外捕捉坐标。\n\n技能学习路径（国服来源，2026-12-03核对）：以下14招标为技能石。箭头后为来源精灵及“使用N次”记载，不要求受学精灵先会本招，也不等于完整制作或领取流程。材料消耗、掉落、地点、国际服实装均未核。血脉示例的Lv.15附属于指定血脉，不是全体到15级自动学；血脉取得/遗传待核。数值为基础威力/能耗；英文技能名为社区用语，血脉沿用中文名，英日说明为编辑翻译。\n\n技能石1｜风矢 / Wind Arrow：翼物理80/2。 来源：锤头鹳 → 使用1次风矢。\n\n技能石2｜扇风 / Gust：翼物理75/3；先于敌方攻击，本次威力+50%。 来源：皇家狮鹫 → 使用1次扇风。\n\n技能石3｜龙卷风 / Maelstrom：翼物理70/5，迅捷；应对状态，本次威力1.5倍。 来源：岚鸟 → 使用3次龙卷风。\n\n技能石4｜乘风 / Wind Strider：翼状态耗2，自身速度+120（固定值）。 来源：斑枭 → 使用2次乘风。\n\n技能石5｜诋毁 / Slander：恶物理80/2。 来源：龙息帕尔 → 使用1次诋毁。\n\n技能石6｜暗突袭 / Stealth Strike：恶物理70/4，吸血50%；应对状态，本次威力翻倍。 来源：乌拉塔 → 使用2次暗突袭。\n\n技能石7｜力量吞噬 / Power Devour：恶状态耗4，敌全技能威力-20、自身全技能威力+20，均为固定值。 来源：罗隐 → 使用2次力量吞噬。\n\n技能石8｜龙之利爪 / Dragon Rend：龙物理130/3，蓄力、吸血50%；蓄力结算顺序未核。 来源：翼龙 → 使用2次龙之利爪。\n\n技能石9｜压扁 / Squash：普通物理155/5。 来源：月亮砣 → 使用1次压扁。\n\n技能石10｜阻断 / Intercept：普通魔法75/2；应对状态，额外打断被应对技能。 来源：巨噬针鼹 → 使用2次阻断。\n\n技能石11｜锐利眼神 / Piercing Gaze：普通状态耗2，敌方物防、魔防-120%；不据此推算最终伤害。 来源：高脚鹬 → 使用2次锐利眼神。\n\n技能石12｜复写 / Rewrite：普通状态耗0，每回合随机变为自己未携带的技能，且该技能能耗-2；不保证指定招式或负能耗。 来源：咔咔鸟 → 使用1次复写。\n\n技能石13｜精神扰乱 / Mind Jolt：普通状态耗0，敌全技能能耗+1；应对防御改为+3，非再加3。 来源：黑猫巫师 → 使用2次精神扰乱。\n\n技能石14｜伪造账单 / Forged Bill：恶状态耗1，先手+1；敌本回合若回复生命，改为失去2倍回复量，含溢出回复；不补充未核结算顺序。 来源：混乱鱿彩 → 使用1次伪造账单。\n\n血脉示例｜火焰箭：火血脉 · Lv.15；火物理80/2。"
+        },
+        "versionNote": {
+          "en": "Skills, evolution and items now use the current CN BiliWiki pages captured on 2 December 2026, not an identified client build. The pages also include later-season acquisition records. These mechanics have not been cross-checked against the global test. English terms and starter-choice notes also use a fan database without a client build.",
+          "ja": "スキル・進化・道具は中国版BiliWiki新版の現行ページを参照。2026-12-02は確認日で、クライアント版番号ではありません。後続シーズンの入手記録も含まれます。国際版テストとの一致は未確認です。英語表記と初期選択の記載は版番号のないファンDBも参照。",
+          "zh": "技能、进化与道具改引新版国服 BiliWiki 当前页面，2026-12-02为资料取证日期，并非客户端版号。页面也收录后续赛季的获取记录；所列机制尚未与国际服测试逐项交叉核实。英文术语和初始选择记载另引未标客户端版本的社区数据库。"
+        },
+        "rankingSource": "https://rocokingdomworld.org/tier-list",
+        "sourceRevision": 8132,
+        "translatedSource": "https://rocokingdomworld.org/pokedex/huohua/"
+      }
+    },
+    {
+      "id": 2995,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "cerulla",
+        "scope": "cn-reference",
+        "trait": {
+          "en": "Saturation: using a Water skill reduces the energy cost of all skills by 1.",
+          "ja": "浸润 / Saturation：水属性スキル使用後、全スキルのエネルギー消費が1減少。",
+          "zh": "浸润 / Saturation：使用水系技能后，全部技能能耗降低1。"
+        },
+        "skills": [
+          {
+            "level": 6,
+            "power": 30,
+            "effect": {
+              "en": "Water magic attack; restores 1 energy.",
+              "ja": "水属性の魔法攻撃。エネルギーを1回復。",
+              "zh": "水系魔法攻击，回复1能量。"
+            },
+            "energy": 0,
+            "nameEn": "Aqua Lash",
+            "nameZh": "甩水"
+          },
+          {
+            "level": 8,
+            "power": 100,
+            "effect": {
+              "en": "Water magic attack.",
+              "ja": "水属性の魔法攻撃。",
+              "zh": "水系魔法攻击。"
+            },
+            "energy": 3,
+            "nameEn": "Bloop",
+            "nameZh": "气泡"
+          },
+          {
+            "level": 10,
+            "power": null,
+            "effect": {
+              "en": "Magic attack +70%.",
+              "ja": "魔法攻撃+70%。",
+              "zh": "魔攻提高70%。"
+            },
+            "energy": 0,
+            "nameEn": "Magic Boost",
+            "nameZh": "魔法增效"
+          },
+          {
+            "level": 12,
+            "power": null,
+            "effect": {
+              "en": "Damage taken -80%; countering an attack grants magic attack +70%.",
+              "ja": "被ダメージを80%軽減。攻撃への対応時、魔法攻撃+70%。",
+              "zh": "减伤80%；应对攻击时，魔攻提高70%。"
+            },
+            "energy": 2,
+            "nameEn": "Bubble Shield",
+            "nameZh": "水泡盾"
+          }
+        ],
+        "source": "https://wiki.biligame.com/nrc/水蓝蓝",
+        "ranking": {
+          "en": "The database automatically assigns base-form Cerulla (stat total 372) to D. This omits Saturation, movesets, evolution and matchups; it is not a global competitive tier. No battle rank is assigned here.",
+          "ja": "同DBは基本形態の能力合計372を自動D分類。特性、技構成、進化、対戦環境を考慮しないため国際版の実戦Tierとは区別します。",
+          "zh": "该站将基础形态 Cerulla 的种族值总和372自动归入D档；这是能力总和分档，未计入浸润、配招、进化和对战环境。不能拿它代替国际服实战强度榜，当前不提供实战名次。"
+        },
+        "version": "CN BiliWiki · 2026-12-02 snapshot",
+        "checkedAt": "2026-12-02",
+        "evolution": {
+          "en": "Cerulla → Popora at Lv.16 → Sharlene at Lv.36. The current CN wiki identifies 命运钥匙 as the item for the boss transformation 圣水守护 (fan name Mariselle). Global item acquisition and full prerequisites remain unverified; reaching Lv.36 does not establish automatic access to the boss form.",
+          "ja": "Cerulla → Lv.16でPopora → Lv.36でSharlene。中国版新版Wikiは命运钥匙による聖水守護（ファン英名Mariselle）への首領化を掲載。国際版の道具入手先・全使用条件は未確認で、Lv.36の自動入手とは扱いません。",
+          "zh": "水蓝蓝 Cerulla → Lv.16 波波拉 Popora → Lv.36 水灵 Sharlene。新版国服Wiki明确列出：使用命运钥匙首领化为圣水守护（社区英文Mariselle）。国际服该道具的获取来源与完整使用前提尚未核实；不是到36级即可自动获得首领形态。"
+        },
+        "assessment": {
+          "en": "Complete CN self-learned reference, editorial analysis checked 2026-12-03: 4 table + 9 below = 13/13. Source levels, not base-form/global learning guarantees or best sets. Numbers: base power/cost, not damage/final cost. Permanent is not cross-battle; caps/stacking/order unverified.\n\nSituation 1｜Resources: Aqua Lash 30/0 restores 1; Bloop 100/3; Water Magical; Saturation cost floor/stacking unverified.\n\nSituation 2｜Setup: Magic Boost cost 0, magic attack +70%; Normal Status, no Saturation trigger.\n\nSituation 3｜Defense: Bubble Shield cost 2, -80% damage; magic attack +70% only vs Attack; no healing/immunity.\n\nExtra skill 1｜Defense L1 Normal Defense cost 1; -70% damage, counters Attack; no Water trigger.\n\nExtra skill 2｜Smack L1 Normal Magical 65/1, not Physical or a Water trait trigger.\n\nExtra skill 3｜Water Blast L17 Water Magical 110/5; after each use its cost permanently -1; pay current cost first.\n\nExtra skill 4｜Purify L21 Water Status cost 1; cleanses own debuffs, all-skill cost -1; not enemy dispel/healing.\n\nExtra skill 5｜Foam Mirage L29 Water Defense cost 2; -80% damage; own retreat only when countering Attack.\n\nExtra skill 6｜Spring Gush L30 Water Magical 90/6; each -1 to its own cost gives +10 power; final cost/damage unverified.\n\nExtra skill 7｜Rainfall L36 Water Status cost 5; sets rain for 8 turns; weather order/extra benefits unverified.\n\nExtra skill 8｜Tide L42 Water Defense cost 4; -60% damage; counter Attack: gain 1 Wet Mark; not direct healing.\n\nExtra skill 9｜Skyflood L48 Water Magical 150/7; counter Status: own cost permanently -6; not always cost 1.",
+          "ja": "自習技一覧（中国版仕様の編集部考察）：2026-12-03確認。表4技＋下9技で現資料の13/13技。出典の習得レベルであり、基本形態・国際版での習得や最適構成の保証ではありません。数値は基本威力/消費、状態・防御は消費のみ。実ダメージ・最終消費と区別し、「永久」を対戦外保存とはせず、上限・重複・処理順は未検証です。\n\n状況1｜資源：甩水30/0はエネルギー1回復、气泡100/3。水魔法。浸润の消費下限・重複は未確認。\n\n状況2｜強化：魔法增效は消費0、魔攻+70%。普通状態で浸润なし。HPと機会で判断。\n\n状況3｜防御：水泡盾は消費2、80%軽減。攻撃対応時のみ魔攻+70%。回復・無敵・必勝ループなし。\n\n追加技1｜防御 / Defense：Lv.1、普通防御、消費1、70%軽減、攻撃対応。浸润は発動しません。\n\n追加技2｜拍击 / Smack：Lv.1、普通魔法65/1。物理ではなく、水特性も発動しません。\n\n追加技3｜水炮 / Water Blast：Lv.17、水魔法110/5。使用ごとに本技消費が永久-1。後の減少を先取りしません。\n\n追加技4｜洗礼 / Purify：Lv.21、水状態、消費1。自身デバフ解除、全技消費-1。敵への解除・回復ではありません。\n\n追加技5｜泡沫幻影 / Foam Mirage：Lv.29、水防御、消費2、80%軽減。攻撃対応時のみ自身退場。\n\n追加技6｜涌泉 / Spring Gush：Lv.30、水魔法90/6。本技の消費-1ごとに威力+10。最終消費・実ダメージは未計算。\n\n追加技7｜落雨 / Rainfall：Lv.36、水状態、消費5。天候を雨に変更、8ターン。処理順や追加恩恵は未検証。\n\n追加技8｜潮汐 / Tide：Lv.42、水防御、消費4、60%軽減。攻撃対応時に自身へ湿润印记1層。直接回復ではありません。\n\n追加技9｜天洪 / Skyflood：Lv.48、水魔法150/7。状態対応時に本技消費が永久-6。常時消費1とはせず、下限・処理順は未検証。",
+          "zh": "自学技能补齐（国服机制下的编辑分析）：2026-12-03核对，表中4招加下文9招，覆盖当前来源自学清单13/13。等级为来源学习等级，不承诺基础形态或国际服可学、当前可获得或最优配招。各条“威力/能耗”为基础值，不是实伤或最终消耗；状态/防御仅列能耗。“永久”不解释为跨局保存，未核上限、叠加及结算顺序不推算。\n\n情境一｜资源：甩水30/0回复1能量；气泡100/3，均水魔法，浸润实际减耗下限与叠加待核。\n\n情境二｜强化：魔法增效耗0、魔攻+70%，普通状态，不触发浸润；看血线与行动机会。\n\n情境三｜防守：水泡盾耗2、减伤80%，应对攻击才魔攻+70%；非回血、无敌或保证循环。\n\n补充技能1｜防御 / Defense：Lv.1，普通防御，耗1，减伤70%，应对攻击，不触发浸润。\n\n补充技能2｜拍击 / Smack：Lv.1，普通魔法65/1，非物理，不触发水系特性。\n\n补充技能3｜水炮 / Water Blast：Lv.17，水魔法110/5；每次使用后，本技能能耗永久-1，不能预支减耗。\n\n补充技能4｜洗礼 / Purify：Lv.21，水状态，耗1，驱散自身减益，全技能能耗-1；非敌方驱散或回血。\n\n补充技能5｜泡沫幻影 / Foam Mirage：Lv.29，水防御，耗2，减伤80%；应对攻击时自身脱离，非无条件退场。\n\n补充技能6｜涌泉 / Spring Gush：Lv.30，水魔法90/6；本技能能耗每-1，威力+10。不是全队减耗计数，不推算最终能耗或伤害。\n\n补充技能7｜落雨 / Rainfall：Lv.36，水状态，耗5，将天气改为雨天8回合；不额外推断覆盖顺序或未核天气收益。\n\n补充技能8｜潮汐 / Tide：Lv.42，水防御，耗4，减伤60%；应对攻击才自身获得1层湿润印记，不当作直接回血。\n\n补充技能9｜天洪 / Skyflood：Lv.48，水魔法150/7；应对状态时，本技能能耗永久-6。非无条件1耗；减耗下限和触发结算顺序未核。"
+        },
+        "acquisition": {
+          "en": "The current CN wiki lists Cerulla’s fruit as a reward for completing the required courses in chapter 1 of the Fengmian Province magic handbook, plus limited returnee-event eggs. The English fan database summarizes Cerulla as a starter choice. These source-specific records do not establish a current global claim route or wild coordinates.\n\nCN reference 2026-12-03: 14 stones. Source → N uses = source spirit/count, not learner prerequisites or full crafting/claim steps. Materials/drops/locations/global availability unverified; bloodline acquisition/inheritance too. Bloodline Lv.15: not every spirit. Base power/cost; EN community move names, CN bloodline names; editorial EN/JA text.\n\nSkill stone 1｜寒风吹 / Frostwind：Ice Magical 70/3; enemy magic defense -50%. Source: 圣代甜甜 → 1 uses.\n\nSkill stone 2｜冷风 / Chilling Wind：Ice Magical 60/1. Source: 椰浆布丁 → 1 uses.\n\nSkill stone 3｜速冻 / Instant Freeze：Ice Status cost 4; enemy gets 2 Slow Marks. Source: 冰钻布鲁斯 → 2 uses.\n\nSkill stone 4｜冰天雪地 / Frozen World：Ice Defense cost 2, -80% damage; counter Attack: countered skill cost +3. Source: 雪巨人 → 1 uses.\n\nSkill stone 5｜冰墙 / Ice Wall：Ice Defense cost 2, -80% damage; counter Attack: enemy gets 2 Freeze stacks. Source: 雪巨人 → 2 uses.\n\nSkill stone 6｜多维击打 / Dimensional Strike：Psychic Magical 15/4; 1 hit, +1 per enemy Starfall Mark. Source: 落陨星兔 → 1 uses.\n\nSkill stone 7｜魔能爆 / Mana Burst：Normal Magical 1/0; spends all energy; more spent, more damage, not free. Source: 风滚暮虫 → 3 uses.\n\nSkill stone 8｜突袭 / Blitz：Normal Magical 70/2; counter Status: this use power x3. Source: 流浪鼠 → 2 uses.\n\nSkill stone 9｜借用 / Skill Roulette：Normal Status cost 0; random skill from another allied spirit each turn. Source: 彩蝶鲨 → 1 uses.\n\nSkill stone 10｜有效预防 / Preemptive Guard：Normal Defense cost 1, -50% damage; counter Attack: next action priority +1. Source: 卷胡巨獭 → 2 uses.\n\nSkill stone 11｜水波术 / Wavecraft：Water Magical 90/6; at turn end this skill power permanently +20. Final damage and cross-battle persistence not inferred. Source: 海枝枝 → 3 uses.\n\nSkill stone 12｜嗜痛 / Painseeker：Normal Defense, cost 2, 80% damage reduction; counter Attack: both attacks +40% per instance of attack damage taken during the effect. Cap unverified. Source: 黑猫巫师 → 2 uses.\n\nSkill stone 13｜吓退 / Scare Off：Normal Defense, cost 2, 60% damage reduction; counter Attack: enemy retreats. Retreat is not a defeat. Source: 鸭吉吉 → 1 uses.\n\nSkill stone 14｜润泽 / Moistening Grace：Water Status, cost 7; own Magic Attack +190%; final damage not inferred. Source: 圆号鱼 → 2 uses.\n\nBloodline example | 蜡质膜: 草血脉 · Lv.15; Grass Defense cost 2, -80% damage; counter Attack: restore 3 energy.",
+          "ja": "中国版新版Wikiは風眠省魔法手帳第1章の必修課程で水蓝蓝の果実を入手でき、期間限定の復帰イベント卵も掲載。英語ファンDBはCerullaを初期パートナー選択と要約。国際版の現行受取手順・野生位置は確定しません。\n\n技の習得経路（中国版出典、2026-12-03確認）：下の14技は技能石。矢印後は出典の精霊名と使用回数で、習得側に同技を要求する条件や完全な製作・受取手順ではありません。素材・ドロップ・場所・国際版実装は未確認。血脈例のLv.15は指定血脈の条件で、全精霊の自動習得ではありません。血脈入手・遺伝は未確認。数値は基本威力/消費。英語技名はコミュニティ表記、血脈名は中国語を保持し、英日説明は編集翻訳です。\n\n技能石1｜寒风吹 / Frostwind：氷魔法70/3。敵魔防-50%。 出典：圣代甜甜 → 寒风吹を1回使用。\n\n技能石2｜冷风 / Chilling Wind：氷魔法60/1。 出典：椰浆布丁 → 冷风を1回使用。\n\n技能石3｜速冻 / Instant Freeze：氷状態、消費4。敵に減速印記2層。 出典：冰钻布鲁斯 → 速冻を2回使用。\n\n技能石4｜冰天雪地 / Frozen World：氷防御、消費2、80%軽減。攻撃対応時、対応した技の消費+3。 出典：雪巨人 → 冰天雪地を1回使用。\n\n技能石5｜冰墙 / Ice Wall：氷防御、消費2、80%軽減。攻撃対応時、敵に凍結2層。 出典：雪巨人 → 冰墙を2回使用。\n\n技能石6｜多维击打 / Dimensional Strike：幻魔法15/4、1連撃。敵の星陨印记1層につき今回の連撃数+1。総ダメージ未計算。 出典：落陨星兔 → 多维击打を1回使用。\n\n技能石7｜魔能爆 / Mana Burst：普通魔法1/0。使用時に全エネルギー消費、消費が多いほど高ダメージ。無消費ではありません。 出典：风滚暮虫 → 魔能爆を3回使用。\n\n技能石8｜突袭 / Blitz：普通魔法70/2。状態対応時、今回威力3倍。 出典：流浪鼠 → 突袭を2回使用。\n\n技能石9｜借用 / Skill Roulette：普通状態、消費0。毎ターン味方の別精霊の技へランダム変化。指定技の保証なし。 出典：彩蝶鲨 → 借用を1回使用。\n\n技能石10｜有效预防 / Preemptive Guard：普通防御、消費1、50%軽減。攻撃対応時、次の行動の先手+1。 出典：卷胡巨獭 → 有效预防を2回使用。\n\n技能石11｜水波术 / Wavecraft：水魔法90/6。ターン終了時に本技威力が永久+20。最終ダメージ・対戦間保存は推算しません。 出典：海枝枝 → 水波术を3回使用。\n\n技能石12｜嗜痛 / Painseeker：普通防御、消費2、80%軽減。攻撃対応時、効果中に攻撃ダメージを1回受けるごとに自身両攻撃+40%。上限未確認。 出典：黑猫巫师 → 嗜痛を2回使用。\n\n技能石13｜吓退 / Scare Off：普通防御、消費2、60%軽減。攻撃対応時に敵が脱離。撃破とは異なります。 出典：鸭吉吉 → 吓退を1回使用。\n\n技能石14｜润泽 / Moistening Grace：水状態、消費7。自身魔攻+190%。最終ダメージは推算しません。 出典：圆号鱼 → 润泽を2回使用。\n\n血脈例｜蜡质膜：草血脉 · Lv.15。草防御、消費2、80%軽減。攻撃対応時、エネルギー3回復。",
+          "zh": "新版国服Wiki记载：完成风眠省魔法手册第一章必修课程，可获得水蓝蓝的果实；另列“重逢契约”限时回流活动蛋。社区英文数据库将 Cerulla 简写为初始伙伴选择。这些是各来源的区服与版本记载，尚不能合成为国际服当前领取步骤；页面“行踪神秘”不提供野外捕捉坐标。\n\n技能学习路径（国服来源，2026-12-03核对）：以下14招标为技能石。箭头后为来源精灵及“使用N次”记载，不要求受学精灵先会本招，也不等于完整制作或领取流程。材料消耗、掉落、地点、国际服实装均未核。血脉示例的Lv.15附属于指定血脉，不是全体到15级自动学；血脉取得/遗传待核。数值为基础威力/能耗；英文技能名为社区用语，血脉沿用中文名，英日说明为编辑翻译。\n\n技能石1｜寒风吹 / Frostwind：冰魔法70/3，敌魔防-50%。 来源：圣代甜甜 → 使用1次寒风吹。\n\n技能石2｜冷风 / Chilling Wind：冰魔法60/1。 来源：椰浆布丁 → 使用1次冷风。\n\n技能石3｜速冻 / Instant Freeze：冰状态耗4，敌方2层减速印记。 来源：冰钻布鲁斯 → 使用2次速冻。\n\n技能石4｜冰天雪地 / Frozen World：冰防御耗2，减伤80%；应对攻击，被应对技能能耗+3。 来源：雪巨人 → 使用1次冰天雪地。\n\n技能石5｜冰墙 / Ice Wall：冰防御耗2，减伤80%；应对攻击，敌方2层冻结。 来源：雪巨人 → 使用2次冰墙。\n\n技能石6｜多维击打 / Dimensional Strike：幻魔法15/4，1连击；敌每有1层星陨印记，本次连击数+1，不换算总伤。 来源：落陨星兔 → 使用1次多维击打。\n\n技能石7｜魔能爆 / Mana Burst：普通魔法1/0；使用时耗尽所有能量，耗得越多伤害越高，不能按0耗理解为不耗能。 来源：风滚暮虫 → 使用3次魔能爆。\n\n技能石8｜突袭 / Blitz：普通魔法70/2；应对状态，本次威力3倍。 来源：流浪鼠 → 使用2次突袭。\n\n技能石9｜借用 / Skill Roulette：普通状态耗0，每回合随机变为己方队伍其他精灵的技能，不保证指定技能。 来源：彩蝶鲨 → 使用1次借用。\n\n技能石10｜有效预防 / Preemptive Guard：普通防御耗1，减伤50%；应对攻击，下次行动先手+1。 来源：卷胡巨獭 → 使用2次有效预防。\n\n技能石11｜水波术 / Wavecraft：水魔法90/6，回合结束时本技能威力永久+20；不换算最终伤害或跨局保存。 来源：海枝枝 → 使用3次水波术。\n\n技能石12｜嗜痛 / Painseeker：普通防御耗2，减伤80%；应对攻击，期间每受到1次攻击伤害，自身双攻+40%；上限未核。 来源：黑猫巫师 → 使用2次嗜痛。\n\n技能石13｜吓退 / Scare Off：普通防御耗2，减伤60%；应对攻击使敌方脱离，不等同击败。 来源：鸭吉吉 → 使用1次吓退。\n\n技能石14｜润泽 / Moistening Grace：水状态耗7，自身魔攻+190%；不据此推算最终伤害。 来源：圆号鱼 → 使用2次润泽。\n\n血脉示例｜蜡质膜：草血脉 · Lv.15；草防御耗2，减伤80%；应对攻击回复3能量。"
+        },
+        "versionNote": {
+          "en": "Skills, evolution and items now use the current CN BiliWiki pages captured on 2 December 2026, not an identified client build. The pages also include later-season acquisition records. These mechanics have not been cross-checked against the global test. English terms and starter-choice notes also use a fan database without a client build.",
+          "ja": "スキル・進化・道具は中国版BiliWiki新版の現行ページを参照。2026-12-02は確認日で、クライアント版番号ではありません。後続シーズンの入手記録も含まれます。国際版テストとの一致は未確認です。英語表記と初期選択の記載は版番号のないファンDBも参照。",
+          "zh": "技能、进化与道具改引新版国服 BiliWiki 当前页面，2026-12-02为资料取证日期，并非客户端版号。页面也收录后续赛季的获取记录；所列机制尚未与国际服测试逐项交叉核实。英文术语和初始选择记载另引未标客户端版本的社区数据库。"
+        },
+        "rankingSource": "https://rocokingdomworld.org/tier-list",
+        "sourceRevision": 8092,
+        "translatedSource": "https://rocokingdomworld.org/pokedex/shuilanlan/"
+      }
+    },
+    {
+      "id": 2998,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "vargyr",
+        "scope": "cn-reference",
+        "trait": {
+          "en": "Compassion: each exhausted ally in the team grants physical and magic attack +30%.",
+          "ja": "悲悯 / Compassion：味方チームの力尽きた精霊1体につき、物理・魔法攻撃+30%。",
+          "zh": "悲悯 / Compassion：己方队伍每有1只力竭精灵，自身物攻与魔攻提高30%。"
+        },
+        "skills": [
+          {
+            "level": 1,
+            "power": 65,
+            "effect": {
+              "en": "Physical damage; 100% lifesteal.",
+              "ja": "物理ダメージ、吸収100%。",
+              "zh": "物理伤害，吸血100%。"
+            },
+            "energy": 2,
+            "nameEn": "Bat Strike",
+            "nameZh": "蝙蝠"
+          },
+          {
+            "level": 1,
+            "power": 20,
+            "effect": {
+              "en": "Physical damage, 3 hits; below 50% health, adds 2 hits for this use.",
+              "ja": "物理3回攻撃。自身HP50%未満なら今回さらに2回。",
+              "zh": "物理伤害，3连击；自身生命低于50%时，本次额外2连击。"
+            },
+            "energy": 3,
+            "nameEn": "Crunch",
+            "nameZh": "撕咬"
+          },
+          {
+            "level": 3,
+            "power": null,
+            "effect": {
+              "en": "Physical attack +100%.",
+              "ja": "自身の物理攻撃+100%。",
+              "zh": "自身物攻提高100%。"
+            },
+            "energy": 1,
+            "nameEn": "Power Surge",
+            "nameZh": "力量增效"
+          },
+          {
+            "level": 12,
+            "power": 55,
+            "effect": {
+              "en": "Physical damage; priority +1.",
+              "ja": "物理ダメージ、先制+1。",
+              "zh": "物理伤害，先手+1。"
+            },
+            "energy": 2,
+            "nameEn": "Initiative",
+            "nameZh": "先发制人"
+          },
+          {
+            "level": 18,
+            "power": null,
+            "effect": {
+              "en": "Enemy healing this turn becomes double health loss, including overflow healing; priority +1.",
+              "ja": "このターンの敵の回復を、超過分も含め2倍のHP喪失に変更。先制+1。",
+              "zh": "敌方本回合回复生命改为失去2倍，含溢出的回复量；先手+1。"
+            },
+            "energy": 1,
+            "nameEn": "Forged Bill",
+            "nameZh": "伪造账单"
+          },
+          {
+            "level": 22,
+            "power": 40,
+            "effect": {
+              "en": "Physical damage, 2 hits; defeating an enemy permanently adds 2 hits to this skill.",
+              "ja": "物理2回攻撃。敵を倒すと、この技の連撃数が永続的に2増加。",
+              "zh": "物理伤害，2连击；击败敌方后，本技能连击数永久增加2。"
+            },
+            "energy": 3,
+            "nameEn": "Pillage",
+            "nameZh": "趁火打劫"
+          },
+          {
+            "level": 26,
+            "power": 70,
+            "effect": {
+              "en": "Physical damage; 50% lifesteal. Countering a status move doubles power for this use.",
+              "ja": "物理ダメージ、吸収50%。状態技への対応時、今回の威力が2倍。",
+              "zh": "物理伤害，吸血50%；应对状态时，本次威力翻倍。"
+            },
+            "energy": 4,
+            "nameEn": "Stealth Strike",
+            "nameZh": "暗突袭"
+          },
+          {
+            "level": 35,
+            "power": 150,
+            "effect": {
+              "en": "For each 10% health lost, this skill costs 1 less energy.",
+              "ja": "自身のHPを10%失うごとに、この技の消費が1減少。",
+              "zh": "自身每失去10%生命，本技能能耗降低1。"
+            },
+            "energy": 10,
+            "nameEn": "Hand from Beyond",
+            "nameZh": "彼岸之手"
+          }
+        ],
+        "source": "https://wiki.biligame.com/nrc/恶魔狼",
+        "ranking": {
+          "en": "The fan database assigns stat total 548 to B under its automatic 490–549 band. It ignores traits, energy, movesets and win rates; this is not a global PvP rank.",
+          "ja": "ファンDBは能力合計548を490–549の自動B枠に分類。特性・消費・構成・勝率を考慮せず、国際版PvP順位ではありません。",
+          "zh": "社区数据库种族值总和548，按490–549区间自动分为B档。此榜只按种族值总和分档，不计特性、能量、配招与对战胜率，不能作为国际服PvP排名。"
+        },
+        "version": "CN BiliWiki · 2026-12-02 snapshot",
+        "checkedAt": "2026-12-02",
+        "evolution": {
+          "en": "The current CN wiki lists 恶魔狼王的信物 for the boss transformation 恶魔狼王 (fan name Vargheim), with no ordinary level evolution listed. The English database contradicts itself between Obtain and its boss-evolution chain; we use the explicit CN item record. Global item access and full prerequisites remain unverified.",
+          "ja": "中国版新版Wikiは悪魔狼王の信物による悪魔狼王（ファン英名Vargheim）への首領化を掲載。通常のレベル進化は未掲載。英語DBの入手欄と進化図は矛盾するため、道具が明記された中国版記録を採用。国際版の入手・全条件は未確認です。",
+          "zh": "新版国服Wiki列出：通过“恶魔狼王的信物”首领化为恶魔狼王（社区英名Vargheim），没有列普通等级进化。英文数据库“Obtain”段称无进化，但同页进化链列出首领进化，本页采用有明确道具的国服记录；国际服道具来源与完整使用前提待核。"
+        },
+        "assessment": {
+          "en": "Move-choice examples — editorial analysis of CN mechanics: eight table moves plus five extra self-learned moves cover 13 options. This is not one loadout or a globally tested set. Check levels, health, energy and opponents. Compassion does not justify sacrificing allies; stacking and duration are unverified.\n\nSituation 1 | Recovery: Bat Strike has base power/cost 65/2 and 100% lifesteal. Stealth Strike has 70/4, 50% lifesteal and double power when countering Status. Lifesteal is not a percentage of maximum health or a guaranteed full heal.\n\nSituation 2 | Low health: Crunch has 20/3 and 3 hits, adding 2 below 50% health. Hand from Beyond has 150/10 and costs 1 less per 10% health lost. Do not deliberately lower health; no cost floor or actual combo damage is inferred.\n\nSituation 3 | Setup/counters: Power Surge costs 1, physical attack +100%; Initiative has 55/2, priority +1. Forged Bill costs 1, priority +1, converting enemy healing this turn into double health loss including overflow. Pillage has 40/3 and 2 hits; extra hits require a defeat. Priority does not guarantee acting first; setup is not an attack.\n\nExtra skill 1 | Greed: Lv.1 Dark Status, base cost 2; grants 100% lifesteal. For later recovery; no direct damage. Lifesteal stacking is unverified.\n\nExtra skill 2 | Defense: Lv.6 Normal Defense, cost 1; reduces damage by 70%, counters Attack. It is not a Status move, healing or invulnerability.\n\nExtra skill 3 | Power Devour: Lv.25 Dark Status, cost 4; enemy all-skill power -20, own +20. These are power values, not attack/defense stat percentages; stacking is unverified.\n\nExtra skill 4 | Malicious Escape: Lv.33 Dark Status, cost 1; retreat. Countering Defense additionally raises enemy attack-skill costs by 4. No unconditional surcharge or retreat rules are inferred.\n\nExtra skill 5 | Rend: Lv.34 Dark Physical, base power/cost 85/3; this attack gains 100% lifesteal when countering Status. Compare with Stealth Strike; lifesteal is conditional, survival unguaranteed.",
+          "ja": "技選択の例（中国版仕様に基づく編集部考察）：表の8技と下の自習5技で計13候補。習得レベル・HP・エネルギー・相手で選び、同時装備構成や国際版実証済み最適構成とはしません。悲悯を理由に味方の犠牲を勧めず、重複・持続時間・固定ループは推測しません。\n\n状況1｜回復と攻撃：蝙蝠は基本威力65・消費2、吸収100%。暗突袭は威力70・消費4、吸収50%で、状態技対応時に今回の威力が2倍。相手の行動とエネルギーを確認し、吸収率を最大HPに対する回復率や全回復保証とは扱いません。\n\n状況2｜低HP：撕咬は基本威力20・消費3の3回攻撃で、HP50%未満なら今回2回追加。彼岸之手は基本威力150・消費10、HPを10%失うごとに消費1減少。発動のために意図的にHPを減らさず、消費下限や連撃の実ダメージは計算しません。\n\n状況3｜強化と対応：力量增效は消費1、物攻+100%。先发制人は威力55・消費2、先制+1。伪造账单は消費1・先制+1で、敵の当ターンの回復を超過分も含め2倍のHP喪失へ変更。趁火打劫は威力40・消費3の2回攻撃で、連撃増加は撃破後。先制は必ず先に動く保証ではなく、強化・回復対策は直接攻撃ではありません。\n\n追加技1｜贪婪 / Greed：Lv.1、悪属性状態、基本消費2で吸収100%を得ます。後の攻撃の回復条件を検討する候補で、それ自体は無ダメージ。他の吸収効果との加算は断定しません。\n\n追加技2｜防御 / Defense：Lv.6、普通属性防御、基本消費1、被ダメージ70%軽減・攻撃対応。状態技・HP回復・無敵とは扱いません。\n\n追加技3｜力量吞噬 / Power Devour：Lv.25、悪属性状態、基本消費4。敵の全技威力-20、自身+20。技威力の数値であり攻防能力の割合ではなく、重複も推測しません。\n\n追加技4｜恶意逃离 / Malicious Escape：Lv.33、悪属性状態、基本消費1で退場。防御対応時は敵攻撃技の消費が追加で4増加。追加効果を毎回確定とせず、交代先や退場失敗の規則も補いません。\n\n追加技5｜撕裂 / Rend：Lv.34、悪属性物理、基本威力85・消費3。状態技対応時に今回の攻撃が吸収100%。暗突袭と消費・条件を比較できますが、無条件の吸収や生存は保証しません。",
+          "zh": "选招实例（国服机制下的编辑分析）：表中8招与下文5个补充自学技能合计13招，按等级、血线、能量和对手选择，不是同时携带的配置或国际服实测最优配招。悲悯依赖己方力竭精灵，不据此推荐主动牺牲队友；以下不推算叠层、持续时间或固定循环。\n\n情境一｜恢复与攻击：蝙蝠基础威力65、能耗2、吸血100%；暗突袭威力70、能耗4、吸血50%，应对状态时本次威力翻倍。先看能量与对手动作，不把吸血比例当最大生命回复比例，也不保证满血或击杀。\n\n情境二｜低血线：撕咬基础威力20、能耗3、3连击，生命低于50%时本次额外2连击；彼岸之手基础威力150、能耗10，每失去10%生命降低1能耗。不要为触发条件故意压血，不补写减耗下限或把连击基础威力之和当实际伤害。\n\n情境三｜强化与反制：力量增效能耗1、物攻+100%；先发制人威力55、能耗2、先手+1。伪造账单能耗1、先手+1，仅把敌方本回合回血改为失去2倍（含溢出）；趁火打劫威力40、能耗3、2连击，击败敌方后才增加连击。先手不保证必先动，强化和回血反制不等于立即攻击。\n\n补充技能1｜贪婪 / Greed：Lv.1，恶系状态，基础能耗2，自身获得100%吸血。适合研究后续攻击的恢复条件；它本身不造成伤害，不推断与蝙蝠或暗突袭的吸血如何叠加。\n\n补充技能2｜防御 / Defense：Lv.6，普通系防御，基础能耗1，减伤70%，应对攻击。需要防守时的候选；不当作状态技、回血或无敌。\n\n补充技能3｜力量吞噬 / Power Devour：Lv.25，恶系状态，基础能耗4，使敌方全技能威力-20、自身全技能威力+20。可研究攻防两端的威力干扰；这里是威力数值，不是攻防属性百分比，不推算叠加。\n\n补充技能4｜恶意逃离 / Malicious Escape：Lv.33，恶系状态，基础能耗1，脱离；应对防御时，额外使敌方攻击技能能耗+4。可研究撤离与条件干扰，但不把额外增耗写成每次必得，也不补写换入对象或脱离失败规则。\n\n补充技能5｜撕裂 / Rend：Lv.34，恶系物理，基础威力85、能耗3；应对状态时，本次攻击吸血100%。可与暗突袭比较施放成本与条件收益；未应对状态时不承诺该吸血，也不保证生存。"
+        },
+        "acquisition": {
+          "en": "CN records say occasionally found in mountains, including 圣羽祭台, 星霜崖地 and 巨人裂谷. Codex tasks reward its fruit; Vargheim boss records list normal and shiny eggs. Drop rates, current spawns and global coordinates or availability are unverified.",
+          "ja": "中国版資料は山地でまれに出現とし、聖羽祭台・星霜崖地・巨人裂谷などを掲載。図鑑課題で果実、首領悪魔狼王の挑戦・ドロップで通常卵や色違い卵を記録。確率・現行出現条件・国際版の位置や入手可否は未確認です。",
+          "zh": "国服来源记载“偶见于山地”，列圣羽祭台、星霜崖地、巨人裂谷等区域；完成图鉴课题可得恶魔狼的果实，恶魔狼王首领挑战/掉落记录含普通蛋与异色蛋。未取得概率、当前刷新条件或国际服坐标，不据此承诺国际服可领取。"
+        },
+        "versionNote": {
+          "en": "Based on current CN BiliWiki content captured on 2 December 2026, not an identified client build. Page revisions do not freeze transcluded templates; the full capture and hash are archived. English move names use an unversioned fan database. Current global mechanics remain unverified.",
+          "ja": "2026-12-02に取得した中国版BiliWikiの現行内容を参照。この日は確認日で、クライアント版番号ではありません。ページ改訂番号は埋め込みテンプレートを固定しないため全文とhashを保存。英語技名は版番号のないファンDBを参照し、国際版の現行仕様は未検証です。",
+          "zh": "依据新版国服BiliWiki于2026-12-02抓取的页面内容；此日期为取证日，并非客户端版号。页面修订号不锁定其嵌入模板，完整抓取及hash另存报告。英文技能名参考未标客户端版本的社区数据库，国际服当前机制尚未逐项验证。"
+        },
+        "rankingSource": "https://rocokingdomworld.org/tier-list",
+        "sourceRevision": 7942,
+        "translatedSource": "https://rocokingdomworld.org/pokedex/emolang/"
+      }
+    },
+    {
+      "id": 2999,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "duckiji",
+        "scope": "cn-reference",
+        "trait": {
+          "en": "Stand Tall: carried skills with an energy cost of 1 gain 50% power.",
+          "ja": "挺起胸脯 / Stand Tall：装備した消費1の技の威力+50%。",
+          "zh": "挺起胸脯 / Stand Tall：携带的能耗为1的技能，威力提高50%。"
+        },
+        "skills": [
+          {
+            "level": 1,
+            "power": 65,
+            "effect": {
+              "en": "Normal physical damage. Listed power is base power before the trait.",
+              "ja": "普通属性の物理ダメージ。表は特性適用前の基本威力。",
+              "zh": "普通系物理伤害。表列基础威力，未预乘特性。"
+            },
+            "energy": 1,
+            "nameEn": "Fierce Crash",
+            "nameZh": "猛烈撞击"
+          },
+          {
+            "level": 1,
+            "power": null,
+            "effect": {
+              "en": "Physical attack +100%.",
+              "ja": "自身の物理攻撃+100%。",
+              "zh": "自身物攻提高100%。"
+            },
+            "energy": 1,
+            "nameEn": "Power Surge",
+            "nameZh": "力量增效"
+          },
+          {
+            "level": 8,
+            "power": null,
+            "effect": {
+              "en": "Damage taken -70%; counters attacks.",
+              "ja": "被ダメージ70%軽減、攻撃への対応。",
+              "zh": "减伤70%，应对攻击。"
+            },
+            "energy": 1,
+            "nameEn": "Defense",
+            "nameZh": "防御"
+          },
+          {
+            "level": 10,
+            "power": null,
+            "effect": {
+              "en": "Restores 30% health.",
+              "ja": "自身のHPを30%回復。",
+              "zh": "自身回复30%生命。"
+            },
+            "energy": 2,
+            "nameEn": "Rejuvenate",
+            "nameZh": "休息回复"
+          },
+          {
+            "level": 21,
+            "power": null,
+            "effect": {
+              "en": "Enemy physical attack -60% and speed -60.",
+              "ja": "敵の物理攻撃-60%、速度-60。",
+              "zh": "敌方物攻降低60%，速度降低60。"
+            },
+            "energy": 1,
+            "nameEn": "Roar",
+            "nameZh": "咆哮"
+          },
+          {
+            "level": 25,
+            "power": null,
+            "effect": {
+              "en": "Damage taken -60%; countering an attack makes the enemy retreat.",
+              "ja": "被ダメージ60%軽減。攻撃対応時、敵を退場させる。",
+              "zh": "减伤60%；应对攻击时，令敌方脱离。"
+            },
+            "energy": 2,
+            "nameEn": "Scare Off",
+            "nameZh": "吓退"
+          },
+          {
+            "level": 28,
+            "power": 65,
+            "effect": {
+              "en": "Physical damage; after using a status skill last turn, power +55 for this use.",
+              "ja": "物理ダメージ。前ターンに状態技を使った場合、今回の威力+55。",
+              "zh": "物理伤害；上回合使用状态技能时，本次威力增加55。"
+            },
+            "energy": 2,
+            "nameEn": "Reactive Strike",
+            "nameZh": "见招拆招"
+          },
+          {
+            "level": 34,
+            "power": null,
+            "effect": {
+              "en": "Next attack gains 70 skill power.",
+              "ja": "次の攻撃時、技威力+70。",
+              "zh": "下一次攻击时，技能威力增加70。"
+            },
+            "energy": 1,
+            "nameEn": "Preparation",
+            "nameZh": "伺机而动"
+          }
+        ],
+        "source": "https://wiki.biligame.com/nrc/鸭吉吉（蓬松的样子）",
+        "ranking": {
+          "en": "Fluffy Form has stat total 471, in the fan site’s automatic C band of 430–489; Quackaboom instead has 475. This stat-total rule ignores Stand Tall and low-cost sets and is not a global battle rank.",
+          "ja": "蓬松形態の能力合計471はファン自動榜の430–489のC枠。燃了鸭の475とは異なります。合計値のみの分類で、特性・低消費構成を考慮せず国際版実戦順位ではありません。",
+          "zh": "蓬松形态种族值总和471，社区自动榜按430–489区间归入C档；这与燃了鸭475的具体数值不同。只按种族值总和分档，不计挺起胸脯与低耗配招，也不是国际服实战排名。"
+        },
+        "version": "CN BiliWiki · 2026-12-02 snapshot",
+        "checkedAt": "2026-12-02",
+        "evolution": {
+          "en": "The CN Fluffy Form page lists 金色传说 for the King Duckiji boss transformation, with no ordinary level evolution. The English Fluffy page’s chain starts with Quackaboom, a form mismatch; we use the explicit CN Fluffy record. Global item access, full prerequisites and form-changing conditions remain unverified.",
+          "ja": "中国版の蓬松形態ページは金色传说による鸭吉吉国王への首領化を掲載し、通常レベル進化は未掲載。英語の同形態ページの進化図は燃了鸭から始まるため採用せず、中国版の明記を使用。国際版の道具・全条件・形態変更条件は未確認です。",
+          "zh": "国服Wiki列出：通过“金色传说”首领化为鸭吉吉国王，没有列普通等级进化。英文蓬松形态页的进化图却从“燃了鸭”开始，存在形态串页，本页采用国服蓬松形态的明确记录。国际服道具来源、完整前提与其他形态切换条件均未核实。"
+        },
+        "assessment": {
+          "en": "Move-choice examples — editorial analysis of CN Fluffy Form: eight table moves plus five extra self-learned moves give 13 options, not a globally tested set. Check levels, energy and opponents. Quackaboom data and trait recalculation after cost changes are excluded. Power is not damage.\n\nSituation 1 | Low-cost offense: Fierce Crash has base power/cost 65/1 and meets Stand Tall’s cost-1 power condition. Power Surge costs 1, physical attack +100%, but is Status: no attack damage, and the trait’s 50% is not a setup multiplier.\n\nSituation 2 | Defense/recovery: Defense costs 1, damage -70%. Scare Off costs 2, damage -60%, forcing retreat only when countering Attack. Rejuvenate costs 2, heals 30%. Choose for defense, conditional retreat or healing; reduction is not healing or guaranteed survival.\n\nSituation 3 | Disruption/follow-up: Roar costs 1, enemy physical attack -60% and speed -60 (flat). Reactive Strike has 65/2 and gains 55 power only after a previous-turn Status move; Defense is a separate category. Preparation costs 1, next attack power +70, not physical attack +70% or fixed damage.\n\nExtra skill 1 | Tail Sweep: Lv.6 Normal Physical, base power/cost 90/2. Compare with Fierce Crash; higher base power alone does not imply superiority or the cost-1 trait.\n\nExtra skill 2 | Spinning Strike: Lv.12 Normal Physical, 35/3 and 3 hits. 35×3 is not damage; per-hit triggers are unverified.\n\nExtra skill 3 | Warm-Up: Lv.35 Normal Status, cost 2, own combo count +3. It deals no attack damage; duration, stacking caps and interaction with other combo moves are unverified.\n\nExtra skill 4 | Mass Crush: Lv.38 Normal Physical, 160/3; lower enemy weight increases power for this use. No formula is supplied, so official size ranges do not establish damage.\n\nExtra skill 5 | Swiftstride: Lv.39 Normal Status, cost 1, speed +80; countering Defense changes it to +160. These are flat values, not percentages. The higher gain is conditional; the trait does not boost speed.",
+          "ja": "技選択の例（蓬松形態の中国版仕様に基づく編集部考察）：表の8技と下の自習5技で計13候補。レベル・エネルギー・相手で選び、燃了鸭の資料を混ぜず、国際版実証済み最適構成とも扱いません。基本威力は実ダメージではなく、消費変更後の特性再計算は未確認です。\n\n状況1｜低消費物理：猛烈撞击は基本威力65・消費1で、挺起胸脯の消費1の威力条件に該当。力量增效は消費1、物攻+100%ですが状態技であり、攻撃ダメージを生むわけではなく、特性の50%を強化効果へ掛けません。\n\n状況2｜防御と回復：防御は消費1・被ダメージ70%軽減。吓退は消費2・60%軽減で、攻撃対応時のみ敵を退場。休息回复は消費2・HP30%回復です。防御・条件付き退場・HP回復の必要性で選び、軽減を回復や生存保証とはしません。\n\n状況3｜妨害と次の攻撃：咆哮は消費1、敵物攻-60%・速度-60で、速度は割合ではありません。见招拆招は基本威力65・消費2、前ターンの状態技で今回の威力+55。防御技と状態技は区別します。伺机而动は消費1、次の攻撃時に技威力+70で、物攻+70%や固定ダメージではありません。\n\n追加技1｜扫尾 / Tail Sweep：Lv.6、普通属性物理、基本威力90・消費2。猛烈撞击と消費を比較できても、90と65だけで優劣は決めず、消費1の特性も直接適用しません。\n\n追加技2｜旋转突击 / Spinning Strike：Lv.12、普通属性物理、基本威力35・消費3の3回攻撃。多段攻撃の候補ですが、35×3を実ダメージとせず、各段の独立発動も推測しません。\n\n追加技3｜热身运动 / Warm-Up：Lv.35、普通属性状態、基本消費2で自身連撃数+3。後の連撃を検討できますが、それ自体は無ダメージ。持続・重複上限・他の連撃技との処理は断定しません。\n\n追加技4｜吨位压制 / Mass Crush：Lv.38、普通属性物理、基本威力160・消費3。敵の体重が低いほど今回の威力が上昇。計算式は未掲載のため、公式の体格範囲から実ダメージを推定しません。\n\n追加技5｜快速移动 / Swiftstride：Lv.39、普通属性状態、基本消費1で速度+80、防御対応時は+160に変更。速度の実数値であり割合ではありません。高い方の効果を無条件とせず、特性の威力増加を速度増加に転用しません。",
+          "zh": "选招实例（蓬松形态国服机制下的编辑分析）：表中8招加下文5个补充自学技能，共13个候选。先看等级、能量与对手，不跨用燃了鸭形态，也不是国际服实测最优配招。基础威力不是实际伤害，不推断特性在能耗变化后如何重算。\n\n情境一｜低耗物理：猛烈撞击基础威力65、能耗1，符合挺起胸脯的1能耗威力条件；力量增效能耗1、物攻+100%，却是状态技，不会因此造成攻击伤害，也不把特性50%当强化效果增幅。\n\n情境二｜防守与恢复：防御能耗1、减伤70%；吓退能耗2、减伤60%，仅应对攻击时令敌方脱离；休息回复能耗2、回复30%生命。分别按防守、条件退场或恢复需求选择，不把减伤当回血，也不保证必定存活。\n\n情境三｜干扰与后续攻击：咆哮能耗1，敌方物攻-60%、速度-60，后者不是百分比。见招拆招基础威力65、能耗2，要求上回合用状态技才增加本次威力55；防御技不直接等同状态技。伺机而动能耗1，下一次攻击技能威力+70，不是物攻+70%或固定伤害。\n\n补充技能1｜扫尾 / Tail Sweep：Lv.6，普通系物理，基础威力90、能耗2。可与猛烈撞击比较基础威力和成本，但不因90大于65就断定更强，也不直接套用1能耗特性。\n\n补充技能2｜旋转突击 / Spinning Strike：Lv.12，普通系物理，基础威力35、能耗3、3连击。提供多段攻击候选，不能把35×3直接当最终伤害，也不假设每段独立触发其他效果。\n\n补充技能3｜热身运动 / Warm-Up：Lv.35，普通系状态，基础能耗2，自身连击数+3。可研究后续连击路线；本身无攻击伤害，不补写持续时间、叠加上限或与其他连击招的结算方式。\n\n补充技能4｜吨位压制 / Mass Crush：Lv.38，普通系物理，基础威力160、能耗3；敌方体重越低，本次威力越高。选择前确认当前对手，但来源未给计算公式，不用官网体型范围推导实际伤害。\n\n补充技能5｜快速移动 / Swiftstride：Lv.39，普通系状态，基础能耗1，速度+80；应对防御时改为+160。这是速度数值，不是80%/160%；未满足应对条件时不承诺较高增益，也不把特性威力加成转为速度加成。"
+        },
+        "acquisition": {
+          "en": "The CN Fluffy source lists forests and riverbanks, including 旧飞艇航道, 风眠圣所, 甜水农庄 and 咕嘟咕嘟浅滩. Codex tasks reward fruit; a colorful egg is listed as an event reward. Global coordinates, current event access and rates are unverified.",
+          "ja": "中国版の蓬松資料は山林・河岸と、旧飞艇航道・风眠圣所・甜水农庄・咕嘟咕嘟浅滩を掲載。図鑑課題で果実、炫彩卵は運営イベント報酬と記録。国際版の位置・現行イベント入口・確率は未確認です。",
+          "zh": "国服蓬松形态来源记载“常见于山林、河岸”，列旧飞艇航道、风眠圣所、甜水农庄、咕嘟咕嘟浅滩；完成鸭吉吉图鉴课题可得果实，炫彩蛋另记为运营活动获得。未取得国际服坐标、当前活动入口或概率，不能把国服记录写成国际服现行领取攻略。"
+        },
+        "versionNote": {
+          "en": "This section uses Fluffy Form only: its 0.65–0.94 m, 14.6–17.6 kg and description match official global Duckiji. The default yajiji fan page is Quackaboom and is excluded. CN wiki mechanics were captured on 2 December 2026; revisions do not freeze templates, so full captures and hashes are archived. Global mechanics are unverified; the date is not a client build.",
+          "ja": "本欄は蓬松形態のみ。身長0.65–0.94m・体重14.6–17.6kg・説明が国際公式Duckijiと一致。ファンDB既定のyajijiは燃了鸭なので除外。2026-12-02取得の中国版仕様で、改訂番号はテンプレートを固定しないため全文とhashを保存。国際版仕様は未確認で、確認日は版番号ではありません。",
+          "zh": "本栏只引用蓬松形态：其0.65–0.94m、14.6–17.6kg及简介与国际官网Duckiji对应；社区默认yajiji页面是“燃了鸭”，不混用。机制取自2026-12-02国服Wiki抓取，修订号不冻结嵌入模板，全文与hash另存；国际服机制待核，日期不是客户端版号。"
+        },
+        "rankingSource": "https://rocokingdomworld.org/tier-list",
+        "sourceRevision": 8476,
+        "translatedSource": "https://rocokingdomworld.org/pokedex/yajiji-pengsongdeyangzi/"
+      }
+    }
+  ]
+}

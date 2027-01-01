@@ -1,0 +1,84 @@
+{
+  "status": "published_and_verified",
+  "batch": "B07",
+  "checkedAt": "2026-12-03T13:57:21.182Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "23c82672-0018-4863-bc64-718b94e9b178",
+  "deploymentId": "7849f17f-0d9f-475b-adf6-f5453ea33c7c",
+  "trafficPercentage": 100,
+  "previousVersion": "71344b3e-cf00-4728-af89-8400d322dddd",
+  "moduleSHA256": "c081bc5277564a8f725e6a00aab1a3c1caf4e4a85aa0dd2b13f7e431493d57d9",
+  "configSHA256": "4fe12b8687a40850433ead947520df8c56400f8529611653becc73864f3afdc2",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3012,
+    "zzzRecords": 221,
+    "materials": 37,
+    "guides": 34,
+    "cmsRecordIds": [
+      3010,
+      3011,
+      3012
+    ],
+    "newRecords": 3,
+    "existingRecordsEdited": 0,
+    "other3009RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true
+  },
+  "source": {
+    "files": 3647,
+    "changed": 18,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 186,
+    "searchOnly2ZzzItemsAddedPerLocale": true,
+    "allOtherGameSearchAndGamesIndexUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2116,
+    "copied": 1994,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 6,
+      "tests": 45,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 157,
+      "assets": 42,
+      "contentResourceChecks": 217,
+      "cacheChecks": 384
+    },
+    "production": {
+      "pages": 157,
+      "assets": 42,
+      "contentResourceChecks": 217,
+      "cacheChecks": 384
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Official CN/EN/JA notices verify new challenges and localized names; individual unlock prerequisites are not specified and remain client checks.",
+    "Community material entries verify uses and Sunbringer/Robin mappings. Robin community total 9/60 is reference only; per-stage quantities, supply deductions and Sunbringer full costs are incomplete. New-agent calculator remains disabled.",
+    "No in-game drop, stamina, weekly-limit or exchange validation. Old35 material records were preserved, not re-audited.",
+    "Expanded legacy independent-grade suite has two pre-existing profession-label expectation mismatches; source unchanged against B06. Relevant6 suites45 tests passed."
+  ],
+  "nextBatch": "B08: 薇薇安／橘福福潜能，先核官方图像与说明，再确认内容边界",
+  "gitCommit": false,
+  "gitPush": false
+}

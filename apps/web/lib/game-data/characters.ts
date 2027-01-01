@@ -1,3 +1,4 @@
+import { getZzzElementLabel, getZzzSpecialtyLabel } from '@gachia/data/games/zzz/display';
 import { isLocalizedWuwaFoundation } from '../content-indexability';
 import type { GameId, SupportedLocale } from '@gachia/core';
 import { getCharacterIdsFromManifest } from './manifests';
@@ -265,10 +266,8 @@ export async function getCharacterMetaData(
         description: mod.getZzzCharacterDescription(character, locale),
         image: toAbs(mod.getZzzCharacterImage(character)),
         element: character.attribute,
-        elementLabel: character.attribute === 'honed-edge'
-          ? (locale === 'zh' ? '凛刃' : locale === 'ja' ? '凛刃（中国版）' : '凛刃 (CN)')
-          : labelFromId(character.attribute),
-        specialtyLabel: character.specialtyEn,
+        elementLabel: getZzzElementLabel(character.attribute, locale),
+        specialtyLabel: getZzzSpecialtyLabel(character.specialtyEn, locale),
         tierRank: character.tierRank,
       };
     }
@@ -311,7 +310,7 @@ export async function getCharacterMetaData(
         image: toAbs(mod.getAnantaCharacterImage(character)),
         element: character.element,
         elementLabel: character.elementEn,
-        tierRank: character.tierRank,
+        tierRank: mod.isAnantaProfileReviewed(character) ? undefined : character.tierRank,
       };
     }
     case 'endfield': {
@@ -465,12 +464,10 @@ export async function getCharacterListData(
         name: mod.getZzzCharacterName(character, locale),
         image: toAbs(mod.getZzzCharacterImage(character)),
         element: character.attribute,
-        elementLabel: character.attribute === 'honed-edge'
-          ? (locale === 'zh' ? '凛刃' : locale === 'ja' ? '凛刃（中国版）' : '凛刃 (CN)')
-          : labelFromId(character.attribute),
+        elementLabel: getZzzElementLabel(character.attribute, locale),
         rarityLabel: character.rank === '独立' ? mod.getZzzCharacterRankLabel(character, locale) : character.rank,
         rankGroup: character.rank === '独立' ? mod.getZzzCharacterRankLabel(character, locale) : character.rank,
-        subtitle: character.specialtyEn,
+        subtitle: getZzzSpecialtyLabel(character.specialtyEn, locale),
       }));
     }
     case 'ananta': {
@@ -481,8 +478,8 @@ export async function getCharacterListData(
         image: toAbs(mod.getAnantaCharacterImage(character)),
         element: character.element,
         elementLabel: labelFromId(character.element),
-        rarityLabel: character.rarity === 5 ? 'SSR' : character.rarity === 4 ? 'SR' : `${character.rarity}★`,
-        rankGroup: character.rarity === 5 ? 'SSR' : character.rarity === 4 ? 'SR' : `${character.rarity}★`,
+        rarityLabel: mod.isAnantaProfileReviewed(character) ? '' : character.rarity === 5 ? 'SSR' : character.rarity === 4 ? 'SR' : `${character.rarity}★`,
+        rankGroup: mod.isAnantaProfileReviewed(character) ? '' : character.rarity === 5 ? 'SSR' : character.rarity === 4 ? 'SR' : `${character.rarity}★`,
         subtitle: character.roleEn,
       }));
     }

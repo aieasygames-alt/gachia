@@ -114,7 +114,7 @@ export function TeamsClient({ gameId, locale }: { gameId: GameId; locale: Suppor
   if (gameId === 'starrail') return withNextSteps(withInterpretation(<StarRailTeams locale={locale} />), locale, getTeamNextSteps(gameId, locale));
   if (gameId === 'wuwa') return withNextSteps(<WuWaTeams locale={locale} />, locale, getTeamNextSteps(gameId, locale));
   if (gameId === 'nte') return withNextSteps(withInterpretation(<NteTeams locale={locale} />), locale, getTeamNextSteps(gameId, locale));
-  if (gameId === 'zzz') return withNextSteps(withInterpretation(<ZzzTeams locale={locale} />), locale, getTeamNextSteps(gameId, locale));
+  if (gameId === 'zzz') return withNextSteps(<ZzzTeams locale={locale} />, locale, getTeamNextSteps(gameId, locale));
   if (gameId === 'guihuan') return withNextSteps(withInterpretation(<GuihuanTeams locale={locale} />), locale, getTeamNextSteps(gameId, locale));
   if (gameId === 'endfield') return withNextSteps(withInterpretation(<EndfieldTeams locale={locale} />), locale, getTeamNextSteps(gameId, locale));
   return <ComingSoon locale={locale} />;

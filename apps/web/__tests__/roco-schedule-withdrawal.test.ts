@@ -10,20 +10,23 @@ it('does not infer confirmed schedules from the wrong game source or date-depend
   expect(ROCO_EVENTS['roco-cn']).toHaveLength(3);
   for (const entry of [...LIVE_BANNERS, ...LIVE_VERSION_UPDATES].filter(row => row.gameId === 'roco')) {
     expect(entry.status).toBe('watch');
-    expect(entry.updatedAt).toBe('2026-10-24');
+    expect(entry.updatedAt).toBe('2026-12-02');
   }
   const live = [...LIVE_BANNERS, ...LIVE_VERSION_UPDATES, ...LIVE_GUIDES].filter(row => row.gameId === 'roco');
   expect(live).toHaveLength(3);
   for (const entry of live) {
     expect(entry.href).toBe('/roco/version');
-    expect(JSON.stringify(entry)).not.toMatch(/10\/27|Oct(ober)? 27|10月27|2026-10-27|10\/20/);
+    expect(entry.summary.en).toContain('ended November 16');
+    expect(entry.summary.en).toContain('Coming soon');
   }
   const snapshot = getVersionSnapshot('roco')!;
   expect(snapshot.releaseDate).toBeUndefined();
   expect(snapshot.platformReleaseDates).toBeUndefined();
-  expect(snapshot.sourceTier).toBe('needs_verification');
-  expect(snapshot.summary.en).toContain('does not mean the test was cancelled');
-  expect(snapshot.links.some(row => row.href.includes('cbt-registration-guide'))).toBe(false);
+  expect(snapshot.sourceTier).toBe('official');
+  expect(snapshot.summary.en).toContain('ended November 16');
+  expect(snapshot.summary.en).toContain('Coming soon');
+  expect(snapshot.sourceUrls).toContain('https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1');
+  expect(snapshot.links.some(row => row.href.includes('cbt-registration-guide'))).toBe(true);
 });
 
 it('retains withdrawn schedule blocks for review instead of erasing history', () => {

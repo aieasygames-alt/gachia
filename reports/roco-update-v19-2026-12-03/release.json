@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-03T03:09:48.839267+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    2992,
+    2993,
+    2994,
+    2995
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "ab967e29-b45a-48f6-b7b0-ea7eeec71b04",
+  "baselineVersion": "682a977a-f548-4137-83b8-531fc27eb62a",
+  "moduleSHA256": "898e0677c6eda6d3a841e2a6cdf21690e1c6a40dc1acb2441399648f367a715d",
+  "httpChecksPerEnvironment": 259,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 12,
+  "candidateBrowserNavigations": 12,
+  "productionBrowserPages": 12,
+  "productionBrowserNavigations": 12,
+  "otherCMSRecordsUnchanged": 2995,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 91,
+  "otherRocoGuidesUnchanged": 30,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Twenty remaining self-learned moves, 4/4/5/7 additions for Sparka/Cerulla/Meevy/Dimo; current CN self-learned coverage 13/13,13/13,16/16,19/19; original selected tables retained; assessment fields only",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

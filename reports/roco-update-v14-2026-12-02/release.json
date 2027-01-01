@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-02T12:41:35.078554+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    1523
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "0e842cfd-2163-4dd5-9804-c481539b2c00",
+  "baselineVersion": "1c2f52c9-d9f3-442f-8a05-6d6a1e346d82",
+  "moduleSHA256": "67f1a59c185496984fe5dc0c34ec8ca12570743725be86f9d81f98cd4d1b4a97",
+  "httpChecksPerEnvironment": 259,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 3,
+  "candidateBrowserNavigations": 3,
+  "productionBrowserPages": 3,
+  "productionBrowserNavigations": 3,
+  "otherCMSRecordsUnchanged": 2998,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 90,
+  "otherRocoGuidesUnchanged": 29,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "One existing localized guide: six-Jini evolution and editorial training comparison with six profile links; existing official/community profiles preserved; no new client facts or global battle rank",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

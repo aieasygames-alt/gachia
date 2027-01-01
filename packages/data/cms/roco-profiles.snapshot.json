@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "gameId": "roco",
+  "checkedAt": "2026-12-02",
+  "records": [
+    {
+      "id": 2986,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "sparka",
+        "height": "0.53-0.71m",
+        "nameEn": "Sparka",
+        "nameJa": "スパーカ",
+        "region": "global",
+        "weight": "7.6-8.5kg",
+        "sourceEn": "https://rocokingdom.com/#page3",
+        "sourceJa": "https://rocokingdom.com/ja/#page3",
+        "checkedAt": "2026-12-02",
+        "elementEn": "Fire",
+        "elementJa": "炎",
+        "description": {
+          "en": "A tiny burst of sparks (literally)! Honest, fiery, and fearless. It knows its way around fire. Can be a bit reckless sometimes, but it's a partner you can trust.",
+          "ja": "弾ける小さな火花のように、まっすぐで情熱的。根っからの怖いもの知らずで、火の力を巧みに操る。少し無鉄砲なところもあるが、頼れる仲間だ。",
+          "zh": "官网将Sparka描述为诚实、热情而无畏的小伙伴，熟悉火焰，偶尔有些鲁莽。这是角色背景介绍，不代表具体技能效果或实战表现。"
+        },
+        "imageSource": "https://rocokingdom.com/web/assets/images/home/page3/sprite-2.png"
+      }
+    },
+    {
+      "id": 2987,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "cerulla",
+        "height": "0.45-0.65m",
+        "nameEn": "Cerulla",
+        "nameJa": "ポワワ",
+        "region": "global",
+        "weight": "2.85-4.205kg",
+        "sourceEn": "https://rocokingdom.com/#page3",
+        "sourceJa": "https://rocokingdom.com/ja/#page3",
+        "checkedAt": "2026-12-02",
+        "elementEn": "Water",
+        "elementJa": "水",
+        "description": {
+          "en": "It wears a cute red bow on its head. Enjoys drifting on the water's surface, popping bubbles from time to time. On dry land, a thin watery film envelops its body.",
+          "ja": "水面に浮かぶジニで、暇な時はぷくぷく泡を吐いている。頭の赤いリボンがトレードマーク。水中にいない時も、体は薄い水の膜に覆われている。",
+          "zh": "官网介绍Cerulla头戴红色蝴蝶结，喜欢漂浮在水面、吐泡泡；离开水时身体由薄薄水膜包裹。这是形象与习性介绍，不是战斗护盾或技能效果。"
+        },
+        "imageSource": "https://rocokingdom.com/web/assets/images/home/page3/sprite-3.png"
+      }
+    },
+    {
+      "id": 2988,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "dimo",
+        "height": "0.54-0.78m",
+        "nameEn": "Dimo",
+        "nameJa": "ディーモ",
+        "region": "global",
+        "weight": "5.5-7kg",
+        "sourceEn": "https://rocokingdom.com/#page3",
+        "sourceJa": "https://rocokingdom.com/ja/#page3",
+        "checkedAt": "2026-12-02",
+        "elementEn": "Light",
+        "elementJa": "光",
+        "description": {
+          "en": "This is a story of courage—afraid yet never retreating. This is a story of dreams—simple, yet unwavering. This is the story of Dimo.",
+          "ja": "これはめげずに突き進む勇気の物語にして、夢をひたむきに追いかけた物語。この物語の主人公の名は――ディーモ。",
+          "zh": "官网用关于勇气与梦想的故事介绍Dimo：即使害怕也不后退，怀有单纯而坚定的梦想。这是角色背景文案，不代表战斗能力或技能效果。"
+        },
+        "imageSource": "https://rocokingdom.com/web/assets/images/home/page3/sprite-0.png"
+      }
+    },
+    {
+      "id": 2989,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "meevy",
+        "height": "0.53-0.75m",
+        "nameEn": "Meevy",
+        "nameJa": "ニャーブ",
+        "region": "global",
+        "weight": "3.62-4.6kg",
+        "sourceEn": "https://rocokingdom.com/#page3",
+        "sourceJa": "https://rocokingdom.com/ja/#page3",
+        "checkedAt": "2026-12-02",
+        "elementEn": "Flora",
+        "elementJa": "草",
+        "description": {
+          "en": "Loves the sun and fresh air. Often wags its tail, but darts off when startled. A shy little one, but can be mischievous at times.",
+          "ja": "日光と新鮮な空気を好み、時折尻尾を振る。驚くと即座に逃げるほど臆病だが、いたずら好きな一面も。",
+          "zh": "官网介绍Meevy喜欢阳光和新鲜空气，经常摇尾巴，受到惊吓时会迅速跑开；性格害羞，有时也会调皮。这是习性介绍，不代表速度数值、逃跑机制或技能效果。"
+        },
+        "imageSource": "https://rocokingdom.com/web/assets/images/home/page3/sprite-1.png"
+      }
+    },
+    {
+      "id": 2996,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "vargyr",
+        "height": "1.23-1.76m",
+        "nameEn": "Vargyr",
+        "nameJa": "デモルガ",
+        "region": "global",
+        "weight": "74-92kg",
+        "sourceEn": "https://rocokingdom.com/#page3",
+        "sourceJa": "https://rocokingdom.com/ja/#page3",
+        "checkedAt": "2026-12-02",
+        "elementEn": "Havoc",
+        "elementJa": "悪",
+        "description": {
+          "en": "The coarse fur on its chest acts like natural armor. It moves swiftly across the battlefield, striking hard with powerful foreclaws.",
+          "ja": "胸元に生えたゴワゴワの毛は、身を守るのに役立っている。戦場では高速で駆け回り、前脚で強力な一撃を繰り出す。",
+          "zh": "官网介绍Vargyr胸前的粗毛有助于保护身体，会在战场上快速移动并用前爪重击。这是形象与动作介绍，不能据此确定护甲、速度、伤害数值或具体技能。"
+        },
+        "imageSource": "https://rocokingdom.com/web/assets/images/home/page3/sprite-4.png"
+      }
+    },
+    {
+      "id": 2997,
+      "_status": "published",
+      "hold": false,
+      "structuredValue": {
+        "id": "duckiji",
+        "height": "0.65-0.94m",
+        "nameEn": "Duckiji",
+        "nameJa": "ダッキージ",
+        "region": "global",
+        "weight": "14.6-17.6kg",
+        "sourceEn": "https://rocokingdom.com/#page3",
+        "sourceJa": "https://rocokingdom.com/ja/#page3",
+        "checkedAt": "2026-12-02",
+        "elementEn": "Common",
+        "elementJa": "ノーマル",
+        "description": {
+          "en": "Its fluffy coat is exceptionally soft. It seems to dislike physical contact and resists being petted. A highly intelligent Jini, it notices anything out of the ordinary, especially shiny objects and anything unusual.",
+          "ja": "柔らかくふわふわした羽根を持つ。触られるのが苦手らしく、撫でられるのを嫌がる。非常に賢い種で、周囲の変わったものに敏感に反応し、特に光るものや目新しいものに強い興味を示す。",
+          "zh": "官网介绍Duckiji的绒毛柔软，不喜欢被触碰或抚摸；它很聪明，会留意周围异常，尤其对发光或新鲜事物感兴趣。这是习性介绍，不代表好感度、寻宝、掉落或捕捉机制。"
+        },
+        "imageSource": "https://rocokingdom.com/web/assets/images/home/page3/sprite-5.png"
+      }
+    }
+  ]
+}

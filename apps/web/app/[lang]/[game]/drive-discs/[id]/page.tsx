@@ -1,7 +1,7 @@
 import { serializeJsonLd } from '@/lib/jsonld-script';
 import { GAMES, LOCALES, CATEGORY_LABELS } from '@gachia/core';
 import type { GameId, SupportedLocale } from '@gachia/core';
-import { getZzzDriveDiscById, getZzzDriveDiscName, getZzzDriveDiscDesc2pc, getZzzDriveDiscDesc4pc, zzzDriveDiscs } from '@gachia/data/games/zzz/drive-discs';
+import { getZzzDriveDiscById, getZzzDriveDiscName, getZzzDriveDiscDesc2pc, getZzzDriveDiscDesc4pc, getZzzDriveDiscAcquisition, zzzDriveDiscs } from '@gachia/data/games/zzz/drive-discs';
 import { ZzzEquipmentReview } from '@/components/wiki/zzz-equipment-review';
 import { notFound } from 'next/navigation';
 import { buildLocalizedAlternates, ensureMetaLength } from '@/lib/seo-metadata';
@@ -42,7 +42,9 @@ export async function generateMetadata({
   const description = ensureMetaLength(
     locale === 'zh'
       ? `${name}驱动盘：2件套${desc}；4件套${desc4pc}。查看触发条件、持续时间与来源。`
-      : `${name} ZZZ drive disc: 2pc — ${desc}. 4pc — ${desc4pc}. Conditions, durations and source reference.`,
+      : locale === 'ja'
+        ? `${name}ドライバディスク：2セット${desc}、4セット${desc4pc}。条件・継続時間・出典を掲載。`
+        : `${name} ZZZ drive disc: 2pc — ${desc}. 4pc — ${desc4pc}. Conditions, durations and source reference.`,
     locale,
   );
 
@@ -97,6 +99,10 @@ export default async function DriveDiscDetailPage({
       <ZzzEquipmentReview id={disc.id} locale={locale} />
 
       <div className="space-y-4">
+        {disc.howToObtain && <section className="rounded-lg border border-game-border bg-game-surface p-4">
+          <h2 className="mb-2 font-medium text-game-primary">{locale === 'zh' ? '获取途径' : locale === 'ja' ? '入手方法' : 'How to obtain'}</h2>
+          <p className="text-sm text-game-text-muted">{getZzzDriveDiscAcquisition(disc, locale)}</p>
+        </section>}
         <div className="rounded-lg border border-game-border bg-game-surface p-4">
           <h3 className="mb-2 text-game-primary font-medium">2pc {locale === 'zh' ? '套装效果' : locale === 'ja' ? 'セット効果' : 'Set Bonus'}</h3>
           <p className="text-sm text-game-text-muted">{getZzzDriveDiscDesc2pc(disc, locale)}</p>

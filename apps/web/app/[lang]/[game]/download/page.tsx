@@ -221,14 +221,14 @@ const DOWNLOAD_COPY: Partial<Record<GameId, DownloadCopy>> = {
   ananta: {
     officialUrl: 'https://www.anantagame.com/',
     status: {
-      zh: '无限大官网已更新为 2027年1月15日全球上线，平台为 PS5、PC、Android 和 iOS；预下载、包体和区服仍以官方入口为准。',
-      en: 'Ananta is listed for global release on January 15, 2027, on PS5, PC, Android, and iOS; preload, package size, and servers still follow official entries.',
-      ja: 'Anantaは2027年1月15日グローバル配信予定で、対応はPS5、PC、Android、iOSです。事前DL、容量、サーバーは公式入口を確認してください。',
+      zh: '无限大官网已更新为 2027年1月15日全球上线，平台为 PS5、PC（含Steam）、Android 和 iOS；预下载、包体和区服仍以官方入口为准。',
+      en: 'Ananta is listed for global release on January 15, 2027, on PS5, PC (including Steam), Android, and iOS; preload, package size, and servers still follow official entries.',
+      ja: 'Anantaは2027年1月15日グローバル配信予定で、対応はPS5、PC（Steam含む）、Android、iOSです。事前DL、容量、サーバーは公式入口を確認してください。',
     },
     intro: {
-      zh: '集中查看无限大官网、2027年1月15日上线、PS5、PC、Android、iOS、预下载、无抽卡、网易和配置问题。',
+      zh: '集中查看无限大官网、2027年1月15日上线、PS5、PC（Steam含む）、Android、iOS、预下载、无抽卡、网易和配置问题。',
       en: 'Covers Ananta official site, January 15 2027 launch, PS5, PC, Android, iOS, preload, no-gacha model, NetEase, and specs.',
-      ja: '公式、2027年1月15日配信、PS5、PC、Android、iOS、事前DL、ガチャなし、NetEase、環境検索を整理。',
+      ja: '公式、2027年1月15日配信、PS5、PC（Steam含む）、Android、iOS、事前DL、ガチャなし、NetEase、環境検索を整理。',
     },
     officialNote: {
       zh: '发布日期和平台已可按官方最新信息处理；具体开服时间、预下载开启、PC 配置、账号互通和商业模式细节仍等待官方后续公告。',
@@ -237,10 +237,10 @@ const DOWNLOAD_COPY: Partial<Record<GameId, DownloadCopy>> = {
     },
     platforms: [
       platform('PlayStation 5', '已确认平台', 'Confirmed platform', '対応予定', '关注 PlayStation Store 页面、预载、账号区域和主机版本说明。', 'Watch the PlayStation Store page, preload, account region, and console-version notes.', 'PS Store、事前DL、アカウント地域、コンソール版情報を確認。'),
-      platform('PC', '已确认平台', 'Confirmed platform', '対応予定', '关注官网启动器、配置要求、预下载包体和登录方式。', 'Check the official launcher, specs, preload package, and login method.', '公式ランチャー、必要環境、事前DL容量、ログイン方式を確認。'),
+      platform('PC / Steam', '可加愿望单', 'Wishlist available', 'ウィッシュリスト公開', 'Steam已有ANANTA官方页，尚未开放游玩；愿望单不等于预下载。', 'An official ANANTA Steam page is live but not yet playable; wishlisting is not preload.', 'Steam公式ページ公開、未配信。ウィッシュリストは事前DLではありません。'),
       platform('iOS / Android', '已确认平台', 'Confirmed platform', '対応予定', '移动端下载前确认商店预约、设备要求、资源包大小和地区开放。', 'Before mobile download, confirm store reservation, device requirements, asset size, and regional access.', 'モバイルDL前にストア予約、端末要件、追加データ容量、地域対応を確認。'),
     ],
-    specs: specs('先按开放世界动作游戏准备 PC / 移动端空间；PS5、PC、Android、iOS 的最终配置和容量以官方下载页为准。', 'Prepare storage for an open-world action game; final PS5, PC, Android, and iOS specs and size should follow the official download page.', 'オープンワールドアクション向けに容量を準備し、PS5/PC/Android/iOSの最終環境と容量は公式DLページを確認。'),
+    specs: specs('11月30日：Steam最低/推荐OS均为Windows 10/11 64位或更新版本，CPU和显卡为TBD；尚未核定最终容量。官方已公告DLSS 4.5支持。', 'November 30: Steam lists Windows 10/11 64-bit or later; CPU/GPU are TBD. Final storage is unverified. DLSS 4.5 support is announced.', '11月30日：Steam OSはWindows 10/11 64bit以降、CPU/GPUはTBD。最終容量未確認。DLSS 4.5対応告知あり。'),
     cloud: cloudUnreleased(),
     crossPlay: unreleasedCrossPlay(),
     nextLinks: commonLinks('ananta', 'release-date-beta-pc-faq'),
@@ -251,11 +251,11 @@ const DOWNLOAD_COPY: Partial<Record<GameId, DownloadCopy>> = {
       },
       {
         question: { zh: '无限大有哪些平台？', en: 'Which Ananta platforms are confirmed?', ja: 'Anantaの対応プラットフォームは？' },
-        answer: { zh: 'PS5、PC、Android 和 iOS 是当前确认平台；其他平台等待官方后续说明。', en: 'PS5, PC, Android, and iOS are currently confirmed; wait for official updates on any other platforms.', ja: '現時点ではPS5、PC、Android、iOSが確認済みです。その他は続報待ちです。' },
+        answer: { zh: 'PS5、PC（含Steam）、Android 和 iOS 是当前确认平台；其他平台等待官方后续说明。', en: 'PS5, PC (including Steam), Android, and iOS are currently confirmed; wait for official updates on any other platforms.', ja: '現時点ではPS5、PC（Steam含む）、Android、iOSが確認済みです。その他は続報待ちです。' },
       },
       {
         question: { zh: '现在能下载无限大吗？', en: 'Can I download Ananta now?', ja: 'Anantaは今DLできますか？' },
-        answer: { zh: '上线前请只使用官网、官方商店或官方测试资格入口，避免第三方安装包。', en: 'Before launch, use only the official site, official stores, or official test access, and avoid third-party installers.', ja: '配信前は公式サイト、公式ストア、公式テスト入口のみ利用し、非公式インストーラは避けてください。' },
+        answer: { zh: 'Steam和PS已可加愿望单，尚未核定统一预下载时间。官网App Store入口本轮跳转到Today首页，移动端需再次核对地区产品页。', en: 'Steam/PS wishlists are live; no common preload window is verified. The App Store entry redirected to Today during this check; recheck the regional mobile product page.', ja: 'Steam・PSウィッシュリスト公開。共通事前DL時刻は未確認。App Store入口は今回Todayへ転送され、地域別製品ページの再確認が必要です。' },
       },
     ],
   },

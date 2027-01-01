@@ -170,7 +170,9 @@ export async function getItemData(
     case 'ananta': {
       const mod = await import('@gachia/data/games/ananta/items');
       const material = mod.getAnantaMaterialById(id);
-      return material ? toItemData(material, locale, mod.getAnantaMaterialName) : null;
+      if (!material) return null;
+      const data = toItemData(material, locale, mod.getAnantaMaterialName);
+      return mod.isReviewedAnantaMaterial(material) ? { ...data, rarity: 0, type: '', source: mod.getAnantaMaterialReviewSource(material, locale) } : data;
     }
     case 'endfield': {
       const mod = await import('@gachia/data/games/endfield/items');
@@ -225,7 +227,10 @@ export async function getItemListData(
     }
     case 'ananta': {
       const mod = await import('@gachia/data/games/ananta/items');
-      return mod.anantaMaterials.map((material) => toItemListEntry(material, locale, mod.getAnantaMaterialName));
+      return mod.anantaMaterials.map((material) => {
+        const data = toItemListEntry(material, locale, mod.getAnantaMaterialName);
+        return mod.isReviewedAnantaMaterial(material) ? { ...data, rarity: 0, type: '', source: mod.getAnantaMaterialReviewSource(material, locale) } : data;
+      });
     }
     case 'endfield': {
       const mod = await import('@gachia/data/games/endfield/items');
@@ -325,6 +330,9 @@ export async function getCharactersNeedingMaterial(
       }).filter(Boolean) as MaterialCharacter[]);
     }
     case 'ananta': {
+      const { getAnantaMaterialById, isReviewedAnantaMaterial } = await import('@gachia/data/games/ananta/items');
+      const material = getAnantaMaterialById(materialId);
+      if (material && isReviewedAnantaMaterial(material)) return [];
       const [{ characterMaterials }, { anantaCharacters, getAnantaCharacterImage }] = await Promise.all([
         import('@gachia/data/games/ananta/extras'),
         import('@gachia/data/games/ananta/characters'),

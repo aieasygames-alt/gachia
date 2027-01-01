@@ -8,7 +8,7 @@ describe('October 18 source-backed content update', () => {
   it('keeps source check, publication, region and content boundaries explicit in every language', () => {
     expect(new Set(OFFICIAL_CONTENT_UPDATES.map((entry) => entry.id)).size).toBe(OFFICIAL_CONTENT_UPDATES.length);
     for (const entry of OFFICIAL_CONTENT_UPDATES) {
-      expect(entry.checkedAt).toBe(entry.gameId === 'hi3' ? '2026-11-29' : entry.gameId === 'endfield' ? '2026-11-28' : (entry.gameId === 'zzz' || entry.id === 'wuwa-cn-38-nov27') ? '2026-11-27' : '2026-10-18');
+      expect(entry.checkedAt).toBe(entry.gameId === 'zzz' ? '2026-12-03' : entry.gameId === 'hi3' ? '2026-11-29' : entry.gameId === 'endfield' ? '2026-11-28' : entry.id === 'wuwa-cn-38-nov27' ? '2026-11-27' : '2026-10-18');
       if (entry.publishedAt) expect(entry.publishedAt <= entry.checkedAt).toBe(true);
       expect(entry.sources.length).toBeGreaterThan(0);
       for (const url of entry.sources) expect(new URL(url).protocol).toBe('https:');
@@ -40,14 +40,14 @@ describe('October 18 source-backed content update', () => {
     expect(entry.facts[1]?.zh).toContain('服务器时间');
     expect(entry.facts[2]?.zh).toContain('11月25日更新前建角');
     expect(entry.facts[2]?.zh).toContain('邮件下次版本维护失效');
-    expect(getEndfieldGuideById('danqingdu-cn-update-guide')?.content).toContain('不是所有新玩家均可领取');
+    expect(getEndfieldGuideById('danqingdu-cn-update-guide')?.content).toContain('旧邮件期限已过，不承诺今天可领');
     expect(getVersionSnapshot('endfield')?.status).toBe('live');
   });
 
   it('does not turn previews, reference posts, missing timezones or planned fixes into live claims', () => {
     expect(getOfficialContentUpdates('aniimo')[0]?.facts[1]?.zh).toContain('未注明时区');
     expect(getOfficialContentUpdates('aniimo')[0]?.boundary.zh).toContain('不把');
-    expect(getOfficialContentUpdates('zzz')[0]?.boundary.zh).toContain('3.4已公告12月2日上线');
+    expect(getOfficialContentUpdates('zzz')[0]?.boundary.zh).toContain('国服3.4已开启');
     expect(getOfficialContentUpdates('nte')[0]?.boundary.zh).toContain('不能改写为已经修好');
     expect(getOfficialContentUpdates('wuwa')[0]?.boundary.zh).toContain('服务器时间');
     expect(getOfficialContentUpdates('wuwa')[0]?.facts[0]?.zh).toContain('12月3日09:59');

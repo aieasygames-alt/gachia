@@ -63,7 +63,7 @@ function isIndexableRoute(game: GameId, route: string): boolean {
 
 const GAME_ROUTE_ALLOWLIST: Partial<Record<GameId, readonly string[]>> = {
   nte: ['characters', 'weapons', 'items', 'tier-list', 'version', 'download', 'map', 'guides', 'disk-sets', 'redeem-codes', 'gacha', 'anomalies'],
-  zzz: ['characters', 'weapons', 'items', 'tier-list', 'version', 'download', 'guides', 'drive-discs', 'build', 'compare', 'teams', 'redeem-codes', 'events'],
+  zzz: ['characters', 'weapons', 'items', 'tier-list', 'version', 'download', 'guides', 'drive-discs', 'build', 'compare', 'teams', 'gacha', 'redeem-codes', 'events'],
 };
 
 const LVMENG_ROUTES = new Set([
@@ -308,11 +308,12 @@ function routeMiddleware(request: NextRequest) {
   );
   const isZzzUpdates = locale && game === 'zzz' && (
     segments.length === 2 ||
-    (['version', 'events', 'guides', 'redeem-codes', 'characters', 'weapons', 'drive-discs', 'download', 'build', 'compare', 'teams', 'tier-list'].includes(thirdSegment ?? '') && segments.length === 3) ||
+    (['version', 'events', 'guides', 'redeem-codes', 'characters', 'weapons', 'drive-discs', 'items', 'download', 'build', 'compare', 'teams', 'gacha', 'tier-list'].includes(thirdSegment ?? '') && segments.length === 3) ||
     (thirdSegment === 'characters' && Object.hasOwn(ZZZ_PROFILE_REVIEWS, fourthSegment ?? '') && segments.length === 4) ||
     (thirdSegment === 'weapons' && ZZZ_EQUIPMENT_REVIEWS[fourthSegment ?? '']?.scope === 'level-60-stats-and-1-star-effect' && segments.length === 4) ||
-    (thirdSegment === 'drive-discs' && ZZZ_EQUIPMENT_REVIEWS[fourthSegment ?? '']?.scope === 'name-and-effects' && Object.hasOwn(ZZZ_EQUIPMENT_REVIEWS, fourthSegment ?? '') && segments.length === 4) ||
-    (thirdSegment === 'guides' && ['v3-3-special-program-prep-guide', 'banner-schedule-guide', 'steam-3-0-start-guide', 'rupture-specialty-guide', 'new-attributes-guide', 'team-building-guide', 'meta-teams-v3-guide', 'meta-teams-v2-guide'].includes(fourthSegment ?? '') && segments.length === 4)
+    (thirdSegment === 'drive-discs' && ['name-and-effects', 'name-effects-and-acquisition'].includes(ZZZ_EQUIPMENT_REVIEWS[fourthSegment ?? '']?.scope ?? '') && Object.hasOwn(ZZZ_EQUIPMENT_REVIEWS, fourthSegment ?? '') && segments.length === 4) ||
+    (thirdSegment === 'items' && ['zzz-doomsday-blade', 'zzz-tattered-dreamveil'].includes(fourthSegment ?? '') && segments.length === 4) ||
+    (thirdSegment === 'guides' && ['v3-1-anniversary-xbox-guide', 'anniversary-rewards-codes-plan', 'resource-farming-guide', 'farming-route-guide', 'drive-disc-advanced-guide', 'agent-progression-guide', 'drive-disc-guide', 'w-engine-guide', 'v3-0-version-guide', 'v3-4-enter-the-knight-guide', 'v3-4-auction-tycoon-guide', 'v3-4-vivian-ju-fufu-potential-guide', 'v3-4-materials-farming-guide', 'v3-4-version-guide', 'robin-free-claim-guide', 'v3-3-special-program-prep-guide', 'banner-schedule-guide', 'steam-3-0-start-guide', 'rupture-specialty-guide', 'new-attributes-guide', 'team-building-guide', 'meta-teams-v3-guide', 'meta-teams-v2-guide'].includes(fourthSegment ?? '') && segments.length === 4)
   );
   const isWuwaUpdates = locale && game === 'wuwa' && (segments.length === 2 || (segments.length === 3 && ['version', 'events', 'guides', 'teams', 'characters', 'weapons', 'tier-list', 'build', 'compare', 'calculator', 'download'].includes(thirdSegment ?? '')) || (segments.length === 4 && thirdSegment === 'guides' && ['banner-schedule-guide', 'v3-7-live-route', 'v3-7-hsin-suoming-official-reference', 'echo-system-guide', 'yangyang-suisui-sp-pull-plan', 'farming-guide', 'steam-xbox-game-pass-starter', 'combat-system-guide'].includes(fourthSegment ?? '')));
   const isWuwaFoundationDetail = locale && game === 'wuwa' && segments.length === 4 && ['characters', 'weapons'].includes(thirdSegment ?? '');
@@ -323,8 +324,17 @@ function routeMiddleware(request: NextRequest) {
     (segments.length === 4 && thirdSegment === 'weapons' && fourthSegment === 'exemplar') ||
     (segments.length === 4 && thirdSegment === 'characters' && ['ardelia', 'gilberta', 'zhuang-fangyi', 'xaihi', 'perlica', 'antal'].includes(fourthSegment ?? ''))
   );
+  const isAnantaUpdates = locale && game === 'ananta' && ((segments.length === 4 && thirdSegment === 'items' && ['novice-trigger-guide', 'advanced-trigger-guide', 'elite-trigger-guide', 'faint-chaos-shard', 'glowing-chaos-shard', 'radiant-chaos-shard', 'nova-coin', 'anomaly-crystal', 'pure-anomaly-crystal', 'pristine-anomaly-core', 'urban-spirit-fragment', 'urban-spirit-crystal', 'chaos-tainted-fang', 'surge-conductor', 'spark-ember', 'psyche-prism', 'void-essence', 'bloom-petal', 'nova-city-specialty', 'trigger-permit'].includes(fourthSegment ?? '')) || (segments.length === 4 && thirdSegment === 'weapons' && ['infinite-trigger-gauntlet', 'overcharge-hammer', 'data-spiral', 'void-devourer', 'dream-bouquet', 'joy-staff', 'nova-city-hunter', 'chaos-rift-gauntlet', 'spark-lance', 'chaos-power-gauntlet', 'city-spirit-staff', 'surge-pulse-bow', 'garden-key', 'novice-trigger-manual'].includes(fourthSegment ?? '')) || segments.length === 2 || (segments.length === 3 && ['version', 'download', 'guides', 'tier-list', 'characters', 'weapons', 'items'].includes(thirdSegment ?? '')) || (segments.length === 4 && thirdSegment === 'characters' && ['captain', 'seymour', 'taffy', 'aileen', 'ringo', 'bansy', 'lykaia', 'dila', 'mechanika', 'alan'].includes(fourthSegment ?? '')) || (segments.length === 4 && thirdSegment === 'guides' && ['download-install-guide', 'release-date-beta-pc-faq', 'version-roadmap-guide', 'beginner-guide', 'combat-system-guide', 'pvp-arena-guide', 'anomaly-attribute-guide', 'advanced-combat-guide', 'gear-system-guide', 'esper-tier-list-guide', 'esper-tier-advanced-guide', 'team-building-guide', 'preregistration-no-gacha-guide', 'gacha-strategy-guide', 'gameplay-city-no-gacha-comparison-faq', 'nova-city-exploration-guide', 'nova-city-advanced-guide', 'esper-progression-guide', 'farming-efficiency-guide'].includes(fourthSegment ?? '')));
   const isHi3Updates = locale && game === 'hi3' && (segments.length === 2 || (segments.length === 3 && ['version', 'guides', 'characters', 'weapons', 'items'].includes(thirdSegment ?? '')) || (segments.length === 4 && ['guides', 'characters', 'weapons', 'items'].includes(thirdSegment ?? '')));
-  if (isHomepage || isMarketIntel || isStarRailUpdates || isZzzUpdates || isWuwaUpdates || isWuwaFoundationDetail || isEndfieldUpdates || isHi3Updates || (locale && game && thirdSegment === 'shared')) {
+  const isRocoUpdates = locale && game === 'roco' && (segments.length === 2 ||
+    (segments.length === 4 && thirdSegment === 'characters' && ['sparka', 'cerulla', 'dimo', 'meevy', 'vargyr', 'duckiji'].includes(fourthSegment ?? '')) ||
+    (segments.length === 3 && ['version', 'download', 'guides', 'events', 'characters'].includes(thirdSegment ?? '')) ||
+    (segments.length === 4 && thirdSegment === 'guides' && ['cbt-registration-guide', 'platforms-and-download-guide', 'roco-kingdom-release-date-guide', 'what-is-roco-kingdom', 'pre-registration-rewards-faq', 'roco-kingdom-crossplay-guide', 'is-roco-kingdom-free-to-play', 'co-op-and-social-guide', 'jinies-guide', 'global-cn-content-roadmap', 'starter-guide', 'battle-system-guide', 'roco-kingdom-vs-pokemon'].includes(fourthSegment ?? '')));
+  // Keep HTTP language alternates consistent with these pages' noindex metadata.
+  if (isRocoUpdates && thirdSegment !== 'version' && thirdSegment !== 'events' && !(thirdSegment === 'characters' && segments.length === 3) && !(thirdSegment === 'guides' && segments.length === 3)) {
+    response.headers.delete('Link');
+  }
+  if (isHomepage || isMarketIntel || isStarRailUpdates || isZzzUpdates || isWuwaUpdates || isWuwaFoundationDetail || isEndfieldUpdates || isHi3Updates || isAnantaUpdates || isRocoUpdates || (locale && game && thirdSegment === 'shared')) {
     // Owner-backed pages read per request; public shares can expire.
     response.headers.set('Cache-Control', 'no-store');
   } else if (!isStaticAsset && !isApiRoute) {

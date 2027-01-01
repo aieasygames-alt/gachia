@@ -1,3 +1,5 @@
+import { getRocoJinieProfile } from '@gachia/data/cms/roco-profiles';
+import { RocoJinieProfile } from '@/components/wiki/roco-jinie-profiles';
 import { GAMES, CATEGORY_LABELS } from '@gachia/core';
 import { ChevronRight } from 'lucide-react';
 
@@ -312,6 +314,8 @@ function JinieDetail({
 }
 
 export async function RocoCharacterDetailPage({ id, locale }: { id: string; locale: SupportedLocale }) {
+  const profile = getRocoJinieProfile(id);
+  if (profile) return <RocoJinieProfile profile={profile} locale={locale} />;
   const { getRocoLegacyCharacterById, getRocoLegacyCharacterName, ROCO_CHARACTER_IDENTITY_REVIEW } = await import('@gachia/data/games/roco/character-review');
   const entry = getRocoLegacyCharacterById(id);
   if (!entry) notFound();

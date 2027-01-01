@@ -94,9 +94,9 @@ export const VERSION_SNAPSHOTS: Partial<Record<GameId, VersionSnapshot>> = {
     lastUpdatedAt: ZZZ_CURRENT.updatedAt, sourceTier: 'official',
     summary: ZZZ_CURRENT.summary,
     whatChanged: [ZZZ_CURRENT.summary],
-    firstSteps: [{ zh: '确认区服、当前调频与活动期限，再核对资源和预约条件。', en: 'Confirm region, live channels, deadlines and reservation rules before budgeting.', ja: '地域、現在バナー、期限、事前登録条件を確認してから計画します。' }],
+    firstSteps: [{ zh: '先确认知更鸟免费领取资格、当前调频与活动期限，再安排资源。', en: 'Check free Robin eligibility, your server, live channels and event deadlines before budgeting.', ja: '知更鳥の無料配布条件、地域、現在バナーと期限を確認します。' }],
     links: [
-      { type: 'guides', href: '/zzz/guides/v3-3-special-program-prep-guide', label: { zh: '当前版本核验', en: 'CN version status', ja: '中国版の現況' } },
+      { type: 'guides', href: '/zzz/guides/v3-4-version-guide', label: { zh: '当前版本核验', en: 'CN version status', ja: '中国版の現況' } },
       { type: 'banner', href: '/zzz/guides/banner-schedule-guide', label: { zh: '卡池规划', en: 'Banner planning', ja: '抽選計画' } },
       { type: 'codes', href: '/zzz/redeem-codes', label: { zh: '兑换码状态', en: 'Code status', ja: 'コード状況' } },
       { type: 'characters', href: '/zzz/characters', label: { zh: '角色图鉴', en: 'Characters', ja: 'キャラ' } },
@@ -358,40 +358,104 @@ export const VERSION_SNAPSHOTS: Partial<Record<GameId, VersionSnapshot>> = {
     ],
   },
   roco: {
-    gameId: 'roco',
-    currentVersion: 'Global test information under review',
-    status: 'watch',
-    lastUpdatedAt: '2026-10-24',
-    sourceTier: 'needs_verification',
-    summary: {
-      zh: '旧 Steam App ID 对应其他游戏，已撤回其确认支持。国际服测试日期、报名、平台和规则仍待独立核实；不代表测试取消，国服资料不能直接证明国际服规则。',
-      en: 'The old Steam App ID identifies another game, so its confirmation is withdrawn. Global test dates, signup, platforms and rules need independent verification. This does not mean the test was cancelled, and CN data does not establish global rules.',
-      ja: '旧Steam App IDは別のゲームを示すため、確認根拠を撤回しました。国際版の日程・応募・対応機種・ルールは独立した確認待ちです。中止を意味せず、中国版の資料だけでは国際版のルールを証明できません。',
+    "gameId": "roco",
+    "currentVersion": "Quack Quack Test ended / release date TBA",
+    "status": "watch",
+    "lastUpdatedAt": "2026-12-02",
+    "sourceTier": "official",
+    "sourceUrls": [
+        "https://rocokingdom.com/news/detail/?id=m0e191qz5ax1h3ipb12ahve1",
+        "https://rocokingdom.com/news/detail/?id=snl4lsbqxsohduk3n4z8t170",
+        "https://store.steampowered.com/app/4821880/Roco_Kingdom/",
+        "https://store.playstation.com/en-us/concept/10020216"
+    ],
+    "summary": {
+        "zh": "Quack Quack Test已于2026年11月16日02:30 UTC结束；10月27日为开测日。12月1日核对的Steam仍显示Coming soon，PlayStation发售日期待定。查看已核对的测试时间线、预约与平台入口。",
+        "en": "The Quack Quack Test ended November 16, 2026 at 02:30 UTC after starting October 27. Steam still said Coming soon on December 1; PlayStation had no determined release date. Read the sourced timeline, access and platform guides.",
+        "ja": "クワックテストは10月27日に開始し、2026年11月16日11:30（日本時間）に終了。12月1日のSteamはComing soon、PlayStationは発売日未定です。日程・事前登録・機種情報をご確認ください。"
     },
-    whatChanged: [
-      {
-        zh: '撤回已确认日程、报名截止和活动倒计时；旧攻略中的重复断言仍在复核，不能作为新的独立证据。',
-        en: 'Confirmed dates, signup deadlines and calendar countdowns are withdrawn. Repeated claims in older guides are still under review, not new independent evidence.',
-        ja: '確認済み日程・応募締切・カウントダウンを撤回。旧ガイドの重複記述は再確認中であり、新たな独立した根拠ではありません。',
-      },
+    "whatChanged": [
+        {"zh": "第二十二批补齐Sparka、Cerulla、Meevy、Dimo剩余22条技能石学习记载，现覆盖中文来源62/62条，并保留4条血脉示例与61条自学技能。三语同步效果、来源精灵和次数；获取与学习资料按段校验，便于持续通过Payload更新。喵喵“维管束重构”仅中文表收录，保留中文名并标明差异；国际服实装和完整制作领取流程待核。", "en": "Batch twenty-two adds the remaining 22 skill-stone entries for Sparka/Cerulla/Meevy/Dimo: 62/62 CN-source entries, retaining four bloodline examples and 61 self-learned moves. Three languages record effects, source spirits and use counts. Acquisition notes have per-paragraph validation for ongoing Payload editing. Meevy’s 维管束重构 is absent from the English table and keeps its CN name. Global availability and full crafting/claim steps remain unverified.", "ja": "第22弾はSparka・Cerulla・Meevy・Dimoの残り技能石22件を追加し、中国語出典62/62件を掲載。血脈例4件と自習技61件を保持。効果・出典精霊・回数を3言語で記載し、入手・習得資料を段落ごとに検証してPayloadでの継続更新に対応。Meevyの维管束重构は英語表に未掲載のため中国語名と差異を明記。国際版実装と完全な製作・受取手順は未確認。"},
+        {"zh": "第八批新增Dimo、Meevy独立官网资料，精灵目录累计四只。官网名称、属性标签、体型与简介已核对，技能数值和获取规则仍待资料。", "en": "Batch eight adds independent Dimo and Meevy official-site profiles, bringing the directory to four. Names, type labels, size and descriptions are sourced; skills and acquisition rules await evidence.", "ja": "第8弾はディーモ・ニャーブの独立した公式基本情報を追加し、一覧は計4体に。名称・タイプ・体格・紹介文を確認し、スキル値と入手条件は資料待ちです。"},
+        { zh: 'Sparka、Cerulla官网基础资料新增英日名称、属性标签、体型范围和官方形象来源；技能数值与其他历史条目仍待核实。', en: 'New Sparka and Cerulla official-site profiles cover EN/JA names, type labels, size ranges and image sources. Skills and other legacy entries remain unverified.', ja: 'スパーカ・ポワワの公式英日名・タイプ・体格範囲・画像出典を追加。スキル値や他の過去項目は未確認です。' },
+        {"zh": "第六批新增测试日历与历史档案，按官方UTC起止时刻归档已结束的Quack Quack Test，区分历史奖励和进度；没有新增开放测试或正式发售日期。", "en": "Batch six adds a test calendar/archive using exact official UTC instants for the concluded Quack Quack Test, separating historical rewards from progress. No new open test or release date is included.", "ja": "第6弾は終了済みクワックテストの日程記録を追加。公式UTC時刻と過去特典・進行を区別し、新規テストや正式配信日は追加しません。"},
+        {"zh": "第五批新增与《宝可梦 朱／紫》本篇的官方资料对比：探索、平台、收费定位、朋友联机与战斗模式。累计13篇来源更新，国际服正式发售日仍待公布。", "en": "Batch five adds an official-source comparison with the Scarlet/Violet base games across exploration, platforms, payment models, multiplayer and combat modes. Thirteen sourced guides; global Roco release timing remains unannounced.", "ja": "第5弾はポケモンSV本編との公式資料比較を追加。探索・機種・料金形態・交流・戦闘を整理し、計13記事更新。国際版正式配信日は続報待ちです。"},
+        {"zh": "第四批新增国服与国际服资料边界、新手开服前准备、策略回合制PvP与相性/编成概念；正式初始选择和战斗数值仍需独立规则。", "en": "Batch four adds CN/global source scope, beginner preparation and strategic turn-based PvP/matchup/team concepts. Final starter choices and combat values still need separate rules.", "ja": "第4弾は中国版と国際版の資料範囲、初心者準備、ターン制PvP・相性・編成の概要を追加。正式版の初期選択や戦闘数値は個別資料待ちです。"},
+        {"zh": "第三批补齐基本免费与历史免费季票、朋友玩法，以及官网展示6只精灵的英日名称；不是角色数据库与完整机制的恢复。", "en": "Batch three adds free-to-play and the historical free test pass, friends/social play and six official EN/JA Jini showcases; it does not restore the character database or complete mechanics.", "ja": "第3弾は基本無料・過去テスト無料パス、交流、公式展示6体の英日名を追加。キャラDBや全機能の復元ではありません。"},
+        {"zh": "12月2日新增官方游戏介绍、预约名片与测试任务奖励区别、跨平台联机与进度/账号边界；原三篇核对日仍为12月1日。", "en": "December 2 adds the official overview, namecard versus test-task rewards, and crossplay versus progress/account scope. The first three guides retain December 1 checks.", "ja": "12月2日に公式ゲーム紹介、事前登録名刺とテスト課題特典の違い、クロスプレイと進行・アカウントの範囲を追加。最初の3記事の確認日は12月1日のままです。"},
+        {
+            "zh": "结束公告已补齐11月16日关服时间；旧开始公告中的结束待定不再作为当前状态。",
+            "en": "The conclusion notice supplies November 16 server closure; the older undetermined end is no longer current.",
+            "ja": "終了告知で11月16日の停止が確定。旧開始告知の終了未定は現在の状態ではありません。"
+        },
+        {
+            "zh": "官网已直链正确Steam App 4821880、PlayStation与Xbox页面；页面存在不等于已开放游玩。",
+            "en": "The official site links correct Steam App 4821880, PlayStation and Xbox listings; listings do not establish playable availability.",
+            "ja": "公式はSteam App 4821880・PlayStation・Xboxへリンク。掲載はプレイ可能の証明ではありません。"
+        }
     ],
-    firstSteps: [
-      {
-        zh: '先确认公告属于正确游戏、区服和版本，再核对日期、时区、资格和下载入口；不要按旧攻略付款或安装客户端。',
-        en: 'Match the announcement to the correct game, region and version before checking dates, time zones, eligibility and downloads. Do not pay or install clients based on older guides.',
-        ja: '告知が正しいゲーム・地域・版のものか確認してから、日程・時差・資格・DL先を確認してください。旧ガイドを根拠に支払い・インストールをしないでください。',
-      },
-      {
-        zh: '国服上线、兑换码和图鉴内容继续留在 Roco CN 页面。',
-        en: 'China launch, codes, and encyclopedia content stay on Roco CN pages.',
-        ja: '中国版リリース、コード、図鑑内容はRoco CNページに残します。',
-      },
+    "firstSteps": [
+        {
+            "zh": "已参加测试者保留同一账号，限定奖励领取方法等待正式上线公告。",
+            "en": "Former participants should keep the same account and wait for launch reward-claim instructions.",
+            "ja": "参加時と同じアカウントを保管し、正式配信時の特典受取案内をお待ちください。"
+        },
+        {
+            "zh": "国服资料与旧攻略不能直接推出国际服新测试、正式版数值或付费规则。其余资料分批核验。",
+            "en": "CN records and older guides do not establish future global tests, final stats or purchase rules. Other information remains under review.",
+            "ja": "中国版や旧ガイドから次回テスト・正式版数値・課金規則を推定しません。ほかの資料は順次確認します。"
+        }
     ],
-    links: [
-      { type: 'download', href: '/roco/download', label: { zh: '平台资料核验', en: 'Platform review', ja: '対応機種の確認' } },
+    "links": [
+      {"type": "guides", "href": "/roco/events", "label": {"zh": "测试日历与历史档案", "en": "Test calendar and archive", "ja": "テスト日程と過去の記録"}},
+      {"type": "guides", "href": "/roco/guides/roco-kingdom-vs-pokemon", "label": {"zh": "与宝可梦朱紫对比", "en": "Compare with Scarlet/Violet", "ja": "ポケモンSVとの比較"}},
+      {"type": "guides", "href": "/roco/guides/global-cn-content-roadmap", "label": {"zh": "国服与国际服对照", "en": "CN and global scope", "ja": "中国版と国際版"}},
+      {"type": "guides", "href": "/roco/guides/starter-guide", "label": {"zh": "新手开服前准备", "en": "Beginner preparation", "ja": "初心者の準備"}},
+      {"type": "guides", "href": "/roco/guides/battle-system-guide", "label": {"zh": "战斗系统介绍", "en": "Combat concepts", "ja": "バトル紹介"}},
+      {"type": "guides", "href": "/roco/guides/is-roco-kingdom-free-to-play", "label": {"zh": "基本免费与测试季票", "en": "Free-to-play and test pass", "ja": "基本無料とテストパス"}},
+      {"type": "guides", "href": "/roco/guides/co-op-and-social-guide", "label": {"zh": "和朋友一起玩", "en": "Playing with friends", "ja": "友達との遊び"}},
+      {"type": "guides", "href": "/roco/guides/jinies-guide", "label": {"zh": "六只精灵进化与培养对照", "en": "Six-Jini evolution and training comparison", "ja": "展示6体の進化・育成比較"}},
+      {"type": "guides", "href": "/roco/guides/what-is-roco-kingdom", "label": {"zh": "游戏介绍与玩法范围", "en": "Game overview and scope", "ja": "ゲーム紹介と範囲"}},
+      {"type": "guides", "href": "/roco/guides/pre-registration-rewards-faq", "label": {"zh": "预约名片与测试奖励", "en": "Namecard and test rewards", "ja": "事前登録名刺とテスト特典"}},
+      {"type": "guides", "href": "/roco/guides/roco-kingdom-crossplay-guide", "label": {"zh": "跨平台与账号边界", "en": "Crossplay and accounts", "ja": "クロスプレイとアカウント"}},
       { type: 'codes', href: '/roco/redeem-codes', label: { zh: '兑换码撤回说明', en: 'Code claims withdrawal', ja: 'コード情報の撤回' } },
-      { type: 'characters', href: '/roco/characters', label: { zh: '历史条目核验', en: 'Legacy entry review', ja: '過去項目の確認' } },
-      { type: 'guides', href: '/roco/guides/global-cn-content-roadmap', label: { zh: '跨服资料核验', en: 'Cross-region verification', ja: '地域間資料の確認' } },
+      { type: 'characters', href: '/roco/characters', label: { zh: '官网精灵资料与历史条目', en: 'Official Jini profiles and legacy entries', ja: '公式ジニ資料と過去項目' } },
+        {
+            "type": "guides",
+            "href": "/roco/guides/roco-kingdom-release-date-guide",
+            "label": {
+                "zh": "测试与发售时间线",
+                "en": "Test and release timeline",
+                "ja": "テスト・配信日程"
+            }
+        },
+        {
+            "type": "guides",
+            "href": "/roco/guides/cbt-registration-guide",
+            "label": {
+                "zh": "预约与测试资格",
+                "en": "Pre-registration and access",
+                "ja": "事前登録と参加資格"
+            }
+        },
+        {
+            "type": "guides",
+            "href": "/roco/guides/platforms-and-download-guide",
+            "label": {
+                "zh": "平台与商店入口",
+                "en": "Platforms and stores",
+                "ja": "機種とストア"
+            }
+        },
+        {
+            "type": "guides",
+            "href": "/roco/guides/global-cn-content-roadmap",
+            "label": {
+                "zh": "跨服资料核验",
+                "en": "Cross-region verification",
+                "ja": "地域間資料の確認"
+            }
+        },
       { type: 'guides', href: '/roco/guides/global-launch-readiness-checklist', label: { zh: '历史设想归档：首发验收清单', en: 'Archived proposal: Launch checklist', ja: '過去の提案：ローンチ確認' } },
       { type: 'guides', href: '/roco/guides/global-first-30-days-pve-plan', label: { zh: '历史设想归档：前 30 天 PvE 包', en: 'Archived proposal: Days 1–30 PvE plan', ja: '過去の提案：1〜30日PvE案' } },
       { type: 'guides', href: '/roco/guides/global-days-31-90-season-event-plan', label: { zh: '历史设想归档：31–90 天赛季包', en: 'Archived proposal: Days 31–90 season plan', ja: '過去の提案：31〜90日シーズン案' } },
@@ -409,8 +473,8 @@ export const VERSION_SNAPSHOTS: Partial<Record<GameId, VersionSnapshot>> = {
       { type: 'guides', href: '/roco/guides/global-player-feedback-roadmap-playbook', label: { zh: '历史设想归档：玩家反馈与路线图', en: 'Archived proposal: Feedback & roadmap', ja: '過去の提案：フィードバック・計画' } },
       { type: 'guides', href: '/roco/guides/global-player-support-trust-playbook', label: { zh: '历史设想归档：玩家支持与信任', en: 'Archived proposal: Player support', ja: '過去の提案：プレイヤーサポート' } },
       { type: 'guides', href: '/roco/guides/global-social-safety-guild-playbook', label: { zh: '历史设想归档：社交安全与公会', en: 'Archived proposal: Social safety & guilds', ja: '過去の提案：ソーシャル安全・ギルド' } },
-    ],
-  },
+    ]
+},
   'roco-cn': {
     gameId: 'roco-cn',
     currentVersion: 'post-launch codes / encyclopedia',
@@ -458,13 +522,15 @@ export const VERSION_SNAPSHOTS: Partial<Record<GameId, VersionSnapshot>> = {
     gameId: 'ananta',
     currentVersion: 'global launch prep',
     releaseDate: '2027-01-15',
+    dateKind: 'release',
+    sourceUrls: ['https://ananta.163.com/index.html', 'https://www.anantagame.com/', 'https://store.steampowered.com/app/4814120/ANANTA/'],
     status: 'watch',
-    lastUpdatedAt: VERSION_SNAPSHOT_UPDATED_AT,
-    sourceTier: 'mixed',
+    lastUpdatedAt: '2026-11-30',
+    sourceTier: 'official',
     summary: {
-      zh: '无限大已进入 2027年1月15日全球上线准备，承接 release date、download、PS5、PC、Android、iOS、gameplay 和 no-gacha 搜索。',
-      en: 'Ananta is now in January 15, 2027 global launch prep, routing release date, download, PS5, PC, Android, iOS, gameplay, and no-gacha searches.',
-      ja: 'Anantaは2027年1月15日のグローバル配信準備段階として、release date、DL、PS5、PC、Android、iOS、gameplay、ガチャなし検索を案内します。',
+      zh: '官网宣布2027年1月15日全球上线；Steam和PS愿望单已开放，预下载与完整配置仍待确认。',
+      en: 'Official January 15, 2027 launch; Steam and PS wishlists are live. Preload and complete requirements remain unverified.',
+      ja: '公式配信日は2027年1月15日。Steam・PSウィッシュリスト公開。事前DLと完全な必要環境は続報待ち。',
     },
     whatChanged: [
       {
@@ -473,9 +539,9 @@ export const VERSION_SNAPSHOTS: Partial<Record<GameId, VersionSnapshot>> = {
         ja: '公式サイトとgamescom 2026更新後、グローバル配信日は2027年1月15日として扱います。',
       },
       {
-        zh: '平台口径更新为 PS5、PC、Android 和 iOS；Steam/Xbox 不再作为确认平台承接。',
-        en: 'Platform wording now uses PS5, PC, Android, and iOS; Steam/Xbox are no longer treated as confirmed platforms.',
-        ja: 'プラットフォーム表記はPS5、PC、Android、iOSへ更新し、Steam/Xboxは確定扱いにしません。',
+        zh: 'Steam已有官方页，可加入愿望单；头部1月14日与正文1月15日的差异不用于统一开服倒计时。',
+        en: 'Steam has an official wishlist page. Its January 14 header and January 15 description do not establish one universal opening time.',
+        ja: 'Steam公式ページ公開。見出し1月14日・本文1月15日の差から全地域共通の開始時刻は推定しません。',
       },
     ],
     firstSteps: [
@@ -485,9 +551,9 @@ export const VERSION_SNAPSHOTS: Partial<Record<GameId, VersionSnapshot>> = {
         ja: 'まずPS5、PC、Android、iOSの公式/ストア入口を確認し、事前DLとbeta資格を確認します。',
       },
       {
-        zh: '搜索词里的“无限大符号”是歧义词，不承接到游戏内容。',
-        en: 'The math-symbol query is off-topic and should not route into game content.',
-        ja: '数学記号の検索意図はゲーム内容に接続しません。',
+        zh: 'Steam的CPU/GPU配置仍为TBD；DLSS 4.5支持公告不等于完整配置表。',
+        en: 'Steam CPU/GPU requirements remain TBD; the DLSS 4.5 notice is not a complete requirements table.',
+        ja: 'SteamのCPU/GPUはTBD。DLSS 4.5告知は完全な必要環境表ではありません。',
       },
     ],
     links: [

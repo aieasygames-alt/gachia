@@ -141,6 +141,7 @@ export const WeaponSchema = z.object({
   images: z.object({ icon: z.string(), awakenIcon: z.string().optional() }),
   stats: z.object({
     baseAtk: z.array(z.number()),
+    baseDef: z.array(z.number()).optional(),
     subStat: z.object({ name: z.string(), values: z.array(z.number()) }).optional(),
   }),
   passive: WeaponPassiveSchema.optional(),
@@ -162,7 +163,7 @@ export const ItemSchema = z.object({
 
 // --- Tier List ---
 
-export const TierRankSchema = z.enum(['SS', 'S', 'A', 'B', 'C', 'D']);
+export const TierRankSchema = z.enum(['SS', 'S', 'A', 'B', 'C', 'D', 'unrated']);
 
 export const TierListSchema = z.object({
   gameId: GameIdSchema,

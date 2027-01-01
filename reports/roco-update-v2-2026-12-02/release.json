@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-02T02:45:50.416014+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    1521,
+    1526,
+    1530
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "7958362d-9ef1-4af0-aa63-f9a380799b43",
+  "baselineVersion": "364981e6-03a2-44d5-aa1c-34d27743abb3",
+  "moduleSHA256": "4c3964b64b6d40f5ce9545088b1d6ab67b453c2c5bdc3978b01e1ae002e97c60",
+  "httpChecksPerEnvironment": 109,
+  "rawAssetsPerEnvironment": 91,
+  "browserRenderedPages": 6,
+  "browserNavigations": 5,
+  "otherCMSRecordsUnchanged": 2981,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 90,
+  "otherRocoGuidesUnchanged": 27,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Three existing localized guides plus Roco entry projections; no roster/mechanics or indexing reapproval",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

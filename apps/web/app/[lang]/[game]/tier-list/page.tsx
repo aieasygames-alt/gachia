@@ -1,3 +1,4 @@
+import { AnantaTierReviewPage, anantaTierMetadata } from './ananta-tier-review';
 import { GAMES, CATEGORY_LABELS, LOCALES } from '@gachia/core';
 import type { GameId, SupportedLocale } from '@gachia/core';
 import { Link } from '@/lib/i18n/navigation';
@@ -18,7 +19,6 @@ const TIER_DESC: Record<string, Record<string, string>> = {
   nte: { zh: '异环角色强度排行，覆盖SS/S+/A+/A/B分级、场景表现和推荐优先级，帮助你在抽卡与养成前快速判断角色价值。', en: 'Neverness to Everness character tier list (2026) with SS to B rankings, content performance, and investment priority for pull planning.', ja: '異環キャラTierリスト。SS/S+/A+/A/B評価、場面別性能、育成優先度を整理しています。' },
   zzz: { zh: '2026年绝区零代理人强度排行，覆盖SS/S/A/B分级、深渊与高难表现、配队定位和每月更新，方便你按版本答案选人。', en: 'Zenless Zone Zero agent tier list (2026) with SS to B rankings for Shiyu Defense and other endgame modes, plus role and team context.', ja: '2026年ゼンレスゾーンゼロTierリスト。SS/S/A/B評価、深層評価、編成参考、毎月更新を掲載。' },
   guihuan: { zh: '归环使灵强度排行，覆盖SS/S/A/B分级、场景表现、配队定位和培养优先级，帮助你更快决定先养谁。', en: 'Guihuan spirit tier list (2026) with SS to B rankings, performance notes, and priority guidance so you know which spirits to build first.', ja: '帰環スピリットTierリスト。SS/S/A/B評価、場面別性能、育成優先度をまとめています。' },
-  ananta: { zh: '无限大异能者强度排行，覆盖SS/S/A/B分级、玩法表现和培养优先级，方便你在开服阶段快速选出主力角色。', en: 'Ananta esper tier list (2026) with SS to B rankings, gameplay notes, and investment priority to help you pick early-game mains.', ja: 'アナンタTierリスト。SS/S/A/B評価、性能メモ、育成優先度を整理しています。' },
   endfield: { zh: '明日方舟：终末地 Pioneer Test 干员强度参考，覆盖测试期 SS/S/A/B 分级、战斗定位与配队思路。结构化评级最后更新于 2026-06-06，下一轮测试或正式版前请勿当作当前版本结论。', en: 'Arknights: Endfield Pioneer Test operator tier reference with SS to B test-period rankings, combat roles, and team context. Structured ratings were last updated on 2026-06-06 and are not current-release conclusions.', ja: 'エンドフィールド Pioneer Testのオペレーター評価参考。テスト期のSS/S/A/B、戦闘役割、編成方針を整理。構造化評価の最終更新は2026-06-06で、次回テスト・正式版前の現行結論ではありません。' },
   sea: { zh: '遗忘之海角色强度排行 Wiki，覆盖 Traveler、Ais、Little Axe、Princess、Molly 等角色 SS/S/A/B 分级、开荒价值、配队定位和培养优先级。', en: 'Sea of Remnants character tier list wiki with SS to B rankings for Traveler, Ais, Little Axe, Princess, Molly, early-game value, team roles, and investment priority.', ja: 'Sea of RemnantsキャラTierリスト。Traveler、Ais、Little Axe、Princess、MollyのSS/S/A/B評価、序盤価値、育成優先度を整理。' },
   'roco-cn': { zh: '洛克王国：世界国服精灵强度节奏榜，基于社区 PVP 天梯与 PVE 综合表现整理 SS/S/A/B 分级，覆盖迪莫、罗隐、优光绒绒、圣水守护等主流精灵，帮助你把资源投到最值得培养的主力上。', en: 'Roco Kingdom: World CN sprite tier list with SS to B rankings from community PVP ladders and PVE performance, covering Dimo, Luoyin, Youguang Rongrong, Shengshui Shouhu and other top sprites for smarter build priority.', ja: 'ロコ・キングダム：ワールド中国版スプライトTierリスト。社区PVPラダーとPVE性能からSS/S/A/B評価、ディモ、ロウイン、ユウコウロンロン、シェンシュイショウゴなど主力スプライトを掲載。' },
@@ -56,8 +56,8 @@ export async function generateMetadata({
   const categoryLabel = CATEGORY_LABELS['tier-list']?.[locale] ?? 'Tier List';
   const alternates = buildLocalizedAlternates(locale, (lang) => `/${lang}/${gameId}/tier-list`, LOCALES);
 
-  const desc = TIER_DESC[gameId]?.[locale] ?? `${categoryLabel} - ${gameName} Wiki`;
-  const title = gameId === 'sea'
+  const desc = (gameId === 'ananta' ? anantaTierMetadata(locale).description : TIER_DESC[gameId]?.[locale]) ?? `${categoryLabel} - ${gameName} Wiki`;
+  const title = gameId === 'ananta' ? anantaTierMetadata(locale).title : gameId === 'sea'
     ? locale === 'zh'
       ? '遗忘之海角色强度排行 Wiki — 最佳角色、开荒推荐与培养优先级'
       : locale === 'ja'
@@ -125,7 +125,7 @@ export default async function TierListPage({
   }
 
   if (gameId === 'ananta') {
-    return <GenericTierListPage gameId="ananta" locale={locale} />;
+    return <AnantaTierReviewPage locale={locale} />;
   }
 
   if (gameId === 'guihuan') {

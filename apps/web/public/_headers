@@ -1,3 +1,5 @@
+/data/zzz/raw-materials.json
+  Cache-Control: no-store
 /_next/static/*
   Cache-Control: public,max-age=31536000,immutable
 
@@ -45,4 +47,19 @@
   Cache-Control: no-store
 
 /data/hi3/raw-materials.json
+  Cache-Control: no-store
+
+/data/ananta/raw-guides.json
+  Cache-Control: no-store
+
+/data/ananta/raw-characters.json
+  Cache-Control: no-store
+
+/data/ananta/raw-weapons.json
+  Cache-Control: no-store
+
+/data/ananta/raw-materials.json
+  Cache-Control: no-store
+
+/data/roco/raw-guides.json
   Cache-Control: no-store

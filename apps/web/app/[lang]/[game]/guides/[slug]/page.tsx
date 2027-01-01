@@ -11,6 +11,7 @@ import { ClientMarkdown } from '@/components/wiki/client-markdown';
 import { buildGuideJsonLd } from '@/lib/jsonld';
 import { buildLocalizedAlternates, ensureMetaLength, getEntryUpdatedAt, hasLocalizedContent, limitMetaTitle, isContentUnderReview, isEditorialProposalArchive } from '@/lib/seo-metadata';
 import { ContentReviewNotice } from '@/components/wiki/content-review-notice';
+import { isRocoSourceUpdatedGuide, getRocoSourceCheckedAt } from '@/lib/roco-source-updates';
 import { BANNER_INTENT_PANELS } from '@/lib/banner-intent';
 import { HI3_GUIDE_NEXT_STEPS, HI3_GUIDE_SCOPE } from '@/lib/hi3-guide-navigation';
 import { join } from 'node:path';
@@ -39,12 +40,12 @@ type GuideLike = {
   serpTitle?: LocalizedText;
   serpDescription?: LocalizedText;
   quickFacts?: Partial<Record<SupportedLocale, string[]>>;
-  contentReview?: { status: 'needs_verification'; reviewedAt: string; kind?: 'editorial_proposal_archive' };
+  contentReview?: { status: 'needs_verification'; reviewedAt: string; kind?: 'editorial_proposal_archive'; scope?: string };
 };
 
 function isHistoricalGuideVersion(currentVersion: string) {
   const normalized = currentVersion.toLowerCase();
-  return normalized.includes('historical') || normalized.includes('pioneer test archive');
+  return normalized.startsWith('zzz legacy ') || normalized.includes('historical') || normalized.includes('pioneer test archive') || normalized.startsWith('cn 3.3 archive /');
 }
 
 type GuideRuntime = {
@@ -265,7 +266,7 @@ const GUIDE_NEXT_STEPS: Partial<Record<GameId, Record<string, NextStepLink[]>>> 
     ],
     'w-engine-guide': [
       { href: '/zzz/guides/banner-schedule-guide', label: { zh: '当前卡池', en: 'Current banners', ja: '現在バナー' }, description: { zh: '先确认代理人是否到手。', en: 'Check whether the agent is secured.', ja: '代理人確保を確認。' } },
-      { href: '/zzz/teams', label: { zh: '配队模拟器', en: 'Team builder', ja: '編成ツール' }, description: { zh: '按队伍定位决定是否追专属音擎。', en: 'Use team role and synergy before chasing signatures.', ja: '編成役割で餅武器優先度を判断。' } },
+      { href: '/zzz/teams', label: { zh: '配队模拟器', en: 'Team builder', ja: '編成ツール' }, description: { zh: '检查已有角色的轮换条件；工具结果仍需逐项核对。', en: 'Check owned-Agent rotation conditions and review tool outputs separately.', ja: '手持ちの発動条件を確認。ツール結果は別途検証。' } },
     ],
     'meta-teams-v3-guide': [
       { href: '/zzz/guides/team-building-guide', label: { zh: '配队条件检查', en: 'Team-building checklist', ja: '編成条件の確認' }, description: { zh: '逐项核对角色定位、额外能力、站场与轮换。', en: 'Check roles, Additional Abilities, field time and rotations.', ja: '役割・追加能力・出場時間と交代を確認。' } },
@@ -275,13 +276,33 @@ const GUIDE_NEXT_STEPS: Partial<Record<GameId, Record<string, NextStepLink[]>>> 
       { href: '/zzz/guides/team-building-guide', label: { zh: '配队条件检查', en: 'Team-building checklist', ja: '編成条件の確認' }, description: { zh: '先核角色去重、额外能力、增益与轮换。', en: 'Check distinct Agents, Additional Abilities, buffs and rotations.', ja: '重複・追加能力・バフ・交代を確認。' } },
       { href: '/zzz/guides/banner-schedule-guide', label: { zh: '当前卡池', en: 'Current banners', ja: '現在バナー' }, description: { zh: '先试已有角色补位，再核当前频道与预算。', en: 'Try owned Agents first, then check current channels and budget.', ja: '手持ちで補ってから現在バナーと予算を確認。' } },
     ],
+    'drive-disc-advanced-guide': [
+      { href: '/zzz/guides/drive-disc-guide', label: { zh: '驱动盘基础检查', en: 'Basic disc checks', ja: 'ディスク条件確認' }, description: { zh: '先核完整套装条件与已有装备。', en: 'Check full set conditions and owned gear.', ja: 'セット条件と所持装備を確認。' } },
+      { href: '/zzz/guides/agent-progression-guide', label: { zh: '按队伍缺口养成', en: 'Plan squad progression', ja: '編成の育成計画' }, description: { zh: '把换盘与其他可行投入一起比较。', en: 'Compare disc replacement with other achievable upgrades.', ja: '交換と他の育成候補を比較。' } },
+    ],
+    'agent-progression-guide': [
+      { href: '/zzz/guides/v3-4-materials-farming-guide', label: { zh: '材料来源与范围', en: 'Material sources and scope', ja: '素材の入手先と確認範囲' }, description: { zh: '核对来源与解锁，完整阶段用量仍待核。', en: 'Check sources and unlocks; full phase totals remain unverified.', ja: '入手先と解放条件を確認。段階総量は未確認。' } },
+      { href: '/zzz/guides/w-engine-guide', label: { zh: '音擎选择检查', en: 'W-Engine checks', ja: '音動機の条件確認' }, description: { zh: '按实际面板、特性与触发判断投入。', en: 'Check actual stats, specialty restrictions and triggers.', ja: '実際の数値・特性制限・発動条件を確認。' } },
+    ],
     'drive-disc-guide': [
       { href: '/zzz/guides/w-engine-guide', label: { zh: '音擎指南', en: 'W-Engine guide', ja: '音動機攻略' }, description: { zh: '配装和武器一起看。', en: 'Read gear and weapons together.', ja: '装備と武器を一緒に。' } },
-      { href: '/zzz/guides/banner-schedule-guide', label: { zh: '当前卡池', en: 'Current banners', ja: '現在バナー' }, description: { zh: '按当前代理人决定刷取。', en: 'Farm around current agents.', ja: '現在代理人で厳選判断。' } },
+      { href: '/zzz/guides/banner-schedule-guide', label: { zh: '当前卡池', en: 'Current banners', ja: '現在バナー' }, description: { zh: '单独核对频道与区服时间，不把当期名单当必刷目标。', en: 'Check channels and regional dates separately; live banners are not a mandatory farming list.', ja: 'バナーと地域の日時を別途確認。厳選の必須リストではありません。' } },
+    ],
+    'v3-1-anniversary-xbox-guide': [
+      { href: '/zzz/guides/steam-3-0-start-guide', label: { zh: 'Steam与回归账号', en: 'Steam and returner accounts', ja: 'Steamと復帰アカウント' }, description: { zh: '核对国际服账号与原服务器，再查当前奖励。', en: 'Check the international account and original server before rewards.', ja: '国際版アカウントと元のサーバーを確認。' } },
+      { href: '/zzz/guides/anniversary-rewards-codes-plan', label: { zh: '当前奖励领取核对', en: 'Current claim checks', ja: '現在の受取条件' }, description: { zh: '区分国服资格、邮件、邀请码与到账资源。', en: 'Separate CN eligibility, mail, invitations and actual receipts.', ja: '中国版条件・メール・招待・受取済み資源を区別。' } },
+    ],
+    'anniversary-rewards-codes-plan': [
+      { href: '/zzz/guides/robin-free-claim-guide', label: { zh: '免费知更鸟领取', en: 'Claim free Robin', ja: '知更鳥の無料受取' }, description: { zh: '核5级、序章与活动解锁，领取期单独确认。', en: 'Check Lv.5, Prologue, Events and the separate claim deadline.', ja: 'Lv.5・序章・イベント解放と受取期限を確認。' } },
+      { href: '/zzz/guides/resource-farming-guide', label: { zh: '到账后记录资源', en: 'Record received resources', ja: '受取後の資源記録' }, description: { zh: '按实际库存核缺口，避免奖励重复入账。', en: 'Use actual inventory for gaps and avoid counting rewards twice.', ja: '実際の所持数から不足を確認し、二重計上を防止。' } },
+    ],
+    'resource-farming-guide': [
+      { href: '/zzz/guides/farming-route-guide', label: { zh: '电量与活动日程', en: 'Battery Charge and schedules', ja: '電力とイベント日程' }, description: { zh: '核对3.4恢复入口与未来加倍时段。', en: 'Check v3.4 recovery options and upcoming bonus windows.', ja: '回復方法と今後の報酬増加期間を確認。' } },
+      { href: '/zzz/guides/agent-progression-guide', label: { zh: '按队伍缺口养成', en: 'Plan squad progression', ja: '編成の育成計画' }, description: { zh: '选一个有实际需求和预算的下一步。', en: 'Choose a needed, budgeted next action.', ja: '必要性と予算を確認して次の育成を選択。' } },
     ],
     'farming-route-guide': [
-      { href: '/zzz/teams', label: { zh: '配队模拟器', en: 'ZZZ team builder', ja: 'ZZZ編成ツール' }, description: { zh: '按队伍缺口决定体力优先级。', en: 'Use team gaps to decide Battery Charge priority.', ja: '編成不足でスタミナ優先度を判断。' } },
-      { href: '/zzz/guides/drive-disc-guide', label: { zh: '驱动盘刷取', en: 'Drive Disc farming', ja: 'ドライブ厳選' }, description: { zh: '材料刷完后再进入驱动盘路线。', en: 'Move into Drive Discs after core materials.', ja: '素材後にドライブへ。' } },
+      { href: '/zzz/guides/resource-farming-guide', label: { zh: '库存与材料缺口', en: 'Inventory and material gaps', ja: '所持数と素材不足' }, description: { zh: '先核实际库存与到账补给，避免重复扣减。', en: 'Check inventory and received supplies without double-counting.', ja: '所持数と受取済み補給を重複なく確認。' } },
+      { href: '/zzz/guides/v3-4-materials-farming-guide', label: { zh: '3.4材料来源', en: 'v3.4 material sources', ja: 'Ver.3.4素材の入手先' }, description: { zh: '核来源与解锁，完整阶段成本仍待核。', en: 'Check routes and unlocks; full phase costs remain unverified.', ja: '入手先と解放条件を確認。段階総費用は未確認。' } },
     ],
   },
   nte: {
@@ -530,6 +551,17 @@ export default async function GuideDetailPage({ params }: { params: Promise<{ la
         </p>
       )}
 
+      {gameId === 'zzz' && locale === 'ja' && ['v3-1-anniversary-xbox-guide', 'anniversary-rewards-codes-plan'].includes(slug) && (
+        <aside className="mb-6 rounded-lg border border-game-border bg-game-surface px-4 py-3 text-sm leading-relaxed text-game-text-muted">
+          本文は英語です。日本語訳は未掲載です。2026年12月4日に旧周年記事を訂正し、中国版Ver.3.4の受取条件とSteam公式FAQの対象範囲を確認しました。Xbox・Microsoftの規則や旧周年の歴史を認証するものではありません。
+        </aside>
+      )}
+      {gameId === 'zzz' && locale === 'ja' && ['resource-farming-guide', 'farming-route-guide', 'drive-disc-advanced-guide', 'agent-progression-guide'].includes(slug) && (
+        <p className="mb-6 rounded-md border border-game-border bg-game-surface px-4 py-3 text-sm leading-relaxed text-game-text-muted">
+          本文は英語です。日本語訳は未掲載です。内容は2026年12月4日に見直した育成・装備の確認手順であり、最適ビルドや効率の実測結果ではありません。
+        </p>
+      )}
+
       {gameId === 'hi3' && (
         <aside className="mb-6 rounded-md border border-game-border bg-game-surface px-4 py-3 text-sm leading-relaxed text-game-text-muted">
           <p className="mb-2 font-semibold text-game-text">{HI3_GUIDE_SCOPE[locale].label}{guide.currentVersion ? `: ${guide.currentVersion}` : ''}</p>
@@ -541,7 +573,9 @@ export default async function GuideDetailPage({ params }: { params: Promise<{ la
       {!underReview && gameId !== 'hi3' && gameId !== 'endfield' && guide.currentVersion && (
         <div className="mb-6 rounded-md border border-game-border bg-game-surface px-4 py-3 text-xs leading-relaxed text-game-text-muted">
           <strong className="mr-1 text-game-text">{isHistoricalGuideVersion(guide.currentVersion) ? (locale === 'zh' ? '历史参考' : locale === 'ja' ? '過去の参考' : 'Historical reference') : (locale === 'zh' ? '版本状态' : locale === 'ja' ? 'バージョン状況' : 'Version status')}:</strong>
-          {isHistoricalGuideVersion(guide.currentVersion)
+          {gameId === 'zzz' && ['v3-1-anniversary-xbox-guide', 'anniversary-rewards-codes-plan'].includes(slug)
+            ? (locale === 'zh' ? '本页已更正旧3.1与周年稿。旧时间表、奖励和角色关联未获完整核实；下方当前条件按所列官方来源与区服使用。' : locale === 'ja' ? '旧Ver.3.1・周年記事を訂正しました。旧日程・報酬・代理人の関連は未確認です。現在の条件は本文の公式出典と対象地域を確認してください。' : 'This page corrects a legacy v3.1/anniversary draft. Its old timeline, rewards and Agent associations are not fully verified; use the stated official sources and regions for current conditions.')
+            : isHistoricalGuideVersion(guide.currentVersion)
             ? (locale === 'zh' ? '本页保留历史测试或旧版本资料，用于理解已测试的机制、队伍或活动；当前卡池、奖励、规则和版本状态请以官方公告及测试后状态板为准。' : locale === 'ja' ? '過去のテスト・旧バージョン資料です。確認済みの仕組み、編成、イベントの理解用に残しています。現在のバナー、報酬、ルール、バージョン状況は公式告知とテスト後状態ボードを基準にしてください。' : 'This page preserves historical-test or older-version information for context. Use official announcements and the post-test status board for current banners, rewards, rules, and version status.')
             : (locale === 'zh' ? `当前内容周期：${guide.currentVersion}。卡池、活动和数值可能变化，请以游戏内或官方公告为最终依据。` : locale === 'ja' ? `現在の内容周期：${guide.currentVersion}。バナー、イベント、数値は変わる可能性があるため公式告知を確認してください。` : `Current content cycle: ${guide.currentVersion}. Banners, events, and values can change; confirm final details in the client or official notices.`)}
         </div>
@@ -624,7 +658,7 @@ export default async function GuideDetailPage({ params }: { params: Promise<{ la
         slug,
         tags: guideTags,
         categoryLabel: category,
-        updatedAt: getGuideUpdatedAt(guide),
+        updatedAt: getGuideUpdatedAt(guide, gameId),
         faq: guide.faq?.map((f) => ({ question: runtime.getFaqQuestion(f, locale), answer: runtime.getFaqAnswer(f, locale) })),
       }).map((schema, i) => (
         <script
@@ -645,8 +679,9 @@ function buildGuideMeta(guide: GuideLike, guideTitle: string, summary: string, g
       description: ensureMetaLength(intentMeta.description, locale),
     };
   }
-  const serpTitle = getLocalizedSeoText(guide.serpTitle, locale);
-  const serpDescription = getLocalizedSeoText(guide.serpDescription, locale);
+  const useLocalResourceMetadata = gameId === 'zzz' && guide.id === 'farming-route-guide';
+  const serpTitle = useLocalResourceMetadata ? guide.serpTitle?.[locale] : getLocalizedSeoText(guide.serpTitle, locale);
+  const serpDescription = useLocalResourceMetadata ? guide.serpDescription?.[locale] : getLocalizedSeoText(guide.serpDescription, locale);
   if (serpTitle && serpDescription) {
     return { title: limitMetaTitle(serpTitle, guideTitle), description: ensureMetaLength(serpDescription, locale) };
   }
@@ -666,7 +701,7 @@ function buildGuideMeta(guide: GuideLike, guideTitle: string, summary: string, g
 }
 
 function getBannerIntentMeta(slug: string, gameName: string, locale: SupportedLocale, gameId?: GameId) {
-  if (slug !== 'banner-schedule-guide' || gameId === 'wuwa') return null;
+  if (gameId === 'zzz' || slug !== 'banner-schedule-guide' || gameId === 'wuwa') return null;
   const copy: Record<string, { title: string; description: string }> = {
     starrail: {
       title: locale === 'zh' ? '崩坏：星穹铁道卡池时间表 2026：当前、下期与复刻' : locale === 'ja' ? '崩壊スターレイル バナー予定 2026：現在・次回・復刻' : 'Honkai: Star Rail Banner Schedule 2026: Current, Next & Reruns',
@@ -689,7 +724,8 @@ function getLocalizedSeoText(values: LocalizedText | undefined, locale: Supporte
   return values?.[locale] ?? values?.en ?? values?.zh;
 }
 
-function getGuideUpdatedAt(guide: unknown) {
+function getGuideUpdatedAt(guide: unknown, gameId: GameId) {
+  if (isRocoSourceUpdatedGuide(gameId, (guide as GuideLike).id)) return getRocoSourceCheckedAt(gameId, (guide as GuideLike).id)!;
   if (isContentUnderReview(guide)) return (guide as GuideLike).contentReview?.reviewedAt;
   return getEntryUpdatedAt(guide);
 }
@@ -703,8 +739,13 @@ function withGuideIndexing(locale: SupportedLocale, guide: unknown, metadata: ob
 }
 
 function GuideFreshnessSection({ guide, locale, gameId }: { guide: GuideLike; locale: SupportedLocale; gameId: GameId }) {
-  if (isContentUnderReview(guide) && guide.contentReview) return <ContentReviewNotice reviewedAt={guide.contentReview.reviewedAt} locale={locale} proposalArchive={isEditorialProposalArchive(guide)} />;
-  const facts = guide.quickFacts?.[locale] ?? guide.quickFacts?.en ?? guide.quickFacts?.zh ?? [];
+  if (isContentUnderReview(guide) && guide.contentReview) {
+    const sourceChecked = isRocoSourceUpdatedGuide(gameId, guide.id);
+    return <ContentReviewNotice reviewedAt={getRocoSourceCheckedAt(gameId, guide.id) ?? guide.contentReview.reviewedAt} locale={locale} proposalArchive={isEditorialProposalArchive(guide)} sourceChecked={sourceChecked} communityReference={gameId === 'roco' && guide.id === 'jinies-guide'} />;
+  }
+  const facts = gameId === 'zzz' && guide.id === 'farming-route-guide'
+    ? guide.quickFacts?.[locale] ?? []
+    : guide.quickFacts?.[locale] ?? guide.quickFacts?.en ?? guide.quickFacts?.zh ?? [];
   if (!guide.updatedAt && !guide.currentVersion && facts.length === 0) return null;
 
   const updatedLabel = locale === 'zh' ? '更新于' : locale === 'ja' ? '更新日' : 'Updated';
@@ -778,6 +819,7 @@ function BannerIntentPanel({ gameId, slug, locale }: { gameId: GameId; slug: str
 }
 
 function QuickAnswerSection({ gameId, slug, locale }: { gameId: GameId; slug: string; locale: SupportedLocale }) {
+  if (gameId === 'zzz' && ['banner-schedule-guide', 'w-engine-guide', 'drive-disc-guide'].includes(slug)) return null;
   if (gameId === 'wuwa' && ['banner-schedule-guide', 'v3-7-live-route', 'v3-7-hsin-suoming-official-reference'].includes(slug)) return null;
   const answer = GUIDE_QUICK_ANSWERS[gameId]?.[slug];
   if (!answer) return null;
@@ -930,7 +972,10 @@ function NextStepSection({ gameId, currentSlug, locale }: { gameId: GameId; curr
 }
 
 function RelatedGuidesSection({ runtime, gameId, current, locale }: { runtime: GuideRuntime; gameId: GameId; current: GuideLike; locale: SupportedLocale }) {
-  const related = selectRelatedGuides(runtime.guides.filter(guide => isGuideReadable(gameId, guide.id, locale)), current);
+  const reviewedZzzArticle = gameId === 'zzz' && ['v3-1-anniversary-xbox-guide', 'anniversary-rewards-codes-plan', 'resource-farming-guide', 'farming-route-guide', 'drive-disc-advanced-guide', 'agent-progression-guide', 'drive-disc-guide', 'w-engine-guide', 'v3-0-version-guide', 'v3-4-version-guide', 'v3-3-special-program-prep-guide', 'banner-schedule-guide', 'robin-free-claim-guide', 'steam-3-0-start-guide'].includes(current.id);
+  const reviewedZzzRelatedIds = ['v3-4-version-guide', 'v3-3-special-program-prep-guide', 'banner-schedule-guide', 'robin-free-claim-guide', 'steam-3-0-start-guide', 'team-building-guide', 'rupture-specialty-guide', 'new-attributes-guide'];
+  const related = selectRelatedGuides(runtime.guides.filter(guide =>
+    isGuideReadable(gameId, guide.id, locale) && (!reviewedZzzArticle || reviewedZzzRelatedIds.includes(guide.id))), current);
 
   if (related.length === 0) return null;
 

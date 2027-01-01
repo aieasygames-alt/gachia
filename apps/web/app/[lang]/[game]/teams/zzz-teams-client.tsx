@@ -1,5 +1,7 @@
 'use client';
 
+import { ZZZ_ELEMENT_COLORS as ZZZ_TEAM_ELEMENT_COLORS, getZzzElementLabel, getZzzSpecialtyLabel } from '@gachia/data/games/zzz/display';
+
 
 
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
@@ -8,6 +10,7 @@ import { GAMES } from '@gachia/core';
 
 import { NextStepStrip, type NextStepLink } from '@/components/wiki/next-step-strip';
 import { Link } from '@/lib/i18n/navigation';
+import { readZzzAgentIds, retireZzzLegacyGaps } from '@/lib/zzz-planner-storage';
 
 import {
   zzzCharacters,
@@ -169,18 +172,20 @@ function getResonances(team: ({ element: string } | null)[]) {
 // ZZZ Teams
 // =====================================================================
 
-const ZZZ_TEAM_ELEMENT_COLORS: Record<string, string> = {
-  physical: '#9ca3af', fire: '#ef4444', ice: '#67e8f9', electric: '#8b5cf6', ether: '#a855f7',
-  'auric-ink': '#d4a017', 'honed-edge': '#c0c0c0', wind: '#6ee7b7',
-};
 
+
+
+const VALID_AGENT_IDS = new Set(zzzCharacters.map((character) => character.id));
 
 export function ZzzTeams({ locale }: { locale: SupportedLocale }) {
   const [owned, setOwned] = useState<Set<string>>(new Set());
   const [showOwnedOnly, setShowOwnedOnly] = useState(false);
   const teamsWithComps = zzzCharacters.filter((c) => c.teamComps.length > 0);
   useEffect(() => {
-    try { setOwned(new Set(JSON.parse(localStorage.getItem('gachia-zzz-owned-agents') ?? '[]'))); } catch { /* no stored roster */ }
+    try {
+      retireZzzLegacyGaps(localStorage);
+      setOwned(new Set(readZzzAgentIds(localStorage, 'gachia-zzz-owned-agents', VALID_AGENT_IDS)));
+    } catch { /* no stored roster */ }
   }, []);
   const toggleOwned = (id: string) => {
     setOwned((current) => {
@@ -190,12 +195,8 @@ export function ZzzTeams({ locale }: { locale: SupportedLocale }) {
       return next;
     });
   };
-  const teamRows = useMemo(() => teamsWithComps.flatMap((char) => char.teamComps.map((team) => ({ char, team, missing: team.members.filter((id) => !owned.has(id)) }))), [owned, teamsWithComps]);
+  const teamRows = useMemo(() => teamsWithComps.flatMap((char) => char.teamComps.filter((team) => team.members.length > 0).map((team) => ({ char, team, missing: team.members.filter((id) => !owned.has(id)) }))), [owned, teamsWithComps]);
   const displayedRows = showOwnedOnly ? teamRows.filter((row) => row.missing.length === 0) : teamRows;
-  const rosterGapIds = useMemo(() => [...new Set(teamRows.flatMap((row) => row.missing))], [teamRows]);
-  useEffect(() => {
-    try { localStorage.setItem('gachia-zzz-roster-gaps', JSON.stringify(rosterGapIds)); } catch { /* local storage is optional */ }
-  }, [rosterGapIds]);
   const zzzIntentLinks = [
     {
       href: '/zzz/guides/team-building-guide',
@@ -203,9 +204,9 @@ export function ZzzTeams({ locale }: { locale: SupportedLocale }) {
       description: t(locale, '先理解强攻、击破、异常、支援和防护位怎么组合。', 'Start with Attack, Stun, Anomaly, Support, and Defense role logic.', '強攻、撃破、異常、支援、防護の組み方を確認。'),
     },
     {
-      href: '/zzz/guides/v3-3-special-program-prep-guide',
-      title: t(locale, '版本末活动与卡池清单', 'End-of-Patch Checklist', 'バージョン末チェック'),
-      description: t(locale, '核对赛维里安、诺姆的当期频道与结束时间，再按已有两队缺位规划。', 'Check the current CN Severian/Norma phase deadline and plan around owned-team gaps.', '中国版の現在バナーと期限を確認し、手持ち二編成の不足から判断。'),
+      href: '/zzz/guides/v3-4-version-guide',
+      title: t(locale, '3.4活动与卡池清单', 'CN v3.4 Event Checklist', '中国版3.4チェック'),
+      description: t(locale, '先核知更鸟免费领取及当前频道期限；旧推荐缺位不等于抽取建议。', 'Check free Robin and live channel deadlines; legacy gaps are not verified pull advice.', '知更鳥の無料配布と現在バナー期限を確認。旧推薦の不足は検証済みの調律推奨ではありません。'),
     },
     {
       href: '/zzz/guides/banner-schedule-guide',
@@ -221,14 +222,14 @@ export function ZzzTeams({ locale }: { locale: SupportedLocale }) {
           {t(locale, 'ZZZ 配队入口', 'ZZZ Team Builder', 'ZZZ 編成入口')}
         </p>
         <h1 className="mb-2 text-2xl font-bold text-game-text">
-          {t(locale, '绝区零最佳队伍与代理人搭配', 'Best ZZZ Teams and Agent Comps', 'ZZZ おすすめチームとエージェント編成')}
+          {t(locale, '绝区零角色池与旧阵容参考', 'ZZZ Roster and Legacy Team References', 'ZZZ 手持ちと旧編成の参考')}
         </h1>
         <p className="mb-4 text-sm leading-relaxed text-game-text-muted">
           {t(
             locale,
-            '用这个页面快速查看 ZZZ team builder、最佳队伍、代理人协同和当前版本配队。先确定主输出或异常核心，再补击破、支援、防护和邦布需求。',
-            'Use this ZZZ team builder hub to compare best teams, agent comps, synergy, and current-version lineups. Pick your main DPS or Anomaly core first, then add Stun, Support, Defense, and Bangboo needs.',
-            'このページでZZZのおすすめチーム、エージェント相性、現在版本の編成を確認。主力DPSまたは異常コアを決めてから撃破、支援、防護、ボンプを補います。'
+            '记录已拥有的代理人，对照旧阵容成员。旧数据尚待逐队核验；请先用已核配队基础指南检查角色定位、额外能力和轮换条件。',
+            'Record agents you own and compare legacy team members. These teams await individual review. Use the reviewed team-building guide to check roles, additional abilities and rotation conditions.',
+            '所持エージェントを記録し、旧編成のメンバーと照合します。各編成は未再検証です。確認済みの基礎ガイドで役割、追加能力、ローテ条件を確認してください。'
           )}
         </p>
         <div className="grid gap-2 md:grid-cols-3">
@@ -242,12 +243,12 @@ export function ZzzTeams({ locale }: { locale: SupportedLocale }) {
       </section>
       <section className="mb-6 border border-game-border bg-game-surface p-4">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
-          <div><h2 className="font-semibold text-game-text">{t(locale, '我的角色池', 'My roster', '自分の手持ち')}</h2><p className="mt-1 text-xs text-game-text-muted">{t(locale, '选择已拥有的代理人，本机保存；用于筛出可以直接组出的推荐队。', 'Select agents you own. Saved on this device and used to surface teams you can build now.', '所持エージェントを選択すると、この端末に保存して今組める編成を絞り込みます。')}</p></div>
-          <button type="button" onClick={() => setShowOwnedOnly((current) => !current)} className={`border px-3 py-2 text-sm ${showOwnedOnly ? 'border-game-primary bg-game-primary/10 text-game-primary' : 'border-game-border text-game-text-muted hover:border-game-primary'}`}>{showOwnedOnly ? t(locale, '显示全部推荐', 'Show all teams', 'すべて表示') : t(locale, '只看可直接组队', 'Only buildable teams', '今組める編成だけ')}</button>
+          <div><h2 className="font-semibold text-game-text">{t(locale, '我的角色池', 'My roster', '自分の手持ち')}</h2><p className="mt-1 text-xs text-game-text-muted">{t(locale, '选择已拥有的代理人，本机保存；用于筛出成员已齐全的旧阵容。', 'Select agents you own. Saved on this device and used to filter legacy teams whose members you own.', '所持エージェントを選択すると、この端末に保存して全員所持の旧編成を絞り込みます。')}</p></div>
+          <button type="button" onClick={() => setShowOwnedOnly((current) => !current)} className={`border px-3 py-2 text-sm ${showOwnedOnly ? 'border-game-primary bg-game-primary/10 text-game-primary' : 'border-game-border text-game-text-muted hover:border-game-primary'}`}>{showOwnedOnly ? t(locale, '显示全部旧阵容', 'Show all teams', 'すべて表示') : t(locale, '只看成员齐全', 'Only complete rosters', '全員所持のみ')}</button>
         </div>
         <div className="flex max-h-40 flex-wrap gap-2 overflow-y-auto pr-1">{zzzCharacters.map((character) => <button key={character.id} type="button" onClick={() => toggleOwned(character.id)} className={`flex items-center gap-1.5 border px-2 py-1.5 text-xs ${owned.has(character.id) ? 'border-game-primary bg-game-primary/10 text-game-text' : 'border-game-border bg-game-surface-alt text-game-text-muted'}`}><CharacterAvatar src={getZzzCharacterImage(character)} alt="" element={character.attribute} className="h-5 w-5 object-cover" />{getZzzCharacterName(character, locale)}</button>)}</div>
-        <p className="mt-3 text-xs text-game-text-muted">{t(locale, `已选 ${owned.size} 位代理人；${teamRows.filter((row) => row.missing.length === 0).length} 支推荐队可以直接组出。`, `${owned.size} agents selected; ${teamRows.filter((row) => row.missing.length === 0).length} recommended teams are buildable now.`, `${owned.size}人選択中。${teamRows.filter((row) => row.missing.length === 0).length}編成を今組めます。`)}</p>
-        {rosterGapIds.length > 0 && <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-game-border pt-3"><span className="text-xs text-game-text-muted">{t(locale, '候选补位已同步到抽卡规划器：', 'Roster-gap candidates are synced to Pull Planner:', '不足候補をガチャ計画へ同期しました:')}</span>{rosterGapIds.slice(0, 5).map((id) => { const character = getZzzCharacterById(id); return character ? <span key={id} className="border border-game-border bg-game-surface-alt px-2 py-1 text-xs text-game-primary">{getZzzCharacterName(character, locale)}</span> : null; })}<Link href="/zzz/gacha" className="text-xs font-semibold text-game-primary hover:text-game-accent">{t(locale, '规划抽卡 →', 'Plan pulls →', 'ガチャを計画 →')}</Link></div>}
+        <p className="mt-3 text-xs text-game-text-muted">{t(locale, `已选 ${owned.size} 位代理人；${teamRows.filter((row) => row.missing.length === 0).length} 组旧阵容成员齐全，机制仍需复核。`, `${owned.size} agents selected; ${teamRows.filter((row) => row.missing.length === 0).length} legacy teams have all members owned; mechanics still need review.`, `${owned.size}人選択中。${teamRows.filter((row) => row.missing.length === 0).length}編成が全員所持。仕組みは要再確認。`)}</p>
+        <div className="mt-3 border-t border-game-border pt-3"><p className="text-xs leading-5 text-game-text-muted">{t(locale, '下方为待复核的旧阵容参考。角色齐全只说明你拥有这些成员，不代表机制适配或强度已验证；缺位不会自动成为抽取建议。', 'The legacy teams below await review. Owning all members does not verify their mechanics or performance; missing members do not become pull advice.', '以下は未再検証の旧編成です。全員所持していても相性や性能の検証済みを意味しません。不足枠を調律推奨には変換しません。')}</p><Link href="/zzz/gacha" className="mt-2 inline-block text-xs font-semibold text-game-primary hover:text-game-accent">{t(locale, '自主选择目标并估算资源 →', 'Choose a target and estimate resources →', '目標を選んで資源を見積もる →')}</Link></div>
       </section>
 
       <div className="space-y-4">
@@ -257,7 +258,7 @@ export function ZzzTeams({ locale }: { locale: SupportedLocale }) {
               <CharacterAvatar src={getZzzCharacterImage(char)} alt={getZzzCharacterName(char, locale)} element={char.attribute} className="h-10 w-10 rounded-lg object-cover" />
               <div>
                 <h3 className="font-semibold text-game-text">{getZzzCharacterName(char, locale)}</h3>
-                <span className="text-xs rounded px-1" style={{ backgroundColor: ZZZ_TEAM_ELEMENT_COLORS[char.attribute], color: '#fff' }}>{char.attribute}</span>
+                <span className="text-xs rounded px-1" style={{ backgroundColor: ZZZ_TEAM_ELEMENT_COLORS[char.attribute], color: '#fff' }}>{getZzzElementLabel(char.attribute, locale)}</span>
               </div>
             </div>
             <div className="space-y-3">
@@ -278,12 +279,12 @@ export function ZzzTeams({ locale }: { locale: SupportedLocale }) {
                       );
                     })}
                   </div>
-                  <p className={`mt-3 text-xs ${missing.length ? 'text-amber-300' : 'text-emerald-400'}`}>{missing.length ? t(locale, `还缺：${missing.map((id) => getZzzCharacterName(getZzzCharacterById(id)!, locale)).join('、')}`, `Missing: ${missing.map((id) => getZzzCharacterName(getZzzCharacterById(id)!, locale)).join(', ')}`, `不足：${missing.map((id) => getZzzCharacterName(getZzzCharacterById(id)!, locale)).join('、')}`) : t(locale, '角色齐全，可直接按此队伍继续看配装。', 'Roster complete. Open builds for the next step.', '手持ちが揃っています。次はビルドを確認。')}</p>
+                  <p className={`mt-3 text-xs ${missing.length ? 'text-amber-300' : 'text-emerald-400'}`}>{missing.length ? t(locale, `未拥有成员：${missing.map((id) => getZzzCharacterName(getZzzCharacterById(id)!, locale)).join('、')}`, `Members not owned: ${missing.map((id) => getZzzCharacterName(getZzzCharacterById(id)!, locale)).join(', ')}`, `不足：${missing.map((id) => getZzzCharacterName(getZzzCharacterById(id)!, locale)).join('、')}`) : t(locale, '成员齐全；请先核机制与轮换，再决定养成。', 'Members owned; check mechanics and rotations before investing.', '全員所持。育成前に仕組みとローテを確認。')}</p>
                 </div>
             </div>
           </div>
         ))}
-        {displayedRows.length === 0 && <div className="border border-dashed border-game-border p-6 text-sm text-game-text-muted">{t(locale, '当前角色池还没有完整匹配的推荐队。可关闭筛选查看缺失位。', 'No listed team matches your roster yet. Turn off the filter to see missing slots.', '手持ちだけで組める掲載編成はまだありません。フィルターを外して不足枠を確認してください。')}</div>}
+        {displayedRows.length === 0 && <div className="border border-dashed border-game-border p-6 text-sm text-game-text-muted">{t(locale, '旧阵容中暂无成员齐全的记录。可关闭筛选查看成员差异。', 'No legacy team has all members in your roster. Turn off the filter to compare members.', '手持ちだけで組める掲載編成はまだありません。フィルターを外して不足枠を確認してください。')}</div>}
       </div>
     </div>
   );

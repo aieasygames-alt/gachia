@@ -1,0 +1,98 @@
+{
+  "status": "published_and_verified",
+  "batch": "B01",
+  "checkedAt": "2026-12-03T07:57:05.631Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "965739b4-5493-4753-af46-a1a2a472a13a",
+  "deploymentId": "4e3a6a7e-f884-4832-9f64-7aef329dd257",
+  "trafficPercentage": 100,
+  "previousVersion": "074356f1-2a78-4022-99ca-9598f1269509",
+  "moduleSHA256": "54f5f6c4627409c4d611efff9349ba19d2d4d9143a6fc8d5ec6404185e9437a6",
+  "configSHA256": "b1312d90177a248f4955d500e5ef19eabb703d89832ee0a3108078fd341239f5",
+  "cms": {
+    "status": "passed",
+    "beforeRecords": 3001,
+    "totalRecords": 3002,
+    "zzzRecords": 211,
+    "untouchedRecords": 2999,
+    "untouchedZzzRecords": 208,
+    "reviewedAndPublished": [
+      2758,
+      2778,
+      3002
+    ],
+    "bothDraftAndFormalViewsVerified": true,
+    "all17GamesUnchanged": true,
+    "existingIdentitiesAndSourcesPreserved": true
+  },
+  "export": {
+    "status": "passed",
+    "guides": 32,
+    "existingGuidesEdited": 2,
+    "newGuides": 1,
+    "other29GuidesUnchanged": true,
+    "rawMirrorsMatch": true,
+    "updatedCmsRecordIds": [
+      2758,
+      2778,
+      3002
+    ],
+    "currentProjectionSource": 3002,
+    "mirroredZzzDataToOriginalWorktree": true
+  },
+  "source": {
+    "files": 3631,
+    "changed": 20,
+    "otherRawFilesUnchanged": 90,
+    "allDataManifestsUnchanged": true
+  },
+  "staticRetention": {
+    "retained": 2070,
+    "copied": 1947,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "priorCandidate": {
+      "testFiles": 13,
+      "tests": 91
+    },
+    "finalCandidate": {
+      "testFiles": 6,
+      "tests": 52,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 118,
+      "assets": 39,
+      "contentResourceChecks": 169,
+      "cacheChecks": 306
+    },
+    "production": {
+      "pages": 118,
+      "assets": 39,
+      "contentResourceChecks": 169,
+      "cacheChecks": 306
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed",
+    "japaneseBody": "English fallback, noindex and excluded from sitemap"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "CN complete channel probability rules require client verification; global rules are separately attributed",
+    "Kafka is announced for after January 1; not current featured on December 3",
+    "Legacy teamComps-to-pull-candidates logic remains B03",
+    "Japanese article body uses English fallback; no complete Japanese translation claimed"
+  ],
+  "nextBatch": "B02: free Robin claim guide, Steam/returner guide and related redeem-code explanation",
+  "gitCommit": false,
+  "gitPush": false
+}

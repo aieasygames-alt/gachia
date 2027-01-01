@@ -1,4 +1,4 @@
-import { expect, it } from 'vitest';
+import { expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import ts from 'typescript';
 import { GAMES, CATEGORY_LABELS } from '@gachia/core';
@@ -88,3 +88,9 @@ it.each(['zh', 'en', 'ja'] as const)('keeps legacy URLs, but not unsupported ite
   }
   for (const id of rocoLegacyWeaponIds) expect(urls.has(`https://gachia.com/${locale}/roco/weapons/${id}`)).toBe(false);
 });
+
+// Unit calls have no Next request; production request handling stays real.
+vi.mock('next/server', async importOriginal => ({
+  ...await importOriginal<typeof import('next/server')>(),
+  connection: async () => {},
+}));

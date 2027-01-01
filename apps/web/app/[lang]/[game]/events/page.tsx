@@ -1,4 +1,5 @@
 import { StarRailEvents } from '@/components/wiki/starrail-events';
+import { RocoGlobalEvents, ROCO_EVENT_COPY } from '@/components/wiki/roco-events';
 import { OfficialUpdates } from '@/components/wiki/official-updates';
 import { CATEGORY_LABELS, GAMES, LOCALES } from '@gachia/core';
 import type { GameId, SupportedLocale } from '@gachia/core';
@@ -168,6 +169,15 @@ export async function generateMetadata({
     };
   }
 
+  if (gameId === 'roco') {
+    const copy = ROCO_EVENT_COPY[locale];
+    return {
+      title: copy.title, description: ensureMetaLength(copy.description, locale),
+      alternates: buildLocalizedAlternates(locale, (entry) => `/${entry}/roco/events`, LOCALES),
+      openGraph: { title: copy.title, description: copy.description, url: `${BASE_URL}/${locale}/roco/events`, siteName: 'Gachia',
+        images: [{ url: `${BASE_URL}/images/og/roco.webp`, width: 1200, height: 630 }], locale: locale === 'zh' ? 'zh_CN' : locale === 'ja' ? 'ja_JP' : 'en_US' },
+    };
+  }
   const gameName = GAMES[gameId].name[locale];
   const label = CATEGORY_LABELS.events?.[locale] ?? COPY.title[locale];
   const title = locale === 'zh'
@@ -212,6 +222,7 @@ export default async function RocoEventsPage({
   if (gameId === 'zzz') return <><ZzzEventsPage locale={locale} /><OfficialUpdates gameId="zzz" locale={locale} /></>;
   if (gameId === 'endfield') return <EndfieldEventsPage locale={locale} />;
   if (gameId === 'wuwa') return <><WuWaEventsPage locale={locale} /><OfficialUpdates gameId="wuwa" locale={locale} /></>;
+  if (gameId === 'roco') return <RocoGlobalEvents locale={locale} />;
 
   if (!isRocoEventGame(gameId)) return null;
 
@@ -229,13 +240,7 @@ export default async function RocoEventsPage({
       <p className="mb-6 max-w-3xl text-sm leading-relaxed text-game-text-muted">
         {COPY.subtitle[locale]}
       </p>
-      {gameId === 'roco' && <aside data-roco-schedule-review className="mb-6 rounded-md border border-game-border bg-game-surface p-4 text-sm text-game-text-muted">
-        {locale === 'zh'
-          ? '测试日程待核实：旧 Steam App ID 对应其他游戏，已撤回其确认支持。报名与开测条目暂不参与日历分类，不代表测试取消；旧攻略仍在复核。'
-          : locale === 'ja'
-            ? 'テスト日程未確認：旧Steam App IDは別のゲームを示すため、確認根拠を撤回しました。応募・開始情報はカレンダー分類から外しています。中止告知ではなく、旧ガイドは再確認中です。'
-            : 'Test schedule unverified: the old Steam App ID identifies another game and its confirmation is withdrawn. Signup and test entries are excluded from calendar categories, not declared cancelled; older guides remain under review.'}
-      </aside>}
+
 
       <section className="mb-8 grid gap-3 sm:grid-cols-3">
         {STATUS_ORDER.map((status) => (

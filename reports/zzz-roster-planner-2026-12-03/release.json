@@ -1,0 +1,73 @@
+{
+  "status": "published_and_verified",
+  "batch": "B03",
+  "checkedAt": "2026-12-03T09:17:15.793Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "69b6f8f0-8cab-44ab-9c07-1103049a62a4",
+  "deploymentId": "d8199fb9-240b-432c-9dab-4a7849ac73f7",
+  "trafficPercentage": 100,
+  "previousVersion": "05a29d47-a6ad-4d19-b924-55c0eb32867e",
+  "moduleSHA256": "e29f87507de226ff6fb05618ef48c8225dd2c7cf7612676bf937b1e1b77fd7b2",
+  "configSHA256": "a39d955ade61494e341deffdbcdc83de8bd0d0324e4e3566bb656495a688c3d8",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3003,
+    "zzzRecords": 212,
+    "allRecordsAndGamesUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "cmsWrites": 0
+  },
+  "source": {
+    "files": 3633,
+    "changed": 9,
+    "all193JsonFilesUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2077,
+    "copied": 1956,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 4,
+      "tests": 33,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 127,
+      "assets": 40,
+      "contentResourceChecks": 179,
+      "cacheChecks": 324
+    },
+    "production": {
+      "pages": 127,
+      "assets": 40,
+      "contentResourceChecks": 179,
+      "cacheChecks": 324
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed",
+    "legacyStorageMigration": "browser fixture and unit tests passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Legacy team compositions remain unreviewed references; no strength or best-team validation claimed",
+    "Existing budget-model rates and W-Engine assumptions were not reverified in this batch",
+    "No game account claim or character ownership on a real account was tested",
+    "Unrelated pre-existing full-suite failures remain documented in tests-initial-all.log"
+  ],
+  "nextBatch": "B04: verified basic Robin and Sunbringer entities, acquisition/status sources, and attribute/specialty UI mappings",
+  "gitCommit": false,
+  "gitPush": false
+}

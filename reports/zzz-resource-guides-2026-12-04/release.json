@@ -1,0 +1,83 @@
+{
+  "status": "published_and_verified",
+  "batch": "B11d",
+  "checkedAt": "2026-12-04T06:22:26.615Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "5f11e8c5-ee25-4f64-ad22-b030fb0e0b50",
+  "deploymentId": "b14abc95-b9a3-40f6-9f8a-c81b5fa7d383",
+  "trafficPercentage": 100,
+  "previousVersion": "ab942cd9-d0ae-447b-93d5-628385d0dfdf",
+  "moduleSHA256": "4c45aa48bf0210f2737e1e13b6faa63ee52de4dbb764ba9aea776a558519a2ed",
+  "configSHA256": "f5b59aded38db2877f14845a2de3f2c4122da89e8d7e6f6ebacbf78d55abb571",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3015,
+    "zzzRecords": 224,
+    "guides": 37,
+    "cmsRecordIds": [
+      2765,
+      2780
+    ],
+    "newRecords": 0,
+    "existingRecordsEdited": 2,
+    "other3013RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true,
+    "sourceRecordUnchanged": true,
+    "legacyHeldRecordsFirstPublished": true
+  },
+  "source": {
+    "files": 3647,
+    "changed": 6,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 191,
+    "allSearchIndexesUnchanged": true,
+    "allOtherGameSearchAndGamesIndexUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2134,
+    "copied": 2009,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 6,
+      "tests": 45,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 193,
+      "assets": 42,
+      "contentResourceChecks": 253,
+      "cacheChecks": 450
+    },
+    "production": {
+      "pages": 193,
+      "assets": 42,
+      "contentResourceChecks": 253,
+      "cacheChecks": 450
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Fresh official review supports three acquisition routes, Ether Battery interface changes, monthly10 card purchase limit and two upcoming bonus schedules; not a complete farming rule database.",
+    "Recovery rates, prices, per-run drops/costs, bonus quotas and Auto Combat bonus eligibility remain unverified. Existing material/equipment boundaries retained.",
+    "Japanese bodies fall back to English and remain noindex. B11 legacy anniversary pages and B07–B10 debts stay open."
+  ],
+  "nextBatch": "B11后续: v3-1-anniversary-xbox-guide与anniversary-rewards-codes-plan，撤未核旧版本／周年领取承诺并完善当前入口",
+  "gitCommit": false,
+  "gitPush": false
+}

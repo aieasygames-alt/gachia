@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-02T07:20:11.614372+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    2988,
+    2989
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "926db6bf-79fb-423b-8b62-78587d9c79c7",
+  "baselineVersion": "e26e4394-9d4e-4c97-b3e4-d57d8b62447a",
+  "moduleSHA256": "c6dfd22bd102ba36ac673a1fc57304455ec04db5645fd14d358561f3f5d7621a",
+  "httpChecksPerEnvironment": 241,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 6,
+  "candidateBrowserNavigations": 6,
+  "productionBrowserPages": 3,
+  "productionBrowserNavigations": 3,
+  "otherCMSRecordsUnchanged": 2987,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 91,
+  "otherRocoGuidesUnchanged": 30,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Two new formal Payload global showcase profiles and bounded consumer; six legacy raw identities, archived images, CN data, calendar and indexing preserved",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

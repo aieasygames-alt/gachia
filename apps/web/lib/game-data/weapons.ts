@@ -1,5 +1,6 @@
 import { isReviewedEndfieldWeapon } from '@gachia/data/games/endfield/weapon-reference';
 import { ZZZ_EQUIPMENT_REVIEWS } from '@gachia/data/cms/zzz-equipment';
+import { getZzzSpecialtyKey, getZzzSpecialtyLabel } from '@gachia/data/games/zzz/display';
 import type { GameId, SupportedLocale } from '@gachia/core';
 import { hi3WeaponFieldLabels } from '../hi3-weapon-field-labels';
 
@@ -148,14 +149,17 @@ export async function getWeaponListData(
       const mod = await import('@gachia/data/games/zzz/weapons');
       return mod.zzzWeapons.map((weapon) => {
         const effect = mod.getZzzWeaponEffect(weapon, locale);
+        const base = mod.getZzzWeaponBaseStat(weapon, locale);
+        const reviewed = ZZZ_EQUIPMENT_REVIEWS[weapon.id];
         return {
           id: weapon.id,
           name: mod.getZzzWeaponName(weapon, locale),
           rankGroup: weapon.rank,
           rankLabel: weapon.rank,
-          typeGroup: weapon.specialtyEn,
-          typeLabel: weapon.specialtyEn,
-          stats: [`ATK ${weapon.baseAtk}`, `${weapon.substatValue} ${weapon.substat}`],
+          typeGroup: getZzzSpecialtyKey(weapon.specialtyEn),
+          typeLabel: getZzzSpecialtyLabel(weapon.specialtyEn, locale),
+          stats: [`${base.label}${reviewed ? ' · Lv.60' : ''} ${base.value}`, `${weapon.substatValue} ${mod.getZzzWeaponSubstat(weapon, locale)}`],
+          effectName: effect.name,
           effectDescription: effect.description,
           signatureCharacter: weapon.signatureCharacter,
         };
@@ -184,6 +188,10 @@ export async function getWeaponListData(
       const mod = await import('@gachia/data/games/ananta/weapons');
       return mod.anantaWeapons.map((weapon) => {
         const effect = mod.getAnantaWeaponEffect(weapon, locale);
+        if (mod.isReviewedAnantaWeapon(weapon)) return {
+          id: weapon.id, name: mod.getAnantaWeaponName(weapon, locale), rankGroup: '', rankLabel: '',
+          typeGroup: '', typeLabel: '', stats: [], effectDescription: effect.description,
+        };
         const rank = rankFromRarity(weapon.rarity);
         return {
           id: weapon.id,
@@ -544,17 +552,18 @@ export async function getWeaponDetailData(
       const effect = mod.getZzzWeaponEffect(weapon, locale);
       const source = mod.getZzzWeaponSource(weapon, locale);
       const name = mod.getZzzWeaponName(weapon, locale);
-      const sub = substatText(locale, locale === 'zh' ? weapon.substat : weapon.substatEn ?? weapon.substat, weapon.substatValue);
+      const sub = substatText(locale, mod.getZzzWeaponSubstat(weapon, locale), weapon.substatValue);
+      const base = mod.getZzzWeaponBaseStat(weapon, locale);
       const reviewed = ZZZ_EQUIPMENT_REVIEWS[weapon.id];
       const statsLine = (reviewed ? 'Lv.60 · ' : '') + (locale === 'zh'
-        ? `${weapon.rank}级, 基础攻击力${weapon.baseAtk}${sub ? `, ${sub}` : ''}`
-        : `${weapon.rank}-Rank, Base ATK ${weapon.baseAtk}${sub ? `, ${sub}` : ''}`);
+        ? `${weapon.rank}级, ${base.label}${base.value}${sub ? `, ${sub}` : ''}`
+        : `${weapon.rank}-Rank, ${base.label} ${base.value}${sub ? `, ${sub}` : ''}`);
       return {
         gameId, id: weapon.id, name, nameAlt: locale === 'zh' ? weapon.nameEn : weapon.name, rarity: weapon.rank === 'S' ? 5 : weapon.rank === 'A' ? 4 : 3, rank: weapon.rank,
         infoCards: [
-          { label: statLabel(locale, '类型', 'タイプ', 'Specialty'), value: localizedWeaponType(locale, weapon.specialty, weapon.specialtyEn) },
-          { label: reviewed ? 'Base ATK · Lv.60' : 'Base ATK', value: String(weapon.baseAtk) },
-          { label: locale === 'zh' ? weapon.substat : weapon.substatEn, value: weapon.substatValue },
+          { label: statLabel(locale, '类型', 'タイプ', 'Specialty'), value: getZzzSpecialtyLabel(weapon.specialtyEn, locale) },
+          { label: base.label + (reviewed ? ' · Lv.60' : ''), value: String(base.value) },
+          { label: mod.getZzzWeaponSubstat(weapon, locale), value: weapon.substatValue },
         ],
         effectTitle: getWeaponEffectTitle(gameId, locale), effectName: effect.name, effectDescription: effect.description, source, statsLine, hasPassive: true,
       };
@@ -581,6 +590,11 @@ export async function getWeaponDetailData(
       const effect = mod.getAnantaWeaponEffect(weapon, locale);
       const source = mod.getAnantaWeaponSource(weapon, locale);
       const name = mod.getAnantaWeaponName(weapon, locale);
+      if (mod.isReviewedAnantaWeapon(weapon)) return {
+        gameId, id: weapon.id, name, nameAlt: locale === 'zh' ? weapon.nameEn : weapon.name,
+        rarity: 0, infoCards: [], effectTitle: locale === 'zh' ? '资料核验说明' : 'Record review',
+        effectName: '', effectDescription: effect.description, source, statsLine: '', hasPassive: false,
+      };
       const sub = substatText(locale, locale === 'zh' ? weapon.substat : weapon.substatEn ?? weapon.substat, weapon.substatValue);
       const infoCards = [
         { label: statLabel(locale, '武器类型', '武器タイプ', 'Weapon Type'), value: localizedWeaponType(locale, weapon.weaponType, weapon.weaponTypeEn) },

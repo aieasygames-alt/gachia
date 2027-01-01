@@ -30,6 +30,13 @@ function metadataExport(page: string, detail: unknown) {
     '@gachia/data/games/endfield/weapon-reference': { isReviewedEndfieldWeapon: (id: string) => id === 'exemplar' },
     '@/components/wiki/endfield-weapon-reference': {},
     '@/components/wiki/zzz-equipment-review': {},
+    '@/components/wiki/ananta-weapon-review': {},
+    '@gachia/data/games/ananta/weapons': {},
+    '@/components/wiki/hi3-fenghuang-sources': {},
+    '@/components/wiki/hi3-cn92-gear-sources': {},
+    '@/components/wiki/hi3-cn92-source': {},
+    '@/components/wiki/hi3-entry-sources': {},
+
     '@/components/wiki/starrail-cms-equipment': {},
     '@gachia/core': core,
     '@/lib/seo-metadata': seo,

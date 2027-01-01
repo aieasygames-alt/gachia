@@ -1,3 +1,5 @@
+import { RocoJinieIndex } from '@/components/wiki/roco-jinie-profiles';
+import { AnantaCharacterReview, anantaCharacterMetadata } from '@/components/wiki/ananta-character-review';
 import { serializeJsonLd } from '@/lib/jsonld-script';
 import { GAMES, CATEGORY_LABELS, LOCALES } from '@gachia/core';
 import type { GameId, SupportedLocale } from '@gachia/core';
@@ -103,7 +105,6 @@ const CHAR_DESC: Record<string, Record<string, string>> = {
   wuwa: { zh: '鸣潮全角色图鉴，覆盖属性、武器类型、技能数据和培养方向，适合在组队和资源分配前快速查角色定位。', en: 'Complete Wuthering Waves character roster with elements, weapon types, skills, and build directions to help with team and resource planning.', ja: '鳴潮全キャラ図鑑。属性、武器タイプ、スキル、育成方針をまとめています。' },
   nte: { zh: '异环全角色图鉴，覆盖S级、A级角色的数据、定位和培养方向，方便你在抽卡与配队时快速判断是否值得投入。', en: 'Complete Neverness to Everness character roster with S-Rank and A-Rank data, roles, and build directions for pull and team planning.', ja: '異環全キャラ図鑑。S級・A級のデータ、役割、育成方針を整理しています。' },
   zzz: { zh: '绝区零角色图鉴 Wiki，覆盖全代理人属性、专精、阵营、技能、音擎、驱动盘、官方卡池信息和配队方向，帮助你判断已有角色的培养与配队优先级。', en: "Zenless Zone Zero characters wiki covering every agent's attribute, specialty, faction, skills, W-Engines, Drive Discs, officially confirmed banners, and team direction.", ja: 'ゼンレスゾーンゼロキャラWiki。全エージェントの属性、専門、陣営、スキル、Wエンジン、ドライブ、公式確認済みバナーを整理。' },
-  ananta: { zh: '无限大全异能者图鉴，覆盖SSR、SR角色数据、异能和配装推荐，方便你在角色选择前快速掌握强度和定位。', en: 'Complete Ananta Esper roster with SSR and SR data, abilities, and build recommendations to help you compare power and role before investing.', ja: 'アナンタ全エスパー図鑑。SSR・SRのデータ、能力、ビルド案をまとめています。' },
   guihuan: { zh: '归环全使灵图鉴，覆盖SSR、SR角色数据、元素和配装推荐，方便你先看清定位，再决定培养顺序。', en: 'Complete Guihuan Spirit roster with SSR and SR data, elements, and build recommendations so you can prioritize the right spirits first.', ja: '帰環全精霊図鑑。SSR・SRのデータ、元素、ビルド案を整理しています。' },
   endfield: { zh: '明日方舟：终末地干员图鉴，收录 Pioneer Test 角色、元素属性和配装参考。后续测试与正式版本请以官方公告为准。', en: 'Arknights: Endfield operator roster with Pioneer Test character, element, and build references. Use official announcements for future tests and release data.', ja: 'エンドフィールド干員図鑑。Pioneer Test のキャラ、属性、ビルド参考を収録。今後のテストと正式版は公式発表を基準にしてください。' },
   sea: { zh: '遗忘之海角色图鉴 Wiki，覆盖 Traveler、Ais、Little Axe、Princess、Molly 等角色属性、定位、强度、配队和开荒培养顺序。', en: 'Sea of Remnants characters wiki with Traveler, Ais, Little Axe, Princess, Molly, roles, attributes, tier notes, teams, and early progression picks.', ja: 'シー・オブ・レムナンツキャラWiki。Traveler、Ais、Little Axe、Princess、Molly、役割、属性、Tier、育成順を整理。' },
@@ -141,11 +142,7 @@ const CHARACTER_INTRO: Record<string, Record<SupportedLocale, string>> = {
     en: 'Browse the Zenless Zone Zero characters wiki by attribute, specialty, rarity, and faction to review owned-agent roles, W-Engines, Drive Discs, and team fit; use post-program official information for unannounced banners.',
     ja: '属性、専門、レアリティ、陣営でゼンゼロキャラWikiを確認し、所持代理人の役割、Wエンジン、ドライブ、編成相性を把握できます。未発表バナーは番組後の公式情報を基準にしてください。',
   },
-  ananta: {
-    zh: '按元素、稀有度和职业快速浏览无限大角色图鉴，适合先看强度、定位和培养优先级。',
-    en: 'Browse the Ananta esper wiki by element, rarity, and role to review strength, positioning, and build priority.',
-    ja: '属性、レアリティ、役割でアナンタ図鑑を確認し、強さ、役割、育成優先度を把握できます。',
-  },
+
   guihuan: {
     zh: '按元素、星级和定位快速浏览归环使灵图鉴，适合先看配装方向、主力选择和培养顺序。',
     en: 'Browse the Guihuan spirit wiki by element, rarity, and role to review build direction, main picks, and upgrade order.',
@@ -181,6 +178,7 @@ export async function generateMetadata({
   const { lang, game } = await params;
   const locale = lang as SupportedLocale;
   const gameId = game as GameId;
+  if (gameId === 'ananta') return anantaCharacterMetadata(locale);
   if (gameId === 'genshin') return { robots: { index: false, follow: false } };
   const gameName = GAMES[gameId]?.name[locale];
   const categoryLabel = CATEGORY_LABELS.characters?.[locale] ?? 'Characters';
@@ -237,6 +235,7 @@ export default async function CharactersPage({
   const gameId = game as GameId;
   if (gameId === 'genshin') notFound();
   const locale = lang as SupportedLocale;
+  if (gameId === 'ananta') return <AnantaCharacterReview locale={locale} />;
   const gameConfig = GAMES[gameId];
   const gameName = gameConfig?.name[locale] ?? '';
 
@@ -249,6 +248,7 @@ export default async function CharactersPage({
     ],
   };
   const ldScript = <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} />;
+  if (gameId === 'roco') return <><RocoJinieIndex locale={locale} />{ldScript}</>;
   const characters = await getCharacterListData(gameId, locale);
   const chars = gameId === 'starrail' ? characters.filter(char => !Object.hasOwn(STARRAIL_CMS_CHARACTER_ALIASES, char.id) && !Object.hasOwn(STARRAIL_CMS_CHARACTERS, char.id)) : characters;
 
@@ -264,7 +264,7 @@ const ELEMENT_COLORS: Record<string, string> = {
   fire: '#ef4444', ice: '#67e8f9', lightning: '#8b5cf6', wind: '#6ee7b7', physical: '#9ca3af', quantum: '#6366f1', imaginary: '#fbbf24',
   glacio: '#67e8f9', fusion: '#ef4444', aero: '#6ee7b7', spectro: '#fbbf24', havoc: '#a855f7',
   anima: '#4ade80', chaos: '#8b5cf6', cosmos: '#3b82f6', incantation: '#f59e0b', lakshana: '#ec4899', psyche: '#06b6d4',
-  ether: '#ec4899', electric: '#8b5cf6', 'auric-ink': '#d4a017', 'honed-edge': '#c0c0c0', lumen: '#ff92bc',
+  'genesis-flare': '#ff784b', ether: '#ec4899', electric: '#8b5cf6', 'auric-ink': '#d4a017', 'honed-edge': '#c0c0c0', lumen: '#ff92bc',
   spark: '#f59e0b', surge: '#3b82f6', bloom: '#4ade80', void: '#ec4899',
   radiance: '#fbbf24', frost: '#67e8f9', flame: '#ef4444', gale: '#6ee7b7', thunder: '#8b5cf6',
   heat: '#ef4444', nature: '#4ade80',

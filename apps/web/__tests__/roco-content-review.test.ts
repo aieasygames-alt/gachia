@@ -1,10 +1,21 @@
-import { expect, it } from 'vitest';
+import { expect, it, vi } from 'vitest';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { ContentReviewNotice } from '@/components/wiki/content-review-notice';
 import { isContentUnderReview } from '@/lib/seo-metadata';
 import { getCharacterListData, getCharacterMetaData } from '@/lib/game-data/characters';
 import { getGuideListData } from '@/lib/game-data/guides';
 import sitemap from '@/app/sitemaps/main/sitemap';
 import characters from '../../../packages/data/games/roco/raw-characters.json';
 import guides from '../../../packages/data/games/roco/raw-guides.json';
+
+it.each(['zh', 'en', 'ja'] as const)('keeps community mechanics distinct from official-source approval in %s', locale => {
+  const html = renderToStaticMarkup(createElement(ContentReviewNotice, { reviewedAt: '2026-12-02', locale, sourceChecked: true, communityReference: true }));
+  expect(html).toContain('data-content-review="official-and-cn-community"');
+  expect(html).not.toContain('data-content-review="official-source-update"');
+  expect(html).toContain({ zh: '培养方向为编辑分析', en: 'training directions are editorial analysis', ja: '育成方向は編集部考察' }[locale]);
+  expect(html).toContain({ zh: '国际服当前机制', en: 'Current global mechanics', ja: '国際版の現行仕様' }[locale]);
+});
 
 it('requires the explicit editorial marker rather than interpreting arbitrary source statuses as approval', () => {
   for (const input of [null, undefined, true, [], {}, { contentReview: null }, { contentReview: 'needs_verification' }, { contentReview: { status: 'verified' } }]) {
@@ -40,3 +51,9 @@ it('excludes reviewed details in every locale without globally dropping readable
   expect(urls.has('https://gachia.com/en/roco/guides/starter-guide')).toBe(false);
   expect(urls.has('https://gachia.com/en/roco/guides/global-player-feedback-roadmap-playbook')).toBe(false);
 });
+
+// Unit calls have no Next request; production request handling stays real.
+vi.mock('next/server', async importOriginal => ({
+  ...await importOriginal<typeof import('next/server')>(),
+  connection: async () => {},
+}));

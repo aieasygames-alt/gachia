@@ -5,13 +5,13 @@ describe('ZZZ event board', () => {
   it('routes current CN version status to the reviewed guide', () => {
     const programWatch = ZZZ_EVENTS.find((event) => event.id === 'version-watch');
 
-    expect(ZZZ_EVENT_UPDATED_AT).toBe('2026-11-27');
+    expect(ZZZ_EVENT_UPDATED_AT).toBe('2026-12-03');
     expect(programWatch).toMatchObject({
       status: 'action',
-      href: '/zzz/guides/v3-3-special-program-prep-guide',
+      href: '/zzz/guides/v3-4-version-guide',
     });
-    expect(programWatch?.title.zh).toContain('3.4预约');
-    expect(programWatch?.summary.en).toContain('CN v3.3 is live');
+    expect(programWatch?.title.zh).toContain('3.4长日终尽');
+    expect(programWatch?.summary.en).toContain('CN v3.4 is live');
   });
 
   it('does not present expired v3.4 livestream codes as claimable', () => {

@@ -6,6 +6,7 @@ import type { RedeemCodeEntry } from '@/lib/game-data/redeem-codes';
 import { isRedeemCodeActive } from '@/lib/redeem-codes';
 import { RocoPublicReviewPage } from '@/components/wiki/roco-public-review-page';
 import { rocoPublicReviewMetadata } from '@/lib/roco-public-review';
+import { Link } from '@/lib/i18n/navigation';
 
 const REDEEM_DESC: Partial<Record<GameId, Record<SupportedLocale, string>>> = {
   starrail: {
@@ -253,11 +254,29 @@ export default async function RedeemCodesPage({
           </h2>
           <p>
             {locale === 'zh'
-              ? '2026年11月27日复核：8条旧记录缺少本次有效性和适用区服证据，已移至待复核，不代表已实测兑换失败。旧节目码保持过期；3.4预约奖励须按官方活动规则领取，预约奖励不是兑换码。'
+              ? '2026年11月27日复核：8条旧记录缺少本次有效性和适用区服证据，已移至待复核，不代表已实测兑换失败。旧节目码保持过期；3.4现已开启，预约阶段已结束；当前版本活动奖励按官方条件领取，活动奖励不是兑换码。'
               : locale === 'ja'
-                ? '2026年11月27日確認：旧8件は有効性・地域の再確認待ちで、交換失敗を実測したものではありません。過去番組コードは失効扱いを維持。3.4事前登録報酬は公式規約に従うもので、交換コードとは別です。'
-                : 'Reviewed November 27, 2026: eight older records need current validity and region checks; this is not a failed-redemption test. Old program codes remain expired. v3.4 reservation rewards follow the official rules and are not redeem codes.'}
+                ? '2026年11月27日確認：旧8件は有効性・地域の再確認待ちで、交換失敗を実測したものではありません。過去番組コードは失効扱いを維持。中国版3.4は配信中、事前登録は終了。現在のイベント報酬は公式条件に従い、交換コードと区別します。'
+                : 'Reviewed November 27, 2026: eight older records need current validity and region checks; this is not a failed-redemption test. Old program codes remain expired. CN v3.4 is live and reservation has ended. Current event rewards follow official eligibility rules and are not redeem codes.'}
           </p>
+          <p className="mt-3">
+            {locale === 'zh'
+              ? '12月3日活动说明补充：免费知更鸟需5级、序章及活动解锁，至2027年2月24日05:59 UTC+8；回归网页中新手绑定邀请码需10级，活动至1月13日05:59:59 UTC+8。两项都不是兑换码。12月23日240和1月1日1600菲林仍是未来七日累计签到，充值、概率和库存奖励另计。'
+              : locale === 'ja'
+                ? '12月3日のイベント補足：中国版の知更鳥無料配布は5級・序章・イベント解放が条件、2027年2月24日05:59 UTC+8まで。復帰招待の新規コード連携は10級、1月13日05:59:59 UTC+8まで。交換コードとは別です。240・1600ポリクロームは今後の7日ログイン報酬で、課金・抽選・在庫制限を区別します。'
+                : 'Event guidance added December 3: CN free Robin needs Lv. 5, the Prologue and Events unlock, through February 24, 2027 at 05:59 UTC+8. New-player returner-code binding needs Lv. 10; the CN web event ends January 13 at 05:59:59 UTC+8. Neither is a redeem code. The December 23 reward of 240 and January 1 reward of 1,600 Polychromes are future seven-day check-ins; top-ups, lotteries and stock limits are separate.'}
+          </p>
+          <nav className="mt-3 flex flex-wrap gap-x-4 gap-y-2" aria-label={locale === 'zh' ? '已核活动领取指南' : locale === 'ja' ? '確認済みイベントガイド' : 'Verified event claim guides'}>
+            <Link href={'/zzz/guides/robin-free-claim-guide' as '/'} className="text-game-primary underline underline-offset-2">
+              {locale === 'zh' ? '免费知更鸟领取指南' : locale === 'ja' ? '知更鳥の無料配布条件' : 'Free Robin claim guide'}
+            </Link>
+            <Link href={'/zzz/guides/steam-3-0-start-guide' as '/'} className="text-game-primary underline underline-offset-2">
+              {locale === 'zh' ? 'Steam与回归邀请' : locale === 'ja' ? 'Steamと復帰招待' : 'Steam and returner invitations'}
+            </Link>
+            <Link href={'/zzz/guides/v3-4-version-guide' as '/'} className="text-game-primary underline underline-offset-2">
+              {locale === 'zh' ? '3.4活动日历' : locale === 'ja' ? '中国版3.4イベント日程' : 'CN v3.4 event calendar'}
+            </Link>
+          </nav>
         </div>
       )}
 

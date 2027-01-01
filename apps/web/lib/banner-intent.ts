@@ -123,9 +123,9 @@ export const BANNER_INTENT_PANELS: Partial<Record<GameId, BannerIntentPanelConfi
     },
     summary: ZZZ_CURRENT.summary,
     checks: {
-      zh: ['是否核对12月1日14:59的国服当期调频截止', '是否把网页预约和游戏签到奖励分开计算', '是否按已有两队缺位选择代理人', '菲林是否分别覆盖代理人与音擎风险'],
-      en: ['Check the current CN channel deadline: December 1 at 14:59.', 'Count web reservation and in-game check-in rewards separately.', 'Choose agents for an owned-team gap.', 'Budget agent and W-Engine risk separately.'],
-      ja: ['中国版現在バナーは12月1日14:59まで', 'Web予約とゲーム内ログイン報酬を区別', '手持ち二編成の不足から選択', 'キャラと音動機の予算を別々に確認'],
+      zh: ['是否核对1月12日14:59的国服当期频道截止', '是否先确认知更鸟免费领取，再区分未来签到和充值返礼', '是否按已有两队缺位选择代理人', '菲林是否分别覆盖代理人与音擎风险'],
+      en: ['Check the current CN channel deadline: January 12 at 14:59.', 'Check free Robin eligibility; separate future check-ins and top-up rewards.', 'Choose agents for an owned-team gap.', 'Budget agent and W-Engine risk separately.'],
+      ja: ['中国版現在バナーは1月12日14:59まで', '知更鳥無料配布、今後のログイン報酬、課金特典を区別', '手持ち二編成の不足から選択', 'キャラと音動機の予算を別々に確認'],
     },
     links: [
       {

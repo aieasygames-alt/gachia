@@ -6,6 +6,10 @@ import { IMAGE_BASE } from '../../image-base';
 
 export const anantaWeapons: AnantaWeapon[] = rawWeapons as unknown as AnantaWeapon[];
 
+export function isReviewedAnantaWeapon(weapon: AnantaWeapon): boolean {
+  return weapon.status === 'identity-unconfirmed';
+}
+
 export function getAnantaWeaponName(weapon: AnantaWeapon, locale: SupportedLocale): string {
   return localeStr(weapon.name, weapon.nameEn, locale, weapon.nameJa);
 }
@@ -25,7 +29,7 @@ export function getAnantaWeaponSource(weapon: AnantaWeapon, locale: SupportedLoc
   return localeStr(weapon.howToObtain, weapon.howToObtainEn, locale);
 }
 
-export const weapons: Weapon[] = anantaWeapons.map((w) => ({
+export const weapons: Weapon[] = anantaWeapons.filter(w => !isReviewedAnantaWeapon(w)).map((w) => ({
   id: w.id,
   gameId: 'ananta' as const,
   name: { zh: w.name, en: w.nameEn, ja: w.nameJa ?? w.nameEn },

@@ -32,3 +32,12 @@ it('keeps other disabled-route redirects and the CN item route unchanged', () =>
   }
   expect(middleware(new NextRequest('https://gachia.com/en/roco-cn/items')).headers.get('x-middleware-next')).toBe('1');
 });
+
+it.each(['zh', 'en', 'ja'])('serves the two new %s official profiles without stale caching or HTTP language alternates', locale => {
+  for (const id of ['vargyr', 'duckiji']) {
+    const response = middleware(new NextRequest(`https://gachia.com/${locale}/roco/characters/${id}`));
+    expect(response.headers.get('x-middleware-next')).toBe('1');
+    expect(response.headers.get('Cache-Control')).toBe('no-store');
+    expect(response.headers.get('Link')).toBeNull();
+  }
+});

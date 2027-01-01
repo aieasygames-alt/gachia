@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-02T13:33:39.984737+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    2994,
+    2995
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "2afcf46e-aa63-4546-a945-4f7018d16f09",
+  "baselineVersion": "0e842cfd-2163-4dd5-9804-c481539b2c00",
+  "moduleSHA256": "4fca6845e30efccfdcc01d0623d5f15f8c8e831ebaf5198d01118c158ccc5d7a",
+  "httpChecksPerEnvironment": 259,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 6,
+  "candidateBrowserNavigations": 6,
+  "productionBrowserPages": 6,
+  "productionBrowserNavigations": 6,
+  "otherCMSRecordsUnchanged": 2997,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 91,
+  "otherRocoGuidesUnchanged": 30,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Two existing CN-reference profiles: Sparka and Cerulla, localized situational move-choice examples in assessment fields only; skill values, provenance and other content preserved",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

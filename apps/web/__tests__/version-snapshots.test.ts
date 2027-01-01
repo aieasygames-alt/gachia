@@ -5,25 +5,33 @@ import {
   getVersionSnapshot,
   localizeVersionText,
 } from '@/lib/version-snapshots';
-import { getZzzGuideById } from '@gachia/data/games/zzz/guides';
+import { getZzzGuideById, getZzzGuideContent } from '@gachia/data/games/zzz/guides';
 import { getEndfieldGuideById, getEndfieldGuideContent } from '@gachia/data/games/endfield/guides';
 
 const locales = ['zh', 'en', 'ja'] as const;
 const priorityGames = ['zzz', 'wuwa', 'starrail', 'endfield', 'aniimo', 'sea', 'roco', 'roco-cn', 'ananta', 'skjh'] as const;
 
 describe('version snapshots', () => {
+  it('renders the English body when the ZZZ Japanese translation is empty', () => {
+    const guide = getZzzGuideById('v3-4-version-guide')!;
+    expect(guide.contentEn).toContain('top-up');
+    expect(getZzzGuideContent(guide, 'ja')).toBe(guide.contentEn);
+    expect(getZzzGuideContent({ ...guide, contentJa: '  ' }, 'ja')).toBe(guide.contentEn);
+    expect(getZzzGuideContent({ ...guide, contentJa: '日本語の本文' }, 'ja')).toBe('日本語の本文');
+    expect(getZzzGuideContent(guide, 'zh')).toBe(guide.content);
+  });
   it('covers priority version hubs', () => {
     for (const gameId of priorityGames) {
       expect(getVersionSnapshot(gameId)).toBeDefined();
     }
   });
 
-  it('uses the verified CN v3.3 release instead of the old preview', () => {
+  it('uses the live CN v3.4 release instead of the archived v3.3 source', () => {
     expect(getVersionSnapshot('zzz')).toMatchObject({
-      currentVersion: 'CN 3.3.0',
+      currentVersion: 'CN 3.4.0',
       status: 'live',
-      releaseDate: '2026-10-21',
-      lastUpdatedAt: '2026-11-27',
+      releaseDate: '2026-12-02',
+      lastUpdatedAt: '2026-12-03',
     });
   });
 
@@ -33,20 +41,23 @@ describe('version snapshots', () => {
     expect(getVersionSnapshot('starrail')).toMatchObject({ currentVersion: '4.7 此刻，将群星付之一笑', releaseDate: '2026-11-11', lastUpdatedAt: '2026-11-24' });
     expect(getVersionSnapshot('endfield')?.currentVersion).toBe('CN 穿越甚大蘑境与你相逢');
     expect(getVersionSnapshot('aniimo')?.currentVersion).toBe('S1 逐风启程');
-    expect(getVersionSnapshot('roco')?.currentVersion).toBe('Global test information under review');
-    expect(getVersionSnapshot('roco')?.sourceTier).toBe('needs_verification');
+    expect(getVersionSnapshot('roco')?.currentVersion).toBe('Quack Quack Test ended / release date TBA');
+    expect(getVersionSnapshot('roco')?.sourceTier).toBe('official');
     expect(getVersionSnapshot('roco-cn')?.currentVersion).toBe('post-launch codes / encyclopedia');
     expect(getVersionSnapshot('sea')?.currentVersion).toBe('early 2027 / December beta watch');
   });
 
-  it('keeps the ZZZ preview route aligned across the version hub and high-intent guides', () => {
+  it('keeps the new ZZZ hub current while retaining the v3.3 historical URL', () => {
     const previewGuide = getZzzGuideById('v3-3-special-program-prep-guide');
     const bannerGuide = getZzzGuideById('banner-schedule-guide');
     const steamGuide = getZzzGuideById('steam-3-0-start-guide');
 
-    expect(previewGuide?.currentVersion).toContain('2026-12-02');
-    expect(bannerGuide?.updatedAt).toBe('2026-11-27');
-    expect(steamGuide?.updatedAt).toBe('2026-11-27');
+    expect(previewGuide?.currentVersion).toContain('archive');
+    expect(previewGuide?.content).toContain('/zh/zzz/guides/v3-4-version-guide');
+    expect(getZzzGuideById('v3-4-version-guide')?.content).toContain('2027年2月24日05:59');
+    expect(getVersionSnapshot('zzz')?.links[0]?.href).toBe('/zzz/guides/v3-4-version-guide');
+    expect(bannerGuide?.updatedAt).toBe('2026-12-03');
+    expect(steamGuide?.updatedAt).toBe('2026-12-03');
   });
 
   it('keeps the Endfield post-test route official-only for future access', () => {

@@ -1,3 +1,7 @@
+import { rocoJinieMetadata } from '@/components/wiki/roco-jinie-profiles';
+import { ROCO_PROFILE_PUBLICATION } from '@gachia/data/cms/roco-profiles';
+import { anantaCharacterMetadata } from '@/components/wiki/ananta-character-review';
+import { getAnantaCharacterById, isAnantaProfileReviewed } from '@gachia/data/games/ananta/characters';
 import { GAMES, LOCALES, CATEGORY_LABELS } from '@gachia/core';
 
 import { ChevronRight } from 'lucide-react';
@@ -47,7 +51,9 @@ export async function generateStaticParams() {
     })),
   );
 
-  return [...LOCALES.flatMap(lang => Object.keys(STARRAIL_CMS_CHARACTERS).map(id => ({ lang, game: 'starrail', id }))), ...entries.flatMap(({ gameId, characters }) =>
+  const legacyRocoIDs = new Set(entries.find(entry => entry.gameId === 'roco')?.characters.map(character => character.id));
+  const newRocoProfiles = ROCO_PROFILE_PUBLICATION?.records.filter(record => !legacyRocoIDs.has(record.structuredValue.id)) ?? [];
+  return [...LOCALES.flatMap(lang => newRocoProfiles.map(record => ({ lang, game: 'roco', id: record.structuredValue.id }))), ...LOCALES.flatMap(lang => Object.keys(STARRAIL_CMS_CHARACTERS).map(id => ({ lang, game: 'starrail', id }))), ...entries.flatMap(({ gameId, characters }) =>
     LOCALES.flatMap((lang) => characters.map((char) => ({ lang, game: gameId, id: char.id }))),
   )];
 }
@@ -61,8 +67,16 @@ export async function generateMetadata({
   const locale = lang as SupportedLocale;
   const gameId = game as GameId;
   if (gameId === 'starrail' && Object.hasOwn(STARRAIL_CMS_CHARACTERS, id)) return starRailCharacterMetadata(locale, id as keyof typeof STARRAIL_CMS_CHARACTERS);
+  if (gameId === 'roco') {
+    const profileMetadata = rocoJinieMetadata(locale, id);
+    if (profileMetadata) return profileMetadata;
+  }
   const meta = await getCharacterMetaData(gameId, id, locale);
   if (!meta) return {};
+  if (gameId === 'ananta') {
+    const character = getAnantaCharacterById(id);
+    if (character && isAnantaProfileReviewed(character)) return anantaCharacterMetadata(locale, character);
+  }
 
   if (gameId === 'aniimo') {
     const character = getAniimoCharacterById(id);

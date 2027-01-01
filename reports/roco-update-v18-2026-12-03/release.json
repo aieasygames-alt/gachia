@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-03T02:17:00.309800+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    2992,
+    2993,
+    2994,
+    2995
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "682a977a-f548-4137-83b8-531fc27eb62a",
+  "baselineVersion": "a044ce9d-5d65-4aa6-95aa-e385d0ac08fa",
+  "moduleSHA256": "e9b9952329134eaabd2a90fcca333d101e7f1f244fcb8a49ff197f95b583cf46",
+  "httpChecksPerEnvironment": 259,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 12,
+  "candidateBrowserNavigations": 12,
+  "productionBrowserPages": 12,
+  "productionBrowserNavigations": 12,
+  "otherCMSRecordsUnchanged": 2995,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 91,
+  "otherRocoGuidesUnchanged": 30,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Twenty supplementary self-learned moves, five each for Sparka, Cerulla, Meevy and Dimo; existing selected skill tables retained; nine assessment paragraphs per profile in three locales; CN-reference editorial scope; no other CMS fields changed",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

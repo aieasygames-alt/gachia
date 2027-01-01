@@ -1,6 +1,6 @@
 import { GAMES, CATEGORY_LABELS } from '@gachia/core';
 import type { GameId, SupportedLocale } from '@gachia/core';
-import { zzzDriveDiscs, getZzzDriveDiscName, getZzzDriveDiscDesc2pc, getZzzDriveDiscDesc4pc } from '@gachia/data/games/zzz/drive-discs';
+import { zzzDriveDiscs, getZzzDriveDiscName, getZzzDriveDiscDesc2pc, getZzzDriveDiscDesc4pc, getZzzDriveDiscAcquisition } from '@gachia/data/games/zzz/drive-discs';
 import { ZzzEquipmentReview } from '@/components/wiki/zzz-equipment-review';
 import { Link } from '@/lib/i18n/navigation';
 import { ensureMetaLength } from '@/lib/seo-metadata';
@@ -24,7 +24,7 @@ const ZZZ_DRIVE_DISC_NEXT_STEPS: NextStepLink[] = [
   {
     href: '/zzz/version',
     label: { zh: '先看当前版本', en: 'Check the current version', ja: '現在のバージョンへ' },
-    description: { zh: '查看3.3当期信息与3.4更新预告', en: 'Check v3.3 details and the upcoming v3.4 update', ja: 'v3.3の情報とv3.4の予告を確認', },
+    description: { zh: '查看3.4当期信息与活动安排', en: 'Check current v3.4 details and events', ja: 'v3.4の最新情報とイベントを確認', },
   },
   {
     href: '/zzz/characters',
@@ -51,10 +51,10 @@ export async function generateMetadata({
   const label = locale === 'zh' ? '驱动盘' : locale === 'ja' ? 'ドライブディスク' : 'Drive Discs';
   const description = ensureMetaLength(
     locale === 'zh'
-      ? `绝区零24套驱动盘资料，核验国服名称、2件套/4件套数值、触发条件及持续时间，附绳网情报站来源。`
+      ? `绝区零${zzzDriveDiscs.length}套驱动盘资料，核验国服名称、2件套/4件套数值、触发条件及持续时间，附绳网情报站来源。`
       : locale === 'ja'
-        ? `ゼンレスゾーンゼロの掲載24セットの中国版名称と2/4セット効果、条件、継続時間を確認。出典を掲載。`
-        : `Reference for 24 listed Zenless Zone Zero Drive Disc sets: CN names, 2pc/4pc effects, trigger conditions and durations, with sources.`,
+        ? `ゼンレスゾーンゼロの掲載${zzzDriveDiscs.length}セットの中国版名称と2/4セット効果、条件、継続時間を確認。出典を掲載。`
+        : `Reference for ${zzzDriveDiscs.length} listed Zenless Zone Zero Drive Disc sets: CN names, 2pc/4pc effects, trigger conditions and durations, with sources.`,
     locale,
   );
 
@@ -145,6 +145,7 @@ function DriveDiscCard({ dd, locale }: { dd: typeof zzzDriveDiscs[number]; local
         )}
       </div>
       <div className="space-y-1.5 text-sm">
+        {dd.howToObtain && <p className="text-game-text-muted">{getZzzDriveDiscAcquisition(dd, locale)}</p>}
         <p><span className="text-game-primary font-medium">2pc:</span> <span className="text-game-text-muted">{getZzzDriveDiscDesc2pc(dd, locale)}</span></p>
         <p><span className="text-game-primary font-medium">4pc:</span> <span className="text-game-text-muted">{getZzzDriveDiscDesc4pc(dd, locale)}</span></p>
       </div>

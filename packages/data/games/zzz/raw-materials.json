@@ -1,44 +1,352 @@
 [
-  { "id": "zzz-basic-physical-chip", "name": "基础物理芯片", "nameEn": "Basic Physical Chip", "type": "突破材料", "rarity": 2, "source": "战斗模拟" },
-  { "id": "zzz-advanced-physical-chip", "name": "进阶物理芯片", "nameEn": "Advanced Physical Chip", "type": "突破材料", "rarity": 3, "source": "战斗模拟" },
-  { "id": "zzz-specializer-physical-chip", "name": "特化物理芯片", "nameEn": "Specializer Physical Chip", "type": "突破材料", "rarity": 4, "source": "战斗模拟" },
-
-  { "id": "zzz-basic-fire-chip", "name": "基础火属性芯片", "nameEn": "Basic Fire Chip", "type": "突破材料", "rarity": 2, "source": "战斗模拟" },
-  { "id": "zzz-advanced-fire-chip", "name": "进阶火属性芯片", "nameEn": "Advanced Fire Chip", "type": "突破材料", "rarity": 3, "source": "战斗模拟" },
-  { "id": "zzz-specializer-fire-chip", "name": "特化火属性芯片", "nameEn": "Specializer Fire Chip", "type": "突破材料", "rarity": 4, "source": "战斗模拟" },
-
-  { "id": "zzz-basic-ice-chip", "name": "基础冰属性芯片", "nameEn": "Basic Ice Chip", "type": "突破材料", "rarity": 2, "source": "战斗模拟" },
-  { "id": "zzz-advanced-ice-chip", "name": "进阶冰属性芯片", "nameEn": "Advanced Ice Chip", "type": "突破材料", "rarity": 3, "source": "战斗模拟" },
-  { "id": "zzz-specializer-ice-chip", "name": "特化冰属性芯片", "nameEn": "Specializer Ice Chip", "type": "突破材料", "rarity": 4, "source": "战斗模拟" },
-
-  { "id": "zzz-basic-electric-chip", "name": "基础电属性芯片", "nameEn": "Basic Electric Chip", "type": "突破材料", "rarity": 2, "source": "战斗模拟" },
-  { "id": "zzz-advanced-electric-chip", "name": "进阶电属性芯片", "nameEn": "Advanced Electric Chip", "type": "突破材料", "rarity": 3, "source": "战斗模拟" },
-  { "id": "zzz-specializer-electric-chip", "name": "特化电属性芯片", "nameEn": "Specializer Electric Chip", "type": "突破材料", "rarity": 4, "source": "战斗模拟" },
-
-  { "id": "zzz-basic-ether-chip", "name": "基础以太芯片", "nameEn": "Basic Ether Chip", "type": "突破材料", "rarity": 2, "source": "战斗模拟" },
-  { "id": "zzz-advanced-ether-chip", "name": "进阶以太芯片", "nameEn": "Advanced Ether Chip", "type": "突破材料", "rarity": 3, "source": "战斗模拟" },
-  { "id": "zzz-specializer-ether-chip", "name": "特化以太芯片", "nameEn": "Specializer Ether Chip", "type": "突破材料", "rarity": 4, "source": "战斗模拟" },
-
-  { "id": "zzz-plating-agent", "name": "镀剂", "nameEn": "Plating Agent", "type": "技能材料", "rarity": 2, "source": "战斗模拟" },
-  { "id": "zzz-polarizing-agent", "name": "偏极剂", "nameEn": "Polarizing Agent", "type": "技能材料", "rarity": 3, "source": "战斗模拟" },
-  { "id": "zzz-charge-drive", "name": "充能驱动", "nameEn": "Charge Drive", "type": "技能材料", "rarity": 3, "source": "战斗模拟" },
-  { "id": "zzz-high-dimensional-data", "name": "高维数据", "nameEn": "High-Dimensional Data", "type": "技能材料", "rarity": 4, "source": "专家挑战" },
-  { "id": "zzz-high-dimensional-data-inferno", "name": "高维数据：地狱火", "nameEn": "High-Dimensional Data: Inferno", "type": "技能材料", "rarity": 4, "source": "专家挑战" },
-  { "id": "zzz-high-dimensional-data-frost", "name": "高维数据：寒霜", "nameEn": "High-Dimensional Data: Frost", "type": "技能材料", "rarity": 4, "source": "专家挑战" },
-  { "id": "zzz-high-dimensional-data-thunder", "name": "高维数据：雷鸣", "nameEn": "High-Dimensional Data: Thunder", "type": "技能材料", "rarity": 4, "source": "专家挑战" },
-  { "id": "zzz-high-dimensional-data-ether", "name": "高维数据：以太", "nameEn": "High-Dimensional Data: Ether", "type": "技能材料", "rarity": 4, "source": "专家挑战" },
-  { "id": "zzz-high-dimensional-data-physical", "name": "高维数据：物理", "nameEn": "High-Dimensional Data: Physical", "type": "技能材料", "rarity": 4, "source": "专家挑战" },
-
-  { "id": "zzz-denny", "name": "丁尼", "nameEn": "Denny", "type": "通用货币", "rarity": 1, "source": "各种活动" },
-  { "id": "zzz-master-tape", "name": "大师录音带", "nameEn": "Master Tape", "type": "抽卡道具", "rarity": 4, "source": "商店、活动" },
-  { "id": "zzz-encrypted-master-tape", "name": "加密大师录音带", "nameEn": "Encrypted Master Tape", "type": "抽卡道具", "rarity": 5, "source": "商店、活动" },
-  { "id": "zzz-boopon", "name": "邦布券", "nameEn": "Boopon", "type": "抽卡道具", "rarity": 3, "source": "商店、活动" },
-
-  { "id": "zzz-hamster-cage-pass", "name": "仓鼠笼通行证", "nameEn": "Hamster Cage Pass", "type": "特殊材料", "rarity": 5, "source": "城市基金、活动" },
-  { "id": "zzz-senior-investigator-cert", "name": "高级调查员认证", "nameEn": "Senior Investigator Certification", "type": "特殊材料", "rarity": 4, "source": "零号空洞" },
-  { "id": "zzz-investigator-log", "name": "调查员记录", "nameEn": "Investigator Log", "type": "特殊材料", "rarity": 3, "source": "零号空洞" },
-  { "id": "zzz-tuning-calibrator", "name": "调谐校准仪", "nameEn": "Tuning Calibrator", "type": "特殊材料", "rarity": 4, "source": "零号空洞" },
-  { "id": "zzz-ether-battery", "name": "以太电池", "nameEn": "Ether Battery", "type": "特殊材料", "rarity": 3, "source": "委托任务" },
-  { "id": "zzz-phosphorescent-extract", "name": "磷光萃取物", "nameEn": "Phosphorescent Extract", "type": "技能材料", "rarity": 4, "source": "专家挑战" },
-  { "id": "zzz-crystallized-plating", "name": "结晶镀层", "nameEn": "Crystallized Plating", "type": "技能材料", "rarity": 3, "source": "战斗模拟" }
+  {
+    "id": "zzz-basic-physical-chip",
+    "name": "基础物理芯片",
+    "nameEn": "Basic Physical Chip",
+    "type": "突破材料",
+    "rarity": 2,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-advanced-physical-chip",
+    "name": "进阶物理芯片",
+    "nameEn": "Advanced Physical Chip",
+    "type": "突破材料",
+    "rarity": 3,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-specializer-physical-chip",
+    "name": "特化物理芯片",
+    "nameEn": "Specializer Physical Chip",
+    "type": "突破材料",
+    "rarity": 4,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-basic-fire-chip",
+    "name": "基础火属性芯片",
+    "nameEn": "Basic Fire Chip",
+    "type": "突破材料",
+    "rarity": 2,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-advanced-fire-chip",
+    "name": "进阶火属性芯片",
+    "nameEn": "Advanced Fire Chip",
+    "type": "突破材料",
+    "rarity": 3,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-specializer-fire-chip",
+    "name": "特化火属性芯片",
+    "nameEn": "Specializer Fire Chip",
+    "type": "突破材料",
+    "rarity": 4,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-basic-ice-chip",
+    "name": "基础冰属性芯片",
+    "nameEn": "Basic Ice Chip",
+    "type": "突破材料",
+    "rarity": 2,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-advanced-ice-chip",
+    "name": "进阶冰属性芯片",
+    "nameEn": "Advanced Ice Chip",
+    "type": "突破材料",
+    "rarity": 3,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-specializer-ice-chip",
+    "name": "特化冰属性芯片",
+    "nameEn": "Specializer Ice Chip",
+    "type": "突破材料",
+    "rarity": 4,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-basic-electric-chip",
+    "name": "基础电属性芯片",
+    "nameEn": "Basic Electric Chip",
+    "type": "突破材料",
+    "rarity": 2,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-advanced-electric-chip",
+    "name": "进阶电属性芯片",
+    "nameEn": "Advanced Electric Chip",
+    "type": "突破材料",
+    "rarity": 3,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-specializer-electric-chip",
+    "name": "特化电属性芯片",
+    "nameEn": "Specializer Electric Chip",
+    "type": "突破材料",
+    "rarity": 4,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-basic-ether-chip",
+    "name": "基础以太芯片",
+    "nameEn": "Basic Ether Chip",
+    "type": "突破材料",
+    "rarity": 2,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-advanced-ether-chip",
+    "name": "进阶以太芯片",
+    "nameEn": "Advanced Ether Chip",
+    "type": "突破材料",
+    "rarity": 3,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-specializer-ether-chip",
+    "name": "特化以太芯片",
+    "nameEn": "Specializer Ether Chip",
+    "type": "突破材料",
+    "rarity": 4,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-plating-agent",
+    "name": "镀剂",
+    "nameEn": "Plating Agent",
+    "type": "技能材料",
+    "rarity": 2,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-polarizing-agent",
+    "name": "偏极剂",
+    "nameEn": "Polarizing Agent",
+    "type": "技能材料",
+    "rarity": 3,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-charge-drive",
+    "name": "充能驱动",
+    "nameEn": "Charge Drive",
+    "type": "技能材料",
+    "rarity": 3,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-high-dimensional-data",
+    "name": "高维数据",
+    "nameEn": "High-Dimensional Data",
+    "type": "技能材料",
+    "rarity": 4,
+    "source": "专家挑战"
+  },
+  {
+    "id": "zzz-high-dimensional-data-inferno",
+    "name": "高维数据：地狱火",
+    "nameEn": "High-Dimensional Data: Inferno",
+    "type": "技能材料",
+    "rarity": 4,
+    "source": "专家挑战"
+  },
+  {
+    "id": "zzz-high-dimensional-data-frost",
+    "name": "高维数据：寒霜",
+    "nameEn": "High-Dimensional Data: Frost",
+    "type": "技能材料",
+    "rarity": 4,
+    "source": "专家挑战"
+  },
+  {
+    "id": "zzz-high-dimensional-data-thunder",
+    "name": "高维数据：雷鸣",
+    "nameEn": "High-Dimensional Data: Thunder",
+    "type": "技能材料",
+    "rarity": 4,
+    "source": "专家挑战"
+  },
+  {
+    "id": "zzz-high-dimensional-data-ether",
+    "name": "高维数据：以太",
+    "nameEn": "High-Dimensional Data: Ether",
+    "type": "技能材料",
+    "rarity": 4,
+    "source": "专家挑战"
+  },
+  {
+    "id": "zzz-high-dimensional-data-physical",
+    "name": "高维数据：物理",
+    "nameEn": "High-Dimensional Data: Physical",
+    "type": "技能材料",
+    "rarity": 4,
+    "source": "专家挑战"
+  },
+  {
+    "id": "zzz-denny",
+    "name": "丁尼",
+    "nameEn": "Denny",
+    "type": "通用货币",
+    "rarity": 1,
+    "source": "各种活动"
+  },
+  {
+    "id": "zzz-master-tape",
+    "name": "大师录音带",
+    "nameEn": "Master Tape",
+    "type": "抽卡道具",
+    "rarity": 4,
+    "source": "商店、活动"
+  },
+  {
+    "id": "zzz-encrypted-master-tape",
+    "name": "加密大师录音带",
+    "nameEn": "Encrypted Master Tape",
+    "type": "抽卡道具",
+    "rarity": 5,
+    "source": "商店、活动"
+  },
+  {
+    "id": "zzz-boopon",
+    "name": "邦布券",
+    "nameEn": "Boopon",
+    "type": "抽卡道具",
+    "rarity": 3,
+    "source": "商店、活动"
+  },
+  {
+    "id": "zzz-hamster-cage-pass",
+    "name": "仓鼠笼通行证",
+    "nameEn": "Hamster Cage Pass",
+    "type": "特殊材料",
+    "rarity": 5,
+    "source": "城市基金、活动"
+  },
+  {
+    "id": "zzz-senior-investigator-cert",
+    "name": "高级调查员认证",
+    "nameEn": "Senior Investigator Certification",
+    "type": "特殊材料",
+    "rarity": 4,
+    "source": "零号空洞"
+  },
+  {
+    "id": "zzz-investigator-log",
+    "name": "调查员记录",
+    "nameEn": "Investigator Log",
+    "type": "特殊材料",
+    "rarity": 3,
+    "source": "零号空洞"
+  },
+  {
+    "id": "zzz-tuning-calibrator",
+    "name": "调谐校准仪",
+    "nameEn": "Tuning Calibrator",
+    "type": "特殊材料",
+    "rarity": 4,
+    "source": "零号空洞"
+  },
+  {
+    "id": "zzz-ether-battery",
+    "name": "以太电池",
+    "nameEn": "Ether Battery",
+    "type": "特殊材料",
+    "rarity": 3,
+    "source": "委托任务"
+  },
+  {
+    "id": "zzz-phosphorescent-extract",
+    "name": "磷光萃取物",
+    "nameEn": "Phosphorescent Extract",
+    "type": "技能材料",
+    "rarity": 4,
+    "source": "专家挑战"
+  },
+  {
+    "id": "zzz-crystallized-plating",
+    "name": "结晶镀层",
+    "nameEn": "Crystallized Plating",
+    "type": "技能材料",
+    "rarity": 3,
+    "source": "战斗模拟"
+  },
+  {
+    "id": "zzz-doomsday-blade",
+    "name": "劫日凶刃",
+    "type": "技能材料",
+    "image": "/images/zzz/materials/zzz-doomsday-blade.webp",
+    "usage": "用于代理人高等级核心技提升；角色等级突破、普通技能与音擎升级须另外核对。",
+    "nameEn": "Doomsday Blade",
+    "nameJa": "太陽を奪う凶刃",
+    "rarity": 5,
+    "source": "恶名狩猎「新生之结」",
+    "unlock": "3.4更新说明确认挑战已新增，但未单列该挑战的绳网等级或主线解锁条件。请从游戏内材料详情的「获取途径」跳转，按锁定提示完成前置；免费知更鸟的领取等级不代表副本解锁等级。",
+    "usageEn": "Used to upgrade high-level Agent Core Skills. Agent ascension, ordinary skills and W-Engine upgrades require separate checks.",
+    "usageJa": "エージェントの高レベルのコアスキル強化に使用。昇格、通常スキル、音動機の素材は別途確認してください。",
+    "sourceEn": "Notorious Hunt: Newborn Chain",
+    "sourceJa": "要警戒狩り「再誕の結」",
+    "unlockEn": "The v3.4 update confirms this challenge was added but does not specify its individual Inter-Knot level or story prerequisites. Use the material’s acquisition shortcut in the client and follow its lock notice. Free Robin claim eligibility does not establish challenge access.",
+    "unlockJa": "Ver.3.4更新内容で挑戦の追加は確認済みですが、各挑戦のインターノットレベル・ストーリー条件は個別に明記されていません。ゲーム内の素材詳細から入手先に移動し、ロック表示に従ってください。無料ロビンの受取条件は挑戦の開放条件ではありません。",
+    "checkedAt": "2026-12-03",
+    "reviewNote": "社区材料词条列出挽昼、知更鸟使用此材料。已查看知更鸟养成总计：劫日凶刃9、高维数据：劣梦残纱60；这不是当前目标的剩余需求，也不能用于推算分阶段消耗。各阶段、已有核心技和补给抵扣未完整核验，暂不接入计算器。",
+    "reviewScope": "name-acquisition-and-use",
+    "reviewNoteEn": "Community material entries list Sunbringer and Robin. Robin’s community progression total shows 9 Doomsday Blades and 60 Tattered Dreamveils. These are not remaining costs for your target and cannot establish per-stage costs. Stages, owned Core Skills and supply deductions are not fully reviewed, so calculator integration remains disabled.",
+    "reviewNoteJa": "コミュニティ素材ページはサンブリンガーとロビンを掲載。ロビンの育成総計には太陽を奪う凶刃9個、朽ちた夢のベール60個とあります。現在の目標までの不足数や段階別消費を示す値ではありません。段階別費用、既存コアスキル、補給の差引は未確認のため計算機には接続していません。",
+    "currentVersion": "3.4",
+    "communitySource": "https://baike.mihoyo.com/zzz/wiki/content/2331/detail",
+    "officialSources": {
+      "en": "https://zenless.hoyoverse.com/en-us/news/167559",
+      "ja": "https://zenless.hoyoverse.com/ja-jp/news/167559",
+      "zh": "https://zzz.mihoyo.com/news/167568"
+    },
+    "calculatorReview": "pending",
+    "communityCharacters": [
+      "sunbringer",
+      "robin"
+    ]
+  },
+  {
+    "id": "zzz-tattered-dreamveil",
+    "name": "高维数据：劣梦残纱",
+    "type": "技能材料",
+    "image": "/images/zzz/materials/zzz-tattered-dreamveil.webp",
+    "usage": "用于代理人核心技等级提升；与其他名称的高维数据分别核算，不按通用「高维数据」替代。",
+    "nameEn": "Higher Dimensional Data: Tattered Dreamveil",
+    "nameJa": "高次元データ：朽ちた夢のベール",
+    "rarity": 4,
+    "source": "专业挑战室「复写体·特里薇亚」",
+    "unlock": "3.4更新说明确认挑战已新增，但未单列该挑战的绳网等级或主线解锁条件。请从游戏内材料详情的「获取途径」跳转，按锁定提示完成前置；免费知更鸟的领取等级不代表副本解锁等级。",
+    "usageEn": "Used to upgrade Agent Core Skills. Track this named item separately from other Higher Dimensional Data; do not substitute a generic data item.",
+    "usageJa": "エージェントのコアスキル強化に使用。同名以外の高次元データとは分けて管理し、汎用データで代用しないでください。",
+    "sourceEn": "Expert Challenge: Rewritten - Truvia",
+    "sourceJa": "エキスパート挑戦「レプリカ・トリヴィア」",
+    "unlockEn": "The v3.4 update confirms this challenge was added but does not specify its individual Inter-Knot level or story prerequisites. Use the material’s acquisition shortcut in the client and follow its lock notice. Free Robin claim eligibility does not establish challenge access.",
+    "unlockJa": "Ver.3.4更新内容で挑戦の追加は確認済みですが、各挑戦のインターノットレベル・ストーリー条件は個別に明記されていません。ゲーム内の素材詳細から入手先に移動し、ロック表示に従ってください。無料ロビンの受取条件は挑戦の開放条件ではありません。",
+    "checkedAt": "2026-12-03",
+    "reviewNote": "社区材料词条列出挽昼、知更鸟使用此材料。已查看知更鸟养成总计：劫日凶刃9、高维数据：劣梦残纱60；这不是当前目标的剩余需求，也不能用于推算分阶段消耗。各阶段、已有核心技和补给抵扣未完整核验，暂不接入计算器。",
+    "reviewScope": "name-acquisition-and-use",
+    "reviewNoteEn": "Community material entries list Sunbringer and Robin. Robin’s community progression total shows 9 Doomsday Blades and 60 Tattered Dreamveils. These are not remaining costs for your target and cannot establish per-stage costs. Stages, owned Core Skills and supply deductions are not fully reviewed, so calculator integration remains disabled.",
+    "reviewNoteJa": "コミュニティ素材ページはサンブリンガーとロビンを掲載。ロビンの育成総計には太陽を奪う凶刃9個、朽ちた夢のベール60個とあります。現在の目標までの不足数や段階別消費を示す値ではありません。段階別費用、既存コアスキル、補給の差引は未確認のため計算機には接続していません。",
+    "currentVersion": "3.4",
+    "communitySource": "https://baike.mihoyo.com/zzz/wiki/content/2332/detail",
+    "officialSources": {
+      "en": "https://zenless.hoyoverse.com/en-us/news/167559",
+      "ja": "https://zenless.hoyoverse.com/ja-jp/news/167559",
+      "zh": "https://zzz.mihoyo.com/news/167568"
+    },
+    "calculatorReview": "pending",
+    "communityCharacters": [
+      "sunbringer",
+      "robin"
+    ]
+  }
 ]

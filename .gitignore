@@ -25,3 +25,17 @@ plans/content-freshness-latest.md
 **/.dev.vars.*
 /release-private/
 /reports/implementation-2026-11-30/runtime/
+
+# Bulk local batch logs, raw snapshots & CMS dumps (keep README/release.json tracked)
+/reports/ananta-update-*/*
+!/reports/ananta-update-*/README.md
+!/reports/ananta-update-*/release.json
+/reports/roco-*/*
+!/reports/roco-*/README.md
+!/reports/roco-*/release.json
+/reports/zzz-*/*
+!/reports/zzz-*/README.md
+!/reports/zzz-*/release.json
+/reports/petit-planet-v*/*
+!/reports/petit-planet-v*/README.md
+!/reports/petit-planet-v*/release.json

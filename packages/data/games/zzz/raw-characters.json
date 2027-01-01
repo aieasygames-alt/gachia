@@ -5851,11 +5851,11 @@
     "attackType": "",
     "tierReason": "",
     "description": "克拉蕾·弗林特是S级电属性锋御代理人，属于罗斯凯利法·弗林特工坊，已于3.2版本实装。原限定调频「红月初升」在国服的首发期已于2026年9月30日11:59（服务器时间）结束；当前卡池请查看版本与卡池页面。此页已核验基础资料；完整技能倍率、配装与养成材料数量仍待补充。",
-    "specialtyEn": "锋御 (CN)",
+    "specialtyEn": "Armorer",
     "attackTypeEn": "",
     "tierReasonZh": "",
-    "descriptionEn": "Claret Flint is an S-Rank Electric 锋御 (CN) agent released in v3.2, from Flint Workshop. The original CN limited channel 红月初升 has ended. Released status does not indicate a current rate-up; check the version and banner pages for the current schedule. This profile covers basic information; full skill values, builds and material quantities remain incomplete. Specialty label 锋御 uses the official CN update notice; its English name has not been verified.",
-    "descriptionJa": "Claret Flintは3.2実装のS級・电属性・锋御（中国版名称）エージェントです。陣営：罗斯凯利法·弗林特工坊（中国版名称）。初登場時の中国版限定変調「红月初升」は終了済み。基本情報を確認済み。スキル倍率、ビルド、育成素材数量は未確認です。",
+    "descriptionEn": "Claret Flint is an S-Rank Electric Armorer agent released in v3.2, from Flint Workshop. The original CN limited channel 红月初升 has ended. Released status does not indicate a current rate-up; check the version and banner pages for the current schedule. This profile covers basic information; full skill values, builds and material quantities remain incomplete.",
+    "descriptionJa": "Claret Flintは3.2実装のS級・電気属性・鋭御エージェントです。陣営：罗斯凯利法·弗林特工坊（中国版名称）。初登場時の中国版限定変調「红月初升」は終了済み。基本情報を確認済み。スキル倍率、ビルド、育成素材数量は未確認です。",
     "recommendedBuild": {
       "mainStats": {},
       "bestWeapon": "",
@@ -5870,5 +5870,181 @@
     "acquisitionMethod": "限定调频「红月初升」（原登场频段，首发期已结束）；当前UP请查看卡池页面",
     "availableAtLaunch": true,
     "relatedCharacters": []
+  },
+  {
+    "id": "robin",
+    "faq": [],
+    "cvEn": "Alice Himora / Song vocals: Chevy",
+    "cvJp": "名冢佳织 / 歌：Chevy",
+    "cvZh": "钱琛 / 歌：Chevy",
+    "name": "知更鸟",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Robin",
+    "nameJa": "ロビン",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "未明界域",
+    "tierRank": "",
+    "attribute": "ether",
+    "factionEn": "Unknown Realm",
+    "specialty": "防护",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "知更鸟是3.4版本已实装的S级以太·防护代理人，官网阵营为未明界域。可在「特别访客」免费领取：绳网等级≥5、完成序章「兔与绳」并解锁活动，国服截止2027年2月24日05:59（UTC+8）。她也在限定调频「璨光清音」中登场，当期至2027年1月12日14:59（服务器时间）；免费领取与调频是两种不同途径。基础资料于2026年12月3日核验，完整技能倍率、配装与材料数量仍待补充。",
+    "specialtyEn": "Defense",
+    "specialtyJa": "防護",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Robin is an S-Rank Ether Defense agent released in v3.4, listed under Unknown Realm on the official site. Obtain her free through Special Visitor after reaching Inter-Knot Lv. 5, completing The Hare and the Proxy, and unlocking Events; the official notice ends the event on February 24, 2027 at 05:59 (UTC+8). She is also featured in Radiant Timbre through January 12, 2027 at 14:59 (server time). The free event and limited channel are separate acquisition routes. Basic profile checked December 3, 2026; full skill values, builds and material quantities remain unreviewed.",
+    "descriptionJa": "ロビンはVer.3.4実装のS級・エーテル・防護エージェントです。公式サイトの陣営分類はUnknown Realm（英語版名称）。イベント「スペシャルゲスト」で無料獲得可能。インターノットレベル5以上、序章「兎と縄」クリア、イベント機能の開放が必要です。無料配布は2027年2月24日06:59（JST）まで。独占チャンネル「光に紡ぐ純正律」も2027年1月12日15:59（JST）まで開催され、無料配布とは別の入手方法です。2026年12月3日に基本情報を確認。スキル倍率・ビルド・素材数は未確認です。",
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "",
+      "mainStatsEn": {},
+      "bestWeaponEn": "",
+      "bestDriveDisc": "",
+      "bestDriveDiscEn": "",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "「特别访客」免费领取（等级≥5、完成兔与绳、解锁活动；至2027年2月24日05:59 UTC+8）；或限定调频「璨光清音」（至2027年1月12日14:59服务器时间）",
+    "availableAtLaunch": true,
+    "relatedCharacters": [],
+    "acquisitionMethodEn": "Special Visitor free event (Lv. 5, The Hare and the Proxy, Events unlocked; until February 24, 2027 05:59 UTC+8), or Radiant Timbre limited channel (until January 12, 2027 14:59 server time)",
+    "acquisitionMethodJa": "スペシャルゲストで無料獲得（レベル5・序章クリア・イベント開放、2027年2月24日06:59 JSTまで）、または光に紡ぐ純正律（2027年1月12日15:59 JSTまで）"
+  },
+  {
+    "id": "sunbringer",
+    "faq": [],
+    "cvEn": "Erica Lindbeck",
+    "cvJp": "大原沙耶香",
+    "cvZh": "张若瑜",
+    "name": "挽昼",
+    "rank": "S",
+    "image": "",
+    "nameEn": "Sunbringer",
+    "nameJa": "サンブリンガー",
+    "skills": {
+      "chain": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "dodge": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "assist": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "special": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "ultimate": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "corePassive": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      },
+      "normalAttack": {
+        "name": "",
+        "nameEn": "",
+        "description": "",
+        "descriptionEn": ""
+      }
+    },
+    "status": "available",
+    "faction": "罗斯凯利法",
+    "tierRank": "",
+    "attribute": "genesis-flare",
+    "factionEn": "Roscaelifer",
+    "specialty": "锋御",
+    "teamComps": [],
+    "attackType": "",
+    "tierReason": "",
+    "description": "挽昼是3.4版本已实装的S级燎源·锋御代理人，官网阵营为罗斯凯利法。可通过限定调频「燃夜为昼」获得，当期至2027年1月12日14:59（服务器时间）。燎源的英文正式名称为Genesis Flare，锋御为Armorer；不与既有火属性或防护特性混写。基础资料于2026年12月3日核验，完整技能倍率、配装与材料数量仍待补充。",
+    "specialtyEn": "Armorer",
+    "specialtyJa": "鋭御",
+    "attackTypeEn": "",
+    "tierReasonZh": "",
+    "descriptionEn": "Sunbringer is an S-Rank Genesis Flare Armorer agent released in v3.4, from Roscaelifer. She can be obtained through the Burning Night Into Day limited channel, running through January 12, 2027 at 14:59 (server time). Genesis Flare and Armorer are the official English labels for 燎源 and 锋御; they are distinct from the existing Fire attribute and Defense specialty. Basic profile checked December 3, 2026; full skill values, builds and material quantities remain unreviewed.",
+    "descriptionJa": "サンブリンガーはVer.3.4実装のS級・燎源・鋭御エージェントです。陣営はロスカリファ。独占チャンネル「夜を燃やし昼と為す」で獲得でき、今期は2027年1月12日15:59（JST）まで。燎源と鋭御を、既存の炎属性・防護特性と混同しないよう確認してください。2026年12月3日に基本情報を確認。スキル倍率・ビルド・素材数は未確認です。",
+    "recommendedBuild": {
+      "mainStats": {},
+      "bestWeapon": "",
+      "mainStatsEn": {},
+      "bestWeaponEn": "",
+      "bestDriveDisc": "",
+      "bestDriveDiscEn": "",
+      "subStatPriority": [],
+      "subStatPriorityEn": [],
+      "alternativeWeapons": []
+    },
+    "acquisitionMethod": "限定调频「燃夜为昼」（3.4更新后至2027年1月12日14:59，服务器时间）",
+    "availableAtLaunch": true,
+    "relatedCharacters": [],
+    "acquisitionMethodEn": "Burning Night Into Day limited channel (after the v3.4 update until January 12, 2027 14:59 server time)",
+    "acquisitionMethodJa": "独占チャンネル「夜を燃やし昼と為す」（Ver.3.4更新後～2027年1月12日15:59 JST）"
   }
 ]

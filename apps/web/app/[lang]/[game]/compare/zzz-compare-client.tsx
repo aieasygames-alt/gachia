@@ -1,5 +1,7 @@
 'use client';
 
+import { ZZZ_ELEMENT_COLORS as ZZZ_CMP_ELEMENT_COLORS, getZzzElementLabel, getZzzSpecialtyLabel } from '@gachia/data/games/zzz/display';
+
 
 
 import { useState, useMemo, type ReactNode } from 'react';
@@ -211,10 +213,7 @@ function withNextSteps(content: ReactNode, locale: SupportedLocale, links: NextS
 // ZZZ Compare
 // =====================================================================
 
-const ZZZ_CMP_ELEMENT_COLORS: Record<string, string> = {
-  physical: '#9ca3af', fire: '#ef4444', ice: '#67e8f9', electric: '#8b5cf6', ether: '#a855f7',
-  'auric-ink': '#d4a017', 'honed-edge': '#c0c0c0', wind: '#6ee7b7',
-};
+
 
 function StatRow({ label, valueA, valueB }: { label: string; valueA: string; valueB: string }) {
   return (
@@ -264,15 +263,15 @@ export function ZzzCompare({ locale }: { locale: SupportedLocale }) {
                 <div>
                   <h3 className="font-semibold text-game-text">{getZzzCharacterName(ch, locale)}</h3>
                   <div className="flex gap-1 text-xs">
-                    <span className="rounded px-1" style={{ backgroundColor: ZZZ_CMP_ELEMENT_COLORS[ch.attribute], color: '#fff' }}>{ch.attribute}</span>
+                    <span className="rounded px-1" style={{ backgroundColor: ZZZ_CMP_ELEMENT_COLORS[ch.attribute], color: '#fff' }}>{getZzzElementLabel(ch.attribute, locale)}</span>
                     <span className="text-game-text-muted">{getZzzCharacterRankLabel(ch, locale)}</span>
                   </div>
                 </div>
               </div>
               <div className="space-y-1 text-sm">
-                <p><span className="text-game-text-muted">{t(locale, '职业', 'Specialty', '得意')}:</span> {ch.specialtyEn}</p>
-                <p><span className="text-game-text-muted">{t(locale, '最佳音擎', 'Best W-Engine', 'ベストWエンジン')}:</span> {locale === 'zh' ? ch.recommendedBuild.bestWeapon : ch.recommendedBuild.bestWeaponEn}</p>
-                <p><span className="text-game-text-muted">{t(locale, '驱动盘', 'Drive Disc', 'ドライブディスク')}:</span> {locale === 'zh' ? ch.recommendedBuild.bestDriveDisc : ch.recommendedBuild.bestDriveDiscEn}</p>
+                <p><span className="text-game-text-muted">{t(locale, '职业', 'Specialty', '得意')}:</span> {getZzzSpecialtyLabel(ch.specialtyEn, locale)}</p>
+                <p><span className="text-game-text-muted">{t(locale, '最佳音擎', 'Best W-Engine', 'ベストWエンジン')}:</span> {(locale === 'zh' ? ch.recommendedBuild.bestWeapon : ch.recommendedBuild.bestWeaponEn) || t(locale, '尚未核验', 'Not reviewed', '未確認')}</p>
+                <p><span className="text-game-text-muted">{t(locale, '驱动盘', 'Drive Disc', 'ドライブディスク')}:</span> {(locale === 'zh' ? ch.recommendedBuild.bestDriveDisc : ch.recommendedBuild.bestDriveDiscEn) || t(locale, '尚未核验', 'Not reviewed', '未確認')}</p>
                 <p><span className="text-game-text-muted">{t(locale, '阵营', 'Faction', '陣営')}:</span> {locale === 'zh' ? ch.faction : ch.factionEn}</p>
               </div>
             </div>

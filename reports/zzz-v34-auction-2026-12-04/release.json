@@ -1,0 +1,82 @@
+{
+  "status": "published_and_verified",
+  "batch": "B09",
+  "checkedAt": "2026-12-04T01:44:22.798Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "3954b8ed-988b-48cd-8fa2-5f483df2a4a5",
+  "deploymentId": "550d64da-e973-4dc9-b5d5-1e9231ca4676",
+  "trafficPercentage": 100,
+  "previousVersion": "4d171326-dd9c-4ce8-9cdc-de9af020b2c8",
+  "moduleSHA256": "f574636f5263c3b1aee423f2135b932452cee802760b0f683afbe1a0d629b41e",
+  "configSHA256": "0e55e47f6cfcf04fba4e5281cb31e056d0f695e3c459a2a510c0ab2347325c2c",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3014,
+    "zzzRecords": 223,
+    "guides": 36,
+    "cmsRecordIds": [
+      3014,
+      3002
+    ],
+    "newRecords": 1,
+    "existingRecordsEdited": 1,
+    "other3012RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true
+  },
+  "source": {
+    "files": 3647,
+    "changed": 5,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 191,
+    "allSearchIndexesUnchanged": true,
+    "allOtherGameSearchAndGamesIndexUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2123,
+    "copied": 1998,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 6,
+      "tests": 45,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 169,
+      "assets": 42,
+      "contentResourceChecks": 229,
+      "cacheChecks": 402
+    },
+    "production": {
+      "pages": 169,
+      "assets": 42,
+      "contentResourceChecks": 229,
+      "cacheChecks": 402
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "CN update167568 verifies Lv40, four-participant auction, production stop conditions and explicit limited-auction closure. Full yields, costs, opponent allocation, offline rules and reward quantities remain unverified.",
+    "Blackwater Base alert/power details are taken from visually reviewed official development-version graphic3; no released-client route or extraction-loss test was performed.",
+    "English/Japanese are editorial translations of CN evidence, not confirmation of Global schedules. New systems are distinguished from limited auction/rewards without promising permanent unchanged availability.",
+    "B01–B08 boundaries, disabled material estimates and legacy B07 test debt retained."
+  ],
+  "nextBatch": "B10: 骑士初临入门指南，核两队、四幕、羁绊、热量与占用／重置规则",
+  "gitCommit": false,
+  "gitPush": false
+}

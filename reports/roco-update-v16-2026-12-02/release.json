@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-02T14:00:51.332731+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    2992,
+    2993
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "d6e7d5e5-fdca-4f4e-8011-613fba027066",
+  "baselineVersion": "2afcf46e-aa63-4546-a945-4f7018d16f09",
+  "moduleSHA256": "ca1c74e4bfedbd7ef59b06aa969e036a6a66b340165b2dc97f1338ea1ae5f90a",
+  "httpChecksPerEnvironment": 259,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 6,
+  "candidateBrowserNavigations": 6,
+  "productionBrowserPages": 6,
+  "productionBrowserNavigations": 6,
+  "otherCMSRecordsUnchanged": 2997,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 91,
+  "otherRocoGuidesUnchanged": 30,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Two existing CN-reference profiles: Meevy and Dimo, localized situational move-choice examples in assessment fields only; skill values, provenance and other content preserved",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

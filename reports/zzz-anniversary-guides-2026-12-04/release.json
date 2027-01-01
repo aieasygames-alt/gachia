@@ -1,0 +1,83 @@
+{
+  "status": "published_and_verified",
+  "batch": "B11e",
+  "checkedAt": "2026-12-04T06:58:54.397Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "569e23c5-1785-4a48-a669-ca55e62c41be",
+  "deploymentId": "3766b38f-6753-4f09-96ac-4cd62b5c631c",
+  "trafficPercentage": 100,
+  "previousVersion": "5f11e8c5-ee25-4f64-ad22-b030fb0e0b50",
+  "moduleSHA256": "8d5ebb8b8cecce4a81d33bb9eaaf76321a4119bb114fe1fd20a5aab01d361e56",
+  "configSHA256": "516b0b9fae00155721992d2f1b28b65f0a9a2fa1d3096527ab87b581a533851a",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3015,
+    "zzzRecords": 224,
+    "guides": 37,
+    "cmsRecordIds": [
+      2783,
+      2784
+    ],
+    "newRecords": 0,
+    "existingRecordsEdited": 2,
+    "other3013RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true,
+    "sourceRecordUnchanged": true,
+    "legacyHeldRecordsFirstPublished": true
+  },
+  "source": {
+    "files": 3647,
+    "changed": 6,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 191,
+    "allSearchIndexesUnchanged": true,
+    "allOtherGameSearchAndGamesIndexUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2136,
+    "copied": 2011,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 6,
+      "tests": 38,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 199,
+      "assets": 42,
+      "contentResourceChecks": 259,
+      "cacheChecks": 462
+    },
+    "production": {
+      "pages": 199,
+      "assets": 42,
+      "contentResourceChecks": 259,
+      "cacheChecks": 462
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Fresh CN167568/167550/167574 support specified compensation, free Robin and invitation conditions; no all-reward income total or new active code verification.",
+    "Steam launch FAQ164753 supports scoped international account/server/email rules; no current Xbox/Microsoft subscription/availability/cross-save or legacy anniversary history verification.",
+    "Japanese bodies fall back to English with explicit notices and noindex. B11 remaining legacy pull/basic guides and B07–B10 debts stay open."
+  ],
+  "nextBatch": "B11后续: v3-1-remielle-sigrid-pull-plan，撤未核旧版本角色抽取前提并指向当前已核频道与队伍条件",
+  "gitCommit": false,
+  "gitPush": false
+}

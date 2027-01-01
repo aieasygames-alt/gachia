@@ -7,11 +7,21 @@ import { localeStr } from './types';
 const allCharacters: AnantaCharacter[] = rawCharacters as unknown as AnantaCharacter[];
 
 export const anantaCharacters: AnantaCharacter[] = allCharacters.filter(
-  (c) => c.availableAtLaunch !== false && c.status !== 'upcoming'
+  (c) => isAnantaProfileReviewed(c) || (c.availableAtLaunch !== false && c.status !== 'upcoming')
 );
 
+// Reviewed profiles remain addressable without asserting identity or playable availability.
+export function isAnantaProfileReviewed(char: AnantaCharacter): boolean {
+  return isAnantaShowcased(char) || char.status === 'identity-unconfirmed';
+}
+
+export function isAnantaShowcased(char: AnantaCharacter): boolean {
+  return char.status === 'showcased';
+}
+
 export function getAnantaCharacterName(char: AnantaCharacter, locale: SupportedLocale): string {
-  return localeStr(char.name, char.nameEn, locale, char.nameJa);
+  if (char.status === 'identity-unconfirmed') return `${char.id} — ${locale === 'zh' ? '身份待核验' : locale === 'ja' ? '人物の対応は確認待ち' : 'Identity unconfirmed'}`;
+  return localeStr(char.name, char.nameEn, locale, isAnantaShowcased(char) ? char.nameEn : char.nameJa);
 }
 
 export function getAnantaCharacterDescription(char: AnantaCharacter, locale: SupportedLocale): string {
@@ -19,6 +29,7 @@ export function getAnantaCharacterDescription(char: AnantaCharacter, locale: Sup
 }
 
 export function getAnantaCharacterImage(char: AnantaCharacter): string {
+  if (isAnantaProfileReviewed(char)) return '';
   return `${IMAGE_BASE}/images/ananta/characters/${char.id}.webp`;
 }
 
@@ -30,7 +41,7 @@ export function getAnantaCharacterTierReason(char: AnantaCharacter, locale: Supp
   return localeStr(char.tierReasonZh, char.tierReason, locale);
 }
 
-export const characters: Character[] = anantaCharacters.map((char) => ({
+export const characters: Character[] = anantaCharacters.filter(char => !isAnantaProfileReviewed(char)).map((char) => ({
   id: char.id,
   gameId: 'ananta' as const,
   name: { zh: char.name, en: char.nameEn, ja: char.nameJa ?? char.nameEn },

@@ -143,7 +143,7 @@ export const OFFICIAL_CONTENT_UPDATES: OfficialContentUpdate[] = [
     id: 'zzz-cn-current', gameId: 'zzz', checkedAt: ZZZ_CURRENT.updatedAt, kind: 'version',
     region: text('国服官网；国际服另行核验', 'CN official site; verify Global separately', '中国公式。日本版は別途確認'),
     title: ZZZ_CURRENT.title, facts: [ZZZ_CURRENT.summary],
-    boundary: text('3.4已公告12月2日上线，当前仍为3.3。预约与完整回归活动期限不同；角色倍率、配装和材料仍逐项补充。', 'CN v3.4 is announced for December 2; v3.3 is live. Reservation and returner-event deadlines differ; full agent values and builds remain incomplete.', '中国版3.4は12月2日予定、現在は3.3。予約と復帰イベントの期限は異なります。倍率・ビルドは整理中。'),
+    boundary: text('国服3.4已开启。频道、版本与免费知更鸟领取各有截止；卡芙卡为1月1日后预告，国服完整调频规则及角色数值仍需核验。', 'CN v3.4 is live. Channels, the patch and free Robin claims have different deadlines. Kafka is announced for after January 1; detailed CN search rules and full Agent values still need verification.', '中国版3.4は配信中。バナー、版本、知更鳥の無料配布は期限が異なります。カフカは1月1日以降の予告。中国版の詳細ルールと数値は確認中。'),
     sources: [...ZZZ_CURRENT.sources],
   },
   {

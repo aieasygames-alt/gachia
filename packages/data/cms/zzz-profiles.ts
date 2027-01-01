@@ -268,12 +268,40 @@ export const ZZZ_PROFILE_REVIEWS: Record<string, { checkedAt: string; sources: s
     ]
   },
   "claret-flint": {
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-03",
     "sources": [
       "https://zzz.mihoyo.com/character?id=165541",
       "https://zzz.mihoyo.com/news/166026",
       "https://zzz.mihoyo.com/news/165991",
-      "https://zenless.hoyoverse.com/en-us/character?id=165587"
+      "https://zenless.hoyoverse.com/en-us/character?id=165587",
+      "https://zenless.hoyoverse.com/en-us/news/167559",
+      "https://zenless.hoyoverse.com/ja-jp/news/167559"
+    ]
+  },
+  "robin": {
+    "checkedAt": "2026-12-03",
+    "sources": [
+      "https://zzz.mihoyo.com/character?id=166521",
+      "https://zzz.mihoyo.com/news/167568",
+      "https://zzz.mihoyo.com/news/167524",
+      "https://zenless.hoyoverse.com/en-us/character?id=166651",
+      "https://zenless.hoyoverse.com/en-us/news/167559",
+      "https://zenless.hoyoverse.com/en-us/news/167503",
+      "https://zenless.hoyoverse.com/ja-jp/news/167559",
+      "https://zenless.hoyoverse.com/ja-jp/news/167503"
+    ]
+  },
+  "sunbringer": {
+    "checkedAt": "2026-12-03",
+    "sources": [
+      "https://zzz.mihoyo.com/character?id=166978",
+      "https://zzz.mihoyo.com/news/167568",
+      "https://zzz.mihoyo.com/news/167524",
+      "https://zenless.hoyoverse.com/en-us/character?id=167019",
+      "https://zenless.hoyoverse.com/en-us/news/167559",
+      "https://zenless.hoyoverse.com/en-us/news/167503",
+      "https://zenless.hoyoverse.com/ja-jp/news/167559",
+      "https://zenless.hoyoverse.com/ja-jp/news/167503"
     ]
   }
 };

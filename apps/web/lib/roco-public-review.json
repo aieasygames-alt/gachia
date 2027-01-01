@@ -32,30 +32,30 @@
     },
     "": {
       "zh": {
-        "title": "国际服资料审核入口",
-        "description": "旧首页的已确认玩法、平台、精灵数量和培养承诺已撤回。这里保留本站资料的阅读与纠错入口，不发布新的国际服事实，也不代表测试取消。",
+        "title": "国际服近况：测试结束，正式发售待公布",
+        "description": "Quack Quack Test已于2026年11月16日02:30 UTC结束；10月27日为开测日。12月1日核对的Steam仍显示Coming soon，PlayStation发售日期待定。查看已核对的测试时间线、预约与平台入口。 12月2日新增游戏介绍、预约名片与测试奖励、跨平台说明。 本批补充基本免费与测试季票、朋友玩法和官网6只精灵英日名称。 本批新增国服与国际服对照、新手开服前准备、回合制PvP与编成概念。 最新补充与《宝可梦 朱／紫》本篇的官方资料对比：探索、平台、联机和战斗模式。 测试日历现已补入官方开始和结束公告支持的历史档案，显示准确时区与已结束状态。 新增Sparka、Cerulla官网基础资料：英日名称、属性标签、体型范围和形象来源。 本批新增Dimo、Meevy两只独立官网资料，目录累计收录四只基础资料。 第十二批补齐Vargyr、Duckiji独立官网资料，现可查阅官网展示的六只精灵。 第十三批补充Vargyr与Duckiji蓬松形态的技能、获取、首领化与培养参考，明确国服资料和国际服验证缺口。 第十四批新增六只精灵的进化条件与培养方向对照导航。 第十五批为Sparka、Cerulla增加分情境技能选择实例：回能、强化、攻击和条件防守，均按国服机制标注编辑分析。 第十六批为Meevy、Dimo补充技能选择实例：回血与回能、防守条件、克制触发和物理魔法取舍，均按国服机制标注编辑分析。 第十七批为Vargyr、Duckiji蓬松形态各补5个自学技能，共补10招，配合原8招表格每只覆盖13个候选；新增等级、基础能耗、效果与条件选招说明，并更正恶魔狼王的信物名称。三语明确国服资料与编辑分析范围。 第十八批一次为Sparka、Cerulla、Meevy、Dimo各补5个自学技能，共20招，含等级、基础能耗、效果和条件取舍。四只分别覆盖9/13、9/13、11/16、12/19个自学候选；中英日于12月3日复核，继续明确国服机制与编辑分析范围。 第十九批补齐Sparka、Cerulla、Meevy、Dimo余下20个自学技能条目，分别新增4/4/5/7招，当前国服来源清单覆盖13/13、13/13、16/16、19/19。含后期攻击、天气、印记和条件强化；中英日保留学习等级、基础消耗及条件，明确不保证国际服可学或最优配置。 第二十批为Sparka、Cerulla、Meevy、Dimo各补5条技能石学习记载与1条血脉示例，共20+4条，保留完整自学清单和原精灵获取说明。中英日列明来源精灵、使用次数及指定血脉Lv.15；这不是完整制作/领取流程或全体自动习得条件，国际服实装待核。 第二十一批再为Sparka、Cerulla、Meevy、Dimo各补5条技能石学习记载，累计40条，并保留4条血脉示例与完整自学清单。新增吸血/蓄力、耗尽能量、条件连击/中毒、天气系别、回能与迸发等规则，中英日同步来源精灵和次数；国际服实装与完整制作领取流程待核。 第二十二批补齐Sparka、Cerulla、Meevy、Dimo剩余22条技能石学习记载，现覆盖中文来源62/62条，并保留4条血脉示例与61条自学技能。三语同步效果、来源精灵和次数；获取与学习资料按段校验，便于持续通过Payload更新。喵喵“维管束重构”仅中文表收录，保留中文名并标明差异；国际服实装和完整制作领取流程待核。",
         "checks": [
-          "先核对作品、区服、版本和来源身份；国服资料不能直接证明国际服规则。",
-          "六条角色记录是历史导航条目，不是已确认阵容总数；名称、形象和分类仍待核实。",
-          "攻略中的核验清单是编辑方法，不是已实装功能或官方开发路线图。"
+          "12月1日已核对官方开始与结束公告：测试为10月27日至11月16日。不是当前可参加的招募。",
+          "累计13篇已按来源更新：首批日程/资格/平台为12月1日，其余10篇为12月2日。新手选择、战斗数值和完整机制仍需独立规则。",
+          "国服与国际服分开维护；历史设想不是官方计划。"
         ]
       },
       "en": {
-        "title": "Global Information Review Hub",
-        "description": "Earlier homepage promises about confirmed features, platforms, roster size and investment priorities are withdrawn. Keep reading the editorial corrections here; this is neither new global-game evidence nor a cancellation notice.",
+        "title": "Global Update: CBT Ended, Release TBA",
+        "description": "The Quack Quack Test ended November 16, 2026 at 02:30 UTC after starting October 27. Steam still said Coming soon on December 1; PlayStation had no determined release date. Read the sourced timeline, access and platform guides. December 2 adds the game overview, pre-registration namecard and test rewards, and cross-platform scope. This batch adds free-to-play and test-pass scope, friends/social play and six official Jini showcases. Latest: CN/global scope, beginner preparation and turn-based PvP/team concepts. Latest: an official-source comparison with the Scarlet/Violet base games across exploration, platforms, multiplayer and combat modes. The test calendar now includes a sourced historical archive with exact clocks and ended status. New official-site basics for Sparka and Cerulla cover EN/JA names, type labels, size ranges and image sources. This batch adds independent Dimo and Meevy official-site profiles, bringing the directory to four basic profiles. Batch twelve adds independent Vargyr and Duckiji profiles, covering all six official showcases. Batch thirteen adds Vargyr and Duckiji Fluffy Form skills, acquisition, boss transformation and training references with explicit CN scope. Batch fourteen adds a six-Jini evolution and training comparison with profile navigation. Batch fifteen adds situational move-choice examples for Sparka and Cerulla: energy recovery, setup, attacks and conditional defense, explicitly framed as editorial analysis of CN mechanics. Batch sixteen adds move-choice examples for Meevy and Dimo: healing and energy, conditional defense, super-effective triggers and physical versus magic choices, framed as editorial analysis of CN mechanics. Batch seventeen adds five self-learned moves each for Vargyr and Duckiji Fluffy Form: ten additions, covering 13 candidates per profile with the existing eight-row tables. Includes levels, costs, effects and conditional choices, plus a boss-token name correction. All three languages retain CN-reference and editorial scope. Batch eighteen adds 20 self-learned moves: five each for Sparka, Cerulla, Meevy and Dimo, with levels, base costs, effects and conditional choices. Coverage is 9/13, 9/13, 11/16 and 12/19 respectively. All three languages were checked December 3 and retain CN-mechanics editorial scope. Batch nineteen adds the remaining 20 self-learned entries: 4/4/5/7 for Sparka/Cerulla/Meevy/Dimo, covering current CN source lists 13/13, 13/13, 16/16 and 19/19. Includes late-level attacks, weather, marks and conditional setup in three languages, with source learning levels and base costs; global learning and best-set claims remain unverified. Batch twenty adds five skill-stone learning entries and one bloodline example per Sparka/Cerulla/Meevy/Dimo: 20+4 in three languages. Source spirits, use counts and named-bloodline Lv.15 are recorded; original acquisition notes and complete self-learned lists remain. These are not full crafting/claim steps or universal level-up conditions; global availability is unverified. Batch twenty-one adds five more skill-stone entries per Sparka/Cerulla/Meevy/Dimo: 40 total, with four bloodline examples and complete self-learned lists retained. Covers lifesteal/charge, spending all energy, conditional hits/Poison, weather type, energy recovery and Surge. Three languages record source spirits and use counts; global availability and full crafting/claim steps remain unverified. Batch twenty-two adds the remaining 22 skill-stone entries for Sparka/Cerulla/Meevy/Dimo: 62/62 CN-source entries, retaining four bloodline examples and 61 self-learned moves. Three languages record effects, source spirits and use counts. Acquisition notes have per-paragraph validation for ongoing Payload editing. Meevy’s 维管束重构 is absent from the English table and keeps its CN name. Global availability and full crafting/claim steps remain unverified.",
         "checks": [
-          "Check the exact game, region, version and source identity. CN information cannot establish global rules.",
-          "Six legacy character records are navigation entries, not a confirmed roster total. Names, appearance and classifications remain unverified.",
-          "Verification checklists explain editorial methods, not implemented features or an official development roadmap."
+          "Official notices checked December 1: the test ran October 27–November 16. This is not current recruitment.",
+          "Thirteen sourced guides: timing/access/platforms checked December 1 and the other ten December 2. Final starter choices, combat values and complete mechanics still need separate rules.",
+          "CN and global information remain separate; historical proposals are not official plans."
         ]
       },
       "ja": {
-        "title": "国際版資料の確認入口",
-        "description": "旧トップの確認済み機能、対応機種、精霊数、育成推奨の約束を撤回しました。資料と訂正への入口は残しますが、新たな国際版の事実や中止告知ではありません。",
+        "title": "国際版近況：テスト終了・正式配信日未定",
+        "description": "クワックテストは10月27日に開始し、2026年11月16日11:30（日本時間）に終了。12月1日のSteamはComing soon、PlayStationは発売日未定です。日程・事前登録・機種情報をご確認ください。12月2日にゲーム紹介、事前登録名刺・テスト特典、クロスプレイの説明を追加しました。今回は基本無料とテストパス、友達との遊び、公式展示6体の英日名を追加しました。 最新は中国版との区別・初心者の準備・ターン制PvPと編成の概要です。 最新はポケモンSV本編との公式資料比較で、探索・機種・交流・戦闘を整理しました。 テスト日程に公式開始・終了告知による過去記録を追加し、時刻と終了状態を明示しました。 スパーカとポワワの公式基本情報として英日名・タイプ・体格範囲・画像出典を追加。 今回はディーモとニャーブの独立した公式基本情報を追加し、一覧は計4体になりました。 第12弾はデモルガ・ダッキージを追加し、公式展示6体の基本情報を掲載。 第13弾は両者のスキル・入手・首領化・育成資料を追加し、中国版の範囲と国際版未確認を明記。 第14弾は6体の進化条件・育成方向と詳細入口を比較できる総覧に更新。 第15弾はスパーカ・ポワワの技選択例を追加。回復・強化・攻撃・条件付き防御を、中国版仕様に基づく編集部考察として整理。 第16弾はニャーブ・ディーモの技選択例を追加。HP・エネルギー回復、防御条件、有利相性の発動、物理・魔法の選択を中国版仕様に基づく編集部考察として説明。 第17弾はVargyrとDuckiji蓬松形態の自習技を各5つ、計10技追加。既存8技の表と合わせ各13候補のレベル・消費・効果・条件付き選択を説明し、悪魔狼王の信物の名称も修正。3言語で中国版資料・編集部考察の範囲を明記。 第18弾はSparka・Cerulla・Meevy・Dimoに自習技を各5つ、計20技追加。レベル・基本消費・効果・条件別選択を説明し、各9/13・9/13・11/16・12/19技を掲載。12月3日に3言語を確認し、中国版仕様と編集部考察の範囲を明記。 第19弾はSparka・Cerulla・Meevy・Dimoの残る自習技20件を追加（4/4/5/7技）。現中国版資料の13/13・13/13・16/16・19/19技を掲載。後半レベルの攻撃・天候・印記・条件付き強化を3言語で説明し、国際版の習得や最適構成とは区別。 第20弾はSparka・Cerulla・Meevy・Dimoに技能石5件と血脈例1件ずつ、計20+4件を3言語で追加。出典精霊・使用回数・指定血脈Lv.15を記載し、元の入手説明と自習技一覧を保持。完全な製作・受取手順や全精霊の自動習得条件ではなく、国際版実装は未確認。 第21弾はSparka・Cerulla・Meevy・Dimoに技能石5件ずつを追加し、累計40件。血脈例4件と自習技一覧を保持。吸血・溜め・全エネルギー消費・条件連撃/中毒・天候属性・回復・迸发を3言語で説明し、出典精霊と回数を記載。国際版実装と完全な製作・受取手順は未確認。 第22弾はSparka・Cerulla・Meevy・Dimoの残り技能石22件を追加し、中国語出典62/62件を掲載。血脈例4件と自習技61件を保持。効果・出典精霊・回数を3言語で記載し、入手・習得資料を段落ごとに検証してPayloadでの継続更新に対応。Meevyの维管束重构は英語表に未掲載のため中国語名と差異を明記。国際版実装と完全な製作・受取手順は未確認。",
         "checks": [
-          "作品、地域、版、出典の同一性を確認します。中国版の資料で国際版の規則は証明できません。",
-          "過去のキャラ記録六件はナビ用で、公式の総数ではありません。名前、外見、分類は未確認です。",
-          "確認リストは編集の方法で、実装済み機能や公式開発計画ではありません。"
+          "12月1日に公式開始・終了告知を確認。10月27日〜11月16日の過去テストで、現在の募集ではありません。",
+          "公式資料で計13記事を更新。日程・資格・機種の3記事は12月1日、ほか10記事は12月2日確認。初期選択・戦闘数値・全規則は個別資料が必要です。",
+          "中国版と国際版は別に管理し、過去の編集提案を公式計画としません。"
         ]
       }
     },
@@ -90,30 +90,30 @@
     },
     "download": {
       "zh": {
-        "title": "国际服下载信息审核",
-        "description": "旧下载页的官网认证、报名步骤、平台矩阵、配置和奖励承诺已撤回。本页不提供已验证的客户端或报名链接，不据此安装、付款或提交个人信息。",
+        "title": "国际服平台与商店：发售日期待定",
+        "description": "12月1日核对官网直链的Steam 4821880、PlayStation与Xbox。Steam仍为Coming soon，PS商店发售日期待定；PC/iOS/Android测试已经结束。",
         "checks": [
-          "分别核对域名运营方、作品身份、地区商店页、发行方及安装包签名，不能仅凭同名判定官方身份。",
-          "测试资格、可下载状态、设备要求、跨平台进度和奖励条款需要各自的版本与来源。",
-          "没有核实链接不等于游戏不存在或没有公告；不要用搜索广告、镜像包或猜测商店 ID 填补缺口。"
+          "请从下方已更新的「平台与商店入口」文章进入商店；愿望单不等于可下载游玩。",
+          "历史测试PC Launcher、Google Play、TestFlight仅适用于获选账号；11月16日已关服。",
+          "Epic直读403、地区可用性与正式版配置未全量核验，不据此保证任何地区都能安装。"
         ]
       },
       "en": {
-        "title": "Global Download Information Review",
-        "description": "Earlier official-site endorsements, signup steps, platform tables, specifications and reward promises are withdrawn. No verified client or signup link is provided here; do not install, pay or submit personal information based on this page.",
+        "title": "Global Platforms and Stores: Release Date TBA",
+        "description": "Official-site-linked Steam App 4821880, PlayStation and Xbox checked December 1. Steam says Coming soon and PlayStation has no determined date. The PC/iOS/Android test has ended.",
         "checks": [
-          "Verify the domain operator, game identity, regional store listing, publisher and package signature separately. A matching name is not proof of official identity.",
-          "Eligibility, download availability, device requirements, cross-progression and rewards each need their own version and source.",
-          "Withholding an unverified link does not establish nonexistence or an absence of announcements. Do not fill the gap with ads, mirror packages or guessed store IDs."
+          "Use the updated platform guide linked below for stores. A wishlist is not a playable download.",
+          "Historical PC Launcher, Google Play and TestFlight access required selected accounts; the test closed November 16.",
+          "Epic returned 403; regional availability and final requirements were not fully checked. Installation is not guaranteed in every region."
         ]
       },
       "ja": {
-        "title": "国際版DL情報の確認",
-        "description": "旧ページの公式サイト認定、応募手順、対応機種表、必要環境、報酬の約束を撤回しました。検証済みのクライアントや応募リンクは掲載せず、このページを根拠に導入、支払い、個人情報送信をしないでください。",
+        "title": "国際版の機種・ストア：配信日未定",
+        "description": "12月1日に公式のSteam App 4821880・PlayStation・Xboxリンクを確認。SteamはComing soon、PlayStationは発売日未定。PC/iOS/Androidテストは終了しています。",
         "checks": [
-          "ドメイン運営者、作品、地域ストア、配信元、パッケージ署名を個別に確認します。同名だけでは公式性を証明できません。",
-          "参加資格、DL可否、端末要件、進行共有、報酬には、それぞれ版と出典が必要です。",
-          "リンクの確認保留は不存在や未発表の証明ではありません。広告、転載パッケージ、推測IDで補わないでください。"
+          "下の機種記事からストアをご確認ください。ウィッシュリストはDL開始を意味しません。",
+          "過去のPC Launcher・Google Play・TestFlightは当選アカウント向けで、11月16日に終了しました。",
+          "Epic直接取得は403。全地域と正式動作環境は未確認で、全地域のインストールを保証しません。"
         ]
       }
     },
@@ -266,36 +266,36 @@
   "lists": {
     "characters": {
       "zh": {
-        "title": "洛克国际服角色历史条目 — 待核实导航",
-        "description": "历史地址索引，不代表已确认的国际服角色阵容。旧名称、画像、属性和稀有度已停止作为角色资料展示，仅保留地址标识与审核说明。",
-        "notice": "件数只是本站历史记录数，不是官方图鉴总数。卡片改为文字占位，不展示未经核实的旧名称、图片或分类。图片来源、角色对应关系及使用权未获核实；详情保留纠错说明，不提供培养建议。"
+        "title": "国际服精灵资料：官网展示与历史条目",
+        "description": "按国际服官网英日展示整理Dimo、Meevy、Sparka、Cerulla、Vargyr、Duckiji六只精灵的名称、属性标签、体型范围与简介，并提供官方形象来源；其他历史记录仍待核实，不作为完整图鉴或技能数值资料。",
+        "notice": "已收录官网展示六只精灵的基础资料与形象来源链接。Dimo、Meevy、Sparka、Cerulla另有明确标注范围的国服社区技能参考；Vargyr、Duckiji的技能、进化、获取与强度仍待独立核对。官网简介不代表正式版的完整规则。"
       },
       "en": {
-        "title": "Roco Global Legacy Character Entries — Review Directory",
-        "description": "A legacy URL directory, not a confirmed international roster. Earlier names, portraits, elements and rarity are withdrawn from character presentation; only URL keys and review notices remain.",
-        "notice": "The count is our historical record count, not an official roster total. Cards use text placeholders without unverified names, images or classifications. Image provenance, character identity and usage rights remain unverified. Details preserve corrections, not investment advice."
+        "title": "Global Jinies: Official Showcases and Legacy Entries",
+        "description": "Official EN/JA names, type labels, size ranges and descriptions for Dimo, Meevy, Sparka, Cerulla, Vargyr and Duckiji, with official image-source links. Other legacy records remain unverified; this is not a full roster or a skills and stats database.",
+        "notice": "Official-site basics and image-source links cover the six showcased Jinies. Dimo, Meevy, Sparka and Cerulla also have separately scoped CN community references. Vargyr and Duckiji skills, evolution, acquisition and rankings await independent checks. Website descriptions do not establish full launch rules."
       },
       "ja": {
-        "title": "ロコ国際版キャラ履歴 — 確認中の索引",
-        "description": "公式の国際版編成ではなく、過去URLの索引です。旧名称・画像・属性・レアリティをキャラ資料として表示せず、URLキーと確認説明のみを残します。",
-        "notice": "件数は本站の過去の記録数で、公式図鑑の総数ではありません。カードは文字の代替表示とし、未確認の旧名称・画像・分類を表示しません。画像の出典・同一性・利用権は未確認です。詳細は訂正説明で、育成推奨ではありません。"
+        "title": "国際版ジニ資料：公式紹介と過去の項目",
+        "description": "国際版公式サイトの英日情報からディーモ・ニャーブ・スパーカ・ポワワ・デモルガ・ダッキージの名称、タイプ表記、体格範囲、紹介文を整理し、公式画像の出典へ案内。他の過去記録は未確認で、全図鑑やスキル・数値の資料ではありません。",
+        "notice": "公式展示6体の基本情報と画像出典リンクを掲載。ディーモ・ニャーブ・スパーカ・ポワワには適用範囲を明記した中国版コミュニティ資料もあります。デモルガ・ダッキージのスキル・進化・入手・評価は個別確認待ちです。公式紹介は正式版の全ルールを確定しません。"
       }
     },
     "guides": {
       "zh": {
         "title": "洛克国际服资料审核目录 — 清单与非官方设想归档",
         "description": "洛克国际服资料目录，分开展示编辑核验清单与非官方产品设想的归档说明；不代表官方事实确认或本站功能承诺。",
-        "notice": "精选仅列编辑核验清单。历史产品与运营建议已另分归档类别，原文留存内部审查记录；归档说明不是玩家攻略、官方计划或本站已实施功能。所有详情暂不提交索引，本站记录数量不代表官方内容规模。"
+        "notice": "累计13篇按官方来源更新：首批3篇核对日12月1日，其余10篇为12月2日。最新补充与《宝可梦 朱／紫》本篇的探索、平台、联机和战斗模式对比。另17篇非官方历史归档保留；详情仍暂不索引。"
       },
       "en": {
         "title": "Roco Global Review Directory — Checklists and Unofficial Archives",
         "description": "A Roco Global directory separating editorial checklists from archival notices for unofficial product proposals; neither official fact verification nor site feature commitments.",
-        "notice": "Featured items are editorial checklists only. Historical product and operations proposals have a separate archive category, with originals retained internally. Archive notices are not player guides, official plans or implemented site features. All details are withheld from search submission; record counts do not measure official content."
+        "notice": "Thirteen guides updated from official sources: the first three checked December 1 and the other ten December 2. Latest: a comparison with the Scarlet/Violet base games across exploration, platforms, multiplayer and combat modes. Seventeen unofficial archives remain; details remain withheld from indexing."
       },
       "ja": {
         "title": "ロコ国際版資料索引 — 確認リストと非公式提案の保存",
         "description": "編集確認リストと非公式製品提案の保存説明を分けた資料索引。公式の事実確認や本站の開発約束ではありません。",
-        "notice": "注目欄は編集確認リストのみです。過去の製品・運営提案を別の保存分類に分け、原文は内部審査記録に残します。保存説明はプレイヤー攻略・公式計画・本站の実装済み機能ではありません。全詳細の検索提出を保留し、記録数は公式内容の規模を示しません。"
+        "notice": "公式資料で計13記事を更新。最初の3記事は12月1日、ほか10記事は12月2日確認。最新はポケモンSV本編との探索・機種・交流・戦闘の比較。非公式提案17件は保存し、詳細の検索索引は保留します。"
       }
     }
   },

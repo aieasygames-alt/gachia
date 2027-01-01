@@ -143,6 +143,7 @@ export interface WeaponImages {
 
 export interface WeaponStatGrowths {
   baseAtk: number[];
+  baseDef?: number[];
   subStat?: { name: string; values: number[] };
 }
 
@@ -166,7 +167,8 @@ export interface Item {
 
 // --- Tier List ---
 
-export type TierRank = 'SS' | 'S' | 'A' | 'B' | 'C' | 'D';
+// Unrated records retain identity without asserting comparative strength.
+export type TierRank = 'SS' | 'S' | 'A' | 'B' | 'C' | 'D' | 'unrated';
 
 export interface TierListEntry {
   characterId: string;

@@ -1,20 +1,56 @@
 import type { TierList } from '@gachia/core';
 
-const tierEntries = [
-  // SS
-  { characterId: 'captain', tier: 'SS' as const, role: 'DPS' },
-  { characterId: 'aileen', tier: 'SS' as const, role: 'Support' },
-  { characterId: 'ringo', tier: 'SS' as const, role: 'Buffer' },
-  // S
-  { characterId: 'seymour', tier: 'S' as const, role: 'Sub-DPS' },
-  { characterId: 'taffy', tier: 'S' as const, role: 'DPS' },
-  { characterId: 'bansy', tier: 'S' as const, role: 'DPS' },
-  // A
-  { characterId: 'lykaia', tier: 'A' as const, role: 'Control' },
-  { characterId: 'dila', tier: 'A' as const, role: 'Follow-up' },
-  { characterId: 'mechanika', tier: 'A' as const, role: 'Sub-DPS' },
-  // B
-  { characterId: 'alan', tier: 'B' as const, role: 'Buffer' },
+const tierEntries: TierList['entries'] = [
+  {
+    "role": "unconfirmed",
+    "tier": "unrated",
+    "characterId": "captain"
+  },
+  {
+    "role": "unconfirmed",
+    "tier": "unrated",
+    "characterId": "aileen"
+  },
+  {
+    "role": "unconfirmed",
+    "tier": "unrated",
+    "characterId": "ringo"
+  },
+  {
+    "role": "unconfirmed",
+    "tier": "unrated",
+    "characterId": "seymour"
+  },
+  {
+    "role": "unconfirmed",
+    "tier": "unrated",
+    "characterId": "taffy"
+  },
+  {
+    "role": "unconfirmed",
+    "tier": "unrated",
+    "characterId": "bansy"
+  },
+  {
+    "role": "unconfirmed",
+    "tier": "unrated",
+    "characterId": "lykaia"
+  },
+  {
+    "role": "unconfirmed",
+    "tier": "unrated",
+    "characterId": "dila"
+  },
+  {
+    "role": "unconfirmed",
+    "tier": "unrated",
+    "characterId": "mechanika"
+  },
+  {
+    "role": "unconfirmed",
+    "tier": "unrated",
+    "characterId": "alan"
+  }
 ];
 
 export const tierLists: TierList[] = [
@@ -23,20 +59,20 @@ export const tierLists: TierList[] = [
     category: 'overall',
     locale: 'zh',
     entries: tierEntries,
-    updatedAt: '2026-05-21',
+    updatedAt: '2026-11-30',
   },
   {
     gameId: 'ananta',
     category: 'overall',
     locale: 'en',
     entries: tierEntries,
-    updatedAt: '2026-05-21',
+    updatedAt: '2026-11-30',
   },
   {
     gameId: 'ananta',
     category: 'overall',
     locale: 'ja',
     entries: tierEntries,
-    updatedAt: '2026-05-21',
+    updatedAt: '2026-11-30',
   },
 ];

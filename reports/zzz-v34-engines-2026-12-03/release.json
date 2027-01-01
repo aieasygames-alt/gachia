@@ -1,0 +1,82 @@
+{
+  "status": "published_and_verified",
+  "batch": "B05",
+  "checkedAt": "2026-12-03T11:49:52.261Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "38b6c48b-07ba-4648-a64a-c8badf616370",
+  "deploymentId": "c33ccd02-87af-4051-8cf5-bfa7338812a2",
+  "trafficPercentage": 100,
+  "previousVersion": "0275d686-296c-4a39-9946-464caaf8aa64",
+  "moduleSHA256": "ac56eda76939605dfb83910369cdbf4dc3747cf31ba8931a536b49fc7987e13c",
+  "configSHA256": "d10eaf863c0ebaa01bd4b45708a0da7b8c6d7733df8e1055332fa4ec0698e19c",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3007,
+    "zzzRecords": 216,
+    "weapons": 48,
+    "cmsRecordIds": [
+      3006,
+      3007
+    ],
+    "newRecords": 2,
+    "existingRecordsEdited": 0,
+    "other3005RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true
+  },
+  "source": {
+    "files": 3640,
+    "changed": 16,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 188,
+    "targeted3SearchIndexes": true,
+    "gameCharacterIndexUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2104,
+    "copied": 1984,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 4,
+      "tests": 36,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 139,
+      "assets": 40,
+      "contentResourceChecks": 193,
+      "cacheChecks": 348
+    },
+    "production": {
+      "pages": 139,
+      "assets": 40,
+      "contentResourceChecks": 193,
+      "cacheChecks": 348
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Official CN notices name Iridescent Starsong 星韵流彩; the community numerical reference uses 星韵流转. Both names and the discrepancy are explicitly visible; clarification remains pending.",
+    "Stats and 1-star passives checked against official-community coauthored CN wiki; EN/JA passive translations and terminology are editorial, not verified official localization.",
+    "No damage comparison, pull ranking, character-specific build, or game-account trial performed.",
+    "No B06 discs or B07 materials/calculator scope executed."
+  ],
+  "nextBatch": "B06: verify 星之碑 and 赤翼夜曲 2pc/4pc complete effects and patrol source, then controlled CMS intake",
+  "gitCommit": false,
+  "gitPush": false
+}

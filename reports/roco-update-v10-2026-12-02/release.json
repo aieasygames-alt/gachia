@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-02T08:56:14.601382+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    2992,
+    2993
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "34a61c6e-c6a1-449a-b4fb-7ea8de6bced9",
+  "baselineVersion": "e8e5675c-46cf-450d-873a-5e30f8a229b9",
+  "moduleSHA256": "9c41a94db1f022ca92b5e2aa3091cd030f6b9fea68fce40fcd238c8a03d88542",
+  "httpChecksPerEnvironment": 241,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 6,
+  "candidateBrowserNavigations": 6,
+  "productionBrowserPages": 6,
+  "productionBrowserNavigations": 6,
+  "otherCMSRecordsUnchanged": 2991,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 91,
+  "otherRocoGuidesUnchanged": 30,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "Two formal Payload current-CN community reference profiles on global pages, with skills, evolution, attributed acquisition and editorial assessment; no global competitive rank assigned",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

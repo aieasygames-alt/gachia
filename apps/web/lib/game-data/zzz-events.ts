@@ -50,8 +50,8 @@ export const ZZZ_EVENTS: ZzzEvent[] = [
   },
   {
     id: 'version-watch', status: 'action', title: ZZZ_CURRENT.title, summary: ZZZ_CURRENT.summary,
-    action: { zh: '查看国服版本与预约', en: 'Open CN version and reservation', ja: '中国版現況と事前登録' },
-    href: '/zzz/guides/v3-3-special-program-prep-guide',
+    action: { zh: '查看3.4活动与免费领取', en: 'Open CN v3.4 rewards and events', ja: '中国版3.4のイベントと無料配布' },
+    href: '/zzz/guides/v3-4-version-guide',
     source: { zh: '国服官网', en: 'CN official homepage', ja: '中国公式サイト' },
     updatedAt: ZZZ_EVENT_UPDATED_AT,
   },

@@ -1,0 +1,82 @@
+{
+  "status": "published_and_verified",
+  "batch": "B11a",
+  "checkedAt": "2026-12-04T03:45:44.146Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "d96e6cb3-1a4d-4bf4-a4eb-838ea7c525ec",
+  "deploymentId": "43e389d0-8cf9-4ad0-8d6b-b6434c9966e1",
+  "trafficPercentage": 100,
+  "previousVersion": "6c8405ab-8535-4d69-a1be-bcbd98ec83ea",
+  "moduleSHA256": "9fec8e5335c057715dd122b83be2fb0332b36c9fc5211284aeae0e0c8c7b0434",
+  "configSHA256": "210668a8c471bf3803c4b663fa309ffca310126df03427cc901e7cb6f1546005",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3015,
+    "zzzRecords": 224,
+    "guides": 37,
+    "cmsRecordIds": [
+      2772
+    ],
+    "newRecords": 0,
+    "existingRecordsEdited": 1,
+    "other3014RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true,
+    "sourceRecordUnchanged": true,
+    "legacyHeldRecordFirstPublished": true
+  },
+  "source": {
+    "files": 3647,
+    "changed": 6,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 191,
+    "allSearchIndexesUnchanged": true,
+    "allOtherGameSearchAndGamesIndexUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2127,
+    "copied": 2002,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 6,
+      "tests": 45,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 175,
+      "assets": 42,
+      "contentResourceChecks": 235,
+      "cacheChecks": 414
+    },
+    "production": {
+      "pages": 175,
+      "assets": 42,
+      "contentResourceChecks": 235,
+      "cacheChecks": 414
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Archive correction withdraws unsupported claims; it does not reconstruct or verify the full v3.0 history.",
+    "Japanese archive body falls back to English and remains noindex; CN and EN indexable.",
+    "B01–B10 retained. B07 disabled material estimates and two legacy role-label test debts remain open."
+  ],
+  "nextBatch": "B11后续: 每批1–2条装备／养成旧指南的未核最优断言与内链复核",
+  "gitCommit": false,
+  "gitPush": false
+}

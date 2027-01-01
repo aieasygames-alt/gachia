@@ -1,0 +1,83 @@
+{
+  "status": "published_and_verified",
+  "batch": "B11b",
+  "checkedAt": "2026-12-04T04:46:30.559Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "0214f165-9546-4257-8177-583149652fa3",
+  "deploymentId": "e6ce753e-ced2-44a0-80e5-6b75cc4890eb",
+  "trafficPercentage": 100,
+  "previousVersion": "d96e6cb3-1a4d-4bf4-a4eb-838ea7c525ec",
+  "moduleSHA256": "dce7e6bc505787ee97c53519f2f885b3bbb6accbd940b20cce3394c5a898e963",
+  "configSHA256": "2f11dc9a391f1f87d82fea243ffbef6d6815d903ac8909a7554fbd68e1d1d91c",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3015,
+    "zzzRecords": 224,
+    "guides": 37,
+    "cmsRecordIds": [
+      2763,
+      2764
+    ],
+    "newRecords": 0,
+    "existingRecordsEdited": 2,
+    "other3013RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true,
+    "sourceRecordUnchanged": true,
+    "legacyHeldRecordsFirstPublished": true
+  },
+  "source": {
+    "files": 3647,
+    "changed": 6,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 191,
+    "allSearchIndexesUnchanged": true,
+    "allOtherGameSearchAndGamesIndexUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2129,
+    "copied": 2005,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 6,
+      "tests": 45,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 181,
+      "assets": 42,
+      "contentResourceChecks": 241,
+      "cacheChecks": 426
+    },
+    "production": {
+      "pages": 181,
+      "assets": 42,
+      "contentResourceChecks": 241,
+      "cacheChecks": 426
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Two equipment guides are selection checklists; no full equipment database audit, released-client damage/build comparison or drop efficiency is established.",
+    "B05/B06 community values and unresolved source naming/translation limits retained; fresh official lists support current routes and acquisition.",
+    "Japanese bodies fall back to English and remain noindex. B11 advanced/progression guides and B07 calculator/role-label debts remain open."
+  ],
+  "nextBatch": "B11后续: drive-disc-advanced-guide与agent-progression-guide，每批1–2条复核未核词条／养成最优断言",
+  "gitCommit": false,
+  "gitPush": false
+}

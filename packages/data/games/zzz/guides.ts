@@ -44,7 +44,7 @@ export function getZzzGuideTitle(guide: ZzzGuide, locale: SupportedLocale): stri
 }
 
 export function getZzzGuideContent(guide: ZzzGuide, locale: SupportedLocale): string {
-  return localeStr(guide.content, guide.contentEn, locale, guide.contentJa);
+  return localeStr(guide.content, guide.contentEn, locale, guide.contentJa?.trim() ? guide.contentJa : undefined);
 }
 
 export function getZzzGuideSummary(guide: ZzzGuide, locale: SupportedLocale): string {

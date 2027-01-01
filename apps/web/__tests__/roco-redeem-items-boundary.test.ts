@@ -24,6 +24,7 @@ function loadPage(route: 'items' | 'redeem-codes') {
     '@/lib/redeem-codes': {},
     '@/components/wiki/roco-public-review-page': { RocoPublicReviewPage: 'review-page' },
     '@/lib/roco-public-review': { rocoPublicReviewMetadata },
+    '@/components/wiki/ananta-material-review': {},
     '@/lib/jsonld-script': {}, '@/lib/game-data/items': {}, '@/lib/i18n/navigation': { Link: 'a' },
     '@/lib/seo-metadata': seo,
     '@gachia/data/cms/starrail-materials': {},
@@ -82,3 +83,9 @@ it('removes dormant reward endorsements and prevents a version CTA pointing to t
   expect(links.find(row => row.type === 'codes')).toMatchObject({ href: '/roco/redeem-codes', label: { en: 'Code claims withdrawal' } });
   expect(getVersionSnapshot('roco-cn')!.links.some(row => row.href === '/roco-cn/redeem-codes')).toBe(true);
 });
+
+// Unit calls have no Next request; production request handling stays real.
+vi.mock('next/server', async importOriginal => ({
+  ...await importOriginal<typeof import('next/server')>(),
+  connection: async () => {},
+}));

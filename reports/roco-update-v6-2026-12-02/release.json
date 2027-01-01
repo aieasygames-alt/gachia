@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "CMSPublished": true,
+  "websitePublished": true,
+  "completedAt": "2026-12-02T05:50:42.297666+00:00",
+  "game": "roco",
+  "cmsGameID": 10,
+  "recordIDs": [
+    2985
+  ],
+  "locales": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "versionId": "2982c115-716c-4809-bfa5-4627c2f0743e",
+  "baselineVersion": "6ef68d2e-68e4-4090-ae24-dd5f173f6e96",
+  "moduleSHA256": "1dda7a7c2f982fb3444dab0cf6b34792ac19e791a5fa737c3a6f8b827973e11f",
+  "httpChecksPerEnvironment": 182,
+  "rawAssetsPerEnvironment": 91,
+  "candidateBrowserPages": 4,
+  "candidateBrowserNavigations": 3,
+  "productionBrowserPages": 3,
+  "productionBrowserNavigations": 3,
+  "otherCMSRecordsUnchanged": 2984,
+  "gamesUnchanged": 17,
+  "rawFilesUnchanged": 91,
+  "otherRocoGuidesUnchanged": 30,
+  "otherServicesUnchanged": 7,
+  "productionRollbackPerformed": false,
+  "scope": "One new formal Payload test-archive record and bounded snapshot consumer; existing CN calendar, raw guides and indexing preserved",
+  "productionRawOwners": {
+    "gachia": 71,
+    "gachia-game-genshin": 8,
+    "gachia-game-nte": 12
+  }
+}

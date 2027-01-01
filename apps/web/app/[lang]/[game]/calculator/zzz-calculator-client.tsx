@@ -1,5 +1,7 @@
 'use client';
 
+import { getZzzElementLabel, getZzzSpecialtyKey, getZzzSpecialtyLabel } from '@gachia/data/games/zzz/display';
+
 import { useEffect, useMemo, useState } from 'react';
 import type { SupportedLocale } from '@gachia/core';
 import { CharacterAvatar } from '@/components/wiki/character-avatar';
@@ -49,8 +51,10 @@ export function ZzzCalculator({ locale }: { locale: SupportedLocale }) {
   }, []);
 
   const selected = zzzCharacters.find((character) => character.id === selectedId) ?? zzzCharacters[0];
+  const materialsPending = selected?.id === 'robin' || selected?.id === 'sunbringer';
   const weapon = zzzWeapons.find((item) => item.id === weaponId);
   const mats = useMemo(() => {
+    if (materialsPending) return [];
     const attribute = selected?.attribute.toLowerCase() ?? 'physical';
     const levelScale = LEVEL_COST.find((entry) => entry.level === targetLevel)?.scale ?? 1;
     const skillScale = SKILL_COST.find((entry) => entry.level === targetSkill)?.scale ?? 1;
@@ -73,7 +77,7 @@ export function ZzzCalculator({ locale }: { locale: SupportedLocale }) {
       const have = owned[entry.id] ?? 0;
       return { ...entry, item, have, missing: Math.max(0, entry.qty - have) };
     });
-  }, [owned, selected?.attribute, targetCore, targetLevel, targetSkill, weapon, weaponLevel]);
+  }, [materialsPending, owned, selected?.attribute, targetCore, targetLevel, targetSkill, weapon, weaponLevel]);
 
   const totalMissing = mats.reduce((sum, entry) => sum + entry.missing, 0);
   const updateOwned = (id: string, value: number) => {
@@ -104,9 +108,9 @@ export function ZzzCalculator({ locale }: { locale: SupportedLocale }) {
           {rosterCharacters.length > 0 && <div className="mb-5 border-b border-game-border pb-4"><div className="mb-2 flex items-center justify-between gap-3"><div><p className="text-sm font-medium text-game-text">{t(locale, '从我的角色池加入养成队列', 'Add from my roster', '手持ちから育成キューへ')}</p><p className="mt-1 text-xs text-game-text-muted">{t(locale, '角色池来自配队器，本机保存。点击角色即可切换计算目标，再用加号加入队列。', 'Roster comes from Team Builder and is saved on this device. Select an agent to calculate it, then add it to the queue.', '手持ちは編成ツールから読み込みます。エージェントを選択して計算し、プラスでキューに追加します。')}</p></div><span className="text-xs text-game-primary">{queue.length}</span></div><div className="flex flex-wrap gap-2">{rosterCharacters.map((character) => <div key={character.id} className="flex border border-game-border bg-game-surface-alt"><button type="button" onClick={() => setSelectedId(character.id)} className={`px-2 py-1.5 text-xs ${selectedId === character.id ? 'bg-game-primary/15 text-game-text' : 'text-game-text-muted'}`}>{getZzzCharacterName(character, locale)}</button><button type="button" aria-label={`Toggle ${getZzzCharacterName(character, locale)} progression queue`} onClick={() => toggleQueued(character.id)} className={`border-l border-game-border px-2 text-sm ${queue.includes(character.id) ? 'text-emerald-400' : 'text-game-primary'}`}>{queue.includes(character.id) ? '✓' : '+'}</button></div>)}</div></div>}
           <label className="mb-2 block text-sm font-medium text-game-text">{t(locale, '代理人', 'Agent', 'エージェント')}</label>
           <select value={selectedId} onChange={(event) => setSelectedId(event.target.value)} className="mb-5 w-full border border-game-border bg-game-surface-alt px-3 py-2 text-sm text-game-text outline-none focus:border-game-primary">
-            {zzzCharacters.map((character) => <option key={character.id} value={character.id}>{getZzzCharacterName(character, locale)} · {character.specialtyEn}</option>)}
+            {zzzCharacters.map((character) => <option key={character.id} value={character.id}>{getZzzCharacterName(character, locale)} · {getZzzSpecialtyLabel(character.specialtyEn, locale)}</option>)}
           </select>
-          {selected && <div className="mb-5 flex items-center gap-3 border-l-2 border-game-primary bg-game-surface-alt p-3"><CharacterAvatar src={getZzzCharacterImage(selected)} alt={getZzzCharacterName(selected, locale)} element={selected.attribute} className="h-12 w-12 object-cover" /><div><p className="font-semibold text-game-text">{getZzzCharacterName(selected, locale)}</p><p className="text-xs text-game-text-muted">{selected.specialtyEn} · {selected.attribute}</p></div></div>}
+          {selected && <div className="mb-5 flex items-center gap-3 border-l-2 border-game-primary bg-game-surface-alt p-3"><CharacterAvatar src={getZzzCharacterImage(selected)} alt={getZzzCharacterName(selected, locale)} element={selected.attribute} className="h-12 w-12 object-cover" /><div><p className="font-semibold text-game-text">{getZzzCharacterName(selected, locale)}</p><p className="text-xs text-game-text-muted">{getZzzSpecialtyLabel(selected.specialtyEn, locale)} · {getZzzElementLabel(selected.attribute, locale)}</p></div></div>}
           <div className="grid gap-4 sm:grid-cols-2">
             <TargetSelect label={t(locale, '代理人等级', 'Agent level', 'エージェントLv.')} value={targetLevel} onChange={setTargetLevel} options={[20, 30, 40, 50, 60]} />
             <TargetSelect label={t(locale, '关键技能等级', 'Key skill level', '主要スキルLv.')} value={targetSkill} onChange={setTargetSkill} options={[3, 5, 7, 9, 11]} />
@@ -114,12 +118,12 @@ export function ZzzCalculator({ locale }: { locale: SupportedLocale }) {
             <TargetSelect label={t(locale, '音擎等级', 'W-Engine level', 'WエンジンLv.')} value={weaponLevel} onChange={setWeaponLevel} options={[20, 30, 40, 50, 60]} />
           </div>
           <label className="mt-4 mb-2 block text-sm font-medium text-game-text">{t(locale, '要一并培养的音擎', 'W-Engine to include', '一緒に育成するWエンジン')}</label>
-          <select value={weaponId} onChange={(event) => setWeaponId(event.target.value)} className="w-full border border-game-border bg-game-surface-alt px-3 py-2 text-sm text-game-text outline-none focus:border-game-primary"><option value="none">{t(locale, '暂不计算音擎', 'Do not include a W-Engine', 'Wエンジンを含めない')}</option>{zzzWeapons.filter((item) => !selected || item.specialtyEn === selected.specialtyEn).map((item) => <option key={item.id} value={item.id}>{getZzzWeaponName(item, locale)}</option>)}</select>
+          <select value={weaponId} onChange={(event) => setWeaponId(event.target.value)} className="w-full border border-game-border bg-game-surface-alt px-3 py-2 text-sm text-game-text outline-none focus:border-game-primary"><option value="none">{t(locale, '暂不计算音擎', 'Do not include a W-Engine', 'Wエンジンを含めない')}</option>{zzzWeapons.filter((item) => !selected || getZzzSpecialtyKey(item.specialtyEn) === getZzzSpecialtyKey(selected.specialtyEn)).map((item) => <option key={item.id} value={item.id}>{getZzzWeaponName(item, locale)}</option>)}</select>
         </section>
 
         <aside className="border border-game-primary/40 bg-game-surface p-5">
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-game-primary">{t(locale, '本次缺口', 'Current gaps', '今回の不足')}</p>
-          <p className="mt-2 text-4xl font-bold text-game-text">{totalMissing}</p>
+          <p className="mt-2 text-4xl font-bold text-game-text">{materialsPending ? t(locale, '待核验', 'Not reviewed', '未確認') : totalMissing}</p>
           <p className="mt-1 text-sm text-game-text-muted">{t(locale, '件待补材料单位', 'material units to collect', '集める素材単位')}</p>
           <div className="mt-5 space-y-3 border-t border-game-border pt-4 text-sm">
             <p className="font-semibold text-game-text">{t(locale, '建议顺序', 'Suggested order', '推奨順')}</p>
@@ -132,7 +136,7 @@ export function ZzzCalculator({ locale }: { locale: SupportedLocale }) {
 
       <section className="border border-game-border bg-game-surface">
         <div className="border-b border-game-border px-4 py-3"><h2 className="font-semibold text-game-text">{t(locale, '材料清单与库存', 'Materials and inventory', '素材一覧と在庫')}</h2></div>
-        <div className="divide-y divide-game-border">{mats.map((entry) => <div key={`${entry.group}-${entry.id}`} className="grid grid-cols-[minmax(0,1fr)_4rem_5rem_5rem] items-center gap-3 px-4 py-3 text-sm"><div><p className="font-medium text-game-text">{entry.item ? getZzzMaterialName(entry.item, locale) : entry.id}</p><p className="text-xs text-game-text-muted">{entry.item?.source ?? t(locale, '按游戏内来源确认', 'Check in-game source', 'ゲーム内の入手先を確認')}</p></div><span className="text-right text-game-text-muted">{entry.qty}</span><input aria-label={`${entry.id} owned`} type="number" min="0" value={entry.have} onChange={(event) => updateOwned(entry.id, Number(event.target.value))} className="w-full border border-game-border bg-game-surface-alt px-2 py-1 text-right text-game-text outline-none focus:border-game-primary" /><span className={`text-right font-semibold ${entry.missing ? 'text-amber-300' : 'text-emerald-400'}`}>{entry.missing ? `-${entry.missing}` : t(locale, '足够', 'Ready', '十分')}</span></div>)}</div>
+        <div className="divide-y divide-game-border">{materialsPending && <p className="p-4 text-sm text-game-text-muted">{t(locale, '该代理人的材料与数量尚未核验，暂不生成消耗估算。', 'Materials and quantities for this agent are not reviewed; no cost estimate is generated.', 'このエージェントの素材と必要数は未確認のため、消費量を計算しません。')}</p>}{mats.map((entry) => <div key={`${entry.group}-${entry.id}`} className="grid grid-cols-[minmax(0,1fr)_4rem_5rem_5rem] items-center gap-3 px-4 py-3 text-sm"><div><p className="font-medium text-game-text">{entry.item ? getZzzMaterialName(entry.item, locale) : entry.id}</p><p className="text-xs text-game-text-muted">{entry.item?.source ?? t(locale, '按游戏内来源确认', 'Check in-game source', 'ゲーム内の入手先を確認')}</p></div><span className="text-right text-game-text-muted">{entry.qty}</span><input aria-label={`${entry.id} owned`} type="number" min="0" value={entry.have} onChange={(event) => updateOwned(entry.id, Number(event.target.value))} className="w-full border border-game-border bg-game-surface-alt px-2 py-1 text-right text-game-text outline-none focus:border-game-primary" /><span className={`text-right font-semibold ${entry.missing ? 'text-amber-300' : 'text-emerald-400'}`}>{entry.missing ? `-${entry.missing}` : t(locale, '足够', 'Ready', '十分')}</span></div>)}</div>
       </section>
     </div>
   );

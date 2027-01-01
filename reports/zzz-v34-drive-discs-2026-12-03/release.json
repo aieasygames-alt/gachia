@@ -1,0 +1,81 @@
+{
+  "status": "published_and_verified",
+  "batch": "B06",
+  "checkedAt": "2026-12-03T13:00:57.686Z",
+  "canonicalBuildDirectory": "/Volumes/Work/Projects/gachia-discovery-homepage-20261130",
+  "versionId": "71344b3e-cf00-4728-af89-8400d322dddd",
+  "deploymentId": "1d889dc5-170b-4303-b332-5e446e0c6189",
+  "trafficPercentage": 100,
+  "previousVersion": "38b6c48b-07ba-4648-a64a-c8badf616370",
+  "moduleSHA256": "4276c75bf263a53839103e12369308b02818a362bf51d9b61e99b0667659e5ba",
+  "configSHA256": "5d632516a5949f9399b97500441c5abeb4a8a8ef26decfd0b7238a35da31b987",
+  "cms": {
+    "status": "passed",
+    "totalRecords": 3009,
+    "zzzRecords": 218,
+    "driveDiscs": 26,
+    "cmsRecordIds": [
+      3008,
+      3009
+    ],
+    "newRecords": 2,
+    "existingRecordsEdited": 0,
+    "other3007RecordsUnchanged": true,
+    "bothDraftAndFormalViewsVerified": true,
+    "games": 17,
+    "allGamesUnchanged": true
+  },
+  "source": {
+    "files": 3643,
+    "changed": 13,
+    "baselineDataJsonFiles": 193,
+    "unchangedJsonFiles": 191,
+    "allSearchAndGameIndexesUnchanged": true,
+    "targetedOriginalMirror": true,
+    "originalOtherGameMetadataPreserved": true
+  },
+  "staticRetention": {
+    "retained": 2111,
+    "copied": 1989,
+    "allCollisionsIdentical": true
+  },
+  "validation": {
+    "finalCandidate": {
+      "testFiles": 5,
+      "tests": 42,
+      "typecheck": "passed",
+      "build": "passed"
+    },
+    "preview": {
+      "pages": 145,
+      "assets": 40,
+      "contentResourceChecks": 201,
+      "cacheChecks": 360
+    },
+    "production": {
+      "pages": 145,
+      "assets": 40,
+      "contentResourceChecks": 201,
+      "cacheChecks": 360
+    },
+    "rocoProfilesUnchanged": 12,
+    "starrailDynamicPublicationUnchanged": true,
+    "browser": "passed"
+  },
+  "infrastructure": {
+    "changedServices": [
+      "gachia"
+    ],
+    "otherSevenDeploymentsUnchanged": true,
+    "allEightServiceRoutesBindingsSettingsUnchanged": true
+  },
+  "limitations": [
+    "Names and acquisition verified by official CN/EN/JA update notices; set values reference the community wiki, not official numeric certification.",
+    "Bloodwing community entry has connector 成 typo; or cross-checked against independent Gachabase v3.4 release (not beta); explicitly documented on all languages.",
+    "EN/JA effect translations and Sharpened terminology are editorial; no character builds, damage or farming efficiency tested. New discs show no set score or upgrade verdict.",
+    "B07 materials and calculator remain pending."
+  ],
+  "nextBatch": "B07: 劫日凶刃 and 高维数据：劣梦残纱 sources, unlocks and verified material needs; guide and calculator only after complete evidence",
+  "gitCommit": false,
+  "gitPush": false
+}

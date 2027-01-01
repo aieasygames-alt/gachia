@@ -27,8 +27,8 @@ export async function generateMetadata({
   if (game !== 'nte' && game !== 'zzz') return { robots: { index: false, follow: false } };
   const locale = lang as SupportedLocale;
   if (game === 'zzz') {
-    const title = locale === 'zh' ? '绝区零菲林规划器｜保底、资源缺口与抽取建议' : locale === 'ja' ? 'ZZZ ポリクローム計画｜天井・資源不足・ガチャ判断' : 'ZZZ Pull Planner — Pity, Resource Gaps and Pull Advice';
-    const description = ensureMetaLength(locale === 'zh' ? '绝区零菲林规划器：输入菲林、加密母带、保底状态和音擎目标，估算最坏情况抽数、资源缺口与抽取优先级。' : locale === 'ja' ? 'ZZZのポリクローム計画。所持数、暗号化マスターテープ、天井、Wエンジン目標から最悪ケースと不足を確認。' : 'ZZZ pull planner: enter Polychromes, Encrypted Master Tapes, pity, guarantee, and W-Engine goals to estimate worst-case pulls and resource gaps.', locale);
+    const title = locale === 'zh' ? '绝区零菲林规划器｜手选目标与资源估算' : locale === 'ja' ? 'ZZZ ポリクローム計画｜手動目標と資源見積もり' : 'ZZZ Pull Planner — Manual Targets and Resource Estimates';
+    const description = ensureMetaLength(locale === 'zh' ? '绝区零菲林规划器：输入菲林、加密母带、保底状态和音擎目标，按模型估算抽数与资源缺口。手选目标保留，旧配队缺位不再自动成为候选。' : locale === 'ja' ? 'ZZZのポリクローム計画。所持数、暗号化マスターテープ、天井、Wエンジン目標から最悪ケースと不足を確認。' : 'ZZZ pull planner: enter Polychromes, Encrypted Master Tapes, pity, guarantee, and W-Engine goals to estimate worst-case pulls and resource gaps.', locale);
     return { title, description, alternates: buildLocalizedAlternates(locale, (entry) => `/${entry}/zzz/gacha`, LOCALES) };
   }
   const gameName = GAMES.nte.name[locale];
