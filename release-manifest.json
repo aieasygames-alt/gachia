@@ -96,7 +96,8 @@
     },
     "home-feed": {
       "settingsRevision": 1,
-      "wuwaProjectionRevision": 1,
+      "zzzProjectionRevision": 1,
+      "wuwaProjectionRevision": 2,
       "publicEndpoint": "https://gachia.com/api/cms/home-feed?locale=zh",
       "sourceCms": "services/content-cms (PostgreSQL 3100, homepage-settings global)"
     }
