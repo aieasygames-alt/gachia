@@ -81,11 +81,25 @@
   },
   "d1Publications": {
     "starrail": {
-      "revision": "1798810139302",
+      "revision": "1798816698203",
       "locale": "zh",
-      "recordCount": 79,
+      "recordCount": 81,
       "publicEndpoint": "https://gachia.com/api/cms/starrail?locale=zh",
       "sourceCms": "services/content-cms (PostgreSQL 3100, starrail-updates collection)"
+    },
+    "zzz": {
+      "revision": 1798816693860,
+      "locales": ["zh", "en", "ja"],
+      "recordCount": 4,
+      "publicEndpoint": "https://gachia.com/api/cms/live/zzz?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "wuwa": {
+      "revision": 1798816696079,
+      "locales": ["zh"],
+      "recordCount": 2,
+      "publicEndpoint": "https://gachia.com/api/cms/live/wuwa?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
     },
     "petit-planet": {
       "revision": 10,
@@ -111,7 +125,7 @@
       "installedRelease": "20270101-stage2-live-a6b14bb3",
       "games": 17,
       "totalRecords": 3019,
-      "starrailUpdates": 79,
+      "starrailUpdates": 81,
       "asOfDate": "2027-01-01"
     },
     "starrailLegacy": {
