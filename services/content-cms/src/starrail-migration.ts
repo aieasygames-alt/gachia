@@ -1,10 +1,14 @@
 import { createHash } from 'node:crypto'
+import { homedir } from 'node:os'
+import { join } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { parseStarRailPublication } from './vendor/starrail-cms/starrail-publication'
 import { STARRAIL_PUBLICATION_BYTES } from './vendor/starrail-cms/starrail-limits'
 import { parseStarRailUpdate, type StarRailUpdate } from './vendor/starrail-cms/starrail-updates'
 
-export const DEFAULT_LEGACY_STARRAIL_SQLITE = '/Users/robert/Documents/gachia/tools/payload-cms/.data/payload.db'
+export const DEFAULT_LEGACY_STARRAIL_SQLITE =
+  process.env.STARRAIL_LEGACY_SQLITE_PATH ||
+  join(homedir(), 'Library/Application Support/GachiaCMS/backups/legacy-4320-starrail-20270101/payload.db')
 
 export function starrailContentKey(doc: Pick<StarRailUpdate, 'gameId' | 'locale' | 'slug'>): string {
   return `${doc.gameId}:${doc.locale}:${doc.slug}`
