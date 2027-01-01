@@ -60,7 +60,7 @@ test('runtime inventory CLI reports all apps and rejects unknown flags', () => {
 });
 
 test('main CI verifies exact runtime before building or restoring an artifact', () => {
-  const require = createRequire(resolve(root, 'apps/admin/package.json'));
+  const require = createRequire(resolve(root, 'package.json'));
   const { jobs } = require('yaml').parse(readFileSync(resolve(root, '.github/workflows/deploy.yml'), 'utf8'));
   for (const name of ['build', 'deploy-staging', 'deploy']) {
     const steps = jobs[name].steps;

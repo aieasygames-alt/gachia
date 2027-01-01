@@ -4,11 +4,12 @@ import { resolve, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 import { createHash } from 'node:crypto';
+import { tmpdir } from 'node:os';
 
 const root = fileURLToPath(new URL('../../../', import.meta.url));
 const attempt = process.env.HI3_PAIR_ATTEMPT ?? '01';
 if (!/^\d{2}$/.test(attempt)) throw Error('Two-digit experiment identifier required');
-const destination = join(root, '.gachia-workbench/build-attempts/hi3-reading-router-pair-' + attempt);
+const destination = join(tmpdir(), 'gachia-hi3-reading-router-pair-' + attempt);
 const reportPath = join(root, 'reports/workbench/hi3-reading-router-pair-' + attempt + '.json');
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 if (existsSync(destination) || existsSync(reportPath)) throw Error('Fresh paired artifact destination required');

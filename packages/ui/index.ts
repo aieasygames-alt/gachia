@@ -1,3 +1,4 @@
+import { headerFeaturedGameIds } from './header-navigation';
 import { GAMES, GAME_IDS } from '@gachia/core';
 import type { GameId, SupportedLocale } from '@gachia/core';
 
@@ -7,7 +8,7 @@ export type HeaderRoute = {
 };
 
 export const headerGameIds = GAME_IDS;
-export const headerFeaturedGameIds = ['lvmeng', 'genshin', 'wuwa', 'zzz', 'roco'] as const;
+export { headerFeaturedGameIds } from './header-navigation';
 export const headerMoreGameIds = GAME_IDS.filter((id) => !headerFeaturedGameIds.includes(id as typeof headerFeaturedGameIds[number]));
 
 export const headerLanguageLabels: Record<SupportedLocale, string> = {

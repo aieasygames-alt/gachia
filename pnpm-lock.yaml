@@ -47,18 +47,6 @@ importers:
       typescript:
         specifier: ^5.8.0
         version: 5.9.3
-
-  apps/admin:
-    dependencies:
-      '@gachia/core':
-        specifier: workspace:*
-        version: link:../../packages/core
-      tsx:
-        specifier: ^4.23.0
-        version: 4.23.0
-      typescript:
-        specifier: ^5.9.3
-        version: 5.9.3
       yaml:
         specifier: 2.9.0
         version: 2.9.0
@@ -232,20 +220,35 @@ importers:
         specifier: 4.148.0
         version: 4.148.0(@cloudflare/workers-types@5.20261006.1)(@types/node@25.6.0)
 
-  apps/router:
+  apps/game-petit-planet:
     devDependencies:
       '@cloudflare/workers-types':
         specifier: 5.20261006.1
         version: 5.20261006.1
+      '@types/node':
+        specifier: 25.6.0
+        version: 25.6.0
+      typescript:
+        specifier: ^5.8.0
+        version: 5.9.3
+      wrangler:
+        specifier: 4.148.0
+        version: 4.148.0(@cloudflare/workers-types@5.20261006.1)(@types/node@25.6.0)
+
+  apps/router:
+    devDependencies:
+      '@cloudflare/workers-types':
+        specifier: ^4.20260702.1
+        version: 4.20260702.1
       typescript:
         specifier: ^5.8.0
         version: 5.9.3
       vitest:
-        specifier: 4.1.12
+        specifier: ^4.1.10
         version: 4.1.12(@types/node@25.6.0)(vite@8.1.6(@types/node@25.6.0)(esbuild@0.28.1)(jiti@2.7.0)(terser@5.36.0)(tsx@4.23.0)(yaml@2.9.1))
       wrangler:
         specifier: ^4.110.0
-        version: 4.148.0(@cloudflare/workers-types@5.20261006.1)(@types/node@25.6.0)
+        version: 4.148.0(@cloudflare/workers-types@4.20260702.1)(@types/node@25.6.0)
 
   apps/web:
     dependencies:
@@ -808,6 +811,9 @@ packages:
     engines: {node: '>=16'}
     cpu: [x64]
     os: [win32]
+
+  '@cloudflare/workers-types@4.20260702.1':
+    resolution: {integrity: sha512-mOhf5TUEB1m2vPrxtqoIGfz0fUC9xyxRDx5gWHy5s+OCo6dcV+g7wI1R7gYCMFohhqF/2y2xeKVwMwCJjfn/WA==}
 
   '@cloudflare/workers-types@5.20261006.1':
     resolution: {integrity: sha512-5OclwQK1d8f5LCPvOlyldC3ryKLUa4nLXegcgPZeUxAPudczQ9xujJDdpS2Tenp7JqbBLW3OgGciHJmuc7QShg==}
@@ -5770,6 +5776,8 @@ snapshots:
   '@cloudflare/workerd-windows-64@1.20261006.1':
     optional: true
 
+  '@cloudflare/workers-types@4.20260702.1': {}
+
   '@cloudflare/workers-types@5.20261006.1': {}
 
   '@cspotcode/source-map-support@0.8.1':
@@ -9832,6 +9840,24 @@ snapshots:
       '@cloudflare/workerd-linux-64': 1.20261006.1
       '@cloudflare/workerd-linux-arm64': 1.20261006.1
       '@cloudflare/workerd-windows-64': 1.20261006.1
+
+  wrangler@4.148.0(@cloudflare/workers-types@4.20260702.1)(@types/node@25.6.0):
+    dependencies:
+      '@cloudflare/kv-asset-handler': 0.5.0
+      '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261006.1)
+      blake3-wasm: 2.1.5
+      esbuild: 0.28.1
+      miniflare: 5.20261006.0-alpha(@types/node@25.6.0)
+      path-to-regexp: 6.3.0
+      unenv: 2.0.0-rc.24
+      workerd: 1.20261006.1
+    optionalDependencies:
+      '@cloudflare/workers-types': 4.20260702.1
+      fsevents: 2.3.3
+    transitivePeerDependencies:
+      - '@types/node'
+      - bufferutil
+      - utf-8-validate
 
   wrangler@4.148.0(@cloudflare/workers-types@5.20261006.1)(@types/node@25.6.0):
     dependencies:

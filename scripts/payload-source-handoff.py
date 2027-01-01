@@ -15,7 +15,7 @@ import zipfile
 ROOTS = ('apps', 'packages', 'scripts', 'services/content-cms', 'patches', 'docs', 'plans',
          '.github', 'content', 'public', 'tests')
 SKIP = {'.git', 'node_modules', '.local', '.next', '.open-next', '.wrangler', '.turbo',
-        '__pycache__', '.release-records', '.gachia-workbench', 'coverage', 'test-results', 'playwright-report'}
+        '__pycache__', '.release-records', 'coverage', 'test-results', 'playwright-report'}
 PRIVATE = {'settings.json', 'initial-admin.txt', 'worker.multipart', '.DS_Store'}
 SUFFIXES = ('.db', '.sqlite', '.sqlite3', '.dump', '.pem', '.key', '.gcm', '.p12', '.zip',
             '.tar', '.gz', '.log', '.tsbuildinfo', '.backup', '.bak', '.pyc')

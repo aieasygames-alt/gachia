@@ -41,7 +41,8 @@
   "devDependencies": {
     "@playwright/test": "^1.63.0",
     "turbo": "^2.5.0",
-    "typescript": "^5.8.0"
+    "typescript": "^5.8.0",
+    "yaml": "2.9.0"
   },
   "packageManager": "pnpm@10.10.0",
   "pnpm": {
