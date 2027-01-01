@@ -1,0 +1,109 @@
+[
+  {
+    "id": 2783,
+    "kind": "guides",
+    "structuredValue": {
+      "id": "v3-1-anniversary-xbox-guide",
+      "faq": [
+        {
+          "answer": "No. The legacy timeline and associations were not established in this review and are withdrawn as claim instructions. Use current notices for eligibility and deadlines.",
+          "answerZh": "不能。本批未确认旧时间表及其关联，已撤下作为领取指令的旧说法；请按当前公告核资格与截止。",
+          "question": "Does this archive confirm the v3.1 date and anniversary rewards?",
+          "questionZh": "这篇归档能确认3.1日期和周年奖励吗？"
+        },
+        {
+          "answer": "No. It lists Europe, America, Asia and TW/HK/MO and requires the original server after linking. Xbox and Microsoft services need their own review.",
+          "answerZh": "不能。FAQ列出Europe、America、Asia、TW/HK/MO，绑定后还须选择原服务器；Xbox与微软平台规则应另外核对。",
+          "question": "Does the Steam FAQ promise CN progress transfer or all-platform cross-save?",
+          "questionZh": "Steam FAQ能保证国服迁移和所有平台互通吗？"
+        },
+        {
+          "answer": "Confirm the account and server, then check current event/mail eligibility, claim status and deadlines. Record actual receipts before planning materials or pulls.",
+          "answerZh": "先确认账号与服务器，再核当前活动和邮件的资格、领取状态及截止；按实际到账记录资源，再规划养成与抽卡。",
+          "question": "What should a returner check now?",
+          "questionZh": "现在回归先检查什么？"
+        }
+      ],
+      "tags": [
+        "旧3.1归档",
+        "周年稿更正",
+        "Steam账号",
+        "服务器",
+        "Xbox待核",
+        "Legacy archive",
+        "Account checks",
+        "Current routes",
+        "Rewards"
+      ],
+      "title": "绝区零旧3.1与周年FAQ归档：平台账号与当前入口",
+      "content": "## 旧3.1与周年稿已归档\n\n2026年12月4日复核。本网址保留为旧稿更正与平台账号检查入口。旧稿把3.1「The Long Goodbye」、2026年7月29日、二周年、Remielle／Sigrid和平台上线串成一份领取路线；本批未取得足以逐项确认这些关联的当时官方原文，已撤下相关时间表、角色推荐和周年领奖指令。归档不代表旧说法已被认证，也不代表官方从未发布相关内容。\n\n现在查询版本和福利，请从[3.4总览](/zh/zzz/guides/v3-4-version-guide)、[Steam与回归指南](/zh/zzz/guides/steam-3-0-start-guide)进入。旧搜索词或保留网址都不能证明某项奖励仍可领取；不要按旧文转去3.1卡池或把角色名称当作当前UP名单。\n\n## Steam账号：官方FAQ明确了哪些条件\n\n本批重新读取[官方Steam上线FAQ 164753](https://zenless.hoyoverse.com/en-us/news/164753)。文章日期为2026年6月16日，记录的是6月17日3.0更新后的Steam上线安排。以下账号说明有明确来源；这份上线公告不能自动证明后来版本的容量、预下载和客户端功能仍完全相同。\n\n| 情况 | 官方FAQ说明 | 需要核对的边界 |\n| --- | --- | --- |\n| 已有HoYoverse账号，首次从Steam启动 | 选择「Login with existing HoYoverse ID」，按游戏提示绑定既有账号 | 先确认账号；不要把创建新账号当作找回旧进度 |\n| 绑定后想继续原进度 | 选择原进度所在的服务器 | FAQ列出Europe、America、Asia、TW/HK/MO；不据此承诺国服存档可迁移 |\n| 首次启动选择「Create HoYoverse ID now」 | 会创建新游戏角色 | 不能据此保证自动合并其他账号的角色或进度 |\n| Steam新建账号后使用其他平台，或考虑解绑 | FAQ要求HoYoverse账号已绑定邮箱；解绑前也须先有绑定邮箱 | 仅说明官方前置，不在本页执行绑定／解绑，也不承诺账号合并、退款或恢复 |\n\n已有进度时，先在原账号确认UID、服务器和登录方式，再阅读FAQ对应情形。遇到信息不一致，使用官方账号中心或客服核对，避免凭旧攻略反复新建账号或解绑。\n\n## Xbox与微软平台需单独核对\n\nSteam、Microsoft Store、Xbox主机、Xbox Play Anywhere和Xbox Cloud应按各自官方产品说明确认。Steam FAQ中的服务器与账号条款不能直接外推为这些入口的完整规则。\n\n本批未完成Xbox／微软平台当前地区可用性、订阅要求、跨端进度、购买内容或解绑限制的逐项核验，因此撤下旧稿“适合谁就直接选哪个入口”的表格与互通承诺。准备更换平台时，先从[官方站点](https://zenless.hoyoverse.com/en-us/)找到对应平台入口，再核当地商店、支持设备、账号和服务器条件。未确认的项目先保留问题，不把本页当成购买订阅或解绑依据。\n\n## 回归后先查当前资格，再记资源\n\n- [奖励领取核对](/zh/zzz/guides/anniversary-rewards-codes-plan)：分别检查邮件、活动、邀请码和兑换码的资格与领取状态。\n- [免费知更鸟](/zh/zzz/guides/robin-free-claim-guide)：国服活动有等级、剧情与活动功能条件，免费领取不等同于卡池抽取。\n- [当前卡池](/zh/zzz/guides/banner-schedule-guide)：按频道、区服和截止时间单独核对；本页不推荐Remielle或Sigrid作为当期抽取目标。\n- [资源规划](/zh/zzz/guides/resource-farming-guide)：先记录实际到账补给，再计算材料缺口，避免奖励重复入账。\n\n当前国服入口依据[3.4更新公告167568](https://zzz.mihoyo.com/news/167568)，另有[英文更新167559](https://zenless.hoyoverse.com/en-us/news/167559)供对照。国服领取条件不能自动用于其他区服；这些新版本来源也不用于证明旧周年历史。日文入口目前使用英文正文，并明确标注语言范围。\n",
+      "summary": "旧3.1与周年稿更正：撤下未核版本日期、角色关联和领奖承诺。按官方Steam FAQ核对国际服账号与原服务器；Xbox及微软平台规则另核，当前内容转3.4。",
+      "titleEn": "ZZZ Legacy v3.1 & Anniversary FAQ: Account Checks and Current Routes",
+      "category": "version",
+      "contentEn": "## The legacy v3.1 and anniversary draft is archived\n\nReviewed December 4, 2026. This URL now records a legacy correction and account checks. The old draft joined v3.1 \"The Long Goodbye,\" July 29, 2026, a second anniversary, Remielle/Sigrid and platform launches into one claim route. This review has not obtained the contemporary official notices needed to establish each association. Its timeline, Agent recommendations and anniversary-claim instructions are withdrawn. Archival neither verifies the claims nor proves no relevant announcement ever existed.\n\nUse the [v3.4 overview](/en/zzz/guides/v3-4-version-guide) and [Steam/returner guide](/en/zzz/guides/steam-3-0-start-guide) for current questions. A search term or preserved URL does not establish that rewards remain claimable. Do not use this draft to select a v3.1 channel or treat its Agent names as the current lineup.\n\n## What the official Steam FAQ actually supports\n\nThis review reread the [official Steam launch FAQ 164753](https://zenless.hoyoverse.com/en-us/news/164753). Dated June 16, 2026, it describes the Steam launch after the v3.0 update on June 17. The following account instructions have explicit support. A launch-era FAQ does not establish that later storage, preload or client features are unchanged.\n\n| Situation | Official FAQ instruction | Boundary to check |\n| --- | --- | --- |\n| Existing HoYoverse account, first Steam launch | Select Login with existing HoYoverse ID and follow the linking prompts | Confirm the account first; creating another ID is not recovery of old progress |\n| Continue existing progress after linking | Select the server that holds the original progress | The FAQ lists Europe, America, Asia and TW/HK/MO; this does not promise migration from CN servers |\n| Select Create HoYoverse ID now | This creates a new game character | It does not promise to merge characters or progress from other accounts |\n| Use a Steam-created account elsewhere, or consider unlinking | The HoYoverse account must have a linked email; email is also required before unlinking | This records prerequisites only, performs no linking/unlinking, and promises no account merge, refund or recovery |\n\nBefore changing entry points, confirm the existing UID, server and login method on the original account and read the matching FAQ case. If information conflicts, consult the official account center or support rather than repeatedly creating IDs or unlinking based on a legacy guide.\n\n## Check Xbox and Microsoft services separately\n\nSteam, Microsoft Store, Xbox consoles, Xbox Play Anywhere and Xbox Cloud require their own official product terms. Steam's server and account instructions do not establish the full rules for those services.\n\nThis batch has not completed an item-by-item review of current Xbox/Microsoft regional availability, subscription requirements, cross-progression, purchases or unlinking restrictions. The old platform-recommendation table and cross-save promises are withdrawn. Start at the [official site](https://zenless.hoyoverse.com/en-us/), follow its corresponding platform entry and check the local store, supported device, account and server requirements. Keep unresolved questions open; this page is not a basis for buying a subscription or unlinking an account.\n\n## Check current eligibility before recording resources\n\n- [Reward-claim checks](/en/zzz/guides/anniversary-rewards-codes-plan) separate mail, events, invitation codes and redeem-code eligibility from claim status.\n- [Free Robin](/en/zzz/guides/robin-free-claim-guide) has CN level, story and Event-unlock requirements; claiming the Agent is different from pulling on a channel.\n- [Current channels](/en/zzz/guides/banner-schedule-guide) require their own region and deadline checks. This archive does not recommend Remielle or Sigrid as current pull targets.\n- [Resource planning](/en/zzz/guides/resource-farming-guide) records actually received supplies before calculating gaps, avoiding double counting.\n\nThe current CN route uses [v3.4 update 167568](https://zzz.mihoyo.com/news/167568), with [English update 167559](https://zenless.hoyoverse.com/en-us/news/167559) for comparison. CN eligibility cannot automatically be applied to another region, and current notices do not establish legacy anniversary history. The Japanese route currently uses this English body with an explicit notice.\n",
+      "summaryEn": "Legacy v3.1 and anniversary correction: withdrawn dates, Agent associations and reward promises. Check international Steam accounts and original servers against the official FAQ; verify Xbox/Microsoft rules separately and use v3.4 for current content.",
+      "updatedAt": "2026-12-04",
+      "categoryEn": "Version Guide",
+      "categoryZh": "版本攻略",
+      "currentVersion": "ZZZ legacy v3.1 and anniversary archive; platform-source review; 2026-12-04"
+    },
+    "_status": "published",
+    "hold": false,
+    "updatedAt": "2026-12-04T06:38:06.068Z"
+  },
+  {
+    "id": 2784,
+    "kind": "guides",
+    "structuredValue": {
+      "id": "anniversary-rewards-codes-plan",
+      "faq": [
+        {
+          "answer": "Confirm the region, UID, account, event eligibility, claim status and deadline. CN event rules are not universal platform rules; count resources after actual receipt.",
+          "answerZh": "先核区服、UID、账号、活动资格、领取状态和截止；国服活动条件不能当作通用平台规则，实际到账后再计资源。",
+          "question": "What should returners check before claiming?",
+          "questionZh": "回归玩家领取前先核什么？"
+        },
+        {
+          "answer": "No. They belong to different activities. The free claim also needs the Prologue and Event unlock; new-player invitation binding has its own Lv.10 condition and web-event rules.",
+          "answerZh": "不冲突，属于不同活动。免费领取还需序章与活动功能解锁；新手邀请码绑定有独立10级条件和网页规则。",
+          "question": "Do Lv.5 free Robin and Lv.10 invitation binding conflict?",
+          "questionZh": "5级免费知更鸟与10级邀请码绑定冲突吗？"
+        },
+        {
+          "answer": "No guarantee is established here. Check validity and receipt, keep resource types separate and avoid counting the same award twice. Pending, maximum and future rewards are not current inventory.",
+          "answerZh": "本页不作保证。先核有效性与到账，区分资源种类并避免重复计入；待领、最高和未来奖励不等于当前库存。",
+          "question": "Can announced rewards or codes guarantee a pull target?",
+          "questionZh": "公告奖励和兑换码能保证抽到目标吗？"
+        }
+      ],
+      "date": "2026-07-21",
+      "tags": [
+        "奖励核对",
+        "国服3.4",
+        "邮件补偿",
+        "邀请码",
+        "兑换码",
+        "资源记录",
+        "Claim checks",
+        "Legacy correction"
+      ],
+      "title": "绝区零旧周年奖励稿更正：3.4领取条件与资源记录",
+      "content": "## 旧周年领取路线已撤下\n\n2026年12月4日复核。旧稿把3.1、二周年、Remielle／Sigrid、平台入坑与“先领周年奖励”合成当前操作顺序，但没有逐项说明公告、资格与截止。本页已撤下这套旧承诺，改为当前奖励核对与资源记录；这次更正不认证旧周年历史，也不把旧角色词当成当期抽取建议。相关平台范围见[旧3.1与账号FAQ归档](/zh/zzz/guides/v3-1-anniversary-xbox-guide)。\n\n先确认区服、UID、账号和活动资格，再查看领取状态。以下具体条件来自国服官方公告，只适用于所述国服活动；不能自动套用Steam国际服或所有平台账号。当前版本入口见[3.4总览](/zh/zzz/guides/v3-4-version-guide)。\n\n## 国服3.4：把资格与截止逐项核清\n\n| 项目 | 官方条件与内容 | 时间及记录方式 |\n| --- | --- | --- |\n| 「特别访客」免费知更鸟 | 绳网等级≥5、完成序章「兔与绳」并解锁「活动」；可领限定S级知更鸟、至40级养成补给及指定赠盘 | 3.4更新后至2027/02/24 05:59（UTC+8）；核是否已领及实际到账，不能将卡池截止当作活动截止 |\n| 停服更新补偿 | 2026/12/02 06:00（UTC+8）前绳网等级≥4；菲林300 | 公告要求3.4版本结束前领取，版本结束为2027/01/13 06:00（UTC+8）；同时核邮件实际有效期 |\n| 问题修复补偿 | 同一维护前等级≥4条件；菲林300 | 2027/01/01 23:59（UTC+8）前上线收取；两类补偿邮件有效期30天，不能只记版本结束 |\n| 「回归丽都 梦现新生」网页邀请 | 邀请回归或新注册好友最高340菲林；绑定邀请码奖励60菲林，新手绑定要求绳网等级10 | 网页活动2027/01/13 05:59:59（UTC+8）关闭；“最高”不是每人固定到账，两类奖励及资格不可直接相加 |\n\n依据：[3.4更新公告167568](https://zzz.mihoyo.com/news/167568)、[特别访客167550](https://zzz.mihoyo.com/news/167550)、[回归网页活动167574](https://zzz.mihoyo.com/news/167574)。5级免费领取条件和10级新手邀请码绑定条件属于不同活动。回归身份、邀请任务、库存与抽奖细则还需在官方活动页核对；实物抽奖不计为确定菲林收入。\n\n免费知更鸟补给的40级范围与赠盘说明见[领取指南](/zh/zzz/guides/robin-free-claim-guide)。不要把它当成所有后续养成已经完成。补偿也不是新账号无条件可领的“600菲林礼包”；满足条件后仍须检查邮件与领取状态。\n\n## 兑换码与资源怎样避免重复计算\n\n兑换码请转[独立核验页](/zh/zzz/redeem-codes)，使用前检查区服、有效期、等级／剧情条件和是否已用。本批没有核验新增有效码，也不因旧页面更新就恢复过期码。邀请码属于具体活动，不能当作通用兑换码重复兑换。\n\n| 资源状态 | 记录方式 | 不应混入什么 |\n| --- | --- | --- |\n| 已到账 | 按当前库存与实际领取结果记录；邮件或兑换码到账后只计一次 | 已包含在余额里的奖励不能再作为额外收入相加 |\n| 可领但未领 | 记资格、任务、内容和截止；实际收到后再转入库存 | 不把公告最高奖励或未完成任务当成现金余额 |\n| 尚未开始／待核 | 单独列日期和待核项，留到满足条件后处理 | 不计入今天可花资源，也不承诺能补足一轮保底 |\n\n按[资源缺口表](/zh/zzz/guides/resource-farming-guide)再核角色与材料需求。菲林、调频道具、邦布券、材料和赠送代理人分别记录；它们不能不分种类相加成同一种抽卡预算。未经核实的兑换比例、保底规则和未来活动总量不用于推算必得角色。\n\n## 领取核对后再安排下一步\n\n1. 在原账号与原服务器确认领取结果，检查遗漏的资格或邮件截止；不用“周年玩家都能领”代替具体条件。\n2. 比较[已有队伍的条件](/zh/zzz/guides/team-building-guide)，再读[当前卡池](/zh/zzz/guides/banner-schedule-guide)。免费领取、当前频道和未来预告分别确认，不沿用Remielle／Sigrid二选一的旧问题。\n3. 按[养成计划](/zh/zzz/guides/agent-progression-guide)选一个有预算的动作；电量与未来加倍日程见[刷取指南](/zh/zzz/guides/farming-route-guide)。\n\n当前来源用于上述领取核对，不证明旧3.1周年日期、角色或奖励的历史关联。本页不汇总全版本收入、不提供固定保底金额，也没有新增客户端领取或平台迁移实测。日文入口使用英文正文，并明确提示。\n",
+      "summary": "撤下旧周年奖励与角色抽取承诺，分开核国服3.4免费知更鸟、补偿邮件和回归邀请码条件。兑换码须单独核有效性，到账、待领与未来奖励分别记录。",
+      "titleEn": "ZZZ Legacy Anniversary Correction: v3.4 Claim Checks & Resource Records",
+      "titleJa": "ZZZ旧周年記事の訂正：Ver.3.4受取条件と資源記録（本文英語）",
+      "category": "version",
+      "contentEn": "## The legacy anniversary claim route is withdrawn\n\nReviewed December 4, 2026. The old draft combined v3.1, a second anniversary, Remielle/Sigrid, platform onboarding and \"claim anniversary rewards first\" without itemized notices, eligibility or deadlines. That route is withdrawn. This page now helps check current claims and record resources; it does not verify anniversary history or recommend the old Agent names as current pulls. Read the [legacy v3.1/account FAQ](/en/zzz/guides/v3-1-anniversary-xbox-guide) for platform scope.\n\nConfirm region, UID, account and eligibility before checking claim status. The specific rules below come from CN official notices and apply to the named CN activities. Do not automatically apply them to international Steam servers or every platform account. Use the [v3.4 overview](/en/zzz/guides/v3-4-version-guide) for current context.\n\n## CN v3.4: check each requirement and deadline\n\n| Item | Official eligibility and contents | Time and recording rule |\n| --- | --- | --- |\n| Special Visitor: free Robin | Inter-Knot Lv.5, complete the Prologue quest 兔与绳, and unlock Events; limited S-Rank Robin, supplies to Lv.40 and specified supplied discs | After v3.4 update until 2027/02/24 05:59 (UTC+8); check prior receipt and actual contents; the channel deadline is not the claim deadline |\n| Maintenance compensation | Inter-Knot Lv.4 before 2026/12/02 06:00 (UTC+8); 300 Polychrome | Claim before v3.4 ends, stated as 2027/01/13 06:00 (UTC+8); also check the actual mail expiry |\n| Issue-fix compensation | The same pre-maintenance Lv.4 condition; 300 Polychrome | Log in to receive before 2027/01/01 23:59 (UTC+8); both compensation mails are valid for 30 days, so do not track patch end alone |\n| 回归丽都 梦现新生 web invitation | Up to 340 Polychrome for inviting returning or newly registered friends; 60 for binding an invitation code, with Inter-Knot Lv.10 required for new-player binding | The web event closes 2027/01/13 05:59:59 (UTC+8); up to is not a guaranteed receipt, and the two reward categories/eligibilities cannot simply be added |\n\nSources: [CN v3.4 update 167568](https://zzz.mihoyo.com/news/167568), [Special Visitor 167550](https://zzz.mihoyo.com/news/167550) and [returner web event 167574](https://zzz.mihoyo.com/news/167574). Lv.5 for the free claim and Lv.10 for new-player invitation binding are requirements of different activities. Check returner classification, invitation tasks, remaining stock and draw details on the official event page. Physical-prize draws are not certain Polychrome income.\n\nThe [free Robin guide](/en/zzz/guides/robin-free-claim-guide) explains the Lv.40 scope and supplied discs; they do not complete every later upgrade. Compensation is not an unconditional 600-Polychrome new-account pack. Even eligible accounts must check mail and claim status.\n\n## Keep redeem codes and resource records distinct\n\nUse the [separate code review](/en/zzz/redeem-codes) and check region, expiry, level/story prerequisites and previous use. This batch verifies no new active code, and updating a legacy page does not reactivate expired codes. An invitation code belongs to its event and is not a reusable general redemption code.\n\n| Resource state | How to record it | What to exclude |\n| --- | --- | --- |\n| Received | Use current inventory and actual receipts; count mail or code rewards once | Do not add an award again if it is already included in the balance |\n| Eligible but unclaimed | Record eligibility, tasks, contents and deadline; move it into inventory after receipt | Announced maxima and unfinished tasks are not a spendable balance |\n| Upcoming or unresolved | Keep dates and unanswered questions separately until conditions are met | Do not count them as today's resources or promise they complete a guarantee |\n\nUse the [resource-gap sheet](/en/zzz/guides/resource-farming-guide) for Agent and material needs. Keep Polychrome, Signal Search items, Boopons, materials and supplied Agents separate; they cannot all be summed as the same pull budget. Unverified conversions, guarantee rules and future event totals do not establish a guaranteed Agent.\n\n## Choose the next step after checking claims\n\n1. Confirm receipts on the original account and server, then check missed requirements or mail deadlines. \"Anniversary player\" is not a substitute for an activity's eligibility rules.\n2. Review [owned-squad conditions](/en/zzz/guides/team-building-guide), then read [current channels](/en/zzz/guides/banner-schedule-guide). Keep free claims, live channels and future announcements distinct; retire the old Remielle-versus-Sigrid pull question.\n3. Choose one budgeted action with the [progression plan](/en/zzz/guides/agent-progression-guide); consult the [farming guide](/en/zzz/guides/farming-route-guide) for Battery Charge and upcoming bonus windows.\n\nCurrent notices support these checks, not historical v3.1 anniversary dates, Agents or reward associations. This page supplies no full-version income total or fixed guarantee amount and adds no released-client claim or platform-migration test. The Japanese route uses this English body with an explicit notice.\n",
+      "summaryEn": "Withdraw legacy anniversary and pull promises. Check CN v3.4 free Robin, compensation mail and returner invitation rules separately; validate redeem codes and distinguish received, unclaimed and future rewards.",
+      "summaryJa": "旧周年報酬とガチャ推奨を訂正。中国版Ver.3.4の知更鳥、補償メール、招待条件を個別に確認。受取済み・未受取・今後の報酬を区別します。本文は英語です。",
+      "updatedAt": "2026-12-04",
+      "categoryEn": "Version Guide",
+      "categoryJa": "バージョン攻略",
+      "categoryZh": "版本攻略",
+      "currentVersion": "ZZZ legacy anniversary correction; CN v3.4 claim review; 2026-12-04"
+    },
+    "_status": "published",
+    "hold": false,
+    "updatedAt": "2026-12-04T06:38:06.118Z"
+  }
+]

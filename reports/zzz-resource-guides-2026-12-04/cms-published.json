@@ -1,0 +1,115 @@
+[
+  {
+    "id": 2765,
+    "kind": "guides",
+    "structuredValue": {
+      "id": "resource-farming-guide",
+      "faq": [
+        {
+          "answer": "Choose one relevant squad upgrade, check its displayed requirement, owned inventory and actually received supplies, then verify the source of the remaining gap. There is no universal level-band queue.",
+          "answerZh": "先选一个与队伍目标有关的养成动作，核本次需求、库存和实际到账补给，再查剩余缺口的来源；不按固定等级分段统一排队。",
+          "question": "What should I farm first?",
+          "questionZh": "应该先刷哪种资源？"
+        },
+        {
+          "answer": "No such universal prerequisite is established. Compare the goal, achievable set conditions, owned equipment and resource gaps before choosing a disc replacement or another upgrade.",
+          "answerZh": "本页没有核定这种通用前置。请按当前目标、可触发的套装条件、已有装备和资源缺口，比较换盘或其他升级动作。",
+          "question": "Must the main DPS and W-Engine be maxed before farming discs?",
+          "questionZh": "必须主C与音擎满级后才能刷驱动盘吗？"
+        }
+      ],
+      "tags": [
+        "资源规划",
+        "材料缺口",
+        "已核来源",
+        "Resource planning",
+        "Material gaps",
+        "Sources"
+      ],
+      "title": "绝区零资源规划：材料缺口、已核来源与投入顺序",
+      "content": "## 从一个材料缺口开始规划\n\n2026年12月4日复核。先选一个当前队伍需要的养成动作，再查看客户端为这个动作列出的材料和数量。角色等级、阶段、核心能力、其他技能和音擎并不是同一种材料需求；不要把一张按属性分类的旧表套到所有升级上。具体动作可先按[代理人养成计划](/zh/zzz/guides/agent-progression-guide)判断，队伍问题另查[配队条件检查](/zh/zzz/guides/team-building-guide)。\n\n本页用于确定“还缺什么、去哪里核对、这次投入到哪一步”，不计算全角色毕业成本。尚未核清的数量保持待核，不用来源条目的社区总量代替自己的剩余需求，也不自动接入材料计算器。\n\n## 先填库存与补给，再决定要刷什么\n\n| 要记录的项目 | 具体记录方式 | 避免的误算 |\n| --- | --- | --- |\n| 本次目标 | 指定代理人／装备和准备完成的一个阶段或能力，抄下客户端显示的本次需求 | 不把角色满级总量与一次升级用量混用 |\n| 已有库存 | 按材料完整名称、品类和实际可用数量记录 | 同名近似物、不同阶材料不能直接合并；未确认合成规则不擅自换算 |\n| 可领取补给 | 核活动资格、领取状态、奖励内容与截止，实际到账后更新库存 | 未解锁、已领过或内容不适用的补给不抵扣；已计入库存的不再扣第二次 |\n| 剩余缺口 | 只在需求与可用库存都明确时，计算尚未满足的部分；库存足够则记零 | 不填负缺口，不用未知数量推导刷取次数 |\n| 来源与开放 | 从材料详情的获取入口查看具体关卡、锁定提示和本次消耗 | 版本新增关卡不等于当前账号已解锁 |\n| 本次投入 | 记录下一次可完成的动作、费用和停止条件 | 没有单次掉落证据时，不估算一轮电量收益或毕业天数 |\n\n免费知更鸟的[领取与40级补给指南](/zh/zzz/guides/robin-free-claim-guide)可以作为补给核对的实例：先确认资格、领取及实际到账内容，再处理缺口。赠送驱动盘与材料也不能直接证明已完成所有后续养成，或证明某个配装最优。\n\n## 3.4已经核对的获取入口\n\n本批重新读取[国服3.4更新公告167568](https://zzz.mihoyo.com/news/167568)，并与[英文167559](https://zenless.hoyoverse.com/en-us/news/167559)核对。公告确认以下新增来源：\n\n- **劫日凶刃**：恶名狩猎「新生之结」。[材料详情](/zh/zzz/items/zzz-doomsday-blade)区分官方来源与社区核心技用途；不是所有角色通用的等级突破素材。\n- **高维数据：劣梦残纱**：专业挑战室「复写体·特里薇亚」。[材料详情](/zh/zzz/items/zzz-tattered-dreamveil)保留用途与数量的来源范围，不把它扩成所有音擎或所有技能材料。\n- **星之碑／赤翼夜曲**：区域巡防「扈从与私兵」。先分别查[星之碑](/zh/zzz/drive-discs/monument-of-the-star)与[赤翼夜曲](/zh/zzz/drive-discs/bloodwing-nocturne)的完整效果，再判断是否与本次目标有关；不能沿用“专业挑战室通用掉盘”或“零号空洞是所有驱动盘主要来源”的旧路线。\n\n这份清单仅覆盖上述已核入口，并非重审全部37种材料。来源公告没有给出本页可据以承诺的全阶段用量、单次产率或刷满天数。其他材料应继续从当前客户端详情逐项核对；完整说明见[3.4材料指南](/zh/zzz/guides/v3-4-materials-farming-guide)。\n\n## 投入顺序由当前缺口决定\n\n先判断这次投入能否解决技能解锁、队伍轮换、效果触发或关卡目标，再比较备选动作。音擎可用性查[音擎选择检查表](/zh/zzz/guides/w-engine-guide)，驱动盘查[基础条件](/zh/zzz/guides/drive-disc-guide)及[进阶替换流程](/zh/zzz/guides/drive-disc-advanced-guide)。选择一个实际可完成的步骤，完成后回看库存和目标，再安排下一项。\n\n旧稿按1—30、30—45、45级以上规定固定刷取队列，以及主C、音擎先拉满、核心技能8级以上、满级后才能认真刷盘等通用指令已撤下。旧材料分类表与获取译名未逐项核实，也不继续作为执行依据。英文货币名称使用Polychrome，不再沿用旧稿Polyfilm。\n\n电量、储蓄电量、活动加倍与每周计划另见[电量与刷取日程](/zh/zzz/guides/farming-route-guide)，当前版本入口见[3.4总览](/zh/zzz/guides/v3-4-version-guide)。本页不承诺最佳投入或掉落效率，没有新增正式客户端成本实测。日文入口目前回退到英文正文。\n",
+      "summary": "先确认本次养成目标、库存与可领取补给，再查材料获取入口。列出3.4已核来源，撤下按等级分段拉满主C、核心技能8级和固定刷盘前置。",
+      "titleEn": "ZZZ Resource Planning: Material Gaps, Sources & Spending Decisions",
+      "category": "farming",
+      "contentEn": "## Start with one material gap\n\nReviewed December 4, 2026. Choose one upgrade the current squad needs, then read the materials and quantities shown for that action in the client. Agent level, phase, Core abilities, other skills and W-Engines do not share one universal material recipe. Do not apply an old element-based table to every upgrade. Use the [Agent progression plan](/en/zzz/guides/agent-progression-guide) to choose the action and the [team-condition checklist](/en/zzz/guides/team-building-guide) to check squad problems.\n\nThis page helps identify what is missing, where to check it and where to stop this round. It does not calculate full endgame costs. Keep unknown quantities unresolved rather than substituting a community full-total figure for your remaining requirement or automatically enabling a calculator.\n\n## Record inventory and supplies before farming\n\n| Record | How to fill it in | Avoid |\n| --- | --- | --- |\n| Chosen action | Name the Agent or equipment and one intended phase or ability; copy its displayed requirement | Mixing a full leveling total with the cost of one upgrade |\n| Owned inventory | Record exact material name, category and usable amount | Combining similar names or tiers without verified conversion rules |\n| Claimable supplies | Check eligibility, claim status, contents and deadline; update inventory after receipt | Subtracting inaccessible or already claimed rewards, or counting a received supply twice |\n| Remaining gap | Calculate only when requirement and usable inventory are known; record zero if covered | Negative gaps or farming-run estimates from unknown quantities |\n| Source and unlock | Follow the material's acquisition route and read the stage, lock message and displayed cost | Assuming a newly added stage is unlocked on every account |\n| This round's spending | Record the next achievable action, cost and stopping condition | Inventing return per Battery Charge run or completion days without drop evidence |\n\nThe [free Robin and Lv.40 supply guide](/en/zzz/guides/robin-free-claim-guide) provides an example: check eligibility, claim and actual contents before calculating a gap. Supplied discs and materials neither finish every later upgrade nor establish an optimal build.\n\n## Reviewed v3.4 acquisition routes\n\nThis batch reread the [CN v3.4 update 167568](https://zzz.mihoyo.com/news/167568) and cross-checked [English update 167559](https://zenless.hoyoverse.com/en-us/news/167559). They confirm these additions:\n\n- **Doomsday Blade**: Notorious Hunt — Newborn Chain. The [material entry](/en/zzz/items/zzz-doomsday-blade) separates the official route from community Core-skill usage. It is not a universal Agent level-ascension material.\n- **Higher Dimensional Data — Tattered Dreamveil**: Expert Challenge — Rewritten - Truvia. The [entry](/en/zzz/items/zzz-tattered-dreamveil) retains scoped usage and quantity evidence; it does not apply to every W-Engine or skill.\n- **Monument of the Star / Bloodwing Nocturne**: Area Patrol — Attendant and Bodyguard. Read [Monument of the Star](/en/zzz/drive-discs/monument-of-the-star) and [Bloodwing Nocturne](/en/zzz/drive-discs/bloodwing-nocturne) in full before deciding whether they address the goal. The old universal Expert Challenge disc route and Hollow Zero primary-source claim are withdrawn.\n\nThis list covers only these reviewed routes, not all 37 material entries. The notices do not establish full phase totals, yield per run or completion days for this page. Check other materials individually in the current client; see the [v3.4 material guide](/en/zzz/guides/v3-4-materials-farming-guide) for the evidence scope.\n\n## Let the actual gap decide the next investment\n\nFirst check whether an upgrade addresses an unlock, rotation, trigger or encounter goal, then compare candidate actions. Use the [W-Engine checklist](/en/zzz/guides/w-engine-guide), [basic disc conditions](/en/zzz/guides/drive-disc-guide) and [advanced replacement process](/en/zzz/guides/drive-disc-advanced-guide). Complete one achievable action, review inventory and the goal, then choose another.\n\nThe old Lv.1–30, Lv.30–45 and Lv.45+ queues, mandatory DPS and W-Engine maxing, Core Lv.8+ target and max-level prerequisites for focused disc farming are withdrawn. The legacy material-category table and acquisition terminology were not individually verified and no longer serve as instructions. Use Polychrome rather than the former Polyfilm label.\n\nSee [Battery Charge and farming schedules](/en/zzz/guides/farming-route-guide) for recovery interfaces, event bonuses and weekly planning, and the [v3.4 overview](/en/zzz/guides/v3-4-version-guide) for current context. No optimal investment, drop efficiency or new released-client cost test is established here. The Japanese route currently uses this English body.\n",
+      "summaryEn": "Check the chosen upgrade, inventory and claimable supplies before farming. Use reviewed v3.4 sources without fixed level-band priorities, Core Lv.8 targets or mandatory max-level prerequisites for discs.",
+      "categoryEn": "Farming",
+      "categoryZh": "刷取攻略"
+    },
+    "_status": "published",
+    "hold": false,
+    "updatedAt": "2026-12-04T06:03:53.859Z"
+  },
+  {
+    "id": 2780,
+    "kind": "guides",
+    "structuredValue": {
+      "id": "farming-route-guide",
+      "faq": [
+        {
+          "answer": "There is no universal Agent-level threshold or mandatory maxed signature prerequisite. Check the goal, owned gear, achievable set conditions, available source and actual cost.",
+          "answerZh": "本页不设统一代理人等级门槛，也不要求先拉满专属音擎。应核目标、已有装备、可触发的套装条件、开放来源和实际费用。",
+          "question": "When should focused Drive Disc farming begin?",
+          "questionZh": "什么时候开始集中刷驱动盘？"
+        },
+        {
+          "answer": "The Denny recharge claim and old per-stage cost table are withdrawn. Read current recovery and cost prompts; this page does not certify a replacement price or full recovery formula.",
+          "answerZh": "丁尼购电说法与旧关卡消耗表已撤下。请读取当前恢复方式和费用提示，本页没有核定替代价格或完整恢复公式。",
+          "question": "Can Denny recharge Battery Charge or can I copy the old cost table?",
+          "questionZh": "可以用丁尼恢复电量，或照抄旧消耗表吗？"
+        },
+        {
+          "answer": "No universal instruction is established. The announced windows are December14–19 and January7–12 in server time; verify detailed rules, eligible rewards, account unlocks and your actual gap first.",
+          "answerZh": "不作为通用指令。公告窗口为服务器时间12月14—19日与1月7—12日；先核详细规则、适用奖励、账号解锁及实际缺口。",
+          "question": "Should all Battery Charge go to the two bonus events?",
+          "questionZh": "两项加倍活动要投入全部电量吗？"
+        },
+        {
+          "answer": "No. The update says Ether Batteries can clear corresponding stages under Compendium - Training Target. It does not establish all-mode availability, free completion or identical bonus eligibility.",
+          "answerZh": "不是。更新说明是使用以太电池直接完成快捷手册「特训目标」的对应关卡，不能扩写为全玩法开放、免费完成或必然同享加倍。",
+          "question": "Does Auto Combat mean every stage can be completed for free?",
+          "questionZh": "自动战斗等于所有关卡免费完成吗？"
+        }
+      ],
+      "tags": [
+        "电量",
+        "3.4来源",
+        "活动日程",
+        "材料",
+        "驱动盘",
+        "Battery Charge",
+        "Sources",
+        "Bonus events",
+        "Materials",
+        "Schedule"
+      ],
+      "title": "绝区零电量与刷取日程：3.4来源、加倍活动与恢复入口",
+      "content": "## 先区分电量、恢复入口与已核功能\n\n2026年12月4日复核。体力使用名称为电量（Battery Charge）；储蓄电量、恢复道具与以太电池不能只因名字相近就视为同一个可免费领取的资源。先看当前客户端显示的余额、转换与消耗，再决定这一次是否使用。旧稿“丁尼购买额外电池”已撤下，不再据此安排购买；本页没有用另一张未经核对的价格表替代它。\n\n[国服更新公告167568](https://zzz.mihoyo.com/news/167568)与[英文167559](https://zenless.hoyoverse.com/en-us/news/167559)说明了3.4的具体变化：快捷手册的电量详情标识可以选择恢复方式；电量不足而储蓄电量足够时，可在合成界面快速转换并合成以太电池；快捷手册「特训目标」新增自动战斗，可使用以太电池直接完成对应关卡。这里的“对应关卡”不能扩写为全部玩法，也不证明自动完成免费或不消耗既有资源。\n\n同一公告还写明「协会物资」新增可兑换的「储值电卡」，**每月限购10次**（英文：Association Supplies / Prepaid Power Cards）。本页未核每次兑换价格、恢复量或全账号开放前置；先看自己商店中的实际提示，不把月度限购误写为每天固定赠送。旧稿电量上限、恢复间隔、各类关卡单次消耗与备用道具囤到50级等数字／指令，本批未形成完整当前规则证据，因此不继续发布为确定规划参数。\n\n## 先按目标找对获取入口\n\n| 当前目标 | 3.4公告确认的入口 | 出发前再核什么 |\n| --- | --- | --- |\n| 劫日凶刃 | 恶名狩猎「新生之结」 | 材料用途、账号解锁、当前领取规则及实际消耗，不套所有Boss免费且每日限次的旧说法 |\n| 高维数据：劣梦残纱 | 专业挑战室「复写体·特里薇亚」 | 是否为本次目标所需材料；不把此入口写成通用音擎或驱动盘掉落 |\n| 星之碑／赤翼夜曲 | 区域巡防「扈从与私兵」 | 套装完整条件、实际解锁、奖励及费用；不沿用旧虚构副本名 |\n| 其他等级／技能／音擎需求 | 从当前客户端对应材料详情获取跳转逐项确认 | 本页没有核完全部素材，不能从上面三个实例外推所有材料来源 |\n\n材料用途和范围见[3.4材料指南](/zh/zzz/guides/v3-4-materials-farming-guide)及[劫日凶刃](/zh/zzz/items/zzz-doomsday-blade)、[劣梦残纱](/zh/zzz/items/zzz-tattered-dreamveil)详情。盘的条件见[驱动盘检查表](/zh/zzz/guides/drive-disc-guide)，音擎见[选择检查表](/zh/zzz/guides/w-engine-guide)。本批不改变这些详情数值，也没有新测单次掉落、奖励领取次数或最佳体力效率。\n\n## 两个已公告加倍窗口怎样安排\n\n以下时段与参与条件均来自上述中英3.4公告，保持原文**服务器时间**，不换算成所有区服统一UTC+8。以本页12月4日复核时点，两项活动均尚未开始。\n\n| 活动 | 公告时段（服务器时间） | 公告参与条件 |\n| --- | --- | --- |\n| 先遣赏金-区域巡防 / Advanced Bounty: Area Patrol | 2026/12/14 04:00—2026/12/19 03:59 | 绳网等级≥21、完成声望晋升任务「绳之道I」，且解锁区域巡防 |\n| 数据悬赏-实战模拟 / Data Bounty: Combat Simulation | 2027/01/07 04:00—2027/01/12 03:59 | 在主线第一章「猫的失物」中解锁实战模拟室 |\n\n公告确认对应挑战奖励翻倍；本页未核加倍次数、每日刷新、是否适用每种关卡／自动战斗或每电量收益。参与条件是活动条件，不能直接当作新生之结或其他具体关卡的通用解锁等级。临近活动时再检查详细规则和账号界面，先确认所需奖励确实在适用范围，再安排投入；不照旧稿“加倍时全部体力投入活动”的统一指令执行。\n\n## 把每日与每周计划写成可调整清单\n\n1. **先确定缺口。** 按[资源规划表](/zh/zzz/guides/resource-farming-guide)核当前目标、库存与实际到账补给，不把卡池名单直接变成刷取任务。已有队伍下一步见[代理人养成计划](/zh/zzz/guides/agent-progression-guide)。\n2. **记实际规则。** 对选定入口记录当前解锁、奖励、显示费用、剩余领取次数及重置提示。未显示或未核的项留待确认，不把实战模拟写成免费周常轮换，也不把零号空洞统称为最优驱动盘来源。\n3. **选择本次投入与停止点。** 把可用时间、道具库存和目标一起考虑；不要求每位玩家每日清空电量、每周打满所有玩法或先拉满专属音擎。需要比较换盘时查[进阶流程](/zh/zzz/guides/drive-disc-advanced-guide)。\n4. **结束后更新记录。** 按实际获得数量更新缺口，记录投入是否解决了问题。未来活动仅列日程，不提前算作已到账收益；某些次数或恢复参数未核时，不估算刷满天数。\n\n旧稿专业调查／调查任务30或40电池消耗表、零号空洞主要掉盘、未核材料名称、通用位置配方与固定周常必做路线已移除。这里没有建立完整掉落数据库或全玩法刷新表；当前版本和后续公告继续查[3.4总览](/zh/zzz/guides/v3-4-version-guide)。日文入口目前使用英文正文，并标注这一语言范围。\n",
+      "summary": "核对3.4电量恢复与以太电池功能，区分材料和驱动盘入口；列出区域巡防与实战模拟加倍时段及条件，撤下旧消耗表、丁尼购电和固定每日必做路线。",
+      "titleEn": "ZZZ Battery Charge Plan: v3.4 Sources, Bonus Events & Recovery",
+      "category": "farming",
+      "contentEn": "## Separate Battery Charge, recovery options and reviewed features\n\nReviewed December 4, 2026. Battery Charge, Backup Battery Charge, recovery items and Ether Batteries are not interchangeable free resources just because their names sound similar. Read the current balance, conversion and cost in the client before using one. The legacy Denny-for-extra-Battery instruction is withdrawn; no unchecked replacement price table is published here.\n\nThe [CN update 167568](https://zzz.mihoyo.com/news/167568) and [English update 167559](https://zenless.hoyoverse.com/en-us/news/167559) describe specific v3.4 changes: the Compendium Battery Charge details icon offers recovery options; when Battery Charge is insufficient but Backup Battery Charge is sufficient, the Crafting interface can quickly convert it and craft Ether Batteries; Auto Combat under Compendium - Training Target uses Ether Batteries to clear corresponding stages directly. Corresponding stages does not mean every mode, nor does direct completion prove it is free or avoids consuming owned resources.\n\nThe same notice adds **Prepaid Power Cards to Association Supplies, limited to 10 purchases per month**. CN names are 协会物资 and 储值电卡. This page has not verified the exchange price, restored amount or all account prerequisites. Read the actual shop prompt rather than turning a monthly purchase limit into daily free supplies. The old cap, recovery interval, per-stage costs and save-items-until-Lv.50 instruction lack a complete current-rule check in this batch and are no longer planning parameters here.\n\n## Match the goal to the correct source\n\n| Goal | Route confirmed in the v3.4 notice | Check before starting |\n| --- | --- | --- |\n| Doomsday Blade | Notorious Hunt — Newborn Chain | Usage, account unlock, current reward-claim rules and displayed cost; do not assume all bosses are free with daily limits |\n| Higher Dimensional Data — Tattered Dreamveil | Expert Challenge — Rewritten - Truvia | Whether this is the material the action needs; not a universal W-Engine or disc source |\n| Monument of the Star / Bloodwing Nocturne | Area Patrol — Attendant and Bodyguard | Full set conditions, actual unlock, rewards and cost; do not use the old invented stage names |\n| Other level, skill or W-Engine needs | Follow each material's current in-client acquisition route | These three examples cannot establish every material source |\n\nSee the [v3.4 material guide](/en/zzz/guides/v3-4-materials-farming-guide), [Doomsday Blade](/en/zzz/items/zzz-doomsday-blade) and [Tattered Dreamveil](/en/zzz/items/zzz-tattered-dreamveil) for usage and evidence scope. Use the [disc checklist](/en/zzz/guides/drive-disc-guide) and [W-Engine checklist](/en/zzz/guides/w-engine-guide) for equipment conditions. This batch changes no entry values and adds no tests of drops per run, claim limits or optimal Battery Charge efficiency.\n\n## Plan around two announced bonus windows\n\nThe following schedules and requirements use the same CN and English v3.4 notices. Preserve their **server time** wording rather than converting all regions to UTC+8. Both events are still upcoming as of this page's December 4 review.\n\n| Event | Announced window, server time | Announced requirements |\n| --- | --- | --- |\n| Advanced Bounty: Area Patrol | 2026/12/14 04:00–2026/12/19 03:59 | Inter-Knot Lv.21, complete Path of the Proxy I, and unlock Area Patrol |\n| Data Bounty: Combat Simulation | 2027/01/07 04:00–2027/01/12 03:59 | Unlock Combat Simulation in Main Story Chapter 1, Cat's Lost & Found |\n\nThe notices say the respective challenge rewards are doubled. This page has not verified bonus counts, daily resets, eligibility of every stage or Auto Combat, or return per Battery Charge. Event requirements are not universal unlock levels for Newborn Chain or other individual stages. Check detailed rules and the account interface near the event, confirm the needed reward is eligible, then decide what to spend. The former all-Battery-to-bonus-stages instruction is withdrawn.\n\n## Keep the daily and weekly list adjustable\n\n1. **Find the actual gap.** Use the [resource plan](/en/zzz/guides/resource-farming-guide) to check the goal, inventory and received supplies. A banner roster is not a mandatory farming list; see the [Agent progression plan](/en/zzz/guides/agent-progression-guide).\n2. **Record actual rules.** For the selected source, note unlocks, rewards, displayed cost, remaining claims and reset message. Leave unknowns unresolved. Do not describe Combat Simulation as a free weekly rotation or Hollow Zero as the universal best disc source.\n3. **Choose one action and stopping point.** Consider available time, owned items and the goal. Emptying Battery Charge daily, finishing every weekly mode and maxing a signature first are not universal obligations. For replacements, use the [advanced disc process](/en/zzz/guides/drive-disc-advanced-guide).\n4. **Update after finishing.** Record actual rewards and whether the action addressed the problem. Future events belong on the calendar, not in received income. Unknown costs or recovery parameters cannot support a completion-days estimate.\n\nThe old 30/40-Battery source table, Hollow Zero primary-disc claim, unverified material names, universal slot recipe and fixed weekly chores are removed. This page does not establish a full drop database or all-mode reset schedule. Continue through the [v3.4 overview](/en/zzz/guides/v3-4-version-guide) for current context and later notices. The Japanese route currently uses this English body and states that language limit.\n",
+      "serpTitle": {
+        "en": "ZZZ Battery Charge Plan: v3.4 Sources, Bonuses & Recovery"
+      },
+      "summaryEn": "Check v3.4 recovery and Ether Battery changes, separate material and disc sources, and plan around announced bonus-event windows without unverified costs, Denny recharge or mandatory daily routes.",
+      "updatedAt": "2026-12-04",
+      "categoryEn": "Farming Guide",
+      "categoryZh": "刷取攻略",
+      "quickFacts": {
+        "en": [
+          "Reviewed December 4, 2026: both bonus events are upcoming. Area Patrol is December14 04:00–December19 03:59; Combat Simulation is January7 04:00–January12 03:59, server time.",
+          "v3.4 adds Ether Battery Auto Combat for corresponding Training Target stages and Prepaid Power Cards in Association Supplies, limited to10 purchases per month; no full price or recovery formula is verified here.",
+          "Match each material or set to its actual source and account unlock. Bonus counts, per-run costs, best routes and full material totals remain unverified."
+        ]
+      },
+      "currentVersion": "ZZZ v3.4 source and schedule review; 2026-12-04",
+      "serpDescription": {
+        "en": "Plan ZZZ Battery Charge with reviewed v3.4 sources, Ether Battery updates and announced Area Patrol and Combat Simulation bonus windows. Check server time and unlock requirements before spending."
+      }
+    },
+    "_status": "published",
+    "hold": false,
+    "updatedAt": "2026-12-04T06:03:53.920Z"
+  }
+]

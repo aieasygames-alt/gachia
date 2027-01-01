@@ -1,0 +1,84 @@
+[
+  {
+    "id": 2769,
+    "kind": "guides",
+    "structuredValue": {
+      "id": "drive-disc-advanced-guide",
+      "faq": [
+        {
+          "answer": "No universal ratio or discard threshold is verified here. Check the Agent mechanics, actual stats, observed enhancement results and your resource limit.",
+          "answerZh": "本页未核定统一暴击比或淘汰阈值。应按角色机制、实际属性、已发生的强化结果和自身资源上限判断。",
+          "question": "Must every build use a fixed CRIT ratio or a +9 discard rule?",
+          "questionZh": "所有角色都要用固定暴击比或+9淘汰线吗？"
+        },
+        {
+          "answer": "Identify the set and stat gap, then check its actual source and unlock requirements. This page establishes no universally most efficient stage or guaranteed return.",
+          "answerZh": "先确定套装与属性缺口，再查实际来源和解锁条件。本页没有核定对所有账号最省体力的副本或保证收益。",
+          "question": "Which stage should I farm first?",
+          "questionZh": "应该优先刷哪个副本？"
+        }
+      ],
+      "tags": [
+        "驱动盘",
+        "词条核对",
+        "强化预算",
+        "Drive Discs",
+        "Stat checks",
+        "Upgrade budget"
+      ],
+      "title": "绝区零驱动盘进阶：词条核对、替换比较与强化预算",
+      "content": "## 先确定换盘要解决什么\n\n2026年12月4日复核。进阶刷盘的起点是一个可检查的问题，例如关键动作的增益未覆盖、套装条件未触发，或当前队伍无法完成目标。先记下代理人、音擎、六个位置的盘及强化状态，再按[驱动盘基础检查表](/zh/zzz/guides/drive-disc-guide)读完整效果。本页给出编辑整理的比较流程，不是伤害实测或全角色毕业配方。\n\n不要只截取角色站街面板。战斗内的触发条件、持续时间、队伍增益和实际动作都可能改变比较结果。可以用[配队条件检查](/zh/zzz/guides/team-building-guide)先整理轮换，再决定是否需要更换装备。\n\n## 把属性与套装条件分开记录\n\n| 记录项 | 检查动作 | 保留的比较条件 |\n| --- | --- | --- |\n| 主属性 | 在当前客户端查看该位置实际可选项，再对照角色机制 | 不能把主属性候选直接写进副词条优先级 |\n| 副词条 | 抄下候选盘实际词条和强化结果，不凭职业标签排序 | 暴击、攻击、防御、异常等是否有用应由具体机制判断 |\n| 套装效果 | 分别核2件、4件的适用对象、动作、阈值和全队唯一限制 | 换一件可能改变套装是否成立，不能只比较单件评分 |\n| 触发覆盖 | 记录目标动作发生时增益是否存在 | 同一套装的书面数值不等于实战提升比例 |\n| 完整装备 | 同时记下音擎、队伍与关卡条件 | 区分异常精通与异常掌控，不把它们当同一属性 |\n\n旧稿将冲击力、能量自动回复或属性伤害等项目直接列进通用副词条顺序，混淆了属性类别和可选范围。该表已撤下；本页没有重新发布未经完整核对的主属性位置表或副词条全集。属性是否可在某位置或副词条出现，以当前客户端选项为准。\n\n## 一次只做一个可回看的替换\n\n1. **保留基线。** 截图或记录当前六件装备、面板、音擎和队伍，写明这次希望改善的目标；先保留原盘，便于对照。\n2. **选一个候选。** 对照上表检查替换后套装条件与主属性是否仍符合目标。4件效果无法触发时，不凭件数认定它必胜；2+2+2也不能仅凭面板认定更好。\n3. **设定投入上限。** 查看自己实际库存与游戏内本次强化消耗，决定愿意投入多少材料。每个已发生的强化结果都应重新判断；不采用“统一到+9，不好就扔”的淘汰线，也不把已花资源当继续投入的理由。\n4. **记录结果再决定下一步。** 若能在相同队伍、关卡和操作条件下比较，就保存替换前后结果及条件差异。无法保持一致时只记观察，不编造伤害提升。决定保留、暂存或停止投入后，再选择下一件候选。\n\n这是帮助站长与玩家整理决策的操作建议，本站未完成正式客户端的配装对照。没有一条对所有机制都成立的固定暴击比例；尤其不能把依赖异常或其他机制的角色统一套进暴击配方。\n\n## 来源、旧稿更正与下一步\n\n旧稿“驱动盘贡献超过50%面板”“4件套固定多10—15%”“统一1:2暴击比”和某副本对所有账号最省体力等结论缺少已核依据，均撤下。旧热门套装简表也已移除，避免遗漏触发条件。没有完整掉落与成本记录时，本页不估计毕业天数、最优副本或一轮收益。\n\n想看条件如何影响解读，可查12月3日已审核的[星之碑](/zh/zzz/drive-discs/monument-of-the-star)与[赤翼夜曲](/zh/zzz/drive-discs/bloodwing-nocturne)。详情区分官方获取公告、社区效果数值及本站翻译；这些已核词条不代表最优角色配装或本批新增客户端实测。完整证据沿用详情的来源说明，本页不重写数值。\n\n继续查[音擎选择检查表](/zh/zzz/guides/w-engine-guide)、[代理人养成计划](/zh/zzz/guides/agent-progression-guide)、[3.4材料来源](/zh/zzz/guides/v3-4-materials-farming-guide)与[3.4总览](/zh/zzz/guides/v3-4-version-guide)。先按实际缺口选择下一步，不因版本更新就重刷所有装备。日文入口目前使用英文正文。\n",
+      "summary": "区分主属性与副词条，按已有套装、触发覆盖和关卡问题比较候选盘；用小额预算验证替换方向，撤下固定占比、套装收益、暴击比和强化淘汰线。",
+      "titleEn": "ZZZ Advanced Drive Discs: Stat Checks, Replacement Tests & Upgrade Budget",
+      "category": "equipment",
+      "contentEn": "## Start with the problem a replacement should solve\n\nReviewed December 4, 2026. Advanced farming starts with a checkable problem: a buff misses the relevant action, a set condition fails, or the squad cannot meet an encounter goal. Record the Agent, W-Engine, all six discs and enhancement states, then read full effects through the [basic Drive Disc checklist](/en/zzz/guides/drive-disc-guide). This is an editorial comparison process, not a damage test or an all-Agent endgame recipe.\n\nA lobby stat screenshot is not enough. Combat triggers, duration, squad buffs and actual actions can change the comparison. Use the [team-condition checklist](/en/zzz/guides/team-building-guide) to record the rotation before deciding to replace gear.\n\n## Record stats and set conditions separately\n\n| Record | Check | Comparison constraint |\n| --- | --- | --- |\n| Main stat | Read the current client's actual options for that slot and the Agent mechanics | Do not copy main-stat options into a substat priority |\n| Substats | Record the candidate's actual lines and enhancement results | Judge CRIT, ATK, DEF and Anomaly stats through the specific mechanics rather than a specialty label |\n| Set effects | Check the separate 2-piece and 4-piece target, action, threshold and squad-unique restrictions | One replacement can break a set; a single-piece score is insufficient |\n| Trigger coverage | Record whether the buff is active when the relevant action occurs | A written set percentage is not a measured damage gain |\n| Complete equipment | Record the W-Engine, squad and encounter too | Keep Anomaly Proficiency and Anomaly Mastery distinct |\n\nThe legacy table placed Impact, Energy Regen and Attribute DMG directly into universal substat priorities, confusing stat categories and availability. It is withdrawn. This page does not republish an incompletely checked slot table or complete substat list. Use current client options to check whether a stat can appear on a given slot or as a substat.\n\n## Make one reviewable replacement at a time\n\n1. **Keep a baseline.** Record the current six pieces, stats, W-Engine and squad, with the problem this replacement should improve. Keep the original disc for comparison.\n2. **Choose one candidate.** Check that the replacement preserves the required set conditions and main stat. Four pieces do not prove superiority if the effect cannot trigger; a larger visible stat does not automatically prove 2+2+2 is better either.\n3. **Set a spending limit.** Check actual inventory and the displayed cost of the next enhancement. Reassess each observed result instead of following a universal +9 discard line. Resources already spent are not a reason to keep spending.\n4. **Record the result and next decision.** If squad, encounter and operation can be held constant, save the before/after results and remaining differences. Otherwise record the observation without inventing a damage percentage. Decide whether to keep, store or stop investing before choosing another candidate.\n\nThese are editorial decision steps. We have not completed released-client build comparisons. No fixed CRIT ratio is established for every mechanic; Anomaly or other damage models cannot all be forced into a CRIT recipe.\n\n## Sources, corrections and next steps\n\nThe old claims that discs supply over 50% of stats, a four-piece grants a fixed 10–15% advantage, every build should use a 1:2 CRIT ratio, and one farming stage is most efficient for all accounts lacked verified support and are withdrawn. The simplified popular-set table is removed too. Without full drop and cost records, this page does not estimate completion days, a best stage or return per run.\n\nSee [Monument of the Star](/en/zzz/drive-discs/monument-of-the-star) and [Bloodwing Nocturne](/en/zzz/drive-discs/bloodwing-nocturne), reviewed December 3, for scoped examples. Their source notes distinguish official acquisition notices, community effect values and editorial translations. Those entry checks do not establish best Agent builds or new client tests in this batch. Values and evidence remain on the detail pages.\n\nContinue with the [W-Engine checklist](/en/zzz/guides/w-engine-guide), [Agent progression plan](/en/zzz/guides/agent-progression-guide), [v3.4 material sources](/en/zzz/guides/v3-4-materials-farming-guide) and [v3.4 overview](/en/zzz/guides/v3-4-version-guide). Select the next step from an actual gap; a version update does not require replacing every piece. The Japanese route currently uses this English body.\n",
+      "summaryEn": "Separate main stats from substats, then compare owned sets, trigger coverage and encounter needs. Plan a bounded replacement check without fixed stat shares, set gains, CRIT ratios or discard thresholds.",
+      "categoryEn": "Equipment",
+      "categoryZh": "装备攻略"
+    },
+    "_status": "published",
+    "hold": false,
+    "updatedAt": "2026-12-04T04:57:24.256Z"
+  },
+  {
+    "id": 2771,
+    "kind": "guides",
+    "structuredValue": {
+      "id": "agent-progression-guide",
+      "faq": [
+        {
+          "answer": "No universal queue is established. Identify the actual encounter and squad bottleneck, check the relevant unlock or effect, and choose a bounded upgrade that addresses it.",
+          "answerZh": "本页未核定统一队列。先找当前关卡与队伍瓶颈，核对相关解锁或效果，再选一个有预算上限且针对该问题的投入。",
+          "question": "Must I max the main damage dealer before investing in anyone else?",
+          "questionZh": "一定先把主C拉满再养其他成员吗？"
+        },
+        {
+          "answer": "No. Check actual inventory, current unlocks and the displayed cost of the chosen step. The linked material guide distinguishes scoped source facts from unresolved full phase totals.",
+          "answerZh": "不能。请核实际库存、当前解锁与选定步骤的游戏内费用；材料指南会区分已核来源和仍未核定的完整阶段用量。",
+          "question": "Can this page calculate the complete material or Battery Charge cost?",
+          "questionZh": "本页能算完整材料与电量成本吗？"
+        }
+      ],
+      "tags": [
+        "代理人养成",
+        "队伍缺口",
+        "资源计划",
+        "Agent progression",
+        "Squad needs",
+        "Resource plan"
+      ],
+      "title": "绝区零代理人养成：按队伍缺口安排下一步投入",
+      "content": "## 先写出本次养成目标\n\n2026年12月4日复核。先选一个目前确实要挑战的关卡或解锁目标，记录队伍、失败位置和准备投入的资源。若问题是轮换条件、机制理解或装备未触发，先查[配队条件检查](/zh/zzz/guides/team-building-guide)，不要直接把所有材料交给一名角色。本页是养成决策表，没有核定全角色的最优升级顺序。\n\n例：如果计划使用的动作尚未解锁，先核它的条件与当前缺口；如果技能已解锁但未按预期触发，先检查操作和队伍条件。只有确认升级能改善目标时，才把该项放进下一次投入计划。这是举例说明方法，不是某个代理人的实测结论。\n\n## 为当前队伍填写一张投入表\n\n| 项目 | 在当前客户端核什么 | 怎样决定是否现在投入 |\n| --- | --- | --- |\n| 角色等级与阶段 | 当前等级、下一阶段解锁条件、可获得属性与所需材料 | 判断它是否解锁当前目标需要的能力，不假定每次都按相同等级间隔处理 |\n| 核心能力与其他技能 | 完整描述、等级变化、触发与前置条件 | 找出实际参与轮换的能力；不统一规定核心、特殊技、终结技、普通攻击的先后 |\n| 音擎 | 基础面板类型、等级、星级、特性限制和完整被动 | 先确认角色能使用对应效果，再比较强化与换装的实际缺口 |\n| 驱动盘 | 主属性、副词条、套装与强化状态 | 查条件是否成立及已有装备能否满足目标，不要求所有人先凑某种件数组合 |\n| 队伍其他成员 | 输出、增益、击破、承伤或其他实际职责能否完成 | 按整体瓶颈分配资源，不把定位标签变成固定升级队列 |\n| 资源与解锁 | 实际库存、关卡开放、游戏内显示的本次费用 | 选一个当前能完成的步骤；总量未核时不套旧材料表估算 |\n\n音擎细项见[选择检查表](/zh/zzz/guides/w-engine-guide)，驱动盘见[基础检查](/zh/zzz/guides/drive-disc-guide)与[进阶替换流程](/zh/zzz/guides/drive-disc-advanced-guide)。异常精通与异常掌控是不同属性，不能交换译名或按异常职业一概推荐同一项。免费或活动音擎是否合适，也应按实际效果与获取条件逐件判断。\n\n## 一轮只完成一个明确的养成动作\n\n1. **记录现状。** 写下关卡、队伍、当前阶段、正在使用的技能与装备，以及这次希望解决的问题。\n2. **列出候选动作。** 例如解锁一个已确认有用的能力，或强化一件能满足条件的已有装备。逐项查看客户端实际材料与前置，避免先刷一批不需要的素材。\n3. **选定预算和停止条件。** 只计划当前可核的一次投入；不要把“主C拉满后再养其他人”或“必须每天清空体力”当作所有玩家的义务。体力名称使用电量（Battery Charge），不再沿用旧稿“调查点数”。\n4. **投入后复核。** 回到原目标记录技能是否解锁、效果是否触发、队伍问题是否改善。没有相同条件的对照，就保留观察范围，不把变化写成已证明的伤害提升；再选择下一步。\n\n这套流程允许把资源投向最影响当前目标的队伍成员。它既不要求单人先毕业，也不默认平均养成最划算。角色与关卡差异需要实际记录，本页没有替玩家确定一个统一最优答案。\n\n## 来源与旧稿修订范围\n\n旧稿固定“等级→音擎→核心→技能→驱动盘”的顺序、统一技能优先表、主C必先拉满，以及“一名完整角色一定优于三名半成品”的结论均已撤下。按职业套用音擎面板、活动装备普遍足够、锻造获取等未经逐件核对的建议也不再作为操作依据。本页没有发布完整阶段用量、毕业预算或收益比例。\n\n素材来源可查[3.4材料指南](/zh/zzz/guides/v3-4-materials-farming-guide)，其中官方获取入口、社区数量与尚未核定的完整阶段成本分别说明。不能把个别材料数量扩成所有角色通用需求。领取角色先查[免费知更鸟指南](/zh/zzz/guides/robin-free-claim-guide)的条件；领取成功不代表已经完成后续养成，也不产生必抽音擎建议。当前版本入口见[3.4总览](/zh/zzz/guides/v3-4-version-guide)。\n\n本批依据既有审核入口与旧稿逐项纠错，未新增正式客户端技能或效率实测。涉及具体角色机制、材料阶段总量和最优投入的结论仍需各自核对。日文入口目前使用英文正文。\n",
+      "summary": "从当前关卡与队伍瓶颈出发，核对角色阶段、关键技能、音擎、驱动盘和实际材料，再确定一次可验证的投入；撤下主C先拉满与通用技能顺序。",
+      "titleEn": "ZZZ Agent Progression: Plan the Next Upgrade Around Your Squad",
+      "category": "progression",
+      "contentEn": "## Write down the goal for this round of progression\n\nReviewed December 4, 2026. Choose an encounter or unlock you actually want to attempt, then record the squad, where it falls short and the resources available. If the problem is rotation, mechanics or an effect that fails to trigger, start with the [team-condition checklist](/en/zzz/guides/team-building-guide). This is an editorial planning table; it does not establish an optimal upgrade order for every Agent.\n\nFor example, if an intended action is locked, check its requirements and current gap first. If it is unlocked but fails to work as expected, check operation and squad conditions before spending. Add an upgrade to the next plan only when its relevance to the goal is clear. This illustrates a method rather than a tested result for a particular Agent.\n\n## Fill in an investment table for the actual squad\n\n| Item | Check in the current client | Decide whether to invest now |\n| --- | --- | --- |\n| Agent level and phase | Current level, next unlock, available stats and required materials | Check whether it unlocks something the goal needs; do not assume every phase follows the same level interval |\n| Core ability and other skills | Full description, changes by level, triggers and prerequisites | Identify abilities used in the actual rotation rather than imposing a Core, Special, Ultimate and Basic order |\n| W-Engine | Base stat type, level, star rank, specialty restriction and full passive | Confirm the effect can apply, then compare the actual upgrade and replacement gaps |\n| Drive Discs | Main stats, substats, set conditions and enhancement | Check achievable effects and owned gear; no piece-count pattern is mandatory for everyone |\n| Other squad members | Whether damage, buffs, Stun, survival or other actual duties are fulfilled | Allocate to the squad bottleneck rather than turning specialty labels into a fixed queue |\n| Resources and unlocks | Actual inventory, open stages and the displayed cost of this step | Choose a currently achievable action instead of extrapolating unverified full material totals |\n\nUse the [W-Engine checklist](/en/zzz/guides/w-engine-guide), [basic Drive Disc check](/en/zzz/guides/drive-disc-guide) and [advanced replacement process](/en/zzz/guides/drive-disc-advanced-guide). Anomaly Proficiency and Anomaly Mastery are different stats, not interchangeable names or a universal specialty recipe. Evaluate free and event equipment individually by actual effects and acquisition requirements.\n\n## Complete one explicit upgrade action per round\n\n1. **Record the baseline.** Save the encounter, squad, Agent phase, skills and equipment actually used, and the problem to solve.\n2. **List candidate actions.** An example is unlocking a confirmed relevant ability or enhancing owned gear whose conditions apply. Check the displayed materials and prerequisites before farming something unnecessary.\n3. **Choose a budget and stopping condition.** Plan one currently verifiable step. Maxing the main damage dealer first and emptying stamina every day are not universal obligations. Use Battery Charge terminology; the old Survey Points label is removed.\n4. **Review after investing.** Return to the goal and record whether the ability unlocked, the effect triggered and the squad problem improved. Without equivalent comparison conditions, retain the observation's limits instead of asserting a proven damage gain. Then choose the next action.\n\nThis process allows investment in whichever squad member most affects the present goal. It does not require finishing one Agent first or establish equal investment as universally efficient. Agent and encounter differences need actual records; no single optimal answer is established here.\n\n## Sources and the scope of legacy corrections\n\nThe fixed level → W-Engine → Core → skills → discs order, universal skill priorities, mandatory DPS-first maxing and assertion that one completed Agent always beats three partial builds are withdrawn. Specialty-based stat recipes, blanket event-equipment sufficiency and unchecked forging claims no longer serve as instructions. No complete phase totals, endgame budget or return ratio is published here.\n\nUse the [v3.4 material-source guide](/en/zzz/guides/v3-4-materials-farming-guide), which separates official acquisition routes, community quantities and unresolved full phase costs. A quantity for one material is not a universal Agent requirement. For claiming a character, read the [free Robin guide](/en/zzz/guides/robin-free-claim-guide); a successful claim does not complete progression or imply a must-pull W-Engine. Continue through the [v3.4 overview](/en/zzz/guides/v3-4-version-guide).\n\nThis batch corrects the legacy text using existing reviewed routes. It adds no released-client skill or efficiency tests. Specific mechanics, complete phase material costs and optimal investment still require separate verification. The Japanese route currently uses this English body.\n",
+      "summaryEn": "Start with an encounter and squad bottleneck, then check Agent unlocks, relevant skills, W-Engine, discs and actual materials. Choose one verifiable upgrade without a universal DPS-first or skill-order rule.",
+      "categoryEn": "Progression",
+      "categoryZh": "进阶攻略"
+    },
+    "_status": "published",
+    "hold": false,
+    "updatedAt": "2026-12-04T04:57:24.301Z"
+  }
+]

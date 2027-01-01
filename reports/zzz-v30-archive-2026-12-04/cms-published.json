@@ -1,0 +1,80 @@
+[
+  {
+    "id": 2772,
+    "kind": "guides",
+    "structuredValue": {
+      "id": "v3-0-version-guide",
+      "faq": [
+        {
+          "answer": "No. Use the reviewed v3.4 overview, current channel and free Robin guides. Current availability and eligibility require their own dated notices; an old URL does not prove that rewards remain claimable.",
+          "answerZh": "不能。请转到已核验的3.4总览、当前卡池和免费知更鸟指南，分别核日期、区服和参与条件；旧网址保留不代表奖励仍可领取。",
+          "question": "Can this archive confirm current channels or rewards?",
+          "questionZh": "这篇归档还能判断当前卡池和奖励吗？"
+        },
+        {
+          "answer": "No. Unsupported role, reward, timeline and system-cap claims have been withdrawn. Archival records the correction; it does not establish either the truth of those claims or that no corresponding official notice ever existed.",
+          "answerZh": "不说明。未核实的角色定位、奖励、时间表和系统上限已撤下；归档记录这次更正，不确认旧说法，也不证明官方从未发布过相关说明。",
+          "question": "Does archiving verify the old roles and system claims?",
+          "questionZh": "归档是否说明原角色定位和系统规则属实？"
+        },
+        {
+          "answer": "No. Use the current material-source and channel guides for verified conditions. Full stage costs and pull guarantees require their own rules; this archive supplies no fixed amount, optimal lineup or unconditional pull recommendation.",
+          "answerZh": "不能。请查当前材料来源和卡池规则，完整阶段需求与保底机制应分别核验。本页不提供固定用量、最优队或无条件抽取建议。",
+          "question": "Should I farm materials or reserve a fixed pull budget from this draft?",
+          "questionZh": "还能按旧稿预刷材料或预留固定保底预算吗？"
+        }
+      ],
+      "tags": [
+        "v3.0",
+        "v3.1",
+        "历史归档",
+        "旧稿更正",
+        "Historical archive",
+        "Legacy guide",
+        "Current routes",
+        "3.4资料入口"
+      ],
+      "title": "【历史归档】绝区零3.0—3.1旧版本指南与当前资料入口",
+      "content": "## 历史归档：旧稿不再作为当前攻略\n\n2026年12月4日复核。这条网址曾承载3.0版本稿件，后来又加入3.1入口文案，标题、搜索摘要、正文和问答没有同步。本页现作为**3.0—3.1旧稿的历史归档与更正说明**，当前国服资料请查看[3.4总览](/zh/zzz/guides/v3-4-version-guide)。归档不代表原文中的历史事实已经得到确认。\n\n## 本次撤下了哪些内容\n\n| 旧稿问题 | 处理结果 |\n| --- | --- |\n| 将3.0、3.1混称为当前版本，并把读者引向3.2 | 标题、摘要、搜索信息、速览及FAQ统一为历史归档，当前资料转到3.4 |\n| 缺少可靠出处的角色属性、专精、星级和定位表，以及“最强”“必带”“抽了不亏”等结论 | 撤下旧表和无条件抽取建议；不把旧稿推断移入角色档案或配队建议 |\n| 未核实的活动奖励合计、登录即领说法和资源换算 | 撤下奖励表及领取承诺，不作为任何时期的已确认收益 |\n| 缺少来源的旧卡池日期、敌人弱点、区域解锁与系统上限 | 撤下相关时间表及玩法断言，不将其包装成已核历史机制 |\n\n原始稿件保留用于内部核对，以上内容不再作为玩家可执行的领取、抽取或刷取步骤。本次没有重新建立完整3.0历史年表；没有把“未核实”写成“官方从未发布”，也不会用当前角色档案反推旧版本的全部实装时间。\n\n## 当前问题到哪里查\n\n- **版本与活动**：[3.4总览](/zh/zzz/guides/v3-4-version-guide)区分当前福利、后续活动和各自截止；[版本页](/zh/zzz/version)提供汇总入口。\n- **抽取与账号**：[当前卡池](/zh/zzz/guides/banner-schedule-guide)、[Steam与回流指南](/zh/zzz/guides/steam-3-0-start-guide)。先看区服、频道状态、已有角色和预算，再判断是否抽取。\n- **免费角色**：[知更鸟领取指南](/zh/zzz/guides/robin-free-claim-guide)。领取有等级、剧情和活动解锁条件；领取期、频道期与版本结束分开确认。\n- **养成**：[3.4材料来源](/zh/zzz/guides/v3-4-materials-farming-guide)和[配队条件检查](/zh/zzz/guides/team-building-guide)。未核完整需求时，不用旧稿数字生成材料或体力估算。\n- **玩法**：[薇薇安／橘福福潜能](/zh/zzz/guides/v3-4-vivian-ju-fufu-potential-guide)、[拍卖大亨](/zh/zzz/guides/v3-4-auction-tycoon-guide)、[骑士初临](/zh/zzz/guides/v3-4-enter-the-knight-guide)。各页分别标出官方依据、时间范围与尚未实测的内容。\n- **兑换码**：[独立核验页](/zh/zzz/redeem-codes)。旧码不会因为页面更新而恢复有效；没有新码证据时不编造可领数量。\n\n这些链接提供各自审核范围内的信息，不代表本站全部旧稿或工具推荐均已复核。特别是新角色阶段材料、潜能完整数值和活动最优路线，仍应按对应页面的确认范围使用。\n\n## 来源与历史重建范围\n\n当前版本依据为[国服3.4综合更新167568](https://zzz.mihoyo.com/news/167568)，可对照[英文更新167559](https://zenless.hoyoverse.com/en-us/news/167559)与[日文更新167559](https://zenless.hoyoverse.com/ja-jp/news/167559)。具体事实、区服和参与条件放在上面各独立指南中。\n\n这些3.4来源用于当前资料入口，不用于证明已撤下的3.0角色、奖励、日期或系统说法。后续若重建旧版本史，需要匹配当时的官方原文逐项核对，再单独更新。日文页面目前使用英文正文回退，并明确这一语言范围。\n",
+      "summary": "3.0—3.1旧稿归档。原角色定位、奖励合计、卡池日期和系统上限缺少可靠依据，已撤下；当前卡池、免费知更鸟、养成与玩法请转到已核验的3.4资料。",
+      "titleEn": "ZZZ v3.0–v3.1 Archive: Legacy Guide Review & Current Routes",
+      "category": "version",
+      "contentEn": "## Historical archive: this is no longer a live-version guide\n\nReviewed December 4, 2026. This URL originally carried a v3.0 draft and later received v3.1 entry copy without synchronizing its title, search metadata, body and FAQ. It now serves as a **v3.0–v3.1 legacy-guide archive and correction note**. Use the [reviewed v3.4 overview](/en/zzz/guides/v3-4-version-guide) for current CN information. Archival does not verify the old draft’s historical claims.\n\n## What has been withdrawn\n\n| Legacy problem | Correction |\n| --- | --- |\n| Calling both v3.0 and v3.1 current, while directing readers to v3.2 | Title, summary, search copy, quick facts and FAQ now consistently identify an archive and point to reviewed v3.4 material |\n| Unsupported Agent attributes, specialties, ranks and roles, plus unconditional “strongest,” mandatory or safe-pull recommendations | The old tables and pull claims are removed; they are not transferred into profiles or team advice |\n| Unverified event-reward totals, instant-login claims and resource conversions | Reward tables and claim promises are withdrawn rather than treated as verified income for any period |\n| Unsourced old channel dates, enemy weaknesses, region unlocks and system caps | The timelines and mechanics claims are removed, without relabeling them as verified historical rules |\n\nThe original draft remains available for internal review. Its removed claims no longer function as player instructions for claiming, pulling or farming. This edit does not rebuild a complete v3.0 timeline. “Unverified” does not mean an official announcement never existed, and current Agent profiles cannot establish every historical release date.\n\n## Where to answer current questions\n\n- **Version and events:** the [v3.4 overview](/en/zzz/guides/v3-4-version-guide) separates live benefits, later events and their deadlines; the [version hub](/en/zzz/version) provides a starting point.\n- **Channels and accounts:** consult the [current channel guide](/en/zzz/guides/banner-schedule-guide) and [Steam/returner route](/en/zzz/guides/steam-3-0-start-guide). Check region, availability, owned Agents and budget before deciding to pull.\n- **Free Robin:** use the [claim guide](/en/zzz/guides/robin-free-claim-guide). Level, story and Event unlock conditions apply. Keep the claim period separate from channel closure and patch end.\n- **Progression:** read the [v3.4 material-source guide](/en/zzz/guides/v3-4-materials-farming-guide) and [team-condition checklist](/en/zzz/guides/team-building-guide). Do not build farming or Battery Charge estimates from legacy numbers when full stage requirements are unverified.\n- **Modes:** the [Vivian/Ju Fufu Potential guide](/en/zzz/guides/v3-4-vivian-ju-fufu-potential-guide), [auction guide](/en/zzz/guides/v3-4-auction-tycoon-guide) and [Enter the Knight guide](/en/zzz/guides/v3-4-enter-the-knight-guide) each identify their official evidence, schedule and testing limits.\n- **Codes:** use the [separate code review](/en/zzz/redeem-codes). Updating an archive does not reactivate an expired code or establish a new claimable amount.\n\nEach destination covers its own reviewed scope. These links do not establish that every legacy article or tool recommendation on the site has been checked. Full new-Agent material stages, Potential values and optimal event routes remain subject to the limits stated on those pages.\n\n## Evidence and limits of historical reconstruction\n\nThe current-version route is based on [CN v3.4 update 167568](https://zzz.mihoyo.com/news/167568), with the [English update 167559](https://zenless.hoyoverse.com/en-us/news/167559) and [Japanese update 167559](https://zenless.hoyoverse.com/ja-jp/news/167559) available for comparison. Individual guides carry the relevant facts, regions and access conditions.\n\nThese v3.4 sources support the current destinations, not the withdrawn v3.0 roles, rewards, dates or system claims. Rebuilding that history would require the matching contemporary official notices and a separate item-by-item review. The Japanese route currently falls back to this English body and states that language limit.\n",
+      "serpTitle": {
+        "en": "ZZZ v3.0–v3.1 Archive & Reviewed v3.4 Routes",
+        "ja": "ゼンゼロ3.0–3.1履歴資料・現在3.4への案内",
+        "zh": "绝区零3.0—3.1历史归档与当前3.4资料入口"
+      },
+      "summaryEn": "Historical v3.0–v3.1 guide archive. Unsupported role, reward, banner-date and system-cap claims have been withdrawn. Use reviewed v3.4 routes for current channels, free Robin, progression and events.",
+      "updatedAt": "2026-12-04",
+      "categoryEn": "Version Guide",
+      "categoryZh": "版本攻略",
+      "quickFacts": {
+        "en": [
+          "Historical archive; this page does not establish current channels or claimable rewards.",
+          "Unsupported roles, reward totals, dates and system caps have been withdrawn. Archival is not verification of those claims.",
+          "Use the reviewed v3.4 overview, channel, free Robin and progression routes for current decisions."
+        ],
+        "ja": [
+          "過去の資料です。現在バナーや受取可能な報酬を示しません。",
+          "未確認の役割・報酬総量・日程・強化上限は撤回しました。履歴化は旧情報の事実認定ではありません。",
+          "現在3.4の総覧・バナー・無料ロビン・育成ガイドへ。本文は英語です。"
+        ],
+        "zh": [
+          "历史归档，不承担当前版本、卡池或领奖入口。",
+          "旧稿未经核实的角色定位、奖励合计、日期和系统上限已撤下；归档不等于证实旧说法。",
+          "当前需求请转到已核验的3.4总览、卡池、免费知更鸟和养成资料。"
+        ]
+      },
+      "currentVersion": "Historical archive: v3.0–v3.1; reviewed 2026-12-04",
+      "serpDescription": {
+        "en": "Archived ZZZ v3.0–v3.1 guide. Unsupported character roles, reward totals, banner dates and system caps are withdrawn. Follow reviewed v3.4 channel, free Robin and progression guides.",
+        "ja": "3.0–3.1旧稿の履歴ページ。未確認の役割・報酬・バナー日程・強化上限は撤回。現在3.4の確認済みガイドへ案内します。本文は英語です。",
+        "zh": "本页为绝区零3.0—3.1旧稿归档，已撤未经核实的角色定位、奖励、卡池日期与系统上限；提供已核验的3.4卡池、免费知更鸟和养成玩法入口。"
+      }
+    },
+    "_status": "published",
+    "hold": false,
+    "updatedAt": "2026-12-04T03:32:31.853Z"
+  }
+]

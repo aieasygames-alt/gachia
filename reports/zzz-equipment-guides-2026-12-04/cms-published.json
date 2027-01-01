@@ -1,0 +1,154 @@
+[
+  {
+    "id": 2763,
+    "kind": "guides",
+    "structuredValue": {
+      "id": "w-engine-guide",
+      "faq": [
+        {
+          "answer": "No universal ranking is established here. Compare the Agent mechanics, specialty restriction, full passive and your actual levels and star ranks before deciding.",
+          "answerZh": "本页没有核定通用排名。应先比较代理人机制、适用特性、完整被动，以及自己实际的等级与星级。",
+          "question": "Does a signature or higher rarity always mean a better choice?",
+          "questionZh": "专属或更高稀有度一定更适合吗？"
+        },
+        {
+          "answer": "No fixed replacement ratio or guarantee calculation is verified by this page. Check live channel rules and your own records separately; a free Agent claim does not establish W-Engine value.",
+          "answerZh": "本页未核实固定替代比例或保底计算。当前频道规则和个人记录需单独核对，免费角色领取也不能证明音擎价值。",
+          "question": "Can I use a fixed replacement percentage or guarantee budget?",
+          "questionZh": "可以用固定替代比例或保底预算做决定吗？"
+        },
+        {
+          "answer": "Keep base stat type, advanced stat, specialty restriction, trigger, uptime and squad effects separate. Use the full conditions and owned equipment instead of a universal stat-first rule.",
+          "answerZh": "分开记录基础面板类型、副属性、适用特性、触发动作、覆盖和全队效果；按完整条件与已有装备比较，不套一条副属性优先规则。",
+          "question": "How should two different stat profiles be compared?",
+          "questionZh": "两把面板不同的音擎怎样比较？"
+        }
+      ],
+      "tags": [
+        "音擎",
+        "条件检查",
+        "装备",
+        "W-Engine",
+        "Selection checklist",
+        "Budget"
+      ],
+      "title": "绝区零音擎选择检查表：面板、特性、触发条件与预算",
+      "content": "## 音擎先查条件，再决定投入\n\n2026年12月4日复核。本页用于整理**已有装备与候选装备的比较条件**，不提供全角色毕业榜、专属必抽结论或统一伤害差距。当前频道与区服日期请另查[卡池指南](/zh/zzz/guides/banner-schedule-guide)；角色免费领取条件请查[知更鸟指南](/zh/zzz/guides/robin-free-claim-guide)，两者都不能直接证明音擎值得抽取。\n\n## 选择时逐项记录\n\n| 要查什么 | 如何判断下一步 |\n| --- | --- |\n| 基础面板及副属性 | 分别记下基础攻击力或基础防御力等具体类型，以及等级、星级和副属性；不同类型不能只按数字大小排高低 |\n| 适用特性与角色机制 | 先确认被动的特性限制，再读代理人的技能如何利用这些属性；不能把强攻、异常、防护等标签直接等同于一种通用词条配方 |\n| 触发动作与覆盖 | 记录强化特殊技、护盾或追加攻击等条件能否在自己的轮换中实现，再看持续时间、刷新、延长和层数 |\n| 全队效果 | 区分只对装备者生效与全队增益，并检查同名效果是否全队唯一；不要默认同队多把可以叠加 |\n| 比较与成本 | 比较自己实际拥有的等级、星级、驱动盘和队伍；记录材料与预算缺口。无法统一条件时，保留差异，不编造提升百分比 |\n\n这是编辑整理的检查顺序，不是伤害公式或已实测的强化优先级。角色定位与轮换可配合[配队条件检查](/zh/zzz/guides/team-building-guide)，驱动盘另见[选择检查表](/zh/zzz/guides/drive-disc-guide)。\n\n## 用已审核词条理解面板与触发\n\n本站2026年12月3日已核的[蜃炎梦火](/zh/zzz/weapons/dragonfire-mirage)是一个面板反例：详情标明60级基础防御力446、防御力48%，1星被动有锋御特性及动作条件。不能把446改写成基础攻击力，也不能从基础值推导它对所有角色的强弱。\n\n[星韵流彩](/zh/zzz/weapons/iridescent-starsong)详情分别写明施盾与追加攻击分支；其中持续时间的延长上限、刷新、叠层与全队唯一限制应逐条阅读。官网名称「星韵流彩」和社区图鉴2333的「星韵流转」仍有来源异名，详情保留说明，不当成两把不同装备。\n\n以上面板和效果来自既有社区共建词条核对，**不是官网直接发布的平衡数值，也不是本站伤害实测**。官网[国服3.4更新167568](https://zzz.mihoyo.com/news/167568)支持当前更新与装备入口；国际名称和时段按详情分别列出的[英文公告167503](https://zenless.hoyoverse.com/en-us/news/167503)等来源核对。外语效果为本站翻译，未核官方本地化的被动名不冒称官方译名。本批不改这些详情数值。\n\n## 旧稿更正与资源边界\n\n旧稿按职业列出的推荐名称、副属性和获取表缺少可靠依据，现已撤下；不能继续照表兑换或抽取。“所有音擎只有基础攻击力”“辅助音擎升到+15”“副属性永远优先于被动”“通用S级固定达到专属80—90%”以及“先抽新角色”的无条件结论均不再作为执行建议。\n\n本页没有重新核全库音擎，也没有确定所有代理人的最优装备、保底成本、伤害差距或固定强化顺序。需要养成材料时先查[3.4材料来源](/zh/zzz/guides/v3-4-materials-farming-guide)，完整阶段用量未核时不套旧稿估算；整体版本入口见[3.4总览](/zh/zzz/guides/v3-4-version-guide)及[音擎列表](/zh/zzz/weapons)。日文入口目前使用英文正文，并明确这一语言范围。\n",
+      "summary": "先核对音擎面板类型、适用特性、被动触发与自身已有装备，再决定强化或抽取。撤下旧稿未核名称、固定替代比例和通用最优结论，链接已核3.4装备详情。",
+      "titleEn": "ZZZ W-Engine Selection Checklist: Stats, Specialties, Triggers & Budget",
+      "category": "equipment",
+      "contentEn": "## Check the conditions before investing in a W-Engine\n\nReviewed December 4, 2026. This page organizes **comparisons between owned and candidate equipment**. It does not establish an all-Agent endgame ranking, a must-pull signature or a universal damage gap. Check the [channel guide](/en/zzz/guides/banner-schedule-guide) separately for region and dates, and the [free Robin guide](/en/zzz/guides/robin-free-claim-guide) for claim requirements. Neither proves a W-Engine is worth pulling.\n\n## Record each comparison condition\n\n| Check | What to do next |\n| --- | --- |\n| Base stat and advanced stat | Record the actual base stat type, such as ATK or DEF, together with level, star rank and advanced stat. Different stat types cannot be ranked by the larger number alone |\n| Specialty and Agent mechanics | Read the passive's specialty restriction and how the Agent uses those stats. An Attack, Anomaly or Defense label is not a universal stat recipe |\n| Trigger and uptime | Check whether EX Special Attacks, shields or Aftershocks fit your rotation, then read duration, refresh, extension and stack rules |\n| Squad effects | Separate equipper-only effects from squad buffs and check squad-unique restrictions. Do not assume multiple copies stack |\n| Comparison and cost | Use your actual equipment levels, star ranks, discs and squad, then record material and budget gaps. Preserve unequal conditions instead of inventing an improvement percentage |\n\nThis is an editorial checklist, not a damage formula or a tested enhancement priority. Pair it with the [team-condition checklist](/en/zzz/guides/team-building-guide) and [Drive Disc checklist](/en/zzz/guides/drive-disc-guide).\n\n## Read reviewed entries as scoped examples\n\nThe [Dragonfire Mirage entry](/en/zzz/weapons/dragonfire-mirage), reviewed on December 3, 2026, demonstrates why the stat label matters: it lists Lv.60 base DEF 446 and DEF 48%, with a 1-star passive restricted to Armorer Agents and specific actions. Do not relabel 446 as base ATK or infer its value for every Agent from that number.\n\n[Iridescent Starsong](/en/zzz/weapons/iridescent-starsong) separates shield and Aftershock branches. Read duration extensions and their cap, refresh rules, stacks and squad-unique restrictions independently. CN official notices call it 星韵流彩 while community entry 2333 uses 星韵流转; the detail page retains that unresolved source-name difference rather than treating them as separate weapons.\n\nThe existing stat and effect checks use community-maintained references. **They are not balance values directly published in the official update or our own damage tests.** The [CN v3.4 update 167568](https://zzz.mihoyo.com/news/167568) supports the current update and equipment routes; international names and schedules use sources listed on the detail pages, including [English notice 167503](https://zenless.hoyoverse.com/en-us/news/167503). Foreign-language effects are editorial translations; unverified localized passive names are not presented as official. This batch does not change those entries' values.\n\n## Corrections and resource limits\n\nThe legacy specialty recommendation tables lacked reliable support for names, advanced stats and acquisition routes, so they have been removed. Do not use them to exchange or pull equipment. The former all-ATK model, support-at-+15 rule, unconditional stat-over-passive priority, fixed 80–90% signature replacement ratio and blanket new-Agent-first advice no longer serve as instructions.\n\nThis page does not recheck the full W-Engine database or establish every Agent's best equipment, guarantee cost, damage gap or fixed upgrade order. Use the [v3.4 material-source guide](/en/zzz/guides/v3-4-materials-farming-guide), without deriving full stage costs from legacy estimates. Continue through the [v3.4 overview](/en/zzz/guides/v3-4-version-guide) or [W-Engine index](/en/zzz/weapons). The Japanese route currently falls back to this English body and states that language limit.\n",
+      "serpTitle": {
+        "en": "ZZZ W-Engine Checklist: Stats, Passive Conditions & Budget",
+        "ja": "ゼンゼロ音動機選択：基礎ステータス・条件・予算の確認",
+        "zh": "绝区零音擎选择：面板、被动条件与抽取预算检查"
+      },
+      "summaryEn": "Check stat type, specialty restrictions, passive triggers and owned equipment before upgrading or pulling. Unverified names, fixed replacement ratios and universal best claims are withdrawn; reviewed v3.4 entries provide scoped examples.",
+      "updatedAt": "2026-12-04",
+      "categoryEn": "Equipment",
+      "categoryZh": "装备攻略",
+      "quickFacts": {
+        "en": [
+          "Reviewed December 4, 2026: this is a selection checklist, not an all-Agent ranking or must-pull list.",
+          "Do not label every base stat as ATK. Read specialty restrictions and the full passive before comparing equipment at your actual levels and star ranks.",
+          "No universal replacement ratio is established. Treat live channels, free Agent claims and equipment value as separate questions."
+        ],
+        "ja": [
+          "2026年12月4日確認。選択のチェック表であり、全キャラ順位や必須調律リストではありません。",
+          "基礎値をすべて攻撃力と扱わず、適用特性と発動条件を確認してください。",
+          "一律の代替比率は未確認です。本文は英語です。"
+        ],
+        "zh": [
+          "2026年12月4日复核：这是音擎选择检查表，不是全角色强度榜或必抽清单。",
+          "不能把所有基础面板都记为攻击力；先读适用特性和完整被动，再比较自己实际等级与星级的装备。",
+          "没有已验证的统一替代比例；当前频道、免费角色领取与装备价值分开判断。"
+        ]
+      },
+      "currentVersion": "Equipment selection checklist; reviewed 2026-12-04; no build ranking",
+      "serpDescription": {
+        "en": "Check ZZZ W-Engine stat types, specialty restrictions, passive triggers, duration and stacking before spending. No universal best weapon or fixed signature replacement ratio is established.",
+        "ja": "基礎ステータス、適用特性、発動条件、継続・重複と予算を確認。未確認の最適解や代替比率は撤回。本文は英語です。",
+        "zh": "按面板类型、适用特性、触发动作、持续与叠加规则核对绝区零音擎。撤下未经核实的名称、80—90%替代比例和通用最优建议；提供已审核装备与当前卡池入口。"
+      }
+    },
+    "_status": "published",
+    "hold": false,
+    "updatedAt": "2026-12-04T04:29:09.414Z"
+  },
+  {
+    "id": 2764,
+    "kind": "guides",
+    "structuredValue": {
+      "id": "drive-disc-guide",
+      "faq": [
+        {
+          "answer": "This page establishes no universal winner. Compare achievable set conditions, owned main stats and substats, and the actual Agent and encounter instead of treating a piece-count pattern as proof.",
+          "answerZh": "本页没有核定统一优胜组合。应比较能实际触发的套装条件、已有主副属性、代理人和关卡，件数形式本身不能证明更优。",
+          "question": "Is 4+2 always better than 2+2+2?",
+          "questionZh": "4+2一定优于2+2+2吗？"
+        },
+        {
+          "answer": "The old slot table and absolute enhancement rule are withdrawn. Check current in-game main-stat options, the Agent mechanics, owned gear and resource limits; no universal upgrade formula is verified here.",
+          "answerZh": "旧位置表与绝对强化规则已撤下。请按当前客户端主属性选项、代理人机制、已有装备和资源核对，本页未核定统一强化配方。",
+          "question": "Can I follow the old slot table or only enhance four-substat pieces?",
+          "questionZh": "还能照旧位置表，或只强化初始四词条吗？"
+        },
+        {
+          "answer": "No. The entries have scoped effect and acquisition checks, with community and official evidence separated. Best pairings, scores, drop efficiency and full resource returns remain untested.",
+          "answerZh": "没有。已核范围是词条效果与获取入口，社区数值和官方依据分开说明；最佳搭配、评分、掉落效率与完整资源收益仍未实测。",
+          "question": "Do the two new sets have tested best Agent builds or farming returns?",
+          "questionZh": "两套新盘已有实测最优角色与刷取收益吗？"
+        }
+      ],
+      "tags": [
+        "驱动盘",
+        "条件检查",
+        "套装",
+        "Drive Disc",
+        "Selection checklist",
+        "Farming"
+      ],
+      "title": "绝区零驱动盘选择检查表：套装条件、主属性与刷取来源",
+      "content": "## 驱动盘先查条件，不按旧榜单开刷\n\n2026年12月4日复核。本页把旧推荐稿改为**套装与资源投入的检查表**，不提供全角色毕业榜、通用4+2最优解或固定体力收益。先确认自己要解决的队伍问题，再对照已有装备；当前卡池不是一张必须跟随的刷盘名单。\n\n## 刷取前逐项检查\n\n| 检查项 | 具体做法 |\n| --- | --- |\n| 角色与关卡目标 | 记录自己实际使用的代理人、机制和队伍需求；用[配队条件检查](/zh/zzz/guides/team-building-guide)核轮换，不把职业标签直接变成固定套装 |\n| 完整套装效果 | 分别读2件与4件效果，确认属性、特性、动作、阈值和全队唯一限制；4+2与2+2+2都应结合可触发效果和已有词条比较，不预设一方总是更强 |\n| 主属性可用性 | 在当前客户端按位置查看可选主属性，区分异常精通与异常掌控等不同属性；本页不重新发布未经完整核对的4／5／6号位候选表 |\n| 实际面板与轮换 | 对照自己的主属性、副词条、强化状态和音擎，记录增益是否能覆盖需要的动作；不把套装条目数值当实际伤害提升 |\n| 来源与投入 | 查该套装的获取入口和当前解锁条件，再决定投入；没有完整掉落与成本证据时，不编造出货率、毕业天数或一轮体力收益 |\n\n这是编辑建议的核对顺序，不是刷取效率实测。先检查自己已有装备是否满足当前目标，再决定是否替换；不把“必须先凑齐套装”或“只强化初始4副词条”作为所有账号的统一规则。\n\n## 两套已审核3.4词条如何读\n\n[星之碑](/zh/zzz/drive-discs/monument-of-the-star)详情分别列出2件防御力提升16%与4件效果。4件的防御无视限定于火属性锐化伤害，不能扩成所有火伤、所有攻击或全队通用收益。\n\n[赤翼夜曲](/zh/zzz/drive-discs/bloodwing-nocturne)的4件效果应分开读装备者自身增益与有条件的全队分支：击破特性、自身暴击率≥50%、强化特殊技或连携技、25秒与全队唯一都不可省略。该分支为全队锐化伤害提升，不等同于所有伤害提高。\n\n这两套详情于2026年12月3日核对了社区共建词条，角色最佳搭配与评分仍待测试。[国服3.4更新167568](https://zzz.mihoyo.com/news/167568)及[英文167559](https://zenless.hoyoverse.com/en-us/news/167559)／[日文167559](https://zenless.hoyoverse.com/ja-jp/news/167559)支持区域巡防「扈从与私兵」获取入口；效果数值来自社区资料，赤翼夜曲连接词另以[3.4正式版数据库](https://zzz.gachabase.net/drive-discs/34400/bloodwing-nocturne/release/3.4.0/20966653?lang=chs)交叉核对，具体记录见各详情来源。**官网更新公告不承担社区数值的直接认证**，本站译文也不冒称官方外语效果文本。本批不改详情数值，也不把两套新盘自动加入最优配装或工具评分。\n\n## 旧稿更正与继续查阅\n\n旧稿“热门套装”名称／效果表、按职业给出的固定位置配方、零号空洞为通用主要来源、4+2总优于其他组合以及只强化初始四词条等内容缺少可靠核对，均已撤下。本页没有以另一张未核表替换它们；其他旧盘与高级词条攻略也不能因本页更新就视为全部复核。\n\n当前装备可从[驱动盘列表](/zh/zzz/drive-discs)和[音擎选择检查表](/zh/zzz/guides/w-engine-guide)继续查。角色阶段材料与素材解锁见[3.4材料来源](/zh/zzz/guides/v3-4-materials-farming-guide)，完整用量未核时不生成体力估算；版本与活动见[3.4总览](/zh/zzz/guides/v3-4-version-guide)。本页没有正式客户端配装对照实测、最优角色名单或收益保证。日文入口目前使用英文正文，并明确这一语言范围。\n",
+      "summary": "先核套装完整效果、触发条件、游戏内主属性可选项与已有装备，再决定是否刷取。撤下旧稿未核套装表、位置配方和绝对强化建议，提供3.4已审核详情入口。",
+      "titleEn": "ZZZ Drive Disc Checklist: Set Conditions, Main Stats & Sources",
+      "category": "equipment",
+      "contentEn": "## Check Drive Disc conditions before farming from an old ranking\n\nReviewed December 4, 2026. This page replaces the old recommendation draft with a **set-condition and resource checklist**. It does not establish an all-Agent endgame ranking, a universally optimal 4+2 setup or a fixed Battery Charge return. Identify the squad problem and compare owned equipment first; live banners are not a mandatory farming list.\n\n## Checks before spending resources\n\n| Check | What to record |\n| --- | --- |\n| Agent and encounter goals | Use the Agents and mechanics in your actual squad, and the [team-condition checklist](/en/zzz/guides/team-building-guide) for rotations. A specialty label alone does not select a set |\n| Complete set effects | Read the 2-piece and 4-piece effects separately, including stat, specialty, action, threshold and squad-unique restrictions. Compare 4+2 and 2+2+2 with achievable triggers and owned stats rather than declaring one universally stronger |\n| Available main stats | Read each slot's current in-game options. Keep Anomaly Proficiency and Anomaly Mastery distinct; this page does not republish an incompletely checked slot 4/5/6 table |\n| Actual stats and rotation | Record main stats, substats, enhancement and W-Engine together with effect uptime. A set's written percentage is not a tested damage improvement |\n| Source and cost | Check the set's acquisition route and current unlock conditions. Without complete drop and cost evidence, do not invent odds, days to finish or return per Battery Charge run |\n\nThis order is editorial guidance, not an efficiency test. Check whether owned gear meets the goal before replacing it. Neither completing a set first nor enhancing only pieces with four initial substats is a universal account rule.\n\n## Read two reviewed v3.4 entries carefully\n\n[Monument of the Star](/en/zzz/drive-discs/monument-of-the-star) separates its 2-piece DEF +16% from its 4-piece effect. The DEF-ignore clause applies to Fire Sharpened DMG, not every Fire hit, every attack or a universal squad benefit.\n\n[Bloodwing Nocturne](/en/zzz/drive-discs/bloodwing-nocturne) separates equipper gains from its conditional squad branch. Preserve the Stun specialty restriction, own CRIT Rate of at least 50%, EX Special Attack or Chain Attack trigger, 25-second duration and squad-unique limitation. That branch increases squad Sharpened DMG, not all damage.\n\nThese entries were checked against community-maintained references on December 3, 2026; best Agent pairings and build scores remain untested. The [CN v3.4 update 167568](https://zzz.mihoyo.com/news/167568) and [English update 167559](https://zenless.hoyoverse.com/en-us/news/167559) and [Japanese update 167559](https://zenless.hoyoverse.com/ja-jp/news/167559) support the Area Patrol: Attendant and Bodyguard acquisition route. Effect values use community material; the Bloodwing Nocturne trigger conjunction was also cross-checked against the [v3.4 release database](https://zzz.gachabase.net/drive-discs/34400/bloodwing-nocturne/release/3.4.0/20966653?lang=chs). See each entry's source notes for the evidence. **The official update does not directly certify the community values.** Editorial translations are not presented as official localized effect text. This batch does not alter those values or automatically enable best-build recommendations and tool scores for the two sets.\n\n## Corrections and next routes\n\nThe unsupported popular-set names/effects table, specialty-based slot recipes, universal Hollow Zero source claim, universal 4+2 superiority and four-initial-substats-only rule have been withdrawn. They are not replaced with another unverified table. Updating this page does not establish that every older set or advanced guide has been rechecked.\n\nContinue through the [Drive Disc index](/en/zzz/drive-discs) and [W-Engine checklist](/en/zzz/guides/w-engine-guide). Use the [v3.4 material-source guide](/en/zzz/guides/v3-4-materials-farming-guide) for scoped source and unlock information, without generating Battery Charge estimates from unverified stage totals. The [v3.4 overview](/en/zzz/guides/v3-4-version-guide) covers current events. No released-client build comparison, best-Agent list or guaranteed return is established here. The Japanese route currently falls back to this English body and states that language limit.\n",
+      "serpTitle": {
+        "en": "ZZZ Drive Disc Checklist: Set Conditions, Main Stats & Farming",
+        "ja": "ゼンゼロドライブディスク選択：セット条件・メイン・入手先",
+        "zh": "绝区零驱动盘选择：套装条件、主属性与刷取检查"
+      },
+      "summaryEn": "Check full set conditions, in-game main-stat options and owned equipment before farming. Unsupported legacy set tables, slot recipes and absolute enhancement rules are withdrawn; reviewed v3.4 entries show the evidence scope.",
+      "updatedAt": "2026-12-04",
+      "categoryEn": "Equipment",
+      "categoryZh": "装备攻略",
+      "quickFacts": {
+        "en": [
+          "Reviewed December 4, 2026: this is a condition checklist, not an all-Agent build or Battery Charge efficiency ranking.",
+          "Read complete 2-piece and 4-piece conditions and the current client’s available main stats; the old slot table is withdrawn.",
+          "Monument of the Star and Bloodwing Nocturne have scoped entry and source checks; best Agent pairings remain untested. This is not a full-database audit."
+        ],
+        "ja": [
+          "2026年12月4日確認。条件チェック表であり、全キャラ最適セットやスタミナ効率の順位ではありません。",
+          "2セット・4セットの全条件とゲーム内メイン候補を確認。旧位置表は撤回しました。",
+          "星の碑・紅き翼の夜想曲の最適キャラ編成は未検証です。本文は英語です。"
+        ],
+        "zh": [
+          "2026年12月4日复核：这是驱动盘条件检查表，不是全角色最优套装或体力收益排名。",
+          "先核完整2件／4件效果与触发、当前客户端各位置可选主属性；不继续沿用旧稿位置表。",
+          "星之碑、赤翼夜曲已核词条与获取途径，角色最佳搭配仍待测试；没有全库复核或刷取收益保证。"
+        ]
+      },
+      "currentVersion": "Equipment selection checklist; reviewed 2026-12-04; no build ranking",
+      "serpDescription": {
+        "en": "Check ZZZ Drive Disc set effects, trigger conditions, available main stats and sources. Separate reviewed entry facts from untested build rankings and farming-efficiency claims.",
+        "ja": "セット効果、発動条件、ゲーム内メイン候補と入手先を確認。未確認の最適セットや固定厳選ルールは撤回。本文は英語です。",
+        "zh": "核对绝区零驱动盘套装效果、触发条件、主属性可选项与获取来源。撤下未核最优套装、固定位置配方和只强化四词条建议；以3.4已审核词条说明事实与配装实测的边界。"
+      }
+    },
+    "_status": "published",
+    "hold": false,
+    "updatedAt": "2026-12-04T04:29:09.474Z"
+  }
+]
