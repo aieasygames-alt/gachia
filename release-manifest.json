@@ -7,12 +7,12 @@
     "gachia": {
       "role": "main",
       "sourcePath": "apps/web",
-      "versionId": "19d0f2bb-1baa-45fa-b3a6-11efcb761960",
-      "previousVersionId": "569e23c5-1785-4a48-a669-ca55e62c41be",
-      "deploymentId": "b5a386fc-626b-4cdb-be27-72ff4e9fb147",
+      "versionId": "72bb1cd4-ee8a-4b21-be63-0140f07b870a",
+      "previousVersionId": "19d0f2bb-1baa-45fa-b3a6-11efcb761960",
+      "deploymentId": "be6608af-5f7f-4973-b708-b4392ec68bbe",
       "trafficPercent": 100,
       "releaseDate": "2027-01-01",
-      "note": "Stage 2 generic D1 live-updates (/api/cms/live/[gameId]) for zzz/wuwa/endfield/hi3; 3100 CMS upgraded",
+      "note": "Stage 2 generic D1 live-updates (/api/cms/live/[gameId]) incl. HI3 version page live rendering",
       "receiptPath": "reports/zzz-anniversary-guides-2026-12-04/release.json"
     },
     "gachia-router": {
@@ -81,9 +81,9 @@
   },
   "d1Publications": {
     "starrail": {
-      "revision": "1798816698203",
-      "locale": "zh",
-      "recordCount": 81,
+      "revision": "1798816995043",
+      "locales": ["zh", "en", "ja"],
+      "recordCount": 84,
       "publicEndpoint": "https://gachia.com/api/cms/starrail?locale=zh",
       "sourceCms": "services/content-cms (PostgreSQL 3100, starrail-updates collection)"
     },
@@ -95,10 +95,24 @@
       "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
     },
     "wuwa": {
-      "revision": 1798816696079,
+      "revision": 1798817005972,
+      "locales": ["zh", "en", "ja"],
+      "recordCount": 7,
+      "publicEndpoint": "https://gachia.com/api/cms/live/wuwa?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "endfield": {
+      "revision": 1798816999064,
       "locales": ["zh"],
       "recordCount": 2,
-      "publicEndpoint": "https://gachia.com/api/cms/live/wuwa?locale=zh",
+      "publicEndpoint": "https://gachia.com/api/cms/live/endfield?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "hi3": {
+      "revision": 1798817003802,
+      "locales": ["zh"],
+      "recordCount": 2,
+      "publicEndpoint": "https://gachia.com/api/cms/live/hi3?locale=zh",
       "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
     },
     "petit-planet": {
@@ -125,7 +139,7 @@
       "installedRelease": "20270101-stage2-live-a6b14bb3",
       "games": 17,
       "totalRecords": 3019,
-      "starrailUpdates": 81,
+      "starrailUpdates": 84,
       "asOfDate": "2027-01-01"
     },
     "starrailLegacy": {

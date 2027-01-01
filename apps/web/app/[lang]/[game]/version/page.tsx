@@ -1652,7 +1652,10 @@ export default async function VersionHubPage({
   if (game === 'genshin') notFound();
   const locale = lang as SupportedLocale;
   const gameId = game as GameId;
-  if (gameId === 'hi3') return <Hi3VersionArchive locale={locale} />;
+  if (gameId === 'hi3') {
+    const hi3LiveUpdates = await loadGameLiveUpdates('hi3', locale);
+    return <Hi3VersionArchive locale={locale} liveUpdates={hi3LiveUpdates.updates} />;
+  }
   const gameConfig = GAMES[gameId];
   const hub = VERSION_COPY[gameId];
   if (!gameConfig || !hub) {

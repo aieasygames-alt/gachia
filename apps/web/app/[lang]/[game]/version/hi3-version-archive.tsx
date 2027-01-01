@@ -18,6 +18,8 @@ import { getHi3MaterialName, hi3Materials } from '@gachia/data/games/hi3/items';
 import { getHi3WeaponName, hi3Weapons } from '@gachia/data/games/hi3/weapons';
 import { Hi3ClientChecklist } from './hi3-client-checklist';
 import { OfficialUpdates } from '@/components/wiki/official-updates';
+import type { LiveUpdate } from '@gachia/data/cms/live-updates';
+import { GameLiveUpdates } from '@/components/wiki/game-live-updates';
 
 const COPY = {
   zh: {
@@ -62,7 +64,13 @@ export function getHi3ArchiveMetadata(locale: SupportedLocale) {
   return { title: COPY[locale].title, description: COPY[locale].intro };
 }
 
-export function Hi3VersionArchive({ locale }: { locale: SupportedLocale }) {
+export function Hi3VersionArchive({
+  locale,
+  liveUpdates = [],
+}: {
+  locale: SupportedLocale;
+  liveUpdates?: LiveUpdate[];
+}) {
   const copy = COPY[locale];
   const astralOps = hi3AstralOps.map((entry) => ({
     id: entry.id,
@@ -107,6 +115,7 @@ export function Hi3VersionArchive({ locale }: { locale: SupportedLocale }) {
         <a href="https://honkaiimpact3.hoyoverse.com/global/en-us/news/165770" target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm text-game-primary hover:underline">{locale === 'zh' ? '来源：全球服 9.0 官方更新公告（英文）' : locale === 'ja' ? '出典：グローバル版Ver.9.0公式更新告知（英語）' : 'Source: Global v9.0 official update announcement (English)'}</a>
       </header>
       <OfficialUpdates gameId="hi3" locale={locale} />
+      {liveUpdates.length > 0 && <GameLiveUpdates updates={liveUpdates} locale={locale} />}
       <Hi3EntrySources locale={locale} />
       <Hi3FenghuangSources locale={locale} />
       <section className="mt-10" aria-labelledby="hi3-route">
