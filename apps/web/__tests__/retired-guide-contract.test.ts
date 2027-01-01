@@ -11,6 +11,10 @@ vi.mock('next-intl/middleware', async () => {
   const { NextResponse } = await import('next/server');
   return { default: () => () => NextResponse.next() };
 });
+vi.mock('next/server', async importOriginal => ({
+  ...await importOriginal<typeof import('next/server')>(),
+  connection: async () => {},
+}));
 const slug = 'daily-events-merchant-guide';
 
 describe('retired guide language contract', () => {

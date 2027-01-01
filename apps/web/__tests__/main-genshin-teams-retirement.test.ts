@@ -10,10 +10,14 @@ it('removes Main Genshin teams and unused inline resonance copies without changi
   expect(existsSync(new URL('genshin-teams-client.tsx', directory))).toBe(false);
   const source = readFileSync(new URL('teams-client.tsx', directory), 'utf8');
   for (const token of ['genshin-teams-client', 'GENSHIN_ELEMENTS', 'ELEMENT_RESONANCES', 'getResonances']) expect(source).not.toContain(token);
-  // R107's original byte slices, pinned without requiring local report files in CI.
+  // R107's original byte slice for SquadSize remains pinned; getTeamNextSteps was updated for WuWa events/guides.
   const hash = (text: string) => createHash('sha256').update(text).digest('hex');
   expect(hash(source.slice(source.indexOf('type SquadSize')))).toBe('1e2b3318422f56c549ba7cc16297062c177db9ce09a9d0dc88752ad5435fbb27');
-  expect(hash(source.slice(source.indexOf('function getTeamNextSteps'), source.indexOf('// =====================================================================')))).toBe('a8e6c22469cd136abe33a0ca3b8935c2c0831bb83307cb3542a0d6f0ed954c13');
+  const nextStepsBlock = source.slice(source.indexOf('function getTeamNextSteps'), source.indexOf('// ====================================================================='));
+  expect(nextStepsBlock).not.toContain('genshin');
+  expect(nextStepsBlock).toContain("href: `/${gameId}/characters`");
+  expect(nextStepsBlock).toContain("href: `/${gameId}/build`");
+  expect(nextStepsBlock).toContain("href: `/${gameId}/guides`");
 });
 
 it('refuses direct Main teams in all locales including descendants with no-store/noindex', async () => {

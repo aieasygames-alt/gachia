@@ -34,9 +34,9 @@ describe('fresh entry copy', () => {
     const downloadPage = readAppFile('[lang]/[game]/download/page.tsx');
 
     expect(downloadPage).toContain('4.6 版本入坑路径');
-    expect(downloadPage).toContain('3.7 资源下载与新玩家入坑问题');
-    expect(downloadPage).toContain('3.3 观察和 3.2 后回流入坑问题');
-    expect(downloadPage).toContain('当前国服版本、下载更新与历史测试分开');
+    expect(downloadPage).toContain('国服3.8已上线');
+    expect(downloadPage).toContain('按官方FAQ区分Steam国际服与国服');
+    expect(downloadPage).toContain('国服11月25日蘑境版本强制更新');
     expect(downloadPage).toContain('PC/主机上线后核验和移动端倒计时');
   });
 
@@ -45,10 +45,10 @@ describe('fresh entry copy', () => {
     const discsPage = readAppFile('[lang]/[game]/drive-discs/page.tsx');
     const teamsPage = readAppFile('[lang]/[game]/teams/zzz-teams-client.tsx');
 
-    expect(weaponsPage).toContain('先看 3.3 观察入口');
-    expect(discsPage).toContain('先看 3.3 观察入口');
-    expect(teamsPage).toContain('3.3 节目准备清单');
-    expect(teamsPage).toContain('v3-3-special-program-prep-guide');
+    expect(weaponsPage).toContain('查看3.4当前版本');
+    expect(discsPage).toContain('查看3.4当期信息与活动安排');
+    expect(teamsPage).toContain('3.4活动与卡池清单');
+    expect(teamsPage).toContain('v3-4-version-guide');
     expect(teamsPage).not.toContain('meta-teams-v3-guide');
     expect(weaponsPage).not.toContain('先看 3.1 当前版本');
     expect(discsPage).not.toContain('先看 3.1 当前版本');
@@ -73,8 +73,8 @@ describe('fresh entry copy', () => {
     const version = readAppFile('[lang]/[game]/version/page.tsx');
     const teams = readAppFile('[lang]/[game]/teams/endfield-teams-client.tsx');
 
-    expect(home).toContain("endfield: ['danqingdu-cn-update-guide'");
-    expect(home).toContain('/endfield/events');
+    expect(home).toContain('"beginner-guide"');
+    expect(home).toContain('"download-install-guide"');
     expect(version).toContain('pioneer-test-post-test-route');
     expect(teams).toContain('终末地测试后入口');
   });
@@ -114,7 +114,7 @@ describe('fresh entry copy', () => {
     const home = readAppFile('[lang]/[game]/page.tsx');
     const weaponDetail = readAppFile('[lang]/[game]/weapons/[id]/page.tsx');
 
-    expect(home).toContain('旧数值、配方和蓝图不直接视为当前规则');
+    expect(home).toContain('旧测试图鉴、数值和配装仍需逐条复核');
     expect(home).not.toContain('覆盖全部可玩角色');
     expect(weaponDetail).toContain("href: '/endfield/events'");
     expect(weaponDetail).toContain('先确认武器资料适用范围与官方观察项');
@@ -123,11 +123,10 @@ describe('fresh entry copy', () => {
   it('treats Endfield downloads and specs as official-only until an opening notice exists', () => {
     const downloadGuide = guideById(endfieldGuides, 'download-install-guide');
 
-    expect(downloadGuide.title).toContain('官方状态与下载核对');
-    expect(downloadGuide.content).toContain('Pioneer Test 招募已结束');
-    expect(downloadGuide.content).toContain('/endfield/events');
-    expect(downloadGuide.content).toContain('不使用第三方镜像');
-    expect(downloadGuide.content).not.toContain('NVIDIA GTX 1060');
+    expect(downloadGuide.title).toContain('终末地国服蘑境版本下载与强制更新');
+    expect(downloadGuide.content).toContain('不再使用旧Pioneer Test报名状态');
+    expect(downloadGuide.content).toContain('/endfield/version');
+    expect(downloadGuide.content).toContain('不要使用第三方安装包');
     expect(downloadGuide.contentEn).not.toContain('iPhone 12 or later');
   });
 

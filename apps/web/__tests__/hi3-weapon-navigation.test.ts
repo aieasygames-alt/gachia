@@ -7,8 +7,8 @@ describe('HI3 weapon index navigation contract', () => {
   it('passes game ownership to cards and limits new detail links to HI3', async () => {
     const source = await readFile(join(process.cwd(), 'app/[lang]/[game]/weapons/page.tsx'), 'utf8');
     expect(source).toContain('locale={locale} gameId={gameId}');
-    expect(source).toContain("gameId === 'hi3' ? (");
-    expect(source).toContain('<Link href={`/hi3/weapons/${weapon.id}`}');
+    expect(source).toContain("gameId === 'hi3' || gameId === 'zzz' ? (");
+    expect(source).toContain('<Link href={`/${gameId}/weapons/${weapon.id}`}');
     expect(source).toContain('focus-visible:outline-game-primary');
     expect(source).toContain(') : weapon.name}');
   });

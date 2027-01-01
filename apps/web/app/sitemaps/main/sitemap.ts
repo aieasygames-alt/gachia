@@ -4,7 +4,7 @@ import { isStarRailCmsMaterial } from '@gachia/data/cms/starrail-materials';
 import { isStarRailCmsGuide } from '@gachia/data/cms/starrail-guides';
 import { STARRAIL_CMS_CHARACTERS } from '@gachia/data/cms/starrail-character';
 import { isStarRailCmsEquipment } from '@gachia/data/cms/starrail-equipment';
-import { GAMES, LOCALES, isMainSitemapPath } from '@gachia/core';
+import { GAMES, LOCALES, MAIN_SITEMAP_GAME_IDS, isMainSitemapPath, type PublicGameId } from '@gachia/core';
 import type { MetadataRoute } from 'next';
 import { getEntryUpdatedAt, hasLocalizedContent, isAniimoCharacterIndexable, isContentUnderReview } from '@/lib/seo-metadata';
 import { GAME_DEPLOYMENTS } from '@gachia/core';
@@ -40,7 +40,6 @@ const REAL_CONTENT_ROUTES: Record<string, string[]> = {
   roco: ['characters', 'guides', 'weapons', 'tier-list', 'version', 'download', 'redeem-codes', 'type-chart', 'merchant', 'eggs', 'events'],
   'roco-cn': ['characters', 'guides', 'items', 'weapons', 'tier-list', 'version', 'download', 'redeem-codes', 'type-chart', 'merchant', 'eggs', 'events'],
   aniimo: ['characters', 'guides', 'map', 'version', 'download', 'redeem-codes'],
-  'azur-promilia': ['characters', 'weapons', 'guides', 'systems', 'redeem-codes'],
 };
 
 type SitemapItem = { id: string; foundationSource?: unknown; nameEn?: string; nameJa?: string; descriptionEn?: string };
@@ -57,8 +56,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 1,
     });
 
-    // Only include games with real content
+    // Only include Main-sitemap-owned games with real content
     for (const [gameId, game] of Object.entries(GAMES)) {
+      if (!MAIN_SITEMAP_GAME_IDS.includes(gameId as PublicGameId)) continue;
       const realRoutes = REAL_CONTENT_ROUTES[gameId];
       if (!realRoutes) continue;
       // Deployment status is separate from the path owner and indexing policy.

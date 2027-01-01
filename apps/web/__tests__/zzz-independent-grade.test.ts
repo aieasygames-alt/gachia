@@ -4,13 +4,13 @@ import { characters, getZzzCharacterById, getZzzCharacterRankLabel } from '@gach
 
 describe('ZZZ independent grade in public consumers', () => {
   it.each([
-    ['zh', '独立等级'],
-    ['en', 'Independent Grade'],
-    ['ja', '独立等級'],
-  ] as const)('keeps Pyrois outside S/A list sections in %s', async (locale, label) => {
+    ['zh', '独立等级', '强攻'],
+    ['en', 'Independent Grade', 'Attack'],
+    ['ja', '独立等級', '強攻'],
+  ] as const)('keeps Pyrois outside S/A list sections in %s', async (locale, label, specialty) => {
     const entries = await getCharacterListData('zzz', locale);
     const pyrois = entries.find((entry) => entry.id === 'pyrois');
-    expect(pyrois).toMatchObject({ rarityLabel: label, rankGroup: label, subtitle: 'Attack' });
+    expect(pyrois).toMatchObject({ rarityLabel: label, rankGroup: label, subtitle: specialty });
     expect(getZzzCharacterRankLabel(getZzzCharacterById('pyrois')!, locale)).toBe(label);
     expect(entries.filter((entry) => entry.rankGroup === 'S').some((entry) => entry.id === 'pyrois')).toBe(false);
   });

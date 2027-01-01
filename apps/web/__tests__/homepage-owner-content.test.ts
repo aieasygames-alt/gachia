@@ -15,7 +15,7 @@ import middleware from '../middleware';
 it('renders current owner character names and guide summaries in the actual homepage', async () => {
   const value = genshinPlatformSchema.parse(JSON.parse(String(genshinContentAssets().files.get('platform.json'))));
   context.get.mockReturnValue({ env: { GENSHIN_CONTENT_ENABLED: 'true', GENSHIN_CONTENT: { fetch: async () => Response.json(value) } } });
-  value.data.guides.find(row => row.id === 'banner-schedule-guide')!.updatedAt = '2026-11-29';
+  value.data.guides.find(row => row.id === 'banner-schedule-guide')!.updatedAt = new Date().toISOString().slice(0, 10);
   const render = async () => renderToStaticMarkup(await Page({ params: Promise.resolve({ lang: 'en' }) }));
   const a = await render();
   expect(a).toContain('Hu Tao');

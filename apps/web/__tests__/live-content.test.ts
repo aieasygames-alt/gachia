@@ -70,14 +70,14 @@ describe('homepage live content', () => {
     expect(entry?.summary.zh).not.toContain('100辉石');
   });
 
-  it('marks the ZZZ module as a v3.3 watch route', () => {
+  it('marks the ZZZ module as a live CN v3.4 route', () => {
     const zzzVersion = LIVE_VERSION_UPDATES.find((item) => item.gameId === 'zzz');
 
     expect(zzzVersion).toMatchObject({
-      status: 'watch',
-      updatedAt: '2026-10-15',
+      status: 'live',
+      updatedAt: '2026-12-03',
     });
-    expect(zzzVersion?.title.en).toContain('v3.3');
+    expect(zzzVersion?.title.en).toContain('v3.4');
   });
 
   it('sorts live modules by priority', () => {

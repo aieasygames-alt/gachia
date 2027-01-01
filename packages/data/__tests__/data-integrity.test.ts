@@ -210,7 +210,7 @@ describe('Zenless Zone Zero', () => {
       expect(c.id).toBeTruthy();
       expect(c.name).toBeTruthy();
       expect(c.attribute).toBeTruthy();
-      expect(c.rank).toMatch(/^[SA]$/);
+      expect(c.rank).toMatch(/^(?:[SA]|独立)$/);
     });
   });
 

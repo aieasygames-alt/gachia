@@ -71,6 +71,7 @@ export const FRESHNESS_ARCHIVE_GUIDE_IDS: Record<string, Set<string>> = {
     'build-jane-doe',
     'farming-route-guide',
     'v3-0-version-guide',
+    'new-attributes-guide',
     'meta-teams-v3-guide',
     'v3-1-anniversary-xbox-guide',
     'anniversary-rewards-codes-plan',

@@ -1,5 +1,10 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import sitemap from '../app/sitemaps/main/sitemap';
+
+vi.mock('next/server', async importOriginal => ({
+  ...await importOriginal<typeof import('next/server')>(),
+  connection: async () => {},
+}));
 
 describe('content verification page', () => {
   it('lists the Chinese verification page and does not create untranslated sitemap entries', async () => {
