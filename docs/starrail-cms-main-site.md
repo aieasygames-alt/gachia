@@ -1,5 +1,7 @@
 # 星铁 CMS 与主站发布
 
+> **2027-01-01 统一发布 CLI**：现已提供统一入口 `pnpm cms:publish`（覆盖 `starrail`、`homepage`、`petit-planet`），标准操作步骤与排障见 [cms-publish-runbook.md](./cms-publish-runbook.md)。
+
 > **2027-01-01 更新**：原独立 `4320` 星铁编辑端（`tools/payload-cms`，SQLite）已正式合并入常驻 `3100` 多游戏 CMS（`services/content-cms`，PostgreSQL，集合 `starrail-updates`），并确认 79 条中文已发布记录与线上 `https://gachia.com/api/cms/starrail?locale=zh`（revision `1795744084773`）零差异。旧目录 `tools/payload-cms/` 已从统一仓库移除，只读 SQLite 归档保存于 `~/Library/Application Support/GachiaCMS/backups/legacy-4320-starrail-20270101/payload.db`。
 
 首批接入中文版本状态、跃迁窗口、活动奖励三条内容。现统一在常驻 Payload 编辑端 `http://127.0.0.1:3100/admin` 的「星铁动态更新」（`starrail-updates`）集合维护，主站通过已有 D1 保存并读取独立的已发布副本；公众请求不访问站长的 Mac。
