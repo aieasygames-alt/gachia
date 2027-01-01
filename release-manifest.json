@@ -85,7 +85,7 @@
       "locale": "zh",
       "recordCount": 79,
       "publicEndpoint": "https://gachia.com/api/cms/starrail?locale=zh",
-      "sourceCms": "tools/payload-cms (SQLite 4320, pending Phase 4 migration into 3100)"
+      "sourceCms": "services/content-cms (PostgreSQL 3100, starrail-updates collection)"
     },
     "petit-planet": {
       "revision": 10,
@@ -107,17 +107,19 @@
       "port": 3100,
       "database": "postgresql",
       "sourcePath": "services/content-cms",
-      "installedRelease": "20261130-homepage-27a65c6faef5",
+      "installedRelease": "20270101-starrail-merge-06927a54",
       "games": 17,
       "totalRecords": 3019,
-      "asOfDate": "2026-12-04"
+      "starrailUpdates": 79,
+      "asOfDate": "2027-01-01"
     },
     "starrailLegacy": {
       "name": "starrail-payload-cms",
       "port": 4320,
       "database": "sqlite",
-      "sourcePath": "tools/payload-cms",
-      "status": "active_pending_phase4_merge",
+      "retiredFromRepo": "tools/payload-cms",
+      "archivedSqliteBackup": "~/Library/Application Support/GachiaCMS/backups/legacy-4320-starrail-20270101/payload.db",
+      "status": "retired_merged_into_3100",
       "publishedRecords": 79
     }
   }

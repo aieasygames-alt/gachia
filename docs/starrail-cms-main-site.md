@@ -1,6 +1,8 @@
 # 星铁 CMS 与主站发布
 
-首批接入中文版本状态、跃迁窗口、活动奖励三条内容。Payload 编辑端在本机 `http://127.0.0.1:4320/admin`，主站通过已有 D1 保存并读取独立的已发布副本；公众请求不访问站长的 Mac。
+> **2027-01-01 更新**：原独立 `4320` 星铁编辑端（`tools/payload-cms`，SQLite）已正式合并入常驻 `3100` 多游戏 CMS（`services/content-cms`，PostgreSQL，集合 `starrail-updates`），并确认 79 条中文已发布记录与线上 `https://gachia.com/api/cms/starrail?locale=zh`（revision `1795744084773`）零差异。旧目录 `tools/payload-cms/` 已从统一仓库移除，只读 SQLite 归档保存于 `~/Library/Application Support/GachiaCMS/backups/legacy-4320-starrail-20270101/payload.db`。
+
+首批接入中文版本状态、跃迁窗口、活动奖励三条内容。现统一在常驻 Payload 编辑端 `http://127.0.0.1:3100/admin` 的「星铁动态更新」（`starrail-updates`）集合维护，主站通过已有 D1 保存并读取独立的已发布副本；公众请求不访问站长的 Mac。
 
 2026-11-27 黄泉批次新增`acheron-character-data`，补齐115格四项技能倍率、六次晋阶、32段技能和13节点材料。按注册角色严格要求四项/五项技能，黄泉不补造欢愉技；原`acheron`入口由CMS接管，撤回和缺译不回退旧正文。完整目标3,308,000信用点，终结技7→10为540,000；三斩及返渡不重复收费。18格一位小数截断差异留证，终结技群体由15%提高至60%、372%/300%累计上限的条件明确。第三方可能共享上游；奇缘星魂适用模式和解锁待核准。兼容Main`5b4f0ece-c1b2-4265-a946-f6ccc8bb2707`，源码`f071cdc3dfe134b2a1f2b720678831127b5648cb`，确认原78条后经Payload发布同步至79条，revision `1795744084773`，15项日历保持。候选/正式三语、静态资源、实际Worker动态更新/撤回和四项/五项校验、浏览器完整/分段预算、七服务保护及原版银狼/花火保护通过。见`reports/starrail-acheron-2026-11-27/`。后续黄泉数值维护只需CMS发布同步；下一顺位丹恒·饮月，再景元。
 
@@ -64,21 +66,21 @@
 
 ## 日常更新
 
-1. 启动本机 Payload，进入「游戏更新」，编辑对应条目。首次使用创建自己的管理员。
-2. 保存草稿用于核对；准备公开时点击 Publish。草稿不会进入公开导出。
-3. 在 `tools/payload-cms` 执行 `npm run publish:starrail`。使用 Node 24.22.3；没有对应系统 Node 时执行 `npx --yes --package=node@24.22.3 -- npm run publish:starrail`。
-4. 命令返回 `ok: true` 和新 `revision` 后，刷新 `https://gachia.com/zh/starrail/version` 及对应攻略URL；阿哈、爻光、银狼LV.999、火花和黄泉还需查看各自独立角色页、角色目录与计算器，装备还需查看详情与光锥/遗器目录。这一步无需构建或部署 Worker。
+1. 打开常驻本机 Payload（`http://127.0.0.1:3100/admin`），进入「星铁动态更新」（`starrail-updates`），编辑对应条目。
+2. 保存草稿（`draft=true`）用于核对；准备公开时由审核员或管理员点击 Publish。草稿不会进入公开导出。
+3. 在 `services/content-cms` 先执行 `pnpm starrail:publish`（默认仅 plan 预览，返回差异与 `pin`，不改动线上），确认无误后再带 `--apply true --pin <sha256> --receipt <abs-path>` 执行正式发布。
+4. 命令返回 `status: "public_publication_verified"` 和新 `revision` 后，刷新 `https://gachia.com/zh/starrail/version` 及对应攻略URL；阿哈、爻光、银狼LV.999、火花和黄泉还需查看各自独立角色页、角色目录与计算器，装备还需查看详情与光锥/遗器目录。这一步无需构建或部署 Worker。
 
-本机已经配置好的编辑与同步目录是原工作区，日常执行：
+统一仓库与已安装 release 目录均支持上述命令（默认读取 `~/Library/Application Support/GachiaCMS/starrail-publish.json` 与 `initial-admin.txt`）：
 
 ```sh
-cd /Users/robert/Documents/gachia/tools/payload-cms
-npx --yes --package=node@24.22.3 -- npm run publish:starrail
+cd /Volumes/Work/Projects/gachia/services/content-cms
+pnpm starrail:publish
 ```
 
-CMS 未运行时，先在该目录的另一个终端执行 `npx --yes --package=node@24.22.3 -- npm run start`。已有生产构建可直接启动，不需要重新导入数据。
+若本机 3100 CMS 未运行，先执行 `python3 ~/Library/Application\ Support/GachiaCMS/desktop.py start`。
 
-后台 Publish 与同步主站是两个步骤。**本批没有添加后台自动云发布 hook。** 同步命令从匿名可读的 Payload 正式视图导出全体记录，验证后一次性替换云端副本，并从公开接口读回 revision。失败时会报错，修复连接后重新执行；不把本机保存成功当作公网更新成功。
+后台 Publish 与同步主站是两个步骤。**没有添加后台自动云发布 hook。** 同步命令从本机 3100 CMS 的 `starrail-updates` 已发布视图导出全体记录，校验后一次性替换云端副本，并从公开接口读回 revision。失败时会报错，修复连接后重新执行；不把本机保存成功当作公网更新成功。
 
 阿哈、爻光、银狼LV.999、火花和黄泉日常数值维护分别使用 `aha-character-data`、`yaoguang-character-data`、`silver-wolf-lv999-character-data`、`sparxie-character-data`、`acheron-character-data` 条目的「角色倍率与材料数据」字段。按注册结构保留完整技能：黄泉四项、前四名欢愉角色五项，另有六次晋阶与十三个节点；材料上限及星魂展示等级须分别核对。角色详情与材料总量从同份数据更新，无需手改第二份合计。原两条叙述性阿哈公告保留为历史核验记录，若事实有修订也应检查其表述。
 
@@ -90,7 +92,7 @@ CMS 未运行时，先在该目录的另一个终端执行 `npx --yes --package=
 
 取消发布或删除记录后同样执行同步命令。完整空列表代表主动撤回，页面不会因此恢复内置旧快照。英文和日文按语言隔离，首批没有翻译内容。所有条目保留各自来源核验日期，不因同步刷新核验日。
 
-`.env` 内的 `STARRAIL_PUBLISH_ORIGIN` 与 `STARRAIL_PUBLISH_TOKEN` 已由本次部署配置；不要把 token 写入 Git 或聊天。它只授权替换星铁发布副本，不授权其他游戏、账号、Worker 部署或后台登录。发布工具标识为 `GachiaCMS/1.0`。需要本机 HTTPS 代理时可设置 `HTTPS_PROXY`、`NO_PROXY=127.0.0.1,localhost` 与 `NODE_USE_ENV_PROXY=1`；不要关闭 TLS 验证。
+发布凭据保存于本机私有文件 `~/Library/Application Support/GachiaCMS/starrail-publish.json`（权限 `0600`，字段 `origin` 与 `publishToken`），亦可经环境变量 `STARRAIL_PUBLISH_ORIGIN` 与 `STARRAIL_PUBLISH_TOKEN` 覆盖；不要把 token 写入 Git 或聊天。它只授权替换星铁发布副本，不授权其他游戏、账号、Worker 部署或后台登录。发布工具标识为 `GachiaCMS/1.0`。需要本机 HTTPS 代理时可设置 `HTTPS_PROXY`、`NO_PROXY=127.0.0.1,localhost` 与 `NODE_USE_ENV_PROXY=1`；不要关闭 TLS 验证。
 
 第三方来源仅开放代码中已经人工核对的具体详情页，不能因为属于同一域名就任意引用。官方文章保留官方身份核验；本批开拓者笔记及社区作者文章按第三方资料展示，不依据域名判断为官方。新增尚未审核的第三方页面需先审查来源并扩展白名单，日常更新现有来源中的数字无需修改代码。
 
@@ -110,7 +112,7 @@ CMS 未运行时，先在该目录的另一个终端执行 `npx --yes --package=
 - 历史复刻批次新增五个equipment路由及固定版本StarRailRes来源。回退至`d26fb0dc`或更早版本前，须先撤回复刻批次五条和本轮九条（累计14条，另须撤回当前34条材料）并同步完整兼容副本；该旧版本的路由表和来源白名单不能读取当前完整发布。优先以Payload历史恢复单条内容。
 - 当前内容含`equipment`类型。回退至`c4506b7a`或更早、不支持该类型的Main前，须先通过Payload撤回上述17条装备及34条材料资料并同步完整兼容副本、验收；仅回退代码会使整份发布副本校验失败。
 - 当前内容还含 `guide`、`character` 类型及第三方来源。回退到不支持`guide`的Main版本前，须先在Payload撤回5篇攻略并同步完整兼容副本、验收；同时会失去新攻略读端和撤回保护，因此优先使用Payload历史恢复文字。若回退到 `ca31ee73` 或更早版本，必须先在Payload恢复不含新类型和第三方来源的完整兼容内容并同步、验收，再回退代码。更早的来源限制也须同时满足：旧版 Main 不接受米游社来源。若确需回退到 `3473e29b` 或更早版本，须先在 Payload 恢复不含米游社链接的完整内容批次并同步、验收，再处理旧代码回退；不能只回退代码而留下新来源的 D1 内容。正常文字回退无需回退 Main。
-- 首批不含角色、光锥、遗器、兑换码或攻略正文的迁移；后续已单独迁移上述5篇攻略正文及阿哈独立数值/材料读端；另已接入上述17条装备的详情与目录；其他角色、光锥和遗器尚未整体迁移。已有 `3100` 常驻 CMS 与其历史发布器继续单独维护，本批 `4320` 编辑端没有合并其数据库。
+- 首批不含角色、光锥、遗器、兑换码或攻略正文的迁移；后续已单独迁移上述5篇攻略正文及阿哈独立数值/材料读端；另已接入上述17条装备的详情与目录；其他角色、光锥和遗器尚未整体迁移。2027-01-01 已完成 `4320` → `3100` CMS 合并：星铁条目独立存储于 `starrail-updates` 集合，不改动既有 3,019 条 `content-records` 多游戏记录，主站 D1 与 API 契约保持不变。
 
 ## 主站代码维护
 

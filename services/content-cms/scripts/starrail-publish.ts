@@ -9,26 +9,26 @@ const opts = new Map<string, string>()
 for (let i = 2; i < process.argv.length; i += 2) {
   const key = process.argv[i]
   const value = process.argv[i + 1]
-  if (!key || !value || !['--apply', '--pin', '--receipt', '--allow-empty', '--origin', '--cms-origin'].includes(key) || opts.has(key)) {
-    throw new Error('Usage: starrail-publish.ts [--origin https://gachia.com] [--cms-origin http://127.0.0.1:3100] [--allow-empty true] [--apply true --pin <sha256> --receipt <new-abs-path>]')
+  if (!key || !value || !['--apply', '--pin', '--receipt', '--allow-empty', '--origin', '--cms-origin', '--require-live-diff'].includes(key) || opts.has(key)) {
+    throw new Error('Usage: starrail-publish.ts [--origin https://gachia.com] [--cms-origin http://127.0.0.1:3100] [--allow-empty true] [--require-live-diff true] [--apply true --pin <sha256> --receipt <new-abs-path>]')
   }
   opts.set(key, value)
 }
 
-async function loadPublishConfig(): Promise<{ origin: string; token: string }> {
+async function loadPublishConfig(): Promise<{ origin: string; token?: string }> {
   const configFile = process.env.STARRAIL_PUBLISH_CONFIG || join(homedir(), 'Library/Application Support/GachiaCMS/starrail-publish.json')
+  let fileOrigin: string | undefined
+  let fileToken: string | undefined
   try {
     const raw = JSON.parse(await readFile(configFile, 'utf8'))
-    const origin = opts.get('--origin') || raw.origin
-    const token = raw.publishToken || raw.token
-    if (origin && token) return { origin, token }
+    fileOrigin = typeof raw.origin === 'string' ? raw.origin : undefined
+    fileToken = typeof (raw.publishToken || raw.token) === 'string' ? (raw.publishToken || raw.token) : undefined
   } catch {
-    // Fall back to explicit env vars when private config file is absent.
+    // Fall back to explicit env vars or default public origin when private config file is absent.
   }
-  const origin = opts.get('--origin') || process.env.STARRAIL_PUBLISH_ORIGIN
-  const token = process.env.STARRAIL_PUBLISH_TOKEN
-  if (!origin || !token) throw new Error('Configure STARRAIL_PUBLISH_CONFIG or STARRAIL_PUBLISH_ORIGIN + STARRAIL_PUBLISH_TOKEN.')
-  return { origin, token }
+  const origin = opts.get('--origin') || fileOrigin || process.env.STARRAIL_PUBLISH_ORIGIN || 'https://gachia.com'
+  const token = fileToken || process.env.STARRAIL_PUBLISH_TOKEN
+  return { origin, ...(token ? { token } : {}) }
 }
 
 const config = await loadPublishConfig()
@@ -121,6 +121,7 @@ if (bodyBytes > STARRAIL_PUBLICATION_BYTES) {
 
 let currentRevision: number | null = null
 let currentDocs = [] as typeof local.docs
+let liveFetchError: string | undefined
 try {
   const current = JSON.parse(await request(new URL('/api/cms/starrail?locale=zh', config.origin), {
     headers: { 'user-agent': 'GachiaCMS/1.0' },
@@ -129,8 +130,11 @@ try {
   if (Array.isArray(current.docs)) {
     currentDocs = canonicalStarRailDocs(current.docs).docs
   }
-} catch {
-  // Keep diff empty when public endpoint is unreachable in plan preview.
+} catch (error) {
+  liveFetchError = error instanceof Error ? error.message : String(error)
+  if (opts.get('--require-live-diff') === 'true') {
+    throw new Error(`Failed to fetch live Star Rail publication for diff: ${liveFetchError}`)
+  }
 }
 
 const diff = starrailDiffSummary(local.docs, currentDocs)
@@ -144,6 +148,7 @@ if (opts.get('--apply') !== 'true') {
     localCount: local.docs.length,
     bodyBytes,
     currentRevision,
+    ...(liveFetchError ? { liveFetchError } : {}),
     diff: {
       toCreate: diff.toCreate.length,
       changed: diff.changed.length,
@@ -154,6 +159,9 @@ if (opts.get('--apply') !== 'true') {
     websiteChanged: false,
   }, null, 2))
 } else {
+  if (!config.token) {
+    throw new Error('Apply requires STARRAIL_PUBLISH_TOKEN in starrail-publish.json or env.')
+  }
   const receiptPath = opts.get('--receipt')
   if (opts.get('--pin') !== pin || !receiptPath) {
     throw new Error('Apply requires exact --pin <sha256> and a new --receipt <absolute-path>.')
