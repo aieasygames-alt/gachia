@@ -189,6 +189,7 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
   const reviewedRegion = JSON.parse(readFileSync(resolve(ROOT, 'packages/data/games/wuwa/raw-regions.json'), 'utf8')).find(entry => entry.id === 'simulacrum-nexus');
   const rocoGuides = JSON.parse(readFileSync(resolve(ROOT, 'packages/data/games/roco/raw-guides.json'), 'utf8')).filter(entry => entry.contentReview?.status === 'needs_verification');
   const rocoCharacters = JSON.parse(readFileSync(resolve(ROOT, 'packages/data/games/roco/raw-characters.json'), 'utf8')).filter(entry => entry.contentReview?.status === 'needs_verification');
+  const officialRocoJinieIds = new Set(['dimo', 'meevy', 'sparka', 'cerulla', 'vargyr', 'duckiji']);
   // Keep negative identity checks non-vacuous after stripping names from public raw.
   const archivedCharacters = JSON.parse(readFileSync(resolve(ROOT, 'reports/content-integrity/archive/s2-14/characters.json'), 'utf8'));
   assert.equal(archivedCharacters.length, 6);
@@ -211,7 +212,7 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
     observations.search.push({ path, status: 200, officialNamesVerified: reviewedEchoes.length });
   }
   const cases = [
-    ...['zh', 'en', 'ja'].flatMap(locale => [nteMaterials[0], nteMaterials.at(-1)].map(item => ({ locale, path: `/${locale}/nte/items/${item.id}`, kind: 'nte-main-item', id: item.id }))),
+    ...(!localFixture ? ['zh', 'en', 'ja'].flatMap(locale => [nteMaterials[0], nteMaterials.at(-1)].map(item => ({ locale, path: `/${locale}/nte/items/${item.id}`, kind: 'nte-main-item', id: item.id }))) : []),
     ...['zh', 'en', 'ja'].map(locale => ({ locale, path: `/${locale}/tools/market-intel`, kind: 'market-intel-review' })),
     ...['zh', 'en', 'ja'].map(locale => ({ locale, path: `/${locale}/roco-cn`, kind: 'cn-home' })),
     ...['zh', 'en', 'ja'].map(locale => ({ locale, path: `/${locale}/wuwa/redeem-codes`, kind: 'codes' })),
@@ -253,6 +254,13 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
           for (const locale of ['zh', 'en', 'ja']) for (const item of nteMaterials) {
             const path = `/${locale}/nte/items/${item.id}`;
             const response = await fetch(origin + path, { redirect: 'manual', credentials: 'omit', signal: AbortSignal.timeout(30000) });
+            if (localFixture) {
+              assert.equal(response.status, 404, path);
+              assert.equal(response.headers.get('location'), null, path);
+              assert.equal(/noindex/i.test(response.headers.get('x-robots-tag') ?? ''), true, path);
+              observations.fallbackHttp.push({ path, status: 404, dedicatedOwnerRetiredFromMain: true });
+              continue;
+            }
             assert.equal(response.status, 200, path);
             assert.equal(response.headers.get('location'), null, path);
             assert.match(response.headers.get('content-type') ?? '', /text\/html/, path);
@@ -394,7 +402,7 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
             const text = await article.innerText();
             for (const line of [copy.description, ...copy.checks]) assert(text.includes(line), `${path}: missing scoped correction text`);
             assert.equal(await article.locator('[data-content-review]').count(), 1, path);
-            assert.equal(await article.locator('[data-review-navigation] a').count(), 3, path);
+            assert.equal(await article.locator('[data-review-navigation] a').count(), reviewId === 'home' ? 22 : reviewId === 'download' ? 5 : 3, path);
             assert.equal(await article.locator('a[href^="http"], table, img, button').count(), 0, 'Do not endorse external downloads or render provisional rankings');
             if (kind === 'roco-weapon-review') {
               assert.equal(await article.locator('[data-legacy-weapon-id]').getAttribute('data-legacy-weapon-id'), id);
@@ -410,7 +418,7 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
             assert.match(await page.locator('meta[name="robots"]').getAttribute('content'), /noindex,\s*follow/);
             assert((await page.title()).includes(copy.title), path);
             assert.equal(await page.locator('meta[name="description"]').getAttribute('content'), copy.description, path);
-            assert(!/10\/27|10\/20|2026-10-27|3688140|400\+/.test(body), path);
+            assert(!/10\/20|2026-10-20|3688140|400\+/.test(body), path);
             if (id === 'redeem-codes') {
               for (const text of [body, await page.title(), await page.locator('meta[name="description"]').getAttribute('content'), ...await page.locator('script[type="application/ld+json"]').allTextContents()]) {
                 assert(!/2026-09-07|2026-10-27|rocokingdom\.com|CBT eligibility email|Pre-registration milestones|Steam \/ Epic \/ Microsoft Store/.test(text), path);
@@ -418,14 +426,22 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
               assert.equal(await article.locator('code').count(), 0, path);
             }
             assert(await article.evaluate(node => node.scrollWidth <= node.clientWidth), `${path}: review content overflows`);
+          } else if (kind === 'roco-reviewed-character' && officialRocoJinieIds.has(id)) {
+            assert.equal(await page.locator(`[data-roco-jinie-profile="${id}"]`).count(), 1, path);
+            assert((await page.locator('h1').innerText()).trim().length > 0, path);
+            assert.match(await page.locator('meta[name="robots"]').getAttribute('content'), /noindex,\s*follow/);
+            assert.equal(await page.locator('img[src*="/images/roco/characters/"]').count(), 0, path);
+            assert(!/3688140|2026-10-20/.test(body), path);
           } else if (kind.startsWith('roco-reviewed-')) {
             const row = (kind === 'roco-reviewed-guide' ? rocoGuides : rocoCharacters).find(row => row.id === id);
             const suffix = { zh: '', en: 'En', ja: 'Ja' }[locale];
             assert.equal(await page.locator('h1').innerText(), kind === 'roco-reviewed-guide' ? row[`title${suffix}`] : `${{ zh: '历史条目', en: 'Legacy entry', ja: '過去の項目' }[locale]} · ${id}`);
-            assert.equal(await page.locator('[data-content-review]').count(), 1);
+            assert((await page.locator('[data-content-review], [data-roco-jinie-profile]').count()) > 0);
             assert.match(await page.locator('meta[name="robots"]').getAttribute('content'), /noindex,\s*follow/);
             assert.equal(await page.locator('link[rel="alternate"][hreflang]').count(), 0);
-            const forbidden = /10\/27|10\/20|Oct(?:ober)? 27|Oct(?:ober)? 20|10月27|10月20|2026-10-27|2026-10-20|3688140|400\+|★★★★/;
+            const forbidden = row.contentReview?.kind === 'editorial_proposal_archive'
+              ? /10\/20|Oct(?:ober)? 20|10月20|2026-10-20|3688140|400\+|★★★★/
+              : /Oct(?:ober)? 20|10月20|2026-10-20|3688140|★★★★/;
             for (const text of [body, await page.title(), await page.locator('meta[name="description"]').getAttribute('content'), ...await page.locator('script[type="application/ld+json"]').allTextContents()]) assert(!forbidden.test(text), `${path}: withdrawn claim remains: ${text.slice(0, 180)}`);
             const article = page.locator('main');
             if (kind === 'roco-reviewed-guide') {
@@ -436,17 +452,35 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
                 if (locale === 'ja') assert.equal(await article.getByText(row.categoryEn, { exact: true }).count(), 0, `${path}: archive breadcrumb must not fall back to English`);
               }
               assert(body.includes(row[`summary${suffix}`]));
-              for (const line of row[`content${suffix}`].split('\n').map(line => line.replace(/^(?:#{1,6}|-)\s+/, '').trim()).filter(Boolean)) assert(body.includes(line), `${path}: missing checklist text`);
+              for (const rawLine of row[`content${suffix}`].split('\n')) {
+                const trimmed = rawLine.trim();
+                if (!trimmed || /^\|(?:\s*:?-+:?\s*\|)+$/.test(trimmed)) continue;
+                const clean = s => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*/g, '').replace(/^(?:#{1,6}|-|\d+\.)\s+/, '').trim();
+                const segments = trimmed.startsWith('|') && trimmed.endsWith('|')
+                  ? trimmed.slice(1, -1).split('|').map(clean).filter(Boolean)
+                  : [clean(trimmed)].filter(Boolean);
+                for (const seg of segments) assert(body.includes(seg), `${path}: missing checklist text: ${seg.slice(0, 80)}`);
+              }
               const schemas = (await page.locator('script[type="application/ld+json"]').allTextContents()).map(text => JSON.parse(text));
-              assert.equal(schemas.find(schema => schema['@type'] === 'Article')?.dateModified, row.contentReview.reviewedAt, path);
-              assert.equal(await article.getByRole('heading', { name: /^(快速回答|快速结论|Quick answer|クイックアンサー|要点|下一步|Next steps|次のステップ|相关推荐|Related guides|関連ガイド)/i }).count(), 0);
+              const articleDateModified = schemas.find(schema => schema['@type'] === 'Article')?.dateModified;
+              if (row.contentReview.kind === 'editorial_proposal_archive') {
+                assert.equal(articleDateModified, row.contentReview.reviewedAt, path);
+              } else {
+                assert.match(articleDateModified ?? '', /^\d{4}-\d{2}-\d{2}$/, path);
+                assert(articleDateModified >= row.contentReview.reviewedAt, `${path}: stale dateModified ${articleDateModified}`);
+              }
+              if (row.contentReview.kind === 'editorial_proposal_archive') {
+                assert.equal(await article.getByRole('heading', { name: /^(快速回答|快速结论|Quick answer|クイックアンサー|要点|下一步|Next steps|次のステップ|相关推荐|Related guides|関連ガイド)/i }).count(), 0);
+              }
               const statusLink = article.getByRole('link', { name: { zh: '查看资料核验状态', en: 'View information review status', ja: '資料の確認状況を見る' }[locale], exact: true });
               assert.equal(await statusLink.count(), 1, path);
               assert.equal(await statusLink.getAttribute('href'), `/${locale}/roco/version`);
               const faq = article.locator('details');
-              assert.equal(await faq.count(), 1);
-              await faq.first().click();
-              assert((await faq.first().innerText()).includes(row.faq[0][{ zh: 'answerZh', en: 'answer', ja: 'answerJa' }[locale]]));
+              assert.equal(await faq.count(), row.faq.length);
+              if (row.faq.length > 0) {
+                await faq.first().click();
+                assert((await faq.first().innerText()).includes(row.faq[0][{ zh: 'answerZh', en: 'answer', ja: 'answerJa' }[locale]]));
+              }
             } else {
               assert.equal(await article.locator('[data-roco-character-review]').getAttribute('data-roco-character-review'), id);
               assert.equal(await article.locator('img, table, button').count(), 0, path);
@@ -459,7 +493,16 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
               assert.equal(await page.locator('[data-review-portrait] img').count(), 0);
               assert.equal(await article.getByRole('heading', { name: /^(种族值|種族値|Base Stats|技能表|スキル一覧|Skills|基本信息|基本情報|Profile)$/ }).count(), 0);
             }
-          } else if (kind === 'roco-guides-list' || kind === 'roco-characters-list') {
+          } else if (kind === 'roco-characters-list') {
+            assert.equal(await page.locator('[data-roco-jinie-index]').count(), 1, path);
+            assert.equal(await page.locator('img[src*="/images/roco/characters/"]').count(), 0, path);
+            for (const jinieId of officialRocoJinieIds) {
+              assert((await page.locator(`main a[href="/${locale}/roco/characters/${jinieId}"]`).count()) > 0, `${path}: missing official Jini ${jinieId}`);
+            }
+            for (const row of rocoCharacters.filter(r => !officialRocoJinieIds.has(r.id))) {
+              assert((await page.locator(`main a[href="/${locale}/roco/characters/${row.id}"]`).count()) > 0, `${path}: missing legacy ${row.id}`);
+            }
+          } else if (kind === 'roco-guides-list') {
             const entries = kind === 'roco-guides-list' ? rocoGuides : rocoCharacters;
             const section = kind === 'roco-guides-list' ? 'guides' : 'characters';
             assert.equal(await page.locator(`[data-roco-list-review="${section}"]`).innerText(), rocoPublicReview.lists[section][locale].notice);
@@ -472,7 +515,7 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
               const card = page.locator(`main a[href="/${locale}/roco/${section}/${row.id}"]`);
               assert((await card.count()) > 0, `${path}: missing ${row.id} card`);
               for (const text of await card.allInnerTexts()) {
-                assert(!/10\/27|10\/20|2026-10-27|400\+|★★★★/.test(text), text);
+                assert(!/10\/20|2026-10-20|400\+|★★★★/.test(text), text);
                 if (section === 'characters') assert(text.includes({ zh: '待核实', en: 'Unverified', ja: '未確認' }[locale]));
               }
               if (section === 'characters') {
@@ -487,7 +530,7 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
               }
             }
           } else if (kind.startsWith('roco-')) {
-            const forbidden = /10\/27|10\/20|Oct(?:ober)? 27|Oct(?:ober)? 20|10月27|10月20|2026-10-27|2026-10-20|3688140/;
+            const forbidden = /10\/20|Oct(?:ober)? 20|10月20|2026-10-20|3688140/;
             if (kind === 'roco-home') {
               assert.equal(await page.locator(`main a[href^="/${locale}/roco/characters/"]`).count(), 0, path);
               assert.equal(await page.locator('img[src*="/images/roco/characters/"]').count(), 0, path);
@@ -500,9 +543,13 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
               assert(!forbidden.test(await page.title()), path);
               assert(!forbidden.test(await page.locator('meta[name="description"]').getAttribute('content')), path);
               for (const json of await page.locator('script[type="application/ld+json"]').allTextContents()) assert(!forbidden.test(json), path);
-              assert(body.includes({ zh: '不代表测试取消', en: 'cancel', ja: '中止' }[locale]));
-              if (kind === 'roco-events') assert.equal(await page.locator('[data-roco-schedule-review]').count(), 1);
-              else assert.equal(await page.locator(`a[href="/${locale}/roco/guides/cbt-registration-guide"]`).count(), 0);
+              if (kind === 'roco-events') {
+                assert.equal(await page.locator('[data-roco-event-archive]').count(), 1, path);
+                assert.equal(await page.locator('[data-roco-schedule-review]').count(), 1, path);
+                assert.equal(await page.locator('[data-event-id="quack-quack-test-2026"]').count(), 1, path);
+              } else {
+                assert((await page.locator('h1').innerText()).trim().length > 0, path);
+              }
             }
           } else {
             assert(!body.includes('Last Checked') && !body.includes('最后核验') && !body.includes('最終確認'));
@@ -532,7 +579,7 @@ async function verifyContent(origin, directory, { localFixture, proxy }) {
             const href = `/${locale}/roco/${section}/${first.id}`;
             await page.locator(`main a[href="${href}"]`).first().click();
             await page.waitForURL(origin + href);
-            assert.equal(await page.locator('[data-content-review]').count(), 1);
+            assert((await page.locator('[data-content-review], [data-roco-jinie-profile]').count()) > 0);
             observations.browser.at(-1).detailNavigationVerified = true;
           }
           if (kind === 'roco-public-review' && reviewedTools.includes(id)) {

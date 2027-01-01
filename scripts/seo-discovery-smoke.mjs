@@ -87,7 +87,7 @@ export async function verifyDiscovery(value, app, directory) {
             if (path === '/zh') {
               assert((await page.locator('a[href="/zh/azur-promilia"]').count()) > 0, '/zh: missing azur-promilia hub link');
               assert((await page.locator('a[href="/zh/petit-planet"]').count()) > 0, '/zh: missing petit-planet hub link');
-              assert((await page.locator('a[href="/zh/update-radar"]').count()) > 0, '/zh: missing update-radar link');
+              assert((await page.locator('a[href="/zh/calendar"]').count()) > 0, '/zh: missing calendar link');
             }
             if (path === '/zh/update-radar') {
               assert.equal((await page.locator('h1').innerText()).trim(), '游戏更新雷达', '/zh/update-radar: unexpected h1');

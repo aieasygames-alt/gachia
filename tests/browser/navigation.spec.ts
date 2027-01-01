@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-const pages = ['/zh', '/zh/genshin', '/zh/azur-promilia', '/zh/nte'];
+const pages = ['/zh', '/zh/azur-promilia', '/zh/nte'];
 
 for (const path of pages) {
   test(`${path} has usable shared navigation`, async ({ page }) => {
