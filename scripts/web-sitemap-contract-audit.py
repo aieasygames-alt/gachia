@@ -14,7 +14,7 @@ NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 PUBLIC = "https://gachia.com"
 MAIN = "/sitemaps/main/sitemap.xml"
 ROUTE_CONTRACT = json.loads((Path(__file__).resolve().parent.parent / "packages/core/route-ownership.json").read_text())
-if ROUTE_CONTRACT.get("schemaVersion") != 1 or set(ROUTE_CONTRACT["games"]) != {"nte", "genshin", "azur-promilia", "lvmeng"}:
+if ROUTE_CONTRACT.get("schemaVersion") != 1 or set(ROUTE_CONTRACT["games"]) != {"nte", "genshin", "azur-promilia", "lvmeng", "petit-planet"}:
     raise ValueError("Unsupported route ownership contract")
 ROUTE_GAMES = ROUTE_CONTRACT["games"]
 

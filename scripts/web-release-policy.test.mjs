@@ -21,7 +21,7 @@ test('raw review CLI admits explicit withdrawals without claiming verified game 
     assert.equal(report.holds.length, 0);
     assert.equal(report.withdrawal.decision, 'withdrawn_not_verified');
     assert.equal(report.withdrawal.officialFactsApproved, false);
-    assert.equal(report.equal, 90);
+    assert.equal(report.equal, 91);
   }
   const unknown = spawnSync(process.execPath, [script, '--allow-pending'], { encoding: 'utf8', timeout: 10000 });
   assert.equal(unknown.status, 1);
@@ -107,7 +107,7 @@ test('failed build browser checks retain screenshots and traces for diagnosis', 
   const workflow = readFileSync(new URL('../.github/workflows/deploy.yml', import.meta.url), 'utf8');
   const build = workflow.split('\n  deploy-staging:')[0];
   const preservation = build.slice(build.indexOf('- name: Preserve failed build browser diagnostics')).split('\n      - name:')[0];
-  assert(preservation.includes("if: failure() && steps.scope.outputs.scope != 'admin'"));
+  assert(preservation.includes("if: failure() && steps.scope.outputs.scope != 'docs'"));
   assert(preservation.includes('uses: actions/upload-artifact@v4'));
   assert(preservation.includes('path: test-results/'));
   assert(preservation.includes('retention-days: 7'));

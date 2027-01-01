@@ -51,7 +51,7 @@ test('public reference projection accepts every existing Chinese guide in the sh
       if (!f.rows.some(row => row.path === path)) addGuide(f, path);
     }
   }
-  assert.equal(expected.length, 237);
+  assert.equal(expected.length, 243);
   const references = unifiedMainPublicReferences(f.rows, (_, index) => f.bodies[index], qualification);
   for (const path of expected) assert(references.some(row => row.path === path), path);
 });

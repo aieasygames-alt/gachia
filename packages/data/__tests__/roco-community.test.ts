@@ -35,8 +35,8 @@ describe('Roco attributed community publication', () => {
   });
   it('accepts bounded learning notes beyond the old single-field limit and legacy single paragraphs', () => {
     const value = structuredClone(snapshot);
-    value.records[0].structuredValue.acquisition.en = Array(20).fill('a'.repeat(120)).join('\n\n');
-    value.records[1].structuredValue.acquisition.en = 'Legacy acquisition note';
+    value.records[0]!.structuredValue.acquisition.en = Array(20).fill('a'.repeat(120)).join('\n\n');
+    value.records[1]!.structuredValue.acquisition.en = 'Legacy acquisition note';
     expect(parseRocoCommunityPublication(value)).not.toBeNull();
   });
   it.each(['paragraph', 'count', 'total', 'empty', 'locale', 'other-field'])('rejects invalid learning note budget: %s', fault => {

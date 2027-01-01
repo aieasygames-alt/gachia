@@ -108,7 +108,7 @@ export const CharacterSchema = z.object({
   id: z.string(),
   gameId: GameIdSchema,
   name: LocalizedTextSchema,
-  rarity: z.number().int().min(1).max(6), // Support Endfield's 6-star system
+  rarity: z.number().int().min(0).max(6), // 0 = independent-grade or unverified rarity; 1-6 = verified star/rank tier
   element: z.string(),
   weaponType: z.string(),
   description: LocalizedTextSchema,
@@ -135,7 +135,7 @@ export const WeaponSchema = z.object({
   id: z.string(),
   gameId: GameIdSchema,
   name: LocalizedTextSchema,
-  rarity: z.number().int().min(1).max(6), // Support Endfield's 6-star system
+  rarity: z.number().int().min(0).max(6), // 0 = independent-grade or unverified rarity; 1-6 = verified star/rank tier
   weaponType: z.string(),
   description: LocalizedTextSchema,
   images: z.object({ icon: z.string(), awakenIcon: z.string().optional() }),
@@ -155,7 +155,7 @@ export const ItemSchema = z.object({
   gameId: GameIdSchema,
   name: LocalizedTextSchema,
   type: z.string(),
-  rarity: z.number().int().min(1).max(6), // Support Endfield's 6-star system
+  rarity: z.number().int().min(0).max(6), // 0 = independent-grade or unverified rarity; 1-6 = verified star/rank tier
   description: LocalizedTextSchema,
   icon: z.string(),
   sources: z.array(LocalizedTextSchema),

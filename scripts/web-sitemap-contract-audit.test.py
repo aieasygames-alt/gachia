@@ -59,7 +59,7 @@ class SitemapContractTests(unittest.TestCase):
                 for suffix in ("", "/index.xml", "/nested/file"):
                     paths.add(f"/{prefix}/{game}{suffix}")
         matrix = "".join(f"{path}\t{audit.route_owner(path)}\n" for path in sorted(paths))
-        self.assertEqual(audit.hashlib.sha256(matrix.encode()).hexdigest(), "adeaedc93c6201685ffae1912c880088d19bac0070e5c5649f1c6ed62318ab10")
+        self.assertEqual(audit.hashlib.sha256(matrix.encode()).hexdigest(), "def17935c14a58d8d7e00fc278e4a3bb1287729253950d9ced9b44d169a45396")
 
     def test_no_duplicates_or_preview_origins(self):
         for pages in [xml("urlset", "url", ["/zh", "/zh"]), self.pages.replace("https://gachia.com", "https://preview.workers.dev")]:

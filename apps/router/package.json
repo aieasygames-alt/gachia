@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
+    "deploy": "node ../../scripts/production-release.mjs deploy --targets router",
+    "release:plan": "node ../../scripts/production-release.mjs plan --targets router",
     "deploy:staging": "wrangler deploy --env staging",
     "test": "vitest run",
     "type-check": "tsc --noEmit",

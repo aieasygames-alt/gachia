@@ -11,7 +11,7 @@ import { parseWrangler } from './game-release.mjs';
 import { liveOwnerConfig } from './live-owner-artifact.mjs';
 import { unifiedService } from './unified-release-assets.mjs';
 
-const CONFIG_PINS = { main: 'b1693ed74f4428f9180e877643d3455c43aef29161dc03ed223c3f4c64b973ff',
+const CONFIG_PINS = { main: '62258021eb0addc09ba8a6946e794d8d364109b9bd1d5429e805ac0fa5beecf6',
   genshin: '71044abce9df463b547e471016b62f83715aba87c764d394bdd9336e0724add2' };
 
 // These targets authorize credential-free sealing, not an upload or activation.

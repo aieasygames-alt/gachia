@@ -17,7 +17,7 @@ vi.mock('@gachia/data/games/wuwa/characters', async importOriginal => {
   return { ...original, wuwaCharacters: characters, getWuWaCharacterById: (id: string) => characters.find(c => c.id === id) };
 });
 vi.mock('next/dynamic', () => ({ default: () => () => null }));
-vi.mock('@/lib/i18n/navigation', () => ({ Link: ({ children, ...props }: any) => createElement('a', props, children) }));
+vi.mock('@/lib/i18n/navigation', () => ({ Link: ({ children, ...props }: { children?: React.ReactNode; [key: string]: unknown }) => createElement('a', props, children) }));
 
 import { WuWaCharacterDetailPage } from '../app/[lang]/[game]/characters/[id]/wuwa-character-detail';
 import { generateMetadata } from '../app/[lang]/[game]/characters/[id]/page';

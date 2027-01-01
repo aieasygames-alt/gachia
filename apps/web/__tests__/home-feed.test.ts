@@ -1,4 +1,4 @@
-import { DatabaseSync } from 'node:sqlite';
+import { DatabaseSync, type SQLInputValue } from 'node:sqlite';
 import { readFileSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { homeEntrySchema, homeSourceSchema, selectHomeFeed } from '@gachia/core/home-feed';
@@ -14,8 +14,8 @@ function database() {
   const sqlite = new DatabaseSync(':memory:');
   sqlite.exec(readFileSync(new URL('../../../packages/db/src/migrations/0007_home_feed.sql', import.meta.url), 'utf8'));
   const prepare = (query: string) => {
-    const stmt = sqlite.prepare(query); let values: any[] = [];
-    const statement = { bind: (...params: any[]) => { values = params; return statement; },
+    const stmt = sqlite.prepare(query); let values: SQLInputValue[] = [];
+    const statement = { bind: (...params: SQLInputValue[]) => { values = params; return statement; },
       run: async () => stmt.run(...values), first: async () => stmt.get(...values) ?? null,
       all: async () => ({ results: stmt.all(...values) }) };
     return statement;

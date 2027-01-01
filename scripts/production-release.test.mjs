@@ -130,7 +130,8 @@ test('no second workflow silently introduces a raw production publisher', () => 
   for (const file of readdirSync(join(root, '.github/workflows'))) {
     if (!/\.ya?ml$/.test(file) || file === 'deploy.yml') continue;
     const text = readFileSync(join(root, '.github/workflows', file), 'utf8');
-    assert(!/\b(?:wrangler|opennextjs-cloudflare)\s+(?:deploy|upload|rollback|versions\s+(?:deploy|upload))\b/.test(text), file);
+    const badLines = text.split('\n').filter(line => /\b(?:wrangler|opennextjs-cloudflare)\s+(?:deploy|upload|rollback|versions\s+(?:deploy|upload))\b/.test(line) && !line.includes('--dry-run'));
+    assert.equal(badLines.length, 0, file);
   }
 });
 

@@ -8,7 +8,7 @@ import { getWuWaCharacterById, wuwaCharacters } from '@gachia/data/games/wuwa/ch
 import { getWuWaMaterialCoverage } from '@gachia/data/games/wuwa/extras';
 import { WuWaProfileCalculator } from '@/components/wiki/wuwa-profile-calculator';
 vi.mock('next/dynamic', () => ({default: () => () => null}));
-vi.mock('@/lib/i18n/navigation', () => ({Link: ({children,...props}: any) => createElement('a', props, children)}));
+vi.mock('@/lib/i18n/navigation', () => ({Link: ({children,...props}: {children?: React.ReactNode; [key: string]: unknown}) => createElement('a', props, children)}));
 import { WuWaCharacterDetailPage } from '../app/[lang]/[game]/characters/[id]/wuwa-character-detail';
 const profile = getWuWaProfile('lili')!;
 const none = {fromCap:20,toCap:20,skills:{},nodes:[] as string[]};
@@ -20,7 +20,7 @@ describe('Lili CMS community profile and cultivation', () => {
     for (const c of raw) if(c.id!=='lili') expect(getWuWaCharacterById(c.id)).toEqual(c);
     const char=getWuWaCharacterById('lili')!;
     expect(char).toMatchObject({name:'莉莉',stats:{hp:16712,atk:287,def:1099,critRate:5,critDmg:150,energy:175}});
-    expect(char.foundationSource).toEqual(raw.find((c:any)=>c.id==='lili').foundationSource);
+    expect(char.foundationSource).toEqual(raw.find((c: { id: string; foundationSource?: unknown }) => c.id === 'lili')?.foundationSource);
     expect(Object.keys(char.skills!)).toHaveLength(6);
     expect(char.inherentSkills).toHaveLength(4);expect(char.sequences).toHaveLength(6);
     expect(char.tierRank).toBeUndefined();expect(char.nameJa).toBeUndefined();

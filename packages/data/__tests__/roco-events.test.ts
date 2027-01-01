@@ -5,8 +5,8 @@ import { parseRocoEventPublication, isRocoUTCInstant, getRocoGlobalEventStatus, 
 it('reads only the published global event snapshot with official source pairs', () => {
   const parsed = parseRocoEventPublication(snapshot)!;
   expect(parsed.records).toHaveLength(1);
-  expect(parsed.records[0].structuredValue.id).toBe('quack-quack-test-2026');
-  expect(parsed.records[0].structuredValue.sources).toHaveLength(2);
+  expect(parsed.records[0]!.structuredValue.id).toBe('quack-quack-test-2026');
+  expect(parsed.records[0]!.structuredValue.sources).toHaveLength(2);
   expect(parsed.checkedAt).toBe('2026-12-02');
 });
 
@@ -34,12 +34,12 @@ it('requires real exact UTC instants rather than local dates or normalized inval
 });
 
 it('starts at the announced instant and ends exactly at server closure', () => {
-  const e = parseRocoEventPublication(snapshot)!.records[0].structuredValue;
+  const e = parseRocoEventPublication(snapshot)!.records[0]!.structuredValue;
   for (const [at, status] of [
     ['2026-10-27T04:29:59Z', 'upcoming'], ['2026-10-27T04:30:00Z', 'live'],
     ['2026-11-16T02:29:59Z', 'live'], ['2026-11-16T02:30:00Z', 'ended'],
     ['2026-12-02T00:00:00Z', 'ended'],
-  ]) expect(getRocoGlobalEventStatus(e, new Date(at))).toBe(status);
+  ] as const) expect(getRocoGlobalEventStatus(e, new Date(at))).toBe(status);
   expect(() => getRocoGlobalEventStatus(e, new Date('invalid'))).toThrow();
 });
 
