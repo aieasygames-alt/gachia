@@ -1,44 +1,31 @@
 import Link from 'next/link';
 import { GameNav } from '@/components/game-nav';
-import { ReferenceNotes } from '@/components/reference-notes';
-import { genshinGuides, versionDecisionRoute } from '@/lib/data';
+import { ReviewedUpdate } from '@/components/reviewed-update';
+import { currentGenshinUpdate } from '@/lib/current-update';
 import { asLocale, text } from '@/lib/i18n';
 import { breadcrumbJsonLd, genshinMetadata } from '@/lib/seo';
 
-const copy = {
-  zh: {
-    title: '原神 7.1「往冥府的安魂歌」专题',
-    lead: '官方 7.1 已于 2026 年 9 月 23 日更新。这里整理剧情、活动祈愿、武器祈愿与养成入口；实时卡池、活动期限和奖励请以官方公告与游戏内状态为准。',
-    highlights: ['7.1「往冥府的安魂歌」', '剧情与活动动态', '当前活动 / 武器祈愿', 'Nod-Krai 地图与材料'],
-    overview: '这个专题按当前版本的实际决策顺序整理：先确认活动祈愿、武器祈愿与有效期，再根据目标角色查看材料、武器、圣遗物和队伍资料。未经官方确认的机制、日期和奖励不会作为确定结论发布。',
-    faq: [
-      ['这个版本专题主要看什么？', '优先确认 7.1 当前活动、角色与武器祈愿的有效期，再进入 Nod-Krai 地图、材料和角色资料。'],
-      ['Nod-Krai 内容还值得看吗？', '值得。地图、材料和奖励仍是长期检索入口；但先按当前版本的直播码和卡池安排资源会更有效。'],
-      ['抽卡前应该先确认什么？', '先确认官方卡池时间和代码有效期，再查看目标角色的定位、所需材料、可用武器与队伍缺口。'],
-    ],
-  },
-  en: {
-    title: 'Genshin v7.1 Live',
-    lead: 'A hub for v7.1 live story, events, and current wishes. Confirm live dates, rewards, and banners in official notices and in-game.',
-    highlights: ['v7.1 live wishes and events', 'Snezhnaya / Sandrone coverage', 'Current and next banners', 'Nod-Krai maps and materials'],
-    overview: 'This hub organizes public version information by priority: verify livestream codes and the current banner first, then check materials, weapons, artifacts, and team references for a target character. Unconfirmed mechanics, dates, and rewards are not presented as settled facts.',
-    faq: [
-      ['What is this version hub for?', 'Start with the v7.1 watch, livestream codes, Snezhnaya / Sandrone, current and next banners, then continue into Nod-Krai maps and materials.'],
-      ['Is Nod-Krai content still useful?', 'Yes. Maps, materials, and rewards remain durable search routes, but current codes and banners should guide immediate planning.'],
-      ['What should I check before pulling?', 'Confirm official banner timing and code validity first, then review the target character, materials, available weapons, and roster gaps.'],
-    ],
-  },
-  ja: {
-    title: '原神 v7.1 注目',
-    lead: 'v7.1、Luna II、Snezhnaya、Sandrone、配信コード、現在と次回バナーを整理します。日程、報酬、バナーは公式告知とゲーム内で確認してください。',
-    highlights: ['v7.1配信中と配信コード', 'Snezhnaya / Sandrone 情報', '現在と次回バナー', 'Nod-Krai マップと素材'],
-    overview: 'この特集では公開済みのバージョン情報を優先度順に整理します。まず配信コードと現在バナーを確認し、目標キャラの素材、武器、聖遺物、編成資料へ進んでください。未確認の性能、日程、報酬は確定情報として扱いません。',
-    faq: [
-      ['このバージョン特集では何を見ればいいですか？', 'v7.1配信中、配信コード、Snezhnaya / Sandrone、現在と次回バナーを先に確認し、その後 Nod-Krai のマップと素材へ進みます。'],
-      ['Nod-Krai の内容はまだ役立ちますか？', 'はい。マップ、素材、報酬は長期的な検索導線として役立ちますが、直近の計画ではコードとバナーを優先してください。'],
-      ['ガチャ前に何を確認すべきですか？', '公式バナーの日程とコード期限を先に確認し、目標キャラ、素材、使える武器、手持ちの不足を見直してください。'],
-    ],
-  },
-} as const;
-export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) { const locale = asLocale((await params).lang); return genshinMetadata(locale, 'version', copy[locale].title, copy[locale].lead); }
-export default async function Version({ params }: { params: Promise<{ lang: string }> }) { const locale = asLocale((await params).lang); const value = copy[locale]; const featured = genshinGuides.filter((guide) => ['banner-schedule-guide', 'snezhnaya-version-guide', 'nod-krai-cryoculus-phase-ii-checklist'].includes(guide.id)); const additionalGuides = genshinGuides.filter((guide) => !featured.includes(guide)).slice(0, 8); const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: value.faq.map(([question, answer]) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }; const notes = locale === 'zh' ? ['版本专题适合用于安排信息核对顺序，而不是代替游戏内的实时状态。先确认当前卡池、代码或活动是否仍在有效期内，再针对目标角色查看材料、武器、圣遗物和队伍资料。这样可避免用旧版本的条件安排当前资源。', '对抽卡与养成的决定，可以分成三个阶段：先写下目标角色或队伍缺口；再检查已有武器、套装和材料是否足够；最后才结合当前与后续版本的官方信息安排预算。未知的机制、日期和奖励不应当作确定条件。', '版本更新后，优先复核会直接改变行动的内容，例如卡池状态、兑换码、活动开放条件、材料来源和队伍需求。角色图鉴和资料页适合保留为长期参考，但实际数值、规则和可获得性需要以游戏内说明与官方公告为准。', '若你只需要完成一个近期目标，可以把页面链接转成短清单：先查看版本和卡池，再确认角色资料和装备候选，然后安排材料与地图路线。小而明确的清单比同时追踪全部新内容更容易执行。'] : locale === 'ja' ? ['バージョン特集は情報を確認する順番を整えるためのものであり、ゲーム内の最新状態を置き換えるものではありません。まず現在のバナー、コード、イベントがまだ有効かを確認し、その後に目標キャラの素材、武器、聖遺物、編成資料を見ます。これにより、古いバージョンの条件で現在の資源を計画することを避けられます。', 'ガチャと育成の判断は三段階に分けられます。最初に目標キャラまたは編成の不足を書き出し、次に所持武器、セット、素材が足りるか確認し、最後に現在と今後のバージョンに関する公式情報を合わせて予算を決めます。未確認の仕組み、日程、報酬を確定条件として扱わないでください。', 'バージョン更新後は、行動に直接影響する内容を優先して再確認します。たとえばバナー状態、交換コード、イベント解放条件、素材の入手先、編成の必要性です。キャラ図鑑と資料ページは長期参照として残せますが、実際の数値、ルール、入手性はゲーム内説明と公式告知を基準にしてください。', '直近の一つの目標だけを達成したい場合は、ページの導線を短いリストにします。バージョンとバナーを見て、キャラ資料と装備候補を確認し、素材とマップのルートを組みます。すべての新情報を同時に追うより、小さく明確なリストの方が実行しやすくなります。'] : ['Use a version hub to order the information you need to check, not to replace live in-game status. Confirm whether current banners, codes, or events are still active first, then open materials, weapons, artifacts, and team references for the target character. That avoids planning current resources around conditions from an older version.', 'Pull and progression decisions can be split into three stages: write down the target character or roster gap; check whether owned weapons, sets, and materials are sufficient; then set a budget using official information for the current and future versions. Unconfirmed mechanics, dates, and rewards should not become fixed inputs.', 'After a version update, recheck the information that directly changes an action, such as banner status, redeem codes, event access, material sources, and team needs. Character indexes and reference pages remain useful long-term, but exact values, rules, and availability need confirmation from in-game details and official notices.', 'For one near-term goal, turn the page links into a short list: review the version and banner, confirm character details and equipment candidates, then arrange material and map routes. A small clear list is easier to execute than attempting to track every new item at once.']; return <><GameNav locale={locale} current="version"/><main id="main-content" tabIndex={-1} className="content"><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd(locale, 'version', value.title)) }}/><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}/><h1>{value.title}</h1><p className="lead">{value.lead}</p><section><h2>{text(locale, { zh: '版本重点', en: 'Version focus', ja: 'バージョンの重点' })}</h2><p>{value.overview}</p><div className="grid">{value.highlights.map((highlight) => <article className="card" key={highlight}><div className="card-title">{highlight}</div></article>)}</div></section><section><h2>{text(locale, { zh: '版本资料使用方法', en: 'How to use version references', ja: 'バージョン資料の使い方' })}</h2>{notes.map((note) => <p key={note}>{note}</p>)}<ReferenceNotes locale={locale} topic="execution-plan" /><ReferenceNotes locale={locale} topic="live-checks" /><ReferenceNotes locale={locale} topic="status-audit" /><ReferenceNotes locale={locale} topic="version-decision-record" /></section><section><h2>{text(locale, { zh: '版本决策顺序', en: 'Version decision order', ja: 'バージョン判断の順序' })}</h2><div className="grid">{versionDecisionRoute.map((item, index) => <Link className="card" href={`/${locale}/genshin/${item.href}`} key={item.id}><div className="card-title">{index + 1}. {item.title[locale]}</div><p>{item.summary[locale]}</p></Link>)}</div></section><section><h2>{text(locale, { zh: '目标资料入口', en: 'Target reference entry points', ja: '目標の資料入口' })}</h2><div className="grid"><Link className="card" href={`/${locale}/genshin/guides/banner-schedule-guide`}><div className="card-title">{text(locale, { zh: '当前/下期卡池', en: 'Current/next banners', ja: '現在/次回バナー' })}</div></Link><Link className="card" href={`/${locale}/genshin/map`}><div className="card-title">{text(locale, { zh: 'Nod-Krai 地图', en: 'Nod-Krai map', ja: 'Nod-Kraiマップ' })}</div></Link><Link className="card" href={`/${locale}/genshin/weapons`}><div className="card-title">{text(locale, { zh: '武器图鉴', en: 'Weapons', ja: '武器' })}</div></Link><Link className="card" href={`/${locale}/genshin/items`}><div className="card-title">{text(locale, { zh: '材料图鉴', en: 'Materials', ja: '素材' })}</div></Link><Link className="card" href={`/${locale}/genshin/artifacts`}><div className="card-title">{text(locale, { zh: '圣遗物图鉴', en: 'Artifacts', ja: '聖遺物' })}</div></Link><Link className="card" href={`/${locale}/genshin/build`}><div className="card-title">{text(locale, { zh: '配装推荐', en: 'Build references', ja: 'ビルド資料' })}</div></Link><Link className="card" href={`/${locale}/genshin/teams`}><div className="card-title">{text(locale, { zh: '配队参考', en: 'Team references', ja: '編成資料' })}</div></Link></div></section><section><h2>{text(locale, { zh: '版本攻略', en: 'Version guides', ja: 'バージョン攻略' })}</h2><div className="grid">{featured.map((guide) => <Link className="card" key={guide.id} href={`/${locale}/genshin/guides/${guide.id}`}><div className="card-title">{locale === 'zh' ? guide.title : locale === 'ja' ? guide.titleJa ?? guide.titleEn : guide.titleEn}</div></Link>)}</div></section><section><h2>{text(locale, { zh: '延伸阅读', en: 'Further reading', ja: '関連攻略' })}</h2><div className="grid">{additionalGuides.map((guide) => <Link className="card" key={guide.id} href={`/${locale}/genshin/guides/${guide.id}`}>{locale === 'zh' ? guide.title : locale === 'ja' ? guide.titleJa ?? guide.titleEn : guide.titleEn}</Link>)}</div></section><section><h2>FAQ</h2>{value.faq.map(([question, answer]) => <article className="card" key={question}><h3>{question}</h3><p>{answer}</p></article>)}</section></main></>; }
+export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
+  const locale = asLocale((await params).lang);
+  const update = currentGenshinUpdate();
+  return genshinMetadata(locale, 'version', locale === 'zh' ? update.title : text(locale, { zh: '', en: 'Genshin Impact Version Updates', ja: '原神 バージョン更新情報' }), locale === 'zh' ? update.summary : text(locale, { zh: '', en: 'Version references and a link to the latest verified Chinese-server bulletin. Check your local official notices for server-specific timing.', ja: 'バージョン資料と確認済み中国版告知へのリンク。地域ごとの日時は各公式告知で確認してください。' }));
+}
+export default async function Version({ params }: { params: Promise<{ lang: string }> }) {
+  const locale = asLocale((await params).lang);
+  const update = currentGenshinUpdate();
+  const title = text(locale, { zh: '原神版本与近期更新', en: 'Genshin Impact Version Updates', ja: '原神 バージョン更新情報' });
+  const links = [
+    { href: 'guides/banner-schedule-guide', zh: '当前祈愿与抽卡规划', en: 'Banner reference', ja: '祈願の資料' },
+    { href: 'redeem-codes', zh: '兑换码状态', en: 'Code status', ja: '交換コードの状況' },
+    { href: 'characters', zh: '角色图鉴', en: 'Characters', ja: 'キャラクター' },
+    { href: 'items', zh: '材料图鉴', en: 'Materials', ja: '素材' },
+    { href: 'guides', zh: '攻略列表', en: 'Guides', ja: '攻略一覧' },
+  ];
+  return <><GameNav locale={locale} current="version" /><main id="main-content" tabIndex={-1} className="content article">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd(locale, 'version', title)) }} />
+    <h1>{title}</h1>
+    {locale === 'zh' ? <><p className="lead">{update.summary}</p><ReviewedUpdate content={update.content} /></>
+      : <section><p>{text(locale, { zh: '', en: 'A Chinese-server bulletin checked on November 25, 2026 is available in Chinese. Dates and banner lineups in that bulletin apply to its cited CN notices; use your regional official notices for other servers.', ja: '2026年11月25日確認の中国版告知を中国語で掲載しています。記載日時と祈願内容は中国版告知のものです。他地域では各公式告知を確認してください。' })}</p><Link href={update.href}>{text(locale, { zh: '', en: 'Read the Chinese-server bulletin', ja: '中国版の告知を読む' })}</Link></section>}
+    <section><h2>{text(locale, { zh: '继续查阅', en: 'Related references', ja: '関連資料' })}</h2><div className="grid">{links.map(link => <Link className="card" href={`/${locale}/genshin/${link.href}`} key={link.href}>{link[locale]}</Link>)}</div></section>
+  </main></>;
+}

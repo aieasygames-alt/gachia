@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-01",
+  "canonicalRepo": "/Volumes/Work/Projects/gachia",
+  "branch": "codex/platform-unification-202612",
+  "workers": {
+    "gachia": {
+      "role": "main",
+      "sourcePath": "apps/web",
+      "versionId": "569e23c5-1785-4a48-a669-ca55e62c41be",
+      "previousVersionId": "5f11e8c5-ee25-4f64-ad22-b030fb0e0b50",
+      "deploymentId": "3766b38f-6753-4f09-96ac-4cd62b5c631c",
+      "trafficPercent": 100,
+      "releaseDate": "2026-12-04",
+      "note": "ZZZ 3.4 B11e batch; includes 11-30 homepage CMS/discovery, Ananta v1-v22, Roco v1-v22",
+      "receiptPath": "reports/zzz-anniversary-guides-2026-12-04/release.json"
+    },
+    "gachia-router": {
+      "role": "router",
+      "sourcePath": "apps/router",
+      "versionId": "51979116-1894-4553-83bd-503324697320",
+      "deploymentId": "4718cc5f-2edb-4c9b-8031-2c5c7639e7f9",
+      "trafficPercent": 100,
+      "releaseDate": "2026-11-29",
+      "note": "Routes Main + 5 dedicated game Workers (genshin, nte, azur-promilia, lvmeng, petit-planet)"
+    },
+    "gachia-game-genshin": {
+      "role": "game",
+      "gameId": "genshin",
+      "sourcePath": "apps/game-genshin",
+      "versionId": "345f53db-b6e2-4f50-bec9-7bc816405ff3",
+      "previousVersionId": "0b8a10c8-2fad-4fdf-a8fc-fcab385d6eb6",
+      "deploymentId": "3ad09c68-6dfc-46e0-ae7d-b09a361edff6",
+      "trafficPercent": 100,
+      "releaseDate": "2026-11-25",
+      "note": "11-25 reviewed update (guide 24 & FORNATLAN expired) merged into unified repo"
+    },
+    "gachia-game-nte": {
+      "role": "game",
+      "gameId": "nte",
+      "sourcePath": "apps/game-nte",
+      "versionId": "b690d5ae-1084-4711-96d9-a313182cb5f7",
+      "trafficPercent": 100,
+      "releaseDate": "2026-11-21"
+    },
+    "gachia-game-azur-promilia": {
+      "role": "game",
+      "gameId": "azur-promilia",
+      "sourcePath": "apps/game-azur-promilia",
+      "versionId": "fed5af78-6e22-4725-8e02-7af88398cb01",
+      "trafficPercent": 100,
+      "releaseDate": "2026-11-27"
+    },
+    "gachia-game-lvmeng": {
+      "role": "game",
+      "gameId": "lvmeng",
+      "sourcePath": "apps/game-lvmeng",
+      "versionId": "50812a8a-012f-428e-bb4b-780530181c09",
+      "trafficPercent": 100,
+      "releaseDate": "2026-11-21"
+    },
+    "gachia-game-petit-planet": {
+      "role": "game",
+      "gameId": "petit-planet",
+      "sourcePath": "apps/game-petit-planet",
+      "versionId": "479832b3-8b25-4df5-87f0-cfe3e32e141b",
+      "previousVersionId": "ca043e18-c396-44fd-91e8-3c4f788864d3",
+      "deploymentId": "a4f90081-7e78-44b6-a3a6-cb9e3f224d88",
+      "trafficPercent": 100,
+      "releaseDate": "2026-12-04",
+      "note": "Native TS Worker SSR V7 merged into unified repo (12 zh guides, D1 rev 10)",
+      "receiptPath": "reports/petit-planet-v7-2026-12-04/release.json"
+    },
+    "gachia-staging": {
+      "role": "staging",
+      "sourcePath": "apps/web",
+      "versionId": "9b172966-e080-4d26-b8a4-f2513c3c789b",
+      "trafficPercent": 100,
+      "releaseDate": "2026-11-25"
+    }
+  },
+  "d1Publications": {
+    "starrail": {
+      "revision": "1795744084773",
+      "locale": "zh",
+      "recordCount": 79,
+      "publicEndpoint": "https://gachia.com/api/cms/starrail?locale=zh",
+      "sourceCms": "tools/payload-cms (SQLite 4320, pending Phase 4 migration into 3100)"
+    },
+    "petit-planet": {
+      "revision": 10,
+      "locale": "zh",
+      "recordCount": 12,
+      "publicEndpoint": "https://gachia.com/api/cms/petit-planet",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game ID 17)"
+    },
+    "home-feed": {
+      "settingsRevision": 1,
+      "wuwaProjectionRevision": 1,
+      "publicEndpoint": "https://gachia.com/api/cms/home-feed?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, homepage-settings global)"
+    }
+  },
+  "cms": {
+    "resident": {
+      "name": "gachia-content-cms",
+      "port": 3100,
+      "database": "postgresql",
+      "sourcePath": "services/content-cms",
+      "installedRelease": "20261130-homepage-27a65c6faef5",
+      "games": 17,
+      "totalRecords": 3019,
+      "asOfDate": "2026-12-04"
+    },
+    "starrailLegacy": {
+      "name": "starrail-payload-cms",
+      "port": 4320,
+      "database": "sqlite",
+      "sourcePath": "tools/payload-cms",
+      "status": "active_pending_phase4_merge",
+      "publishedRecords": 79
+    }
+  }
+}

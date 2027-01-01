@@ -9,6 +9,29 @@ export type Article = {
 };
 export type Publication = { revision: number; docs: Article[]; syncedAt: string };
 
+const REVIEWED_ANNOUNCEMENTS = new Set([
+  'https://planet.hoyoverse.com/zh-cn/news?detail=167105',
+  'https://planet.hoyoverse.com/zh-cn/news?detail=167464',
+  'https://planet.hoyoverse.com/zh-cn/news?detail=167465',
+  'https://planet.mihoyo.com/news?tab=0&detail=167456',
+  'https://planet.mihoyo.com/news?tab=0&detail=167631',
+  'https://planet.hoyoverse.com/zh-cn/news?detail=167634',
+  'https://planet.mihoyo.com/news?tab=0&detail=167605',
+  'https://planet.hoyoverse.com/zh-cn/news?detail=167612',
+  'https://planet.mihoyo.com/news?tab=0&detail=167604',
+  'https://planet.hoyoverse.com/zh-cn/news?detail=167611',
+  'https://planet.mihoyo.com/news?detail=167610',
+  'https://planet.hoyoverse.com/zh-cn/news?detail=167618',
+  'https://planet.mihoyo.com/news?gacha=1',
+  'https://planet.mihoyo.com/news?detail=167437',
+]);
+
+// Individual editorial reviews, never a blanket third-party domain allowance.
+const REVIEWED_THIRD_PARTY_SOURCES = new Set([
+  'https://www.youtube.com/watch?v=Ep-YIyqcyuY',
+  'https://forum.gamer.com.tw/C.php?bsn=83741&snA=108&tnum=1',
+]);
+
 const object = (v: unknown): v is Record<string, unknown> => Boolean(v) && typeof v === 'object' && !Array.isArray(v);
 const text = (v: unknown, max: number): v is string => typeof v === 'string' && v.trim().length > 0 && v.length <= max && !v.includes('\0');
 export const isSlug = (v: unknown): v is string => typeof v === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(v) && v.length <= 80;
@@ -22,8 +45,9 @@ export function isSourceURL(v: unknown): v is string {
   try {
     const u = new URL(v);
     if (u.protocol !== 'https:' || u.username || u.password || u.port || u.hash) return false;
-    // Only this complete announcement has been reviewed; other news IDs need source review.
-    if (u.search) return u.hostname === 'planet.hoyoverse.com' && u.pathname === '/zh-cn/news' && u.search === '?detail=167105';
+    if (REVIEWED_THIRD_PARTY_SOURCES.has(u.href)) return true;
+    // Exact reviewed announcements only; each new source needs its own editorial review.
+    if (u.search) return REVIEWED_ANNOUNCEMENTS.has(u.href);
     return (
       u.hostname === 'planet.hoyoverse.com' && ['/zh-cn/', '/zh-cn/home'].includes(u.pathname) ||
       u.hostname === 'planet.mihoyo.com' && ['/home', '/'].includes(u.pathname)
@@ -35,7 +59,7 @@ export function parseArticle(v: unknown): Article {
       !isDate(v.checkedAt) || !text(v.region, 200) || !text(v.boundary, 2000) || v._status !== 'published' || v.hold !== false ||
       !Array.isArray(v.sources) || v.sources.length < 1 || v.sources.length > 8) throw new Error('Invalid published Petit Planet article');
   const sources = v.sources.map(s => {
-    if (!object(s) || !isSourceURL(s.url) || !text(s.title, 200)) throw new Error('Use a reviewed official Petit Planet source');
+    if (!object(s) || !isSourceURL(s.url) || !text(s.title, 200)) throw new Error('Use a reviewed Petit Planet source');
     return { url: s.url, title: s.title };
   });
   return { slug: v.slug, title: v.title, summary: v.summary, body: v.body, checkedAt: v.checkedAt,

@@ -12,6 +12,7 @@
     "indexnow:seo-updates": "node scripts/indexnow-submit-seo-updates.mjs",
     "gsc:report": "node scripts/analyze-gsc-export.mjs",
     "validate:game-deployments": "node scripts/validate-game-deployment.mjs",
+    "verify:release-manifest": "node scripts/verify-release-manifest.mjs",
     "generate:router-config": "node scripts/generate-router-game-config.mjs",
     "test:nte-content": "node --test scripts/nte-main-candidate.test.mjs scripts/nte-release-config.test.mjs scripts/nte-release-http.test.mjs scripts/nte-migration-continuation.test.mjs",
     "test:genshin-content": "node --test scripts/genshin-code-history.test.mjs scripts/genshin-migration-readonly-completion.test.mjs scripts/genshin-migration-main-finalization.test.mjs scripts/genshin-independent-release.test.mjs scripts/genshin-migration-source.test.mjs scripts/genshin-production-migration.test.mjs scripts/genshin-migration-recovery.test.mjs scripts/genshin-migration-http.test.mjs scripts/genshin-migration-transport.test.mjs scripts/genshin-content-assets.test.mjs scripts/genshin-main-base.test.mjs scripts/genshin-main-candidate.test.mjs scripts/genshin-content-delivery.test.mjs",

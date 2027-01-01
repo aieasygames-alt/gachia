@@ -31,9 +31,14 @@ export function renderPage(path: string, p: Publication | null, origin: string):
   }
   const launch = p.docs.find(d => d.slug === 'launch-status');
   const published = new Set(p.docs.map(d => d.slug));
-  const links = [{slug:'launch-status', label:'公测信息'}, {slug:'reservation-download', label:'预约与下载'}, {slug:'launch-faq', label:'公测 FAQ'}].filter(x => published.has(x.slug));
+  const links = [
+    {slug:'launch-status', label:'公测信息'}, {slug:'reservation-download', label:'下载与安装'},
+    {slug:'system-requirements', label:'配置要求'}, {slug:'account-server-guide', label:'账号与选服'},
+    {slug:'beginner-first-day', label:'新手第一天'}, {slug:'launch-rewards', label:'福利领取'},
+    {slug:'launch-faq', label:'公测 FAQ'},
+  ].filter(x => published.has(x.slug));
   const quickLinks = links.map(x => `<a href="${base}/guides/${x.slug}">${x.label} →</a>`).join('') + `<a href="${base}/guides">攻略百科 →</a>`;
-  const intro = path === base ? `<section class="game-heading"><div class="game-title"><img src="/_games/petit-planet/cover.png" alt="" width="56" height="56"><h1>星布谷地</h1></div><p>${escape(launch?.summary || '星布谷地公测资讯、官方预约入口与中文攻略。')}</p></section><section class="game-hero panel"><div><span class="eyebrow">公测资讯与新手指南</span><h2>从预约开始，准备前往星布谷地</h2><p>先核对公测日期和区服入口，再查看预约福利、兑换码与开服常见问题。</p><div class="hero-actions">${links.slice(0, 2).map((x, i) => `<a class="button${i ? ' secondary' : ''}" href="${base}/guides/${x.slug}">${x.label} →</a>`).join('')}</div></div><figure><img src="/_games/petit-planet/cover.png" alt="星布谷地星海场景，角色乘小船经过发光星星" width="1600" height="900" fetchpriority="high"></figure></section><div class="quick-links">${quickLinks}</div>` : `<section class="directory-heading"><h1>星布谷地攻略百科</h1><p>公测安排、官方入口与开服前需要了解的信息。</p></section>`;
+  const intro = path === base ? `<section class="game-heading"><div class="game-title"><img src="/_games/petit-planet/cover.png" alt="" width="56" height="56"><h1>星布谷地</h1></div><p>${escape(launch?.summary || '星布谷地公测资讯、官方下载入口与中文攻略。')}</p></section><section class="game-hero panel"><div><span class="eyebrow">公测资讯与新手指南</span><h2>公测指南与新手攻略</h2><p>核对开服安排、下载与配置，选好账号和服务器，再了解福利与游戏玩法。</p><div class="hero-actions">${links.slice(0, 2).map((x, i) => `<a class="button${i ? ' secondary' : ''}" href="${base}/guides/${x.slug}">${x.label} →</a>`).join('')}</div></div><figure><img src="/_games/petit-planet/cover.png" alt="星布谷地星海场景，角色乘小船经过发光星星" width="1600" height="900" fetchpriority="high"></figure></section><div class="quick-links">${quickLinks}</div>` : `<section class="directory-heading"><h1>星布谷地攻略百科</h1><p>开服安排、下载安装、账号选服与生活玩法指南。</p></section>`;
   const listing = `<section class="notes"><div class="section-heading"><h2>${path === base ? '精选攻略' : '全部攻略'}</h2><span>${p.docs.length} 篇资料</span></div><div class="article-grid">${p.docs.length ? p.docs.map(card).join('') : '<p class="empty">目前暂无公开资料。</p>'}</div></section>`;
-  return html(shell(path === base ? '游戏攻略 Wiki' : '攻略百科', '星布谷地公测资讯、官方预约下载入口与中文攻略。', path, intro + listing, origin, p.docs));
+  return html(shell(path === base ? '游戏攻略 Wiki' : '攻略百科', '星布谷地公测资讯、官方下载入口、配置要求与中文攻略。', path, intro + listing, origin, p.docs));
 }

@@ -1,0 +1,108 @@
+{
+  "status": "published",
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "game": "petit-planet",
+  "cmsGameID": 17,
+  "updatedRecords": [],
+  "newRecords": [
+    {
+      "id": 3019,
+      "slug": "beginner-first-day"
+    }
+  ],
+  "worker": {
+    "name": "gachia-game-petit-planet",
+    "previousVersion": "ca043e18-c396-44fd-91e8-3c4f788864d3",
+    "version": "479832b3-8b25-4df5-87f0-cfe3e32e141b",
+    "deploymentID": "a4f90081-7e78-44b6-a3a6-cb9e3f224d88",
+    "deployedAt": "2026-12-04T08:39:22.574431Z",
+    "percentage": 100,
+    "reason": "Two exact reviewed player-guide URLs with source-contract and homepage shortcut tests",
+    "sourceChanges": [
+      "apps/game-petit-planet/src/content.ts",
+      "apps/game-petit-planet/tests/content.test.mjs"
+    ],
+    "uploadKiB": 50.05,
+    "gzipKiB": 12.26,
+    "startupMs": 7
+  },
+  "publication": {
+    "revisionBefore": 9,
+    "revisionAfter": 10,
+    "countBefore": 11,
+    "countAfter": 12,
+    "syncedAt": "2026-12-04T08:41:03.082Z",
+    "publicationSHA256": "49c851fc45449edf39c599cbe1a60c19934319a020e8122051d27c1c2909bccf",
+    "allElevenPriorArticlesUnchanged": true,
+    "contentSyncDeployedWorker": false,
+    "urls": [
+      "https://gachia.com/zh/petit-planet/guides/account-server-guide",
+      "https://gachia.com/zh/petit-planet/guides/beginner-first-day",
+      "https://gachia.com/zh/petit-planet/guides/gameplay-overview",
+      "https://gachia.com/zh/petit-planet/guides/hair-dye-guide",
+      "https://gachia.com/zh/petit-planet/guides/launch-faq",
+      "https://gachia.com/zh/petit-planet/guides/launch-rewards",
+      "https://gachia.com/zh/petit-planet/guides/launch-status",
+      "https://gachia.com/zh/petit-planet/guides/neighbors-introduction",
+      "https://gachia.com/zh/petit-planet/guides/planet-launch-event",
+      "https://gachia.com/zh/petit-planet/guides/reservation-download",
+      "https://gachia.com/zh/petit-planet/guides/star-sea-outfits",
+      "https://gachia.com/zh/petit-planet/guides/system-requirements"
+    ]
+  },
+  "preservation": {
+    "passed": true,
+    "updatedIDs": [],
+    "createdIDs": [
+      3019
+    ],
+    "unchangedExistingRecordsEachView": 3018,
+    "totalRecordsBefore": 3018,
+    "totalRecordsAfter": 3019,
+    "gamesUnchanged": 17,
+    "schemaMigration": false,
+    "reinstallation": false,
+    "allElevenPriorArticlesUnchanged": true
+  },
+  "backup": {
+    "path": "~/Library/Application Support/GachiaCMS/backups/20261204T083613Z-861ff8",
+    "isolatedRestorePassed": true,
+    "liveDatabaseReplaced": false
+  },
+  "validation": {
+    "typecheck": true,
+    "testsPassed": 10,
+    "dryRunBuild": true,
+    "cloudModulesByteIdenticalToUpload": true,
+    "bindingsAndRuntimePreserved": true,
+    "publicFullTextMatchesCMS": true,
+    "indexablePages": 14,
+    "sitemapURLs": 14,
+    "staticAssetsHashesUnchanged": true,
+    "browserSearchAndArticleVerified": true,
+    "otherServicesUnchanged": [
+      "gachia",
+      "gachia-router",
+      "gachia-game-genshin",
+      "gachia-game-nte",
+      "gachia-game-azur-promilia",
+      "gachia-game-lvmeng",
+      "gachia-staging"
+    ]
+  },
+  "rollback": {
+    "executed": false,
+    "targetWorkerVersion": "ca043e18-c396-44fd-91e8-3c4f788864d3",
+    "requiresCurrentCASReviewedCompatibleCompleteCollectionBeforeCodeRollback": true,
+    "warning": "V6 rejects both third-party sources and therefore the current collection; prefer fixing forward and preserve later edits"
+  },
+  "limitations": [
+    "Player guide region/server unspecified; no cross-region numeric assumptions",
+    "Public YouTube description, chapters and Q&A only; transcript export and playback required login",
+    "No game testing, exact NPC positions, material costs, completion prompts or strict task prerequisite validation",
+    "Chapter ordering used as progression checklist, not proof of hard dependencies",
+    "Main search and global sitemap aggregation retain prior integration boundary"
+  ],
+  "gitCommitOrPush": false
+}

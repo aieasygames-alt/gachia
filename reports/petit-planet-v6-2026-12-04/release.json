@@ -1,0 +1,112 @@
+{
+  "status": "published",
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "game": "petit-planet",
+  "cmsGameID": 17,
+  "updatedRecords": [],
+  "newRecords": [
+    {
+      "id": 3017,
+      "slug": "star-sea-outfits"
+    },
+    {
+      "id": 3018,
+      "slug": "hair-dye-guide"
+    }
+  ],
+  "worker": {
+    "name": "gachia-game-petit-planet",
+    "previousVersion": "f2f85f86-656f-46dd-a439-86fcf8b179a6",
+    "version": "ca043e18-c396-44fd-91e8-3c4f788864d3",
+    "deploymentID": "b7606b70-db16-45a2-9b37-528927e46067",
+    "deployedAt": "2026-12-04T07:48:23.937454Z",
+    "percentage": 100,
+    "reason": "Four exact reviewed outfit announcement and probability/dye URLs with contract tests",
+    "sourceChanges": [
+      "apps/game-petit-planet/src/content.ts",
+      "apps/game-petit-planet/tests/content.test.mjs"
+    ],
+    "uploadKiB": 49.83,
+    "gzipKiB": 12.15,
+    "startupMs": 8
+  },
+  "publication": {
+    "revisionBefore": 8,
+    "revisionAfter": 9,
+    "countBefore": 9,
+    "countAfter": 11,
+    "syncedAt": "2026-12-04T07:48:37.221Z",
+    "publicationSHA256": "cb68bb78fb64ea8499ba5c9b5bd0207d29a9874a66c0a3ef6a3525598d82481e",
+    "allNinePriorArticlesUnchanged": true,
+    "contentSyncDeployedWorker": false,
+    "urls": [
+      "https://gachia.com/zh/petit-planet/guides/account-server-guide",
+      "https://gachia.com/zh/petit-planet/guides/gameplay-overview",
+      "https://gachia.com/zh/petit-planet/guides/hair-dye-guide",
+      "https://gachia.com/zh/petit-planet/guides/launch-faq",
+      "https://gachia.com/zh/petit-planet/guides/launch-rewards",
+      "https://gachia.com/zh/petit-planet/guides/launch-status",
+      "https://gachia.com/zh/petit-planet/guides/neighbors-introduction",
+      "https://gachia.com/zh/petit-planet/guides/planet-launch-event",
+      "https://gachia.com/zh/petit-planet/guides/reservation-download",
+      "https://gachia.com/zh/petit-planet/guides/star-sea-outfits",
+      "https://gachia.com/zh/petit-planet/guides/system-requirements"
+    ]
+  },
+  "preservation": {
+    "passed": true,
+    "updatedIDs": [],
+    "createdIDs": [
+      3017,
+      3018
+    ],
+    "unchangedExistingRecordsEachView": 3016,
+    "totalRecordsBefore": 3016,
+    "totalRecordsAfter": 3018,
+    "gamesUnchanged": 17,
+    "schemaMigration": false,
+    "reinstallation": false,
+    "allNinePriorArticlesUnchanged": true
+  },
+  "backup": {
+    "path": "~/Library/Application Support/GachiaCMS/backups/20261204T074509Z-270a03",
+    "isolatedRestorePassed": true,
+    "liveDatabaseReplaced": false
+  },
+  "validation": {
+    "typecheck": true,
+    "testsPassed": 9,
+    "dryRunBuild": true,
+    "cloudModulesByteIdenticalToUpload": true,
+    "bindingsAndRuntimePreserved": true,
+    "publicFullTextMatchesCMS": true,
+    "indexablePages": 13,
+    "sitemapURLs": 13,
+    "staticAssetsHashesUnchanged": true,
+    "browserSearchAndArticlesVerified": true,
+    "otherServicesUnchanged": [
+      "gachia",
+      "gachia-router",
+      "gachia-game-genshin",
+      "gachia-game-nte",
+      "gachia-game-azur-promilia",
+      "gachia-game-lvmeng",
+      "gachia-staging"
+    ]
+  },
+  "rollback": {
+    "executed": false,
+    "targetWorkerVersion": "f2f85f86-656f-46dd-a439-86fcf8b179a6",
+    "requiresCurrentCASReviewedCompatibleCompleteCollectionBeforeCodeRollback": true,
+    "warning": "V5 rejects the four new sources and therefore the current collection; prefer fixing forward and preserve later edits"
+  },
+  "limitations": [
+    "No gameplay, dye, wish, exchange or purchase testing",
+    "Exact dye mechanics and probability examples verified only for CN",
+    "Cross-panel/cross-season pity inheritance, exchange ratios and specific special hair-color deadlines unverified",
+    "First-day guide still lacks complete release-version operation evidence",
+    "Main search and global sitemap aggregation retain prior integration boundary"
+  ],
+  "gitCommitOrPush": false
+}

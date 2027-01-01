@@ -43,11 +43,6 @@ const mainMetaBaseline: Record<string, Record<SupportedLocale, MetaCopy>> = {
     en: { title: 'Genshin Impact Redeem Codes, Gift Codes & Rewards', description: 'Genshin Impact redeem code tracker covering livestream codes, event rewards, permanent codes, and redemption steps so you can claim Primogems and resources quickly.' },
     ja: { title: '原神 交換コード一覧｜最新特典と受け取り方法', description: '原神の交換コード一覧。生放送コード、イベント報酬、恒常コード、受け取り方法を整理し、原石や育成素材を素早く回収できます。' },
   },
-  version: {
-    zh: { title: '原神7.1版本专题：当前祈愿、剧情与活动', description: '原神7.1已上线，整理当前祈愿、剧情、活动、角色材料和资源规划；期限与奖励以官方公告及客户端为准。' },
-    en: { title: 'Genshin v7.1 Live: Wishes, Story & Events', description: 'Track Genshin v7.1 watch, Luna II, Snezhnaya, Sandrone, livestream codes, current and next banners, Nod-Krai long-tail intent, and Primogem planning.' },
-    ja: { title: '原神v7.1配信中：祈願・物語・イベント', description: '原神 v7.1、Luna II、Snezhnaya、Sandrone、配信コード、現在/次回バナー、Nod-Krai長尾、原石計画を確認できます。' },
-  },
   build: {
     zh: { title: '原神 配装推荐', description: '原神 角色配装推荐、最佳武器、圣遗物搭配，整理毕业思路、词条优先级、常见阵容与版本答案，帮助你快速完成养成决策。，同时提供角色、武器、攻略和实用工具入口，方便继续深入浏览与查找。' },
     en: { title: 'Genshin Impact Build', description: 'Genshin Impact character build recommendations, best weapons, artifact sets, stat priorities, common team setups, and endgame build paths to help you make the right upgrade decisions.' },

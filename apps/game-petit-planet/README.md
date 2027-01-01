@@ -1,6 +1,6 @@
 # 星布谷地独立 Worker
 
-2026-11-29 已接通主域名并完成第三批内容，共6篇、云端revision 4。使用原生 TypeScript Worker 服务端渲染，中文首页、攻略目录、详情、sitemap 和 CMS 发布接口属于本应用。正文在独立 D1 `gachia-petit-planet-content` 中，日常修改和使用现有模板新增文章均无需构建。第三批仅扩展一条已核实官方公告的来源校验，脚本上传体积为48.77 KiB，gzip 11.94 KiB；图片和 CSS/JS 使用 Static Assets。
+2026-12-04 已补充首日任务推进攻略，共12篇、云端revision 10。使用原生 TypeScript Worker 服务端渲染，中文首页、攻略目录、详情、sitemap 和 CMS 发布接口属于本应用。正文在独立 D1 `gachia-petit-planet-content` 中，日常修改和使用现有模板新增文章均无需构建。本轮在用户要求下精确支持两条已核对的第三方玩家来源；脚本上传体积50.05 KiB，gzip 12.26 KiB；图片和 CSS/JS 使用 Static Assets。
 
 - 网站：https://gachia.com/zh/petit-planet
 - 首篇：https://gachia.com/zh/petit-planet/guides/launch-status
@@ -9,9 +9,15 @@
 - 玩法前瞻：https://gachia.com/zh/petit-planet/guides/gameplay-overview
 - 友邻介绍：https://gachia.com/zh/petit-planet/guides/neighbors-introduction
 - 星球发射活动：https://gachia.com/zh/petit-planet/guides/planet-launch-event
+- 配置要求：https://gachia.com/zh/petit-planet/guides/system-requirements
+- 账号与选服：https://gachia.com/zh/petit-planet/guides/account-server-guide
+- 公测福利：https://gachia.com/zh/petit-planet/guides/launch-rewards
+- 星海唤舟：https://gachia.com/zh/petit-planet/guides/star-sea-outfits
+- 国服发型染色：https://gachia.com/zh/petit-planet/guides/hair-dye-guide
+- 首日任务：https://gachia.com/zh/petit-planet/guides/beginner-first-day
 - Payload：http://127.0.0.1:3100/admin/collections/content-records/2979
 - Sitemap：https://gachia.com/sitemaps/petit-planet/index.xml
-- 最新发布验收与回退信息：`../../reports/petit-planet-v3-2026-11-29/README.md`（入口与样式证据保留于 v2，首批历史回执保留于 v1）
+- 最新发布验收与回退信息：`../../reports/petit-planet-v7-2026-12-04/README.md`（入口与样式证据保留于 v2，前批回执分别保留）
 
 ## 日常修改与同步
 
@@ -37,7 +43,7 @@ pnpm --filter @gachia/game-petit-planet run publish:content --receipt /absolute/
 
 ## 新增文章
 
-游戏已登记为 ID 17，无需重复创建。现有文章 ID 为2979（公测信息）、2980（预约下载）、2981（FAQ）、2982（玩法前瞻）、2983（友邻介绍）、2984（星球发射活动）。复制 `../../reports/petit-planet-v3-2026-11-29/gameplay-overview.input.json` 作为新稿输入，使用新的固定 slug，填写核实后的正文和元数据。设置本机 `CMS_PETIT_PLANET_JWT` 后：
+游戏已登记为 ID 17，无需重复创建。现有文章 ID 为2979（公测信息）、2980（下载与安装）、2981（FAQ）、2982（玩法前瞻）、2983（友邻介绍）、2984（星球发射活动）、3000（配置要求）、3001（账号与选服）、3016（公测福利）、3017（星海唤舟）、3018（国服染色）、3019（首日任务推进）。复制 `../../reports/petit-planet-v4-2026-12-03/system-requirements.input.json` 作为新稿输入，使用新的固定 slug，填写核实后的正文和元数据。设置本机 `CMS_PETIT_PLANET_JWT` 后：
 
 ```sh
 pnpm --filter @gachia/game-petit-planet run cms plan --input /absolute/article.json
@@ -49,11 +55,39 @@ pnpm --filter @gachia/game-petit-planet run publish:content
 
 也可以在 Payload 审核发布已创建的草稿。受控新增命令填写固定关系及来源合同；更新已有稿件时 `cms draft` 必须带同一 `--id`。不要改动 game、kind、stableKey、legacyId、legacyPath、sourceRecord 或 bodyFormat。
 
+公测日更新分为两批：A更新2979和2980后同步revision 7；B更新2981并新增3016后同步revision 8。CMS批准并不自动更新网站，仍需运行上述同步命令。首页福利快捷入口已按公开集合自动显示；首日攻略随后在用户授权使用第三方资料后，于V7补充并发布。随后V6新增3017星海唤舟和3018国服染色，9篇→11篇，revision 8→9；原有9篇逐字不变。V7新增3019首日任务推进攻略，11篇→12篇，revision 9→10，原11篇逐字不变；首页“新手第一天”入口按公开集合自动出现。
+
 本应用使用 `petitPlanetEditorial:1` 原生稿件合同，复用现有 title/body/reviewEvidence，无需迁移或重装 CMS，也不冒充旧统一导入记录。现有 CMS 提供版本历史和角色权限；本批没有新增 CMS 服务端身份不可变校验，导出器会拒绝身份、来源或结构不匹配的内容。
 
-来源白名单包含已核对的游戏官网首页，以及第三批逐字核对的精确公告地址 `https://planet.hoyoverse.com/zh-cn/news?detail=167105`。新闻路径只接受这一ID和参数形式，拒绝其他ID、重复或附加参数。接入其他公告或商店链接时，应先核实并扩展来源规则，然后才创建对应资料；不应把首页链接当作未经核实细节的证据。批次上限100篇、总请求256 KiB，超限时应扩展存储合同。
+来源白名单包含已核对的游戏官网首页、下列精确公告地址及单独审核的第三方文章，新闻路径拒绝其他ID、重复或附加参数；国服URL也要求相同参数顺序：
 
-第三批活动资料适用于已核实的HoYoverse公告：网页活动至2026-11-30 23:59（UTC+8），领奖需在2026-12-30 23:59（UTC+8）前使用参与时同一账号建角。未据此确认国服对应规则。若回退到不支持这一公告来源的V2 Worker，必须先通过审核及当前CAS revision同步兼容的完整内容集合，再回退代码；仅回退代码会导致旧读取器拒绝当前六篇集合。
+- `https://planet.hoyoverse.com/zh-cn/news?detail=167105`：星球发射原公告。
+- `https://planet.hoyoverse.com/zh-cn/news?detail=167464`：HoYoverse公测FAQ。
+- `https://planet.hoyoverse.com/zh-cn/news?detail=167465`：HoYoverse设备推荐清单。
+- `https://planet.mihoyo.com/news?tab=0&detail=167456`：国服公测FAQ。
+- `https://planet.mihoyo.com/news?tab=0&detail=167631`：国服「致种星人的一封信」。
+- `https://planet.hoyoverse.com/zh-cn/news?detail=167634`：HoYoverse「致种星人的一封信」。
+- `https://planet.mihoyo.com/news?tab=0&detail=167605`：国服「树下七日七盏茶」。
+- `https://planet.hoyoverse.com/zh-cn/news?detail=167612`：HoYoverse「树下七日七盏茶」。
+- `https://planet.mihoyo.com/news?tab=0&detail=167604`：国服「种星成长礼」。
+- `https://planet.hoyoverse.com/zh-cn/news?detail=167611`：HoYoverse「种星成长礼」。
+- `https://planet.mihoyo.com/news?detail=167610`：国服「寻梦星辰」「寻梦星河」上新说明。
+- `https://planet.hoyoverse.com/zh-cn/news?detail=167618`：HoYoverse对应服饰上新说明。
+- `https://planet.mihoyo.com/news?gacha=1`：国服星海唤舟概率面板。
+- `https://planet.mihoyo.com/news?detail=167437`：国服发型染色概率公示。
+
+V7按用户要求另接受两条精确第三方来源：
+
+- `https://www.youtube.com/watch?v=Ep-YIyqcyuY`：予樂 Ler4ü公测当日新手指南公开说明、章节和问答；未取得完整字幕或播放画面。
+- `https://forum.gamer.com.tw/C.php?bsn=83741&snA=108&tnum=1`：巴哈姆特Goku（abdc0303）分享的阿翊开服新手帖正文。
+
+第三方必须在sources标题和正文署名，区分官方条件、玩家记录及本站建议；不能把公开章节顺序当作严格任务前置，也不能冒充本站实测。完整NPC坐标、材料数量和完成提示仍待补。仅上述文章被接受，未开放整个YouTube或巴哈域名。
+
+接入其他公告、第三方攻略或商店链接时，应先核实并扩展来源规则，然后才创建对应资料；不应把首页链接当作未经核实细节的证据。批次上限100篇、总请求256 KiB，超限时应扩展存储合同。
+
+星球发射文章已明确网页参与期结束，保留符合资格参与者在2026-12-30 23:59（UTC+8）前使用参与时同一HoYoverse账号建角的条件，未据此确认国服对应规则。公测FAQ中的旧兑换码为11月29日历史记录，12月4日未重新确认当前有效性，也未实测兑换；不能将历史期限当作当前可用保证。
+
+当前Worker版本为`479832b3-8b25-4df5-87f0-cfe3e32e141b`。若回退到V6（`ca043e18-c396-44fd-91e8-3c4f788864d3`）或更早版本，必须先审核并按当前CAS revision同步兼容的完整内容集合，再回退代码。V6不接受本轮两条第三方来源，仅回退代码会导致旧读取器拒绝整个当前集合。优先在当前来源合同上修复；回退时保留后续编辑，不能直接覆盖旧快照。
 
 ## 工程与本地开发
 

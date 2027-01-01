@@ -1,0 +1,129 @@
+{
+  "status": "published",
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "game": "petit-planet",
+  "cmsGameID": 17,
+  "updatedRecords": [
+    {
+      "id": 2979,
+      "slug": "launch-status"
+    },
+    {
+      "id": 2980,
+      "slug": "reservation-download"
+    },
+    {
+      "id": 2981,
+      "slug": "launch-faq"
+    },
+    {
+      "id": 2984,
+      "slug": "planet-launch-event"
+    }
+  ],
+  "newRecords": [
+    {
+      "id": 3000,
+      "slug": "system-requirements"
+    },
+    {
+      "id": 3001,
+      "slug": "account-server-guide"
+    }
+  ],
+  "worker": {
+    "name": "gachia-game-petit-planet",
+    "previousVersion": "20e100e6-4c1b-4509-a17c-9d620806760f",
+    "version": "4e2cc291-cfcf-494b-ae1e-7194987c03f2",
+    "deploymentID": "a73d49c7-138f-4b25-88a5-f2f34fcef31a",
+    "deployedAt": "2026-12-03T06:08:22.604235Z",
+    "percentage": 100,
+    "reason": "Three exact reviewed launch sources, evergreen homepage text and published-only shortcuts",
+    "sourceChanges": [
+      "apps/game-petit-planet/src/content.ts",
+      "apps/game-petit-planet/src/render.ts",
+      "apps/game-petit-planet/tests/content.test.mjs"
+    ],
+    "uploadKiB": 49.29,
+    "gzipKiB": 12.1,
+    "startupMs": 13
+  },
+  "publication": {
+    "revisionBefore": 4,
+    "batchARevision": 5,
+    "revisionAfter": 6,
+    "countBefore": 6,
+    "countAfter": 8,
+    "syncedAt": "2026-12-03T06:11:49.939Z",
+    "publicationSHA256": "038578086b9b95ca1d6fa61f0e8fa2d6acd601b7509dc69985fe312fe1cd2f98",
+    "unchangedRecords": [
+      2982,
+      2983
+    ],
+    "contentSyncDeployedWorker": false,
+    "urls": [
+      "https://gachia.com/zh/petit-planet/guides/account-server-guide",
+      "https://gachia.com/zh/petit-planet/guides/gameplay-overview",
+      "https://gachia.com/zh/petit-planet/guides/launch-faq",
+      "https://gachia.com/zh/petit-planet/guides/launch-status",
+      "https://gachia.com/zh/petit-planet/guides/neighbors-introduction",
+      "https://gachia.com/zh/petit-planet/guides/planet-launch-event",
+      "https://gachia.com/zh/petit-planet/guides/reservation-download",
+      "https://gachia.com/zh/petit-planet/guides/system-requirements"
+    ]
+  },
+  "preservation": {
+    "cmsExistingRecordsUnchanged": 2995,
+    "cmsTotalBefore": 2999,
+    "cmsTotalAfter": 3001,
+    "gamesUnchanged": 17,
+    "schemaMigration": false,
+    "reinstallation": false,
+    "unchangedServices": [
+      "gachia",
+      "gachia-router",
+      "gachia-game-genshin",
+      "gachia-game-nte",
+      "gachia-game-azur-promilia",
+      "gachia-game-lvmeng",
+      "gachia-staging"
+    ]
+  },
+  "backup": {
+    "path": "~/Library/Application Support/GachiaCMS/backups/20261203T054848Z-575900",
+    "isolatedRestorePassed": true,
+    "liveDatabaseReplaced": false
+  },
+  "validation": {
+    "typecheck": true,
+    "testsPassed": 7,
+    "dryRunBuild": true,
+    "cloudModulesByteIdenticalToUpload": true,
+    "bindingsAndRuntimePreserved": true,
+    "publicFullTextMatchesCMS": true,
+    "indexablePages": 10,
+    "sitemapURLs": 10,
+    "staticAssetsHashesUnchanged": true,
+    "browserSearchAndArticlesVerified": true,
+    "mobileHomeVerified": true
+  },
+  "rollback": {
+    "executed": false,
+    "targetWorkerVersion": "20e100e6-4c1b-4509-a17c-9d620806760f",
+    "order": [
+      "Review latest CMS state and prepare a complete approved publication compatible with V3 source rules",
+      "Synchronize compatible complete collection using current CAS revision, then verify public readback",
+      "Deploy previous Petit Planet Worker version at 100%, then verify all pages"
+    ],
+    "warning": "V3 rejects the three new announcement sources and therefore the entire current collection; never directly roll code back while D1 contains them. Prefer fixing forward; preserve later edits."
+  },
+  "limitations": [
+    "No client installation, account login, redemption, gameplay or device performance testing",
+    "Historical Nov29 codes not reconfirmed currently valid",
+    "Main search and global sitemap aggregation retain prior integration boundary",
+    "First-day, reward-operation, fishing and farming guides await adequate official or release-version evidence",
+    "No recurring automation created"
+  ],
+  "gitCommitOrPush": false
+}
