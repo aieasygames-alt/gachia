@@ -76,7 +76,7 @@ const ALLOWED_HOSTS: Record<LiveUpdateGameId, readonly string[]> = {
   hi3: ['bh3.mihoyo.com', 'honkaiimpact3.hoyoverse.com'],
   aniimo: ['www.yimo.com', 'www.aniimo.com'],
   ananta: ['ananta.163.com', 'www.anantagame.com'],
-  guihuan: ['gh.sarosgame.com', 'guihuan.qq.com'],
+  guihuan: ['guihuan.cn', 'world.gh.sarosgame.com', 'gh.sarosgame.com', 'guihuan.qq.com'],
   roco: ['rocokingdom.com', 'rocom.qq.com'],
   'roco-cn': ['rocom.qq.com'],
   sea: ['sea.163.com', 'www.seaofremnants.com'],

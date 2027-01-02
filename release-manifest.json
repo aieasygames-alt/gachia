@@ -7,11 +7,11 @@
     "gachia": {
       "role": "main",
       "sourcePath": "apps/web",
-      "versionId": "03a76ae5-0561-451e-aaa2-8ec4fcfafd0e",
-      "previousVersionId": "82ed83ac-bbb0-4ef7-8468-753e9314e2b5",
+      "versionId": "aa45bc42-2b03-47a2-8815-393e965fbb6c",
+      "previousVersionId": "03a76ae5-0561-451e-aaa2-8ec4fcfafd0e",
       "trafficPercent": 100,
       "releaseDate": "2027-01-02",
-      "note": "P2: D1 live-updates expanded to all 11 main-site games (zzz/wuwa/endfield/hi3/aniimo/ananta/guihuan/roco/roco-cn/sea/skjh)",
+      "note": "All 11 main-site games live on D1 live-updates (added guihuan.cn and world.gh.sarosgame.com allowlist)",
       "receiptPath": "reports/zzz-anniversary-guides-2026-12-04/release.json"
     },
     "gachia-router": {
@@ -120,10 +120,52 @@
       "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
     },
     "aniimo": {
-      "revision": 1798851903494,
+      "revision": 1798852922116,
+      "locales": ["zh", "en"],
+      "recordCount": 3,
+      "publicEndpoint": "https://gachia.com/api/cms/live/aniimo?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "ananta": {
+      "revision": 1798852893539,
+      "locales": ["zh", "en"],
+      "recordCount": 2,
+      "publicEndpoint": "https://gachia.com/api/cms/live/ananta?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "guihuan": {
+      "revision": 1798852917644,
       "locales": ["zh"],
       "recordCount": 1,
-      "publicEndpoint": "https://gachia.com/api/cms/live/aniimo?locale=zh",
+      "publicEndpoint": "https://gachia.com/api/cms/live/guihuan?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "roco": {
+      "revision": 1798852908080,
+      "locales": ["zh", "en"],
+      "recordCount": 2,
+      "publicEndpoint": "https://gachia.com/api/cms/live/roco?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "roco-cn": {
+      "revision": 1798852903057,
+      "locales": ["zh"],
+      "recordCount": 1,
+      "publicEndpoint": "https://gachia.com/api/cms/live/roco-cn?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "sea": {
+      "revision": 1798852898235,
+      "locales": ["zh", "en"],
+      "recordCount": 2,
+      "publicEndpoint": "https://gachia.com/api/cms/live/sea?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "skjh": {
+      "revision": 1798852912412,
+      "locales": ["zh"],
+      "recordCount": 1,
+      "publicEndpoint": "https://gachia.com/api/cms/live/skjh?locale=zh",
       "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
     },
     "petit-planet": {
