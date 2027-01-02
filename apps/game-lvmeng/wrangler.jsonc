@@ -18,13 +18,27 @@
     "NEXT_PUBLIC_APP_URL": "https://gachia.com",
     "LVMENG_DEPLOYMENT_MODE": "preview"
   },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "gachia-db",
+      "database_id": "80421efb-73f7-471f-897a-c4929af3bf4d"
+    }
+  ],
   "env": {
     "production": {
       "name": "gachia-game-lvmeng",
       "vars": {
         "NEXT_PUBLIC_APP_URL": "https://gachia.com",
         "LVMENG_DEPLOYMENT_MODE": "production"
-      }
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "gachia-db",
+          "database_id": "80421efb-73f7-471f-897a-c4929af3bf4d"
+        }
+      ]
     }
   }
 }

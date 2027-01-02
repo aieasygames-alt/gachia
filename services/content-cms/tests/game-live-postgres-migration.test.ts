@@ -63,6 +63,22 @@ const aniimoSample = {
   sources: [{ url: 'https://www.yimo.com/newslist/detail/100043' }],
 }
 
+const genshinSample = {
+  gameId: 'genshin' as const,
+  locale: 'zh' as const,
+  slug: 'v7-3-phase-1-test',
+  kind: 'version' as const,
+  title: '原神 7.3 动态测试',
+  summary: '隔离测试用原神版本记录。',
+  region: '国际服/国服独立核验',
+  checkedAt: '2027-01-02',
+  currentVersion: '7.3',
+  releaseDate: '2026-12-16',
+  facts: [{ text: '仅测试使用。' }],
+  boundary: '仅测试使用。',
+  sources: [{ url: 'https://genshin.hoyoverse.com/en/news/detail/168308' }],
+}
+
 test('isolated PostgreSQL runs all 6 additive migrations and publishes zzz & wuwa live updates', async () => {
   const dir = await mkdtemp(path.join(tmpdir(), 'gachia-live-pg-'))
   const srv = createServer().listen(0, '127.0.0.1')
@@ -140,6 +156,12 @@ test('isolated PostgreSQL runs all 6 additive migrations and publishes zzz & wuw
       user: admin,
       overrideAccess: false,
     })
+    await payload.create({
+      collection: 'game-live-updates',
+      data: { ...genshinSample, _status: 'published' },
+      user: admin,
+      overrideAccess: false,
+    })
 
     const zzzRes = await payload.find({
       collection: 'game-live-updates',
@@ -159,12 +181,20 @@ test('isolated PostgreSQL runs all 6 additive migrations and publishes zzz & wuw
       user: admin,
       overrideAccess: false,
     })
+    const genshinRes = await payload.find({
+      collection: 'game-live-updates',
+      where: { gameId: { equals: 'genshin' }, _status: { equals: 'published' } },
+      user: admin,
+      overrideAccess: false,
+    })
     assert.equal(zzzRes.totalDocs, 1)
     assert.equal(wuwaRes.totalDocs, 1)
     assert.equal(aniimoRes.totalDocs, 1)
+    assert.equal(genshinRes.totalDocs, 1)
     assert.equal(canonicalLiveDocs('zzz', zzzRes.docs).docs.length, 1)
     assert.equal(canonicalLiveDocs('wuwa', wuwaRes.docs).docs.length, 1)
     assert.equal(canonicalLiveDocs('aniimo', aniimoRes.docs).docs.length, 1)
+    assert.equal(canonicalLiveDocs('genshin', genshinRes.docs).docs.length, 1)
   } finally {
     if (payload) {
       try { await payload.destroy() } catch { /* ignore */ }

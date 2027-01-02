@@ -599,7 +599,7 @@ export interface StarrailUpdate {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * 阶段 2 通用 D1 动态更新集合（zzz / wuwa / endfield / hi3 / aniimo / ananta / guihuan / roco / roco-cn / sea / skjh）。保存草稿和后台 Publish 均不会自动推送线上；运行 live:publish 或 cms:publish 并核对回执后才算上线。
+ * 通用 D1 动态更新集合（覆盖全部 15 款动态通道游戏，与 starrail / petit-planet 共同构成全站 17/17）。保存草稿和后台 Publish 均不会自动推送线上；运行 live:publish 或 cms:publish 并核对回执后才算上线。
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "game-live-updates".
@@ -607,7 +607,22 @@ export interface StarrailUpdate {
 export interface GameLiveUpdate {
   id: number;
   contentKey?: string | null;
-  gameId: 'zzz' | 'wuwa' | 'endfield' | 'hi3' | 'aniimo' | 'ananta' | 'guihuan' | 'roco' | 'roco-cn' | 'sea' | 'skjh';
+  gameId:
+    | 'zzz'
+    | 'wuwa'
+    | 'endfield'
+    | 'hi3'
+    | 'aniimo'
+    | 'ananta'
+    | 'guihuan'
+    | 'roco'
+    | 'roco-cn'
+    | 'sea'
+    | 'skjh'
+    | 'genshin'
+    | 'nte'
+    | 'lvmeng'
+    | 'azur-promilia';
   locale: 'zh' | 'en' | 'ja';
   slug: string;
   kind: 'version' | 'banner' | 'event' | 'redeem-code';

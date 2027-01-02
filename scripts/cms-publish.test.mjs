@@ -285,6 +285,10 @@ describe('runCmsPublish', () => {
       'roco-cn',
       'sea',
       'skjh',
+      'genshin',
+      'nte',
+      'lvmeng',
+      'azur-promilia',
     ])
   })
 

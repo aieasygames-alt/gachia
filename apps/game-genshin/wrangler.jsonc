@@ -27,6 +27,13 @@
     "NEXT_PUBLIC_APP_URL": "https://gachia.com",
     "GENSHIN_DEPLOYMENT_MODE": "production"
   },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "gachia-db",
+      "database_id": "80421efb-73f7-471f-897a-c4929af3bf4d"
+    }
+  ],
   "env": {
     "staging": {
       "name": "gachia-game-genshin-staging",
@@ -34,7 +41,14 @@
       "vars": {
         "NEXT_PUBLIC_APP_URL": "https://gachia.com",
         "GENSHIN_DEPLOYMENT_MODE": "preview"
-      }
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "gachia-db-staging",
+          "database_id": "009be406-936c-4df8-b422-8df735c83f83"
+        }
+      ]
     }
   }
 }

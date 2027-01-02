@@ -2,12 +2,15 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { PatchNotice } from '@/components/patch-notice';
 import { game, launchRewards, previewFollowUpChecklist, versionHistory } from '@/lib/data';
+import { readLiveUpdates } from '@/lib/live-updates';
 
 export const metadata: Metadata = { title: '绿梦：时空之声1.2版本动态与公测记录 | Gachia', description: '绿梦：时空之声1.2「余烬之上的明日」更新内容、补偿、活动窗口与官方核验状态。', alternates: { canonical: 'https://gachia.com/zh/lvmeng/version' } };
 
-export default function VersionPage() {
+export default async function VersionPage() {
+  const liveUpdates = await readLiveUpdates('lvmeng', 'zh');
   return <main id="main-content" tabIndex={-1} className="content">
     <div className="eyebrow">1.2版本 · 2027-01-02核验</div><h1>版本动态</h1>
+    {liveUpdates.length > 0 && <section aria-label="实时官方动态">{liveUpdates.map((item) => <article className="card" key={item.slug}><h2>{item.title}</h2><p>{item.region} · {item.checkedAt}</p><p>{item.summary}</p><ul>{item.facts.map((fact, idx) => <li key={idx}>{fact.text}</li>)}</ul><p className="notice">{item.boundary}</p><p>{item.sources.map((src, idx) => <a key={src.url} href={src.url} rel="noreferrer" style={{ marginRight: '1rem' }}>官方来源 {idx + 1}</a>)}</p></article>)}</section>}
     <section className="facts"><div className="fact"><span>当前版本</span><strong>{game.version}</strong></div><div className="fact"><span>公测日期</span><strong>{game.launchDate}</strong></div><div className="fact"><span>平台</span><strong>{game.platforms.join(' / ')}</strong></div></section>
     <h2>版本时间线</h2><div className="timeline">{versionHistory.map((entry) => <article className="timeline-item" key={entry.version}><span>{entry.date}</span><h3>{entry.version} · {entry.status}</h3><p>{entry.summary}</p></article>)}</div>
     <PatchNotice />

@@ -30,7 +30,7 @@ export function assertNteMigrationIdentity(value) {
 export function nteReleaseConfig(owner, source, role = 'candidate', migration = true) {
   assert(Object.hasOwn(NTE_SERVICES, owner)); assert(['candidate', 'recovery'].includes(role));
   const config = owner === 'nte' ? parseWrangler(source) : genshinMigrationConfig(owner, source);
-  if (owner === 'nte') assert.equal(digest(source), '24a9c035334cd7cd8fd9587ed36d8fbac2b2d4a685b0ee8277b92f3ca7724ebf');
+  if (owner === 'nte') assert.equal(digest(source), '47194bc2bf3cb58d4bb74558b556dc6f6d319f0bfe6d127b725f0722762b2556');
   assert.equal(config.name, NTE_SERVICES[owner]);
   // Wrangler derives existing Main/Router service tags from their environment
   // blocks. Only NTE's live contract deliberately has no environment block.

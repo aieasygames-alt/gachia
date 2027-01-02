@@ -7,11 +7,11 @@
     "gachia": {
       "role": "main",
       "sourcePath": "apps/web",
-      "versionId": "aa45bc42-2b03-47a2-8815-393e965fbb6c",
-      "previousVersionId": "03a76ae5-0561-451e-aaa2-8ec4fcfafd0e",
+      "versionId": "2efc1f4d-81f2-417b-b71e-e781ef27bf4d",
+      "previousVersionId": "aa45bc42-2b03-47a2-8815-393e965fbb6c",
       "trafficPercent": 100,
       "releaseDate": "2027-01-02",
-      "note": "All 11 main-site games live on D1 live-updates (added guihuan.cn and world.gh.sarosgame.com allowlist)",
+      "note": "P3: D1 live-updates expanded to all 15 dynamic games (17/17 total coverage with starrail & petit-planet)",
       "receiptPath": "reports/zzz-anniversary-guides-2026-12-04/release.json"
     },
     "gachia-router": {
@@ -27,41 +27,41 @@
       "role": "game",
       "gameId": "genshin",
       "sourcePath": "apps/game-genshin",
-      "versionId": "1ee9b643-571b-4a6a-846d-6ea9c6952dc1",
-      "previousVersionId": "345f53db-b6e2-4f50-bec9-7bc816405ff3",
+      "versionId": "a48e79fb-8842-4bf5-979c-083a76fe541d",
+      "previousVersionId": "1ee9b643-571b-4a6a-846d-6ea9c6952dc1",
       "trafficPercent": 100,
       "releaseDate": "2027-01-02",
-      "note": "7.3 The World She Loves Phase I wishes (Anastasya/Danica/Silverdawn/Torrents of Spring) & maintenance notes"
+      "note": "P3: Read-only D1 gachia-db live-updates wired on /version + 7.3 Phase I"
     },
     "gachia-game-nte": {
       "role": "game",
       "gameId": "nte",
       "sourcePath": "apps/game-nte",
-      "versionId": "7ca31e5a-1899-4df1-ab4d-8d653f356056",
-      "previousVersionId": "b690d5ae-1084-4711-96d9-a313182cb5f7",
+      "versionId": "9e4a2473-32d8-4d1c-ac2b-ec63b16c3778",
+      "previousVersionId": "7ca31e5a-1899-4df1-ab4d-8d653f356056",
       "trafficPercent": 100,
       "releaseDate": "2027-01-02",
-      "note": "1.6 Finale of Crimson Wish update notes (Nishia/Eloy/e8=Q# until 2027-01-13)"
+      "note": "P3: Read-only D1 gachia-db live-updates wired on /version + 1.6"
     },
     "gachia-game-azur-promilia": {
       "role": "game",
       "gameId": "azur-promilia",
       "sourcePath": "apps/game-azur-promilia",
-      "versionId": "6405f2c1-55ee-48c1-b855-61e63857252b",
-      "previousVersionId": "de72be80-ac6c-45f7-a708-5324ef86bda3",
+      "versionId": "e5de7884-d45c-46e9-af0d-2e262e42e5ce",
+      "previousVersionId": "6405f2c1-55ee-48c1-b855-61e63857252b",
       "trafficPercent": 100,
       "releaseDate": "2027-01-02",
-      "note": "Public beta live (2026-11-26) + 1.1 preview (2027-01-05); prior live version was de72be80 (azur-ninejobs-20261205)"
+      "note": "P3: Restored 8 Dec 5 CMS guides (de72be80) + read-only D1 gachia-db live-updates wired on /version"
     },
     "gachia-game-lvmeng": {
       "role": "game",
       "gameId": "lvmeng",
       "sourcePath": "apps/game-lvmeng",
-      "versionId": "da0ee8bb-fe59-47c1-92b8-6ff8c0d5af44",
-      "previousVersionId": "50812a8a-012f-428e-bb4b-780530181c09",
+      "versionId": "3dc73295-66e3-4ba8-b5e3-e0107cfa7e9b",
+      "previousVersionId": "da0ee8bb-fe59-47c1-92b8-6ff8c0d5af44",
       "trafficPercent": 100,
       "releaseDate": "2027-01-02",
-      "note": "1.2 Tomorrow Upon the Embers (Winona, modulators, events, env=production)"
+      "note": "P3: Read-only D1 gachia-db live-updates wired on /version (env=production) + 1.2"
     },
     "gachia-game-petit-planet": {
       "role": "game",
@@ -78,9 +78,11 @@
     "gachia-staging": {
       "role": "staging",
       "sourcePath": "apps/web",
-      "versionId": "9b172966-e080-4d26-b8a4-f2513c3c789b",
+      "versionId": "b8c8d4da-43a9-4cdd-9be2-85506de3ccbd",
+      "previousVersionId": "9b172966-e080-4d26-b8a4-f2513c3c789b",
       "trafficPercent": 100,
-      "releaseDate": "2026-11-25"
+      "releaseDate": "2027-01-02",
+      "note": "Synced with P3 apps/web (/api/cms/live/[gameId] verified 200)"
     }
   },
   "d1Publications": {
@@ -168,6 +170,34 @@
       "publicEndpoint": "https://gachia.com/api/cms/live/skjh?locale=zh",
       "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
     },
+    "genshin": {
+      "revision": 1798854631174,
+      "locales": ["zh"],
+      "recordCount": 1,
+      "publicEndpoint": "https://gachia.com/api/cms/live/genshin?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "nte": {
+      "revision": 1798854636040,
+      "locales": ["zh"],
+      "recordCount": 1,
+      "publicEndpoint": "https://gachia.com/api/cms/live/nte?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "lvmeng": {
+      "revision": 1798854640951,
+      "locales": ["zh"],
+      "recordCount": 1,
+      "publicEndpoint": "https://gachia.com/api/cms/live/lvmeng?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
+    "azur-promilia": {
+      "revision": 1798854645725,
+      "locales": ["zh"],
+      "recordCount": 1,
+      "publicEndpoint": "https://gachia.com/api/cms/live/azur-promilia?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
     "petit-planet": {
       "revision": 11,
       "locale": "zh",
@@ -189,11 +219,11 @@
       "port": 3100,
       "database": "postgresql",
       "sourcePath": "services/content-cms",
-      "installedRelease": "20270102-p2-all-main-live",
+      "installedRelease": "20270102-p3-all-17-d1",
       "games": 17,
-      "totalRecords": 3019,
+      "totalRecords": 3020,
       "starrailUpdates": 84,
-      "asOfDate": "2027-01-01"
+      "asOfDate": "2027-01-02"
     },
     "starrailLegacy": {
       "name": "starrail-payload-cms",

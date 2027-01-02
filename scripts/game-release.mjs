@@ -57,9 +57,25 @@ export function createReleasePlan({ game, environment, rollbackVersion, allowUns
   if (staging?.name !== stagingService || staging.vars?.[policy.variable] !== 'preview') {
     throw new Error('Staging must explicitly name its isolated service and preview indexing mode');
   }
+  const allowedD1 = new Map([
+    [config, { binding: 'DB', database_name: 'gachia-db', database_id: '80421efb-73f7-471f-897a-c4929af3bf4d' }],
+    [staging, { binding: 'DB', database_name: 'gachia-db-staging', database_id: '009be406-936c-4df8-b422-8df735c83f83' }],
+  ]);
   for (const target of [config, staging]) {
-    if (target.routes?.length || target.route || target.services?.length || target.d1_databases?.length || target.r2_buckets?.length) {
+    if (target.routes?.length || target.route || target.services?.length || target.r2_buckets?.length) {
       throw new Error('Routes or service/data bindings require a separate release review');
+    }
+    const dbs = target.d1_databases ?? [];
+    if (dbs.length > 0) {
+      const expected = allowedD1.get(target);
+      if (
+        dbs.length !== 1 ||
+        dbs[0]?.binding !== expected.binding ||
+        dbs[0]?.database_name !== expected.database_name ||
+        dbs[0]?.database_id !== expected.database_id
+      ) {
+        throw new Error('Routes or service/data bindings require a separate release review');
+      }
     }
     if (target.vars?.NEXT_PUBLIC_APP_URL !== 'https://gachia.com') throw new Error('Unexpected public canonical origin');
   }

@@ -12,7 +12,7 @@ export const GENSHIN_MIGRATION_POLICY = 'genshin-content-production-migration-v1
 export const GENSHIN_MIGRATION_ORDER = Object.freeze(['genshin', 'router', 'main']);
 const services = { genshin: 'gachia-game-genshin', main: 'gachia', router: 'gachia-router' };
 const configPins = {
-  genshin: '71044abce9df463b547e471016b62f83715aba87c764d394bdd9336e0724add2',
+  genshin: 'fe60ceca06a24890c9579ef277966c30ad8d15e69a046b07a8608609b38a211d',
   main: '62258021eb0addc09ba8a6946e794d8d364109b9bd1d5429e805ac0fa5beecf6',
   router: '1359f8786ae1ffdab4b07e85782d56301d5001ec1000578b08289d1cbd951bde',
 };

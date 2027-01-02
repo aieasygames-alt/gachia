@@ -21,7 +21,7 @@ export function gameLiveUpdatesCollection(): CollectionConfig {
     admin: {
       useAsTitle: 'title',
       defaultColumns: ['title', 'gameId', 'locale', 'kind', '_status', 'checkedAt'],
-      description: '阶段 2 通用 D1 动态更新集合（zzz / wuwa / endfield / hi3 / aniimo / ananta / guihuan / roco / roco-cn / sea / skjh）。保存草稿和后台 Publish 均不会自动推送线上；运行 live:publish 或 cms:publish 并核对回执后才算上线。',
+      description: '通用 D1 动态更新集合（覆盖全部 15 款动态通道游戏，与 starrail / petit-planet 共同构成全站 17/17）。保存草稿和后台 Publish 均不会自动推送线上；运行 live:publish 或 cms:publish 并核对回执后才算上线。',
     },
     versions: { drafts: true, maxPerDoc: 30 },
     lockDocuments: { duration: 300 },
@@ -85,6 +85,10 @@ export function gameLiveUpdatesCollection(): CollectionConfig {
           { label: '洛克王国：世界 国服 (roco-cn)', value: 'roco-cn' },
           { label: '遗忘之海 (sea)', value: 'sea' },
           { label: '失控进化 (skjh)', value: 'skjh' },
+          { label: '原神 (genshin)', value: 'genshin' },
+          { label: '异环 (nte)', value: 'nte' },
+          { label: '绿梦：时空之声 (lvmeng)', value: 'lvmeng' },
+          { label: '蓝色星原：旅谣 (azur-promilia)', value: 'azur-promilia' },
         ],
       },
       {

@@ -10,6 +10,10 @@ export const LIVE_UPDATE_GAMES = [
   'roco-cn',
   'sea',
   'skjh',
+  'genshin',
+  'nte',
+  'lvmeng',
+  'azur-promilia',
 ] as const;
 export const LIVE_UPDATE_LOCALES = ['zh', 'en', 'ja'] as const;
 export const LIVE_UPDATE_KINDS = ['version', 'banner', 'event', 'redeem-code'] as const;
@@ -68,7 +72,9 @@ const DATE_RE = /^(\d{4})-(\d{2})-(\d{2})$/;
 const MIYOUSHE_PATHS: Partial<Record<LiveUpdateGameId, RegExp>> = {
   zzz: /^\/zzz\/article\/\d+$/,
   hi3: /^\/bh3\/article\/\d+$/,
+  genshin: /^\/ys\/article\/\d+$/,
 };
+const TAPTAP_MOMENT_GAMES: ReadonlySet<LiveUpdateGameId> = new Set(['lvmeng', 'azur-promilia']);
 const ALLOWED_HOSTS: Record<LiveUpdateGameId, readonly string[]> = {
   zzz: ['zzz.mihoyo.com', 'zenless.hoyoverse.com'],
   wuwa: ['mc.kurogames.com', 'wutheringwaves.kurogames.com'],
@@ -81,6 +87,10 @@ const ALLOWED_HOSTS: Record<LiveUpdateGameId, readonly string[]> = {
   'roco-cn': ['rocom.qq.com'],
   sea: ['sea.163.com', 'www.seaofremnants.com'],
   skjh: ['skjh.qq.com'],
+  genshin: ['ys.mihoyo.com', 'genshin.hoyoverse.com'],
+  nte: ['nte.perfectworld.com', 'nte.wanmei.com', 'yh.wanmei.com'],
+  lvmeng: ['lvmeng.zhuziplay.com'],
+  'azur-promilia': ['promilia.cn', 'azurpromilia.manjuu.com'],
 };
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
@@ -132,6 +142,9 @@ export function isAllowedLiveSource(gameId: LiveUpdateGameId, value: unknown): b
   const miyoushePattern = MIYOUSHE_PATHS[gameId];
   if (miyoushePattern && url.hostname === 'www.miyoushe.com') {
     return miyoushePattern.test(url.pathname) && !url.search && !url.hash;
+  }
+  if (TAPTAP_MOMENT_GAMES.has(gameId) && url.hostname === 'www.taptap.cn') {
+    return /^\/moment\/\d+$/.test(url.pathname) && !url.search && !url.hash;
   }
   return false;
 }

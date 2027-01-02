@@ -18,6 +18,10 @@ export const LIVE_TARGETS = Object.freeze([
   'roco-cn',
   'sea',
   'skjh',
+  'genshin',
+  'nte',
+  'lvmeng',
+  'azur-promilia',
 ])
 export const ALL_TARGETS = Object.freeze([...TARGETS, ...LIVE_TARGETS])
 export const DEFAULT_CMS_ORIGIN = 'http://127.0.0.1:3100'
