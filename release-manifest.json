@@ -28,36 +28,41 @@
       "role": "game",
       "gameId": "genshin",
       "sourcePath": "apps/game-genshin",
-      "versionId": "345f53db-b6e2-4f50-bec9-7bc816405ff3",
-      "previousVersionId": "0b8a10c8-2fad-4fdf-a8fc-fcab385d6eb6",
-      "deploymentId": "3ad09c68-6dfc-46e0-ae7d-b09a361edff6",
+      "versionId": "1ee9b643-571b-4a6a-846d-6ea9c6952dc1",
+      "previousVersionId": "345f53db-b6e2-4f50-bec9-7bc816405ff3",
       "trafficPercent": 100,
-      "releaseDate": "2026-11-25",
-      "note": "11-25 reviewed update (guide 24 & FORNATLAN expired) merged into unified repo"
+      "releaseDate": "2027-01-02",
+      "note": "7.3 The World She Loves Phase I wishes (Anastasya/Danica/Silverdawn/Torrents of Spring) & maintenance notes"
     },
     "gachia-game-nte": {
       "role": "game",
       "gameId": "nte",
       "sourcePath": "apps/game-nte",
-      "versionId": "b690d5ae-1084-4711-96d9-a313182cb5f7",
+      "versionId": "7ca31e5a-1899-4df1-ab4d-8d653f356056",
+      "previousVersionId": "b690d5ae-1084-4711-96d9-a313182cb5f7",
       "trafficPercent": 100,
-      "releaseDate": "2026-11-21"
+      "releaseDate": "2027-01-02",
+      "note": "1.6 Finale of Crimson Wish update notes (Nishia/Eloy/e8=Q# until 2027-01-13)"
     },
     "gachia-game-azur-promilia": {
       "role": "game",
       "gameId": "azur-promilia",
       "sourcePath": "apps/game-azur-promilia",
-      "versionId": "fed5af78-6e22-4725-8e02-7af88398cb01",
+      "versionId": "6405f2c1-55ee-48c1-b855-61e63857252b",
+      "previousVersionId": "de72be80-ac6c-45f7-a708-5324ef86bda3",
       "trafficPercent": 100,
-      "releaseDate": "2026-11-27"
+      "releaseDate": "2027-01-02",
+      "note": "Public beta live (2026-11-26) + 1.1 preview (2027-01-05); prior live version was de72be80 (azur-ninejobs-20261205)"
     },
     "gachia-game-lvmeng": {
       "role": "game",
       "gameId": "lvmeng",
       "sourcePath": "apps/game-lvmeng",
-      "versionId": "50812a8a-012f-428e-bb4b-780530181c09",
+      "versionId": "da0ee8bb-fe59-47c1-92b8-6ff8c0d5af44",
+      "previousVersionId": "50812a8a-012f-428e-bb4b-780530181c09",
       "trafficPercent": 100,
-      "releaseDate": "2026-11-21"
+      "releaseDate": "2027-01-02",
+      "note": "1.2 Tomorrow Upon the Embers (Winona, modulators, events, env=production)"
     },
     "gachia-game-petit-planet": {
       "role": "game",
@@ -116,9 +121,9 @@
       "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
     },
     "petit-planet": {
-      "revision": 10,
+      "revision": 11,
       "locale": "zh",
-      "recordCount": 12,
+      "recordCount": 13,
       "publicEndpoint": "https://gachia.com/api/cms/petit-planet",
       "sourceCms": "services/content-cms (PostgreSQL 3100, game ID 17)"
     },

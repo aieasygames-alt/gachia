@@ -5,7 +5,7 @@ export const game = {
   operator: '上海竹子互联网信息服务有限公司',
   license: '国新出审〔2024〕1307号',
   isbn: '978-7-498-13645-9',
-  version: '1.0「时序的回响」',
+  version: '1.2「余烬之上的明日」',
   officialSite: 'https://lvmeng.zhuziplay.com/',
   taptap: 'https://www.taptap.cn/app/237561',
   appStore: 'https://apps.apple.com/cn/app/%E7%BB%BF%E6%A2%A6-%E6%97%B6%E7%A9%BA%E4%B9%8B%E5%A3%B0/id6791432398',
@@ -19,6 +19,12 @@ export const officialSources = [
 ] as const;
 
 export const playableCharacters = [
+  {
+    "slug": "winona",
+    "name": "薇诺娜（攻坚·噪波）",
+    "affiliation": "1.2版本限定刻录【理想国度】",
+    "note": "官方1.2版本说明确认：S级御能者，可通过限定刻录【理想国度】获取（1.2更新后至2027/1/17 11:59），并开放同行任务「超我苛责」。具体技能倍率与毕业配装待客户端核验。"
+  },
   {
     "slug": "he-yulian",
     "name": "何雨莲（强袭·回声）",
@@ -100,17 +106,18 @@ export const playableCharacters = [
 ] as const;
 
 export const characterSources: Record<string, { url: string; publishedAt: string; note: string }> = {
+  winona: { url: 'https://www.taptap.cn/moment/887644750264405254', publishedAt: '2026-12-31', note: '1.2版本内容说明支持获取窗口与同行任务前置，不支持技能数值或配装排名结论。' },
   'he-yulian': { url: 'https://www.taptap.cn/moment/859169001488517438', publishedAt: '2026-10-14', note: '启程活动仅支持获取条件与活动奖励，不支持技能数值或毕业配装结论。' },
   fulizi: { url: 'https://www.taptap.cn/moment/839571350325560067', publishedAt: '2026-08-20', note: '公开档案不等于当前版本可抽取。' },
   lilang: { url: 'https://www.taptap.cn/moment/834478269179891580', publishedAt: '2026-08-06', note: '公开档案不等于当前版本可抽取。' },
   daliya: { url: 'https://www.taptap.cn/moment/831939862348170248', publishedAt: '2026-07-30', note: '公开档案不等于当前版本可抽取。' },
 };
 
-export const patchSource = 'https://www.taptap.cn/moment/859843330974942172';
+export const patchSource = 'https://www.taptap.cn/moment/887644750264405254';
 export const patchChecks = [
-  { title: '更新并重新登录', detail: '官方持续更新公告要求更新后重新登录。先完成资源更新，再重登；不要为排障删除账号数据。' },
-  { title: '第三章任务与要塞', detail: '10月17日列入「蔓延的黑」「暗藏的刃」NPC缺失、瓦尔肯要塞复活后大门不开等修复。官方称已修复，本站未逐设备复测。' },
-  { title: '残片路线需要重验', detail: '10月17日调整瓦尔肯要塞VIII号残片位置。本站尚无当前版本实测坐标，旧测试截图不能作为新路线。' },
+  { title: '1.2维护与补偿', detail: '2026/12/31 07:00开始维护（预计4小时）；补偿涌钻×300（限维护前解锁邮箱，1.2版本结束前领取，邮件有效30天）。' },
+  { title: '新角色与新调制器', detail: 'S级御能者「薇诺娜（攻坚·噪波）」限定刻录【理想国度】持续至2027/1/17 11:59；新增S级调制器【熵减】【血袭】与A级【焓增】【血猎】。' },
+  { title: '活动窗口与新区域', detail: '「薇诺娜的关怀」与「瓦尔肯矿区救援」至2027/1/17 03:59；「长夜委托」2027/1/14起；「赛琳塔的关怀」「联合拟态演习」2027/1/17起。巨坑底部与灰蚀水道开放新探索通道。' },
 ] as const;
 
 export const firstWeekRoute = [
@@ -127,7 +134,7 @@ export const clientEvidenceChecklist = [
 ] as const;
 
 export const contentStatus = {
-  verifiedAt: '2026-10-18',
+  verifiedAt: '2027-01-02',
   clientVerified: false,
   official: '官方已公开',
   pending: '正式客户端待实测',
@@ -305,7 +312,8 @@ export const progressionDirectory = [
 ] as const;
 
 export const versionHistory = [
-  { version: '1.0 · 10月17日修复', date: '2026-10-17', status: '官方修复说明 · 本站未复测', summary: '第三章任务NPC、瓦尔肯要塞门与VIII号残片位置、装备/磁盘效果等调整。更新后重新登录；修复摘要和官方原文见公告页。' },
+  { version: '1.2「余烬之上的明日」', date: '2026-12-31', status: '官方1.2版本说明已核验', summary: '维护补偿涌钻×300；新增S级薇诺娜（限定刻录【理想国度】至2027/1/17 11:59）、新调制器【熵减】【血袭】【焓增】【血猎】、新技能及薇诺娜/赛琳塔同行任务与邀约，开放巨坑底部与灰蚀水道新区域。' },
+  { version: '1.0 · 10月17日修复', date: '2026-10-17', status: '官方修复说明 · 历史记录', summary: '第三章任务NPC、瓦尔肯要塞门与VIII号残片位置、装备/磁盘效果等调整。更新后重新登录；修复摘要和官方原文见公告页。' },
   { version: '1.0 · 10月16日修复', date: '2026-10-16', status: '官方修复说明 · 本站未复测', summary: '推荐等级、磁盘描述、角色技能、首领与奖励领取相关修复；仅代表官方公告状态。' },
   { version: game.version, date: '2026-10-15', status: '公测已开启', summary: 'PC Windows、Android、iOS开放，同账号游戏数据互通、同一UID。原定10:00曾延迟，官方随后公告恢复及涌钻×1000补偿；当前状态以最新公告为准。产品版本不等于安装包build，角色数值与卡池规则仍待逐项核验。' },
   { version: '公测前瞻（历史事件）', date: '2026-10-09', status: '已结束', summary: '前瞻预告窗口已经过去，当前以1.0开服公告和正式客户端为准，不继续引导等待节目或领取未经核验的直播码。' },

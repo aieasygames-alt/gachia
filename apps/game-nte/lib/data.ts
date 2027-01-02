@@ -49,7 +49,7 @@ export const versionCheckRoute = [
     id: 'notice-and-expiry',
     href: 'events',
     title: { zh: '先核对公告与有效期', en: 'Check notices and expiry first', ja: 'まず告知と期限を確認' },
-    summary: { zh: '确认 1.4 更新、维护、活动条件和结束时间；过期活动仅作为历史记录。', en: 'Confirm v1.4 updates, maintenance, event requirements, and end times; treat expired events as history only.', ja: 'v1.4更新、メンテナンス、イベント条件、終了時刻を確認し、期限切れイベントは履歴として扱います。' },
+    summary: { zh: '确认 1.6 更新、维护、活动条件和结束时间；过期活动仅作为历史记录。', en: 'Confirm v1.6 updates, maintenance, event requirements, and end times; treat expired events as history only.', ja: 'v1.6更新、メンテナンス、イベント条件、終了時刻を確認し、期限切れイベントは履歴として扱います。' },
   },
   {
     id: 'codes-and-mail',

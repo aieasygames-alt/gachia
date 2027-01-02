@@ -3,12 +3,12 @@ import Link from 'next/link';
 import { PatchNotice } from '@/components/patch-notice';
 import { game, launchRewards, previewFollowUpChecklist, versionHistory } from '@/lib/data';
 
-export const metadata: Metadata = { title: '绿梦：时空之声1.0公测与版本动态 | Gachia', description: '绿梦：时空之声公测状态、版本信息与官方核验状态。', alternates: { canonical: 'https://gachia.com/zh/lvmeng/version' } };
+export const metadata: Metadata = { title: '绿梦：时空之声1.2版本动态与公测记录 | Gachia', description: '绿梦：时空之声1.2「余烬之上的明日」更新内容、补偿、活动窗口与官方核验状态。', alternates: { canonical: 'https://gachia.com/zh/lvmeng/version' } };
 
 export default function VersionPage() {
   return <main id="main-content" tabIndex={-1} className="content">
-    <div className="eyebrow">1.0公测</div><h1>版本动态</h1>
-    <section className="facts"><div className="fact"><span>状态</span><strong>1.0公测已开启</strong></div><div className="fact"><span>日期</span><strong>{game.launchDate}</strong></div><div className="fact"><span>平台</span><strong>{game.platforms.join(' / ')}</strong></div></section>
+    <div className="eyebrow">1.2版本 · 2027-01-02核验</div><h1>版本动态</h1>
+    <section className="facts"><div className="fact"><span>当前版本</span><strong>{game.version}</strong></div><div className="fact"><span>公测日期</span><strong>{game.launchDate}</strong></div><div className="fact"><span>平台</span><strong>{game.platforms.join(' / ')}</strong></div></section>
     <h2>版本时间线</h2><div className="timeline">{versionHistory.map((entry) => <article className="timeline-item" key={entry.version}><span>{entry.date}</span><h3>{entry.version} · {entry.status}</h3><p>{entry.summary}</p></article>)}</div>
     <PatchNotice />
     <h2>奖励核验状态</h2><p className="lead">预约里程碑奖励已由官方公告列出；历史登录与测试返还信息不等同于当前首发福利，具体到账条件和领取入口以开服公告为准。</p><div className="grid">{launchRewards.map((reward) => <article className="card" key={reward.item}><h3>{reward.item}</h3><p>{reward.note}</p></article>)}</div>

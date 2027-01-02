@@ -162,6 +162,18 @@ export const OFFICIAL_CONTENT_UPDATES: OfficialContentUpdate[] = [
     sources: ['https://mc.kurogames.com/main/news'],
   },
   {
+    id: 'nte-cn-16-dec23', gameId: 'nte', checkedAt: '2027-01-02', publishedAt: '2026-12-21', kind: 'version',
+    region: text('国服1.6；不外推国际服', 'CN v1.6; verify global separately', '中国版1.6。国際版は別途確認'),
+    title: text('1.6「绯愿的终幕曲」更新公告', 'v1.6 update notice (Dec 23)', '1.6更新告知（12月23日）'),
+    facts: [
+      text('更新维护：2026年12月23日06:00–11:00 (UTC+8)，更新维护与问题修复补偿各环石×300（限维护前建角，邮件发放）。', 'Maintenance ran Dec 23, 2026, 06:00–11:00 (UTC+8). Compensation: 300 Rings for maintenance plus 300 for fixes via mail (pre-maintenance accounts).', '更新メンテは2026年12月23日06:00–11:00 (UTC+8)。更新補償・不具合修正補償は各300（メンテ前作成、メール配布）。'),
+      text('限定棋盘「流形理论」新增S级角色「妮夏」，限定棋盘「生命线」复刻S级角色「伊洛伊」；「终局特刊」新增S级弧盘「e8=Q#」。三项窗口均为12月23日更新后至2027年1月13日05:59 (UTC+8)。', 'From the Dec 23 update to Jan 13, 2027, 05:59 (UTC+8): new S-rank Nishia (Manifold Theory), rerun S-rank Eloy (Lifeline), and new S-rank Arc e8=Q# (Endgame Special).', '12月23日更新後から2027年1月13日05:59 (UTC+8)まで、新S級キャラ・復刻S級キャラ・新S級アークの限定期間が開催。'),
+      text('正篇剧情「嘉年华不妙夜」已上线；官方公告注明男主角与「妮夏」部分偶遇及居家邀约日语配音仍在补齐中。', 'The new main story chapter is live. Official notes state partial Japanese voice lines for the male protagonist and Nishia are still being completed.', '新メインストーリーが実装済み。公式告知では男性主人公と新キャラの一部日本語音声は順次追加予定とされています。'),
+    ],
+    boundary: text('依据2026年12月21日国服官方更新公告（2027年1月2日核验）；未逐项实测新角色数值与后续活动，国际服排期另核。', 'Verified Jan 2, 2027 against the Dec 21, 2026 CN official notice. Character values and follow-up events are not client-tested; verify global servers separately.', '2026年12月21日の中国版公式告知を2027年1月2日に確認。数値と後続イベントは未実測で、国際版日程は別途確認。'),
+    sources: ['https://nte.perfectworld.com/cn/article/news/gamenews/20261221/265732.html'],
+  },
+  {
     id: 'nte-oct16-17', gameId: 'nte', checkedAt: '2026-10-18', kind: 'hotfix',
     region: text('国服1.4；不外推国际服', 'CN v1.4; not a global patch claim', '中国版1.4。国際版へ適用しません'),
     title: text('1.4后续修复：10月16、17日', 'v1.4 follow-up fixes: October 16–17', '1.4追加修正：10月16・17日'),

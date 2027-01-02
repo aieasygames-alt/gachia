@@ -8,7 +8,7 @@ import { breadcrumbJsonLd, genshinMetadata } from '@/lib/seo';
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const locale = asLocale((await params).lang);
   const update = currentGenshinUpdate();
-  return genshinMetadata(locale, 'version', locale === 'zh' ? update.title : text(locale, { zh: '', en: 'Genshin Impact Version Updates', ja: '原神 バージョン更新情報' }), locale === 'zh' ? update.summary : text(locale, { zh: '', en: 'Version references and a link to the latest verified Chinese-server bulletin. Check your local official notices for server-specific timing.', ja: 'バージョン資料と確認済み中国版告知へのリンク。地域ごとの日時は各公式告知で確認してください。' }));
+  return genshinMetadata(locale, 'version', locale === 'zh' ? update.title : text(locale, { zh: '', en: 'Genshin Impact Version 7.3 Updates', ja: '原神 バージョン7.3更新情報' }), locale === 'zh' ? update.summary : text(locale, { zh: '', en: 'Version 7.3 "The World She Loves" Phase I bulletin and official notice references checked January 2, 2027. Check your local official notices for server-specific timing.', ja: '2027年1月2日確認の原神7.3前半公式告知リンクとバージョン資料。地域ごとの日時は各公式告知で確認してください。' }));
 }
 export default async function Version({ params }: { params: Promise<{ lang: string }> }) {
   const locale = asLocale((await params).lang);
@@ -25,7 +25,7 @@ export default async function Version({ params }: { params: Promise<{ lang: stri
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd(locale, 'version', title)) }} />
     <h1>{title}</h1>
     {locale === 'zh' ? <><p className="lead">{update.summary}</p><ReviewedUpdate content={update.content} /></>
-      : <section><p>{text(locale, { zh: '', en: 'A Chinese-server bulletin checked on November 25, 2026 is available in Chinese. Dates and banner lineups in that bulletin apply to its cited CN notices; use your regional official notices for other servers.', ja: '2026年11月25日確認の中国版告知を中国語で掲載しています。記載日時と祈願内容は中国版告知のものです。他地域では各公式告知を確認してください。' })}</p><Link href={update.href}>{text(locale, { zh: '', en: 'Read the Chinese-server bulletin', ja: '中国版の告知を読む' })}</Link></section>}
+      : <section><p>{text(locale, { zh: '', en: 'Verified January 2, 2027 from HoYoverse official notices 168308 and 168312: Version 7.3 "The World She Loves" Phase I Event Wishes (Anastasya, Danica, Silverdawn, Torrents of Spring) run through 2027/01/05 17:59. Always confirm server countdowns in-game.', ja: '2027年1月2日にHoYoverse公式告知168308・168312を確認：原神7.3「彼女が愛する世界」前半祈願（アナスタシア、ダニカ、銀昼、春潮）は2027/01/05 17:59まで。ゲーム内でサーバー時刻を確認してください。' })}</p><Link href={update.href}>{text(locale, { zh: '', en: 'Read the Version 7.3 Phase I bulletin', ja: '7.3前半の告知まとめを読む' })}</Link></section>}
     <section><h2>{text(locale, { zh: '继续查阅', en: 'Related references', ja: '関連資料' })}</h2><div className="grid">{links.map(link => <Link className="card" href={`/${locale}/genshin/${link.href}`} key={link.href}>{link[locale]}</Link>)}</div></section>
   </main></>;
 }

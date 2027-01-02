@@ -634,6 +634,29 @@ export const redeemCodes: AzurRedeemCode[] = [];
 export type AzurVersionEntry = { id: string; label: Record<SupportedLocale, string>; status: 'confirmed' | 'watch'; date?: string; platform: string[]; region: string[]; eligibility: Record<SupportedLocale, string>; downloadStatus: 'available' | 'watch' | 'unavailable'; changeSummary: Record<SupportedLocale, string>; source?: { name: string; url: string; checkedAt: string; sourceType: 'official' | 'cbt' | 'community' | 'third-party'; version: 'official' | 'cbt-beta'; status: 'official' | 'reference' | 'unverified' } };
 export const versionTimeline: AzurVersionEntry[] = [
   {
+    id: 'v1-1-update-2027-01',
+    label: { zh: '1.1 版本「吹向未来的风」更新预告', en: 'Version 1.1 Update Preview (Jan 5, 2027)', ja: 'Ver.1.1 更新予定（2027年1月5日）' },
+    status: 'confirmed',
+    date: '2027-01-05',
+    platform: ['PC', 'iOS', 'Android', 'HarmonyOS', 'PS5'],
+    region: ['CN'],
+    eligibility: { zh: '预下载：2027年1月3日10:00（UTC+8）；停机维护：2027年1月5日08:00–14:00（UTC+8，强制更新）。维护补偿【秘虹晶】×300（限维护前注册并解锁邮箱）。', en: 'Pre-download opens Jan 3, 2027 at 10:00 (UTC+8); forced maintenance Jan 5, 2027, 08:00–14:00 (UTC+8). Compensation: 300 currency (mailbox unlocked before maintenance).', ja: '事前ダウンロードは2027年1月3日10:00（UTC+8）、強制更新メンテは1月5日08:00–14:00（UTC+8）。補償300（メンテ前メール解放対象）。' },
+    downloadStatus: 'available',
+    changeSummary: { zh: '更新后邮件可领【旅伴邀约·星辉】×1（恒常观测五星自选）；新五星角色「丁香」即将登场。同期签到活动「新禧夜话」持续至2027年2月16日03:59（UTC+8），累计登录可领幻彩星结卡×3、无瑕星结卡×20。', en: 'Post-update mail grants one standard 5-star selector, alongside new 5-star character Lilac. Sign-in event runs Jan 1–Feb 16, 2027 (UTC+8) with 3 colorful and 20 flawless star-link cards.', ja: '更新後メールで恒常星5選択1通を配布し、新星5キャラも登場。ログインイベントは2027年1月1日〜2月16日（UTC+8）。' },
+    source: { name: 'Official TapTap 1.1 Pre-download & Event Notices', url: 'https://www.taptap.cn/app/237561/topic?type=official', checkedAt: '2027-01-02', version: 'official', sourceType: 'official', status: 'official' },
+  },
+  {
+    id: 'public-beta-launch-2026-11',
+    label: { zh: '全平台公测开启', en: 'Public Launch Live', ja: '正式配信開始' },
+    status: 'confirmed',
+    date: '2026-11-26',
+    platform: ['PC', 'iOS', 'Android', 'HarmonyOS', 'PS5'],
+    region: ['CN'],
+    eligibility: { zh: '已于2026年11月26日开启全平台公测；本站部分旧奇波、家园与养成数值仍保留旅迹测试历史标签，待逐项按正式客户端复核。', en: 'Public launch began Nov 26, 2026. Selected legacy Kibo, homestead, and progression notes remain tagged as Travel Trace references until re-verified in-client.', ja: '2026年11月26日に正式配信開始。一部旧キボ・拠点・育成資料は実機再確認まで旅跡テスト参照のまま保持します。' },
+    downloadStatus: 'available',
+    changeSummary: { zh: '由旅迹测试归档过渡到正式运营版本追踪。', en: 'Transitioned from archived Travel Trace tracking to live-version tracking.', ja: '旅跡テスト記録から正式版バージョン追跡へ移行。' },
+  },
+  {
     id: 'post-cbt-improvement-watch',
     label: { zh: 'CBT 后续改进方向', en: 'Post-CBT improvement watch', ja: 'CBT後の改善方針ウォッチ' },
     status: 'watch',

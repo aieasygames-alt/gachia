@@ -4,14 +4,14 @@ import { GameNav } from '@/components/game-nav';
 import { PatchNotice } from '@/components/patch-notice';
 import { game, launchDayVerification, launchPriority, officialSources } from '@/lib/data';
 
-export const metadata: Metadata = { title: '绿梦：时空之声1.0公测资料 | Gachia', description: '绿梦：时空之声公测状态、官方入口、横版动作与探索资料。', alternates: { canonical: 'https://gachia.com/zh/lvmeng' }, openGraph: { url: 'https://gachia.com/zh/lvmeng', title: '绿梦：时空之声1.0公测资料', description: '官方入口、平台和已核验的1.0公测资料。', images: [{ url: 'https://gachia.com/images/og/lvmeng.webp', width: 596, height: 335, alt: '绿梦：时空之声' }] }, twitter: { card: 'summary_large_image', images: ['https://gachia.com/images/og/lvmeng.webp'] } };
+export const metadata: Metadata = { title: '绿梦：时空之声1.2版本与公测资料 | Gachia', description: '绿梦：时空之声1.2「余烬之上的明日」更新摘要、官方入口、横版动作与探索资料。', alternates: { canonical: 'https://gachia.com/zh/lvmeng' }, openGraph: { url: 'https://gachia.com/zh/lvmeng', title: '绿梦：时空之声1.2版本与公测资料', description: '官方入口、平台和已核验的1.2版本资料。', images: [{ url: 'https://gachia.com/images/og/lvmeng.webp', width: 596, height: 335, alt: '绿梦：时空之声' }] }, twitter: { card: 'summary_large_image', images: ['https://gachia.com/images/og/lvmeng.webp'] } };
 
 export default function LvmengHome() {
   return <><GameNav isHome/><main id="main-content" tabIndex={-1} className="content">
-    <div className="eyebrow">简体中文1.0公测资料站 · 首发周维护</div>
+    <div className="eyebrow">简体中文1.2版本资料站 · 2027-01-02核验</div>
     <h1>绿梦：时空之声</h1>
     <p className="lead">3D 二次元横版动作冒险游戏。玩家作为侵蚀管理局特别行动队队长，深入时空裂隙，在战斗、探索与解谜中追查大侵蚀灾厄的源头。</p>
-    <div className="notice">2026年10月15日，1.0「时序的回响」公测已开启。PC Windows、Android、iOS同账号游戏数据互通、同一UID。开服曾延迟，官方已公告恢复；当前维护与个人登录状态请继续核对最新公告。</div>
+    <div className="notice">2026年12月31日，1.2版本「余烬之上的明日」已开启（公测自2026年10月15日持续运营）。新增S级御能者薇诺娜、新调制器与同行任务；PC Windows、Android、iOS同账号游戏数据互通、同一UID。</div>
     <section className="facts" aria-label="基础信息"><div className="fact"><span>公测日期</span><strong>{game.launchDate}</strong></div><div className="fact"><span>首发平台</span><strong>{game.platforms.join(' / ')}</strong></div><div className="fact"><span>版号</span><strong>{game.license}</strong></div></section>
     <PatchNotice />
     <h2>当前优先事项</h2><div className="grid">{launchPriority.map((item) => <article className="card" key={item.phase}><span className="tag">{item.phase}</span><h3>{item.phase}核验</h3><ul className="compact-list">{item.tasks.map((task) => <li key={task}>{task}</li>)}</ul></article>)}</div>
