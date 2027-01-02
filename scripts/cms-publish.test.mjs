@@ -62,6 +62,7 @@ describe('parseCliArgs', () => {
 
   it('rejects unsafe apply arguments', () => {
     assert.throws(() => parseCliArgs(['apply', '--target', 'all', '--pin', PIN_A]), /Refusing --target all/)
+    assert.throws(() => parseCliArgs(['apply', '--target', 'all-live', '--pin', PIN_A]), /Refusing --target all-live/)
     assert.throws(() => parseCliArgs(['apply', '--target', 'starrail']), /--pin must be a 64-character/)
     assert.throws(() => parseCliArgs(['apply', '--target', 'starrail', '--pin', 'A'.repeat(64)]), /--pin must be a 64-character/)
     assert.throws(() => parseCliArgs(['apply', '--target', 'starrail', '--pin', 'abc123']), /--pin must be a 64-character/)
@@ -270,6 +271,9 @@ describe('runCmsPublish', () => {
       '--pin', PIN_A,
       '--receipt', '/tmp/wuwa.json',
     ])
+
+    const allLiveOut = await runCmsPublish(parseCliArgs(['plan', '--target', 'all-live']), deps)
+    assert.deepEqual(allLiveOut.plans.map((p) => p.target), ['zzz', 'wuwa', 'endfield', 'hi3'])
   })
 
   it('reports file permissions without reading secret contents in status mode', async () => {
@@ -298,6 +302,7 @@ describe('runCmsPublish', () => {
     assert.equal(readCalledWithSecret, false)
     assert.equal(out.cmsHealth.ok, true)
     assert.equal(out.privateFiles.find((f) => f.name === 'starrail-publish.json')?.secure0600, true)
+    assert.equal(out.privateFiles.find((f) => f.name === 'live-publish.json')?.secure0600, true)
     assert.equal(out.privateFiles.find((f) => f.name === 'initial-admin.txt')?.secure0600, false)
     assert.equal(out.releaseManifest.installedCmsRelease, '20270101-starrail-merge-06927a54')
   })

@@ -1,7 +1,8 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-const state = vi.hoisted(() => ({ store: vi.fn(), starrail: vi.fn(), context: vi.fn() }));
+const state = vi.hoisted(() => ({ store: vi.fn(), starrail: vi.fn(), live: vi.fn(), context: vi.fn() }));
 vi.mock('../lib/home-feed-store', () => ({ readHomeFeedStore: state.store }));
 vi.mock('../lib/starrail-publication', () => ({ getStarRailPublication: state.starrail }));
+vi.mock('../lib/game-live-publication', () => ({ getGameLivePublication: state.live }));
 vi.mock('@opennextjs/cloudflare', () => ({ getCloudflareContext: state.context }));
 import { getHomeFeed } from '../lib/home-feed';
 import { homeEntrySchema } from '@gachia/core/home-feed';
@@ -17,6 +18,7 @@ const configure = () => {
     verifiedAt: '2026-11-27', status: 'current', isPublic: true, isIndexable: true, _status: 'published', hold: false });
   state.store.mockResolvedValue({ settings: { featured: [] }, settingsRevision: 1, sources: [{ revision: 1, value: { gameId: 'wuwa', docs: [wuwa] } }] });
   state.starrail.mockResolvedValue({ revision: 7, docs: [{ slug: 'planar-sphere-guide', locale: 'zh', kind: 'guide', gameId: 'starrail', title: 'Star Rail published guide', summary: 'Approved guide summary', region: 'CN', checkedAt: '2026-11-29', _status: 'published' }] });
+  state.live.mockResolvedValue(null);
   state.context.mockReturnValue({ env: { PETIT_PLANET_CONTENT: { fetch: async () => Response.json(petit()) } } });
 };
 afterEach(() => vi.resetAllMocks());
@@ -42,5 +44,78 @@ describe('three independent publication chains', () => {
     expect(feed.entries.some(row => row.gameId === 'wuwa')).toBe(true);
     expect(feed.entries.some(row => ['starrail', 'petit-planet'].includes(row.gameId))).toBe(false);
     expect(feed.unavailable).toEqual(expect.arrayContaining(['starrail', 'petit-planet']));
+  });
+  it('merges Stage 2 D1 live-updates into home-feed with locale isolation and revisions', async () => {
+    configure();
+    const liveNow = new Date('2027-01-02T00:00:00Z');
+    state.live.mockImplementation(async (gameId: string) => {
+      if (gameId === 'zzz') {
+        return {
+          schemaVersion: 1,
+          gameId: 'zzz',
+          revision: 500,
+          docs: [
+            {
+              gameId: 'zzz',
+              locale: 'zh',
+              slug: 'v3-4-phase-2-banners',
+              kind: 'banner',
+              title: 'ZZZ 3.4 Phase II',
+              summary: 'Kafka and Alice banners live.',
+              region: 'CN/Global',
+              checkedAt: '2027-01-01',
+              facts: [{ text: 'Fact' }],
+              boundary: 'Boundary',
+              sources: [{ url: 'https://zenless.hoyoverse.com/zh-cn/news/168538' }],
+            },
+            {
+              gameId: 'zzz',
+              locale: 'en',
+              slug: 'v3-4-phase-2-banners',
+              kind: 'banner',
+              title: 'ZZZ V3.4 Phase II',
+              summary: 'Kafka and Alice banners live in English.',
+              region: 'Global',
+              checkedAt: '2027-01-01',
+              facts: [{ text: 'Fact' }],
+              boundary: 'Boundary',
+              sources: [{ url: 'https://zenless.hoyoverse.com/en-us/news/168538' }],
+            },
+          ],
+        };
+      }
+      if (gameId === 'hi3') {
+        return {
+          schemaVersion: 1,
+          gameId: 'hi3',
+          revision: 600,
+          docs: [
+            {
+              gameId: 'hi3',
+              locale: 'zh',
+              slug: 'v9-2-events-and-supply',
+              kind: 'event',
+              title: 'HI3 9.2 Events',
+              summary: 'Live event summary.',
+              region: 'CN',
+              checkedAt: '2027-01-01',
+              facts: [{ text: 'Fact' }],
+              boundary: 'Boundary',
+              sources: [{ url: 'https://bh3.mihoyo.com/m/news/693/167468' }],
+            },
+          ],
+        };
+      }
+      return null;
+    });
+    const zhFeed = await getHomeFeed('zh', [], liveNow);
+    expect(zhFeed.revisions.zzz).toBe(500);
+    expect(zhFeed.revisions.hi3).toBe(600);
+    expect(zhFeed.entries.some(row => row.gameId === 'zzz' && row.canonicalPath === '/zh/zzz/guides/banner-schedule-guide')).toBe(true);
+    expect(zhFeed.entries.some(row => row.gameId === 'hi3' && row.canonicalPath === '/zh/hi3/version')).toBe(true);
+
+    const enFeed = await getHomeFeed('en', [], liveNow);
+    expect(enFeed.entries.some(row => row.gameId === 'zzz' && row.canonicalPath === '/en/zzz/guides/banner-schedule-guide')).toBe(true);
+    expect(enFeed.entries.some(row => row.gameId === 'hi3')).toBe(false);
   });
 });

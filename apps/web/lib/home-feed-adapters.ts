@@ -6,6 +6,7 @@ import { isStarRailCmsGuide } from '@gachia/data/cms/starrail-guides';
 import { isStarRailCmsMaterial } from '@gachia/data/cms/starrail-materials';
 import { isStarRailCmsEquipment } from '@gachia/data/cms/starrail-equipment';
 import type { StarRailPublication } from '@gachia/data/cms/starrail-publication';
+import type { LivePublication } from '@gachia/data/cms/live-updates';
 import { OFFICIAL_CONTENT_UPDATES } from '@gachia/data/official-content-updates';
 import type { GenshinPlatformContent } from '@gachia/core/genshin-platform';
 import type { NtePlatformContent } from '@gachia/core/nte-platform';
@@ -34,6 +35,54 @@ export function starRailHomeEntries(publication: StarRailPublication): HomeEntry
       kind: doc.kind, title: doc.title, summary: doc.summary, canonicalPath: `/${doc.locale}/starrail/${suffix}`,
       region: doc.region, verifiedAt: doc.checkedAt, validUntil: validity(doc.checkedAt),
       status: doc.kind === 'version' ? 'current' : 'reference', ...publicationFlags });
+  });
+}
+
+export function gameLiveHomeEntries(publication: LivePublication): HomeEntry[] {
+  const game = publicGame(publication.gameId);
+  if (!game) return [];
+  return publication.docs.flatMap(doc => {
+    let suffix = 'version';
+    let kind: HomeEntry['kind'] = 'version';
+    let status: HomeEntry['status'] = 'reference';
+    if (doc.kind === 'version') {
+      suffix = 'version';
+      kind = 'version';
+      status = 'current';
+    } else if (doc.kind === 'banner') {
+      suffix = doc.gameId === 'zzz' || doc.gameId === 'wuwa' ? 'guides/banner-schedule-guide' : 'version';
+      kind = 'banner';
+    } else if (doc.kind === 'event') {
+      suffix = doc.gameId === 'hi3' ? 'version' : 'events';
+      kind = 'event';
+    } else {
+      suffix = doc.gameId === 'zzz' || doc.gameId === 'wuwa' ? 'redeem-codes' : 'version';
+      kind = 'codes';
+    }
+    if (!game.publicLocales.includes(doc.locale)) return [];
+    const availableLocales = [...new Set(
+      publication.docs
+        .filter(row => row.kind === doc.kind && row.slug === doc.slug && game.publicLocales.includes(row.locale))
+        .map(row => row.locale),
+    )];
+    const canonicalPath = `/${doc.locale}/${doc.gameId}/${suffix}`;
+    return checked({
+      contentId: `${doc.gameId}:${doc.kind}:${doc.slug}`,
+      gameId: doc.gameId,
+      owner: getRouteOwner(canonicalPath),
+      contentRevision: summaryRevision(doc),
+      locale: doc.locale,
+      availableLocales: availableLocales.length > 0 ? availableLocales : [doc.locale],
+      kind,
+      title: doc.title,
+      summary: doc.summary,
+      canonicalPath,
+      region: doc.region,
+      verifiedAt: doc.checkedAt,
+      validUntil: validity(doc.checkedAt),
+      status,
+      ...publicationFlags,
+    });
   });
 }
 

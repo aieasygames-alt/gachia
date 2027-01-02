@@ -1,9 +1,11 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare';
 import type { SupportedLocale } from '@gachia/core';
 import { selectHomeFeed, type HomeEntry, type HomeSettings } from '@gachia/core/home-feed';
+import { LIVE_UPDATE_GAMES } from '@gachia/data/cms/live-updates';
 import { getStarRailPublication } from './starrail-publication';
+import { getGameLivePublication } from './game-live-publication';
 import { readHomeFeedStore } from './home-feed-store';
-import { mainReleaseHomeEntries, petitHomeEntries, starRailHomeEntries } from './home-feed-adapters';
+import { gameLiveHomeEntries, mainReleaseHomeEntries, petitHomeEntries, starRailHomeEntries } from './home-feed-adapters';
 import { ownerGuideHomeEntries } from './home-feed-adapters';
 import { getGenshinPlatformContent } from './genshin-platform-content';
 import { getNtePlatformContent } from './nte-platform-content';
@@ -40,8 +42,11 @@ export async function getHomeFeed(locale: SupportedLocale, additional?: HomeEntr
     if (nte.status === 'fulfilled') ownerEntries.push(...ownerGuideHomeEntries('nte', nte.value));
     else ownerFailures.push('nte');
   }
-  const [store, starrail, petit] = await Promise.allSettled([
-    readHomeFeedStore(), getStarRailPublication(), readPetitHomeEntries(),
+  const [store, starrail, petit, ...liveResults] = await Promise.allSettled([
+    readHomeFeedStore(),
+    getStarRailPublication(),
+    readPetitHomeEntries(),
+    ...LIVE_UPDATE_GAMES.map(gameId => getGameLivePublication(gameId)),
   ]);
   const unavailable: string[] = [...ownerFailures];
   let entries = [...mainReleaseHomeEntries(), ...ownerEntries];
@@ -65,5 +70,14 @@ export async function getHomeFeed(locale: SupportedLocale, additional?: HomeEntr
   } else unavailable.push('starrail');
   if (petit.status === 'fulfilled') { entries.push(...petit.value.entries); revisions['petit-planet'] = petit.value.revision; }
   else unavailable.push('petit-planet');
+  LIVE_UPDATE_GAMES.forEach((gameId, index) => {
+    const result = liveResults[index];
+    if (result?.status === 'fulfilled' && result.value) {
+      revisions[gameId] = result.value.revision;
+      if (result.value.docs.length > 0) {
+        entries.push(...gameLiveHomeEntries(result.value));
+      }
+    }
+  });
   return { ...selectHomeFeed(entries, settings, locale, now), title: settings.title?.[locale], revisions, unavailable };
 }

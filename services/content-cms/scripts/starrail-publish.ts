@@ -122,14 +122,21 @@ if (bodyBytes > STARRAIL_PUBLICATION_BYTES) {
 let currentRevision: number | null = null
 let currentDocs = [] as typeof local.docs
 let liveFetchError: string | undefined
+const locales = ['zh', 'en', 'ja'] as const
 try {
-  const current = JSON.parse(await request(new URL('/api/cms/starrail?locale=zh', config.origin), {
-    headers: { 'user-agent': 'GachiaCMS/1.0' },
-  }))
-  currentRevision = typeof current.revision === 'number' ? current.revision : null
-  if (Array.isArray(current.docs)) {
-    currentDocs = canonicalStarRailDocs(current.docs).docs
+  const remoteDocs: unknown[] = []
+  for (const locale of locales) {
+    const current = JSON.parse(await request(new URL(`/api/cms/starrail?locale=${locale}`, config.origin), {
+      headers: { 'user-agent': 'GachiaCMS/1.0' },
+    }))
+    if (currentRevision === null && typeof current.revision === 'number') {
+      currentRevision = current.revision
+    }
+    if (Array.isArray(current.docs)) {
+      remoteDocs.push(...current.docs)
+    }
   }
+  currentDocs = canonicalStarRailDocs(remoteDocs).docs
 } catch (error) {
   liveFetchError = error instanceof Error ? error.message : String(error)
   if (opts.get('--require-live-diff') === 'true') {
@@ -180,14 +187,18 @@ if (opts.get('--apply') !== 'true') {
       },
       body,
     })
-    const check = JSON.parse(await request(new URL('/api/cms/starrail?locale=zh', config.origin), {
-      headers: { 'user-agent': 'GachiaCMS/1.0' },
-    }))
-    verifiedRevision = check.revision
-    verifiedCount = Array.isArray(check.docs) ? check.docs.length : undefined
-    if (verifiedRevision !== revision) {
-      throw new Error(`Public revision verification failed (expected ${revision}, got ${verifiedRevision}).`)
+    let totalVerified = 0
+    for (const locale of locales) {
+      const check = JSON.parse(await request(new URL(`/api/cms/starrail?locale=${locale}`, config.origin), {
+        headers: { 'user-agent': 'GachiaCMS/1.0' },
+      }))
+      verifiedRevision = check.revision
+      if (verifiedRevision !== revision) {
+        throw new Error(`Public revision verification failed for ${locale} (expected ${revision}, got ${verifiedRevision}).`)
+      }
+      if (Array.isArray(check.docs)) totalVerified += check.docs.length
     }
+    verifiedCount = totalVerified
   } catch (error) {
     failure = error instanceof Error ? error.message : 'Unknown publication error'
   }

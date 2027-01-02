@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "canonicalRepo": "/Volumes/Work/Projects/gachia",
   "branch": "codex/platform-unification-202612",
   "workers": {
     "gachia": {
       "role": "main",
       "sourcePath": "apps/web",
-      "versionId": "72bb1cd4-ee8a-4b21-be63-0140f07b870a",
-      "previousVersionId": "19d0f2bb-1baa-45fa-b3a6-11efcb761960",
-      "deploymentId": "be6608af-5f7f-4973-b708-b4392ec68bbe",
+      "versionId": "82ed83ac-bbb0-4ef7-8468-753e9314e2b5",
+      "previousVersionId": "72bb1cd4-ee8a-4b21-be63-0140f07b870a",
+      "deploymentId": "1ed6f321-6bac-4b55-a8ac-62edee03cb60",
       "trafficPercent": 100,
-      "releaseDate": "2027-01-01",
-      "note": "Stage 2 generic D1 live-updates (/api/cms/live/[gameId]) incl. HI3 version page live rendering",
+      "releaseDate": "2027-01-02",
+      "note": "Homepage home-feed aggregates Stage 2 D1 live-updates (zzz/wuwa/endfield/hi3) alongside starrail/petit-planet",
       "receiptPath": "reports/zzz-anniversary-guides-2026-12-04/release.json"
     },
     "gachia-router": {

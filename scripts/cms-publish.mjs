@@ -14,6 +14,7 @@ export const PRIVATE_FILES = Object.freeze([
   'starrail-publish.json',
   'homepage-publish.json',
   'petit-planet-publish.json',
+  'live-publish.json',
   'initial-admin.txt',
 ])
 
@@ -33,7 +34,7 @@ export const REPO_ROOT = resolve(SCRIPT_DIR, '..')
 const USAGE = [
   'Usage:',
   '  cms-publish.mjs status [--cms-origin http://127.0.0.1:3100]',
-  '  cms-publish.mjs plan --target <starrail|homepage|petit-planet|zzz|wuwa|endfield|hi3|all> [--origin <url>] [--cms-origin <url>] [--allow-empty true]',
+  '  cms-publish.mjs plan --target <starrail|homepage|petit-planet|zzz|wuwa|endfield|hi3|all|all-live> [--origin <url>] [--cms-origin <url>] [--allow-empty true]',
   '  cms-publish.mjs apply --target <starrail|homepage|petit-planet|zzz|wuwa|endfield|hi3> --pin <64-hex-sha256> [--receipt <abs-path>] [--origin <url>] [--cms-origin <url>] [--allow-empty true]',
   '  cms-publish.mjs backup [--verify true]',
 ].join('\n')
@@ -117,7 +118,7 @@ export function parseCliArgs(argv) {
     : false
 
   if (command === 'plan') {
-    if (target !== 'all' && !ALL_TARGETS.includes(target)) {
+    if (target !== 'all' && target !== 'all-live' && !ALL_TARGETS.includes(target)) {
       throw usageError(`Invalid --target for plan: ${target}`)
     }
     return {
@@ -130,8 +131,8 @@ export function parseCliArgs(argv) {
   }
 
   // command === 'apply'
-  if (target === 'all') {
-    throw usageError('Refusing --target all for apply; review and apply one target at a time.')
+  if (target === 'all' || target === 'all-live') {
+    throw usageError(`Refusing --target ${target} for apply; review and apply one target at a time.`)
   }
   if (!ALL_TARGETS.includes(target)) {
     throw usageError(`Invalid --target for apply: ${target}`)
@@ -397,7 +398,11 @@ export async function runCmsPublish(parsed, deps = {}) {
   await ensureCmsHealthy(parsed.cmsOrigin, healthCheck)
 
   if (parsed.command === 'plan') {
-    const targetList = parsed.target === 'all' ? [...TARGETS] : [parsed.target]
+    const targetList = parsed.target === 'all'
+      ? [...TARGETS]
+      : parsed.target === 'all-live'
+        ? [...LIVE_TARGETS]
+        : [parsed.target]
     const plans = []
     for (const target of targetList) {
       const spec = targetCommandSpec(target, {
@@ -416,7 +421,7 @@ export async function runCmsPublish(parsed, deps = {}) {
         allowEmpty: parsed.allowEmpty,
       }))
     }
-    if (parsed.target === 'all') {
+    if (parsed.target === 'all' || parsed.target === 'all-live') {
       return { mode: 'plan', cmsOrigin: parsed.cmsOrigin, plans }
     }
     return { ...plans[0], cmsOrigin: parsed.cmsOrigin }
