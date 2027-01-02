@@ -4,6 +4,7 @@ import * as migration_20261121_001218_genshin_collection_reviews from './2026112
 import * as migration_20261130_025205_homepage_settings from './20261130_025205_homepage_settings';
 import * as migration_20270101_062924_starrail_updates from './20270101_062924_starrail_updates';
 import * as migration_20270101_145645_game_live_updates from './20270101_145645_game_live_updates';
+import * as migration_20270102_090000_game_live_updates_all_main_games from './20270102_090000_game_live_updates_all_main_games';
 
 export const migrations = [
   {
@@ -35,5 +36,10 @@ export const migrations = [
     up: migration_20270101_145645_game_live_updates.up,
     down: migration_20270101_145645_game_live_updates.down,
     name: '20270101_145645_game_live_updates'
+  },
+  {
+    up: migration_20270102_090000_game_live_updates_all_main_games.up,
+    down: migration_20270102_090000_game_live_updates_all_main_games.down,
+    name: '20270102_090000_game_live_updates_all_main_games',
   },
 ];

@@ -35,9 +35,19 @@ export function nteReleaseConfig(owner, source, role = 'candidate', migration = 
   // Wrangler derives existing Main/Router service tags from their environment
   // blocks. Only NTE's live contract deliberately has no environment block.
   if (owner === 'nte') delete config.env;
-  if (owner !== 'nte' && (!migration || role === 'candidate')) {
-    assert(!Object.hasOwn(config.vars, 'NTE_CONTENT_ENABLED')); config.vars.NTE_CONTENT_ENABLED = 'true';
-    if (owner === 'main') config.services.push({ binding: 'NTE_CONTENT', service: NTE_SERVICES.nte });
+  if (owner !== 'nte') {
+    if (!migration || role === 'candidate') {
+      if (Object.hasOwn(config.vars, 'NTE_CONTENT_ENABLED')) assert.equal(config.vars.NTE_CONTENT_ENABLED, 'true');
+      else config.vars.NTE_CONTENT_ENABLED = 'true';
+      if (owner === 'main') {
+        const existing = config.services.find(row => row.binding === 'NTE_CONTENT');
+        if (existing) assert.equal(existing.service, NTE_SERVICES.nte);
+        else config.services.push({ binding: 'NTE_CONTENT', service: NTE_SERVICES.nte });
+      }
+    } else {
+      delete config.vars.NTE_CONTENT_ENABLED;
+      if (owner === 'main') config.services = config.services.filter(row => row.binding !== 'NTE_CONTENT');
+    }
   }
   return config;
 }

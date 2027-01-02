@@ -6,7 +6,19 @@ import { dirname, isAbsolute, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 export const TARGETS = Object.freeze(['starrail', 'homepage', 'petit-planet'])
-export const LIVE_TARGETS = Object.freeze(['zzz', 'wuwa', 'endfield', 'hi3'])
+export const LIVE_TARGETS = Object.freeze([
+  'zzz',
+  'wuwa',
+  'endfield',
+  'hi3',
+  'aniimo',
+  'ananta',
+  'guihuan',
+  'roco',
+  'roco-cn',
+  'sea',
+  'skjh',
+])
 export const ALL_TARGETS = Object.freeze([...TARGETS, ...LIVE_TARGETS])
 export const DEFAULT_CMS_ORIGIN = 'http://127.0.0.1:3100'
 export const DEFAULT_CMS_DIR = join(homedir(), 'Library/Application Support/GachiaCMS')
@@ -33,9 +45,9 @@ export const REPO_ROOT = resolve(SCRIPT_DIR, '..')
 
 const USAGE = [
   'Usage:',
-  '  cms-publish.mjs status [--cms-origin http://127.0.0.1:3100]',
-  '  cms-publish.mjs plan --target <starrail|homepage|petit-planet|zzz|wuwa|endfield|hi3|all|all-live> [--origin <url>] [--cms-origin <url>] [--allow-empty true]',
-  '  cms-publish.mjs apply --target <starrail|homepage|petit-planet|zzz|wuwa|endfield|hi3> --pin <64-hex-sha256> [--receipt <abs-path>] [--origin <url>] [--cms-origin <url>] [--allow-empty true]',
+  `  cms-publish.mjs status [--cms-origin http://127.0.0.1:3100]`,
+  `  cms-publish.mjs plan --target <${[...TARGETS, ...LIVE_TARGETS, 'all', 'all-live'].join('|')}> [--origin <url>] [--cms-origin <url>] [--allow-empty true]`,
+  `  cms-publish.mjs apply --target <${[...TARGETS, ...LIVE_TARGETS].join('|')}> --pin <64-hex-sha256> [--receipt <abs-path>] [--origin <url>] [--cms-origin <url>] [--allow-empty true]`,
   '  cms-publish.mjs backup [--verify true]',
 ].join('\n')
 

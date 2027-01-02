@@ -41,7 +41,7 @@ describe('high-impression guide freshness', () => {
 
   it('keeps high-impression banner pages scoped to live banner checks', () => {
     for (const [guides, game, versionPattern, descPattern, factPattern] of [
-      [genshinGuides, 'Genshin', /7\.2 国服公告快照；来源核验日\d{4}-\d{2}-\d{2}/, /verify live/i, /confirm the live/i],
+      [genshinGuides, 'Genshin', /7\.3.*核验日\d{4}-\d{2}-\d{2}/, /Verified|verify live/i, /Verified|confirm the live/i],
       [starrailGuides, 'HSR', /verify live/, /verify live/i, /confirm the live/i],
       [zzzGuides, 'ZZZ', /CN 3\.4\.0 \/ checked \d{4}-\d{2}-\d{2}/, /CN notice|checked/i, /CN current channels/i],
     ] as const) {

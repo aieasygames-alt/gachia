@@ -21,7 +21,7 @@ export function gameLiveUpdatesCollection(): CollectionConfig {
     admin: {
       useAsTitle: 'title',
       defaultColumns: ['title', 'gameId', 'locale', 'kind', '_status', 'checkedAt'],
-      description: '阶段 2 通用 D1 动态更新集合（zzz / wuwa / endfield / hi3）。保存草稿和后台 Publish 均不会自动推送线上；运行 live:publish 或 cms:publish 并核对回执后才算上线。',
+      description: '阶段 2 通用 D1 动态更新集合（zzz / wuwa / endfield / hi3 / aniimo / ananta / guihuan / roco / roco-cn / sea / skjh）。保存草稿和后台 Publish 均不会自动推送线上；运行 live:publish 或 cms:publish 并核对回执后才算上线。',
     },
     versions: { drafts: true, maxPerDoc: 30 },
     lockDocuments: { duration: 300 },
@@ -78,6 +78,13 @@ export function gameLiveUpdatesCollection(): CollectionConfig {
           { label: '鸣潮 (wuwa)', value: 'wuwa' },
           { label: '终末地 (endfield)', value: 'endfield' },
           { label: '崩坏3 (hi3)', value: 'hi3' },
+          { label: '伊莫 (aniimo)', value: 'aniimo' },
+          { label: '无限大 (ananta)', value: 'ananta' },
+          { label: '归环 (guihuan)', value: 'guihuan' },
+          { label: '洛克王国：世界 Global (roco)', value: 'roco' },
+          { label: '洛克王国：世界 国服 (roco-cn)', value: 'roco-cn' },
+          { label: '遗忘之海 (sea)', value: 'sea' },
+          { label: '失控进化 (skjh)', value: 'skjh' },
         ],
       },
       {

@@ -273,7 +273,19 @@ describe('runCmsPublish', () => {
     ])
 
     const allLiveOut = await runCmsPublish(parseCliArgs(['plan', '--target', 'all-live']), deps)
-    assert.deepEqual(allLiveOut.plans.map((p) => p.target), ['zzz', 'wuwa', 'endfield', 'hi3'])
+    assert.deepEqual(allLiveOut.plans.map((p) => p.target), [
+      'zzz',
+      'wuwa',
+      'endfield',
+      'hi3',
+      'aniimo',
+      'ananta',
+      'guihuan',
+      'roco',
+      'roco-cn',
+      'sea',
+      'skjh',
+    ])
   })
 
   it('reports file permissions without reading secret contents in status mode', async () => {

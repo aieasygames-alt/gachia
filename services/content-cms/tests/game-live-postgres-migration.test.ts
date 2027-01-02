@@ -49,6 +49,20 @@ const wuwaSample = {
   sources: [{ url: 'https://mc.kurogames.com/main/news/detail/5779' }],
 }
 
+const aniimoSample = {
+  gameId: 'aniimo' as const,
+  locale: 'zh' as const,
+  slug: 'cn-oct16-weekly-test',
+  kind: 'event' as const,
+  title: '伊莫周更新测试',
+  summary: '隔离测试用伊莫活动记录。',
+  region: '国服官方公告',
+  checkedAt: '2026-10-18',
+  facts: [{ text: '仅测试使用。' }],
+  boundary: '仅测试使用。',
+  sources: [{ url: 'https://www.yimo.com/newslist/detail/100043' }],
+}
+
 test('isolated PostgreSQL runs all 6 additive migrations and publishes zzz & wuwa live updates', async () => {
   const dir = await mkdtemp(path.join(tmpdir(), 'gachia-live-pg-'))
   const srv = createServer().listen(0, '127.0.0.1')
@@ -120,6 +134,12 @@ test('isolated PostgreSQL runs all 6 additive migrations and publishes zzz & wuw
       user: admin,
       overrideAccess: false,
     })
+    await payload.create({
+      collection: 'game-live-updates',
+      data: { ...aniimoSample, _status: 'published' },
+      user: admin,
+      overrideAccess: false,
+    })
 
     const zzzRes = await payload.find({
       collection: 'game-live-updates',
@@ -133,10 +153,18 @@ test('isolated PostgreSQL runs all 6 additive migrations and publishes zzz & wuw
       user: admin,
       overrideAccess: false,
     })
+    const aniimoRes = await payload.find({
+      collection: 'game-live-updates',
+      where: { gameId: { equals: 'aniimo' }, _status: { equals: 'published' } },
+      user: admin,
+      overrideAccess: false,
+    })
     assert.equal(zzzRes.totalDocs, 1)
     assert.equal(wuwaRes.totalDocs, 1)
+    assert.equal(aniimoRes.totalDocs, 1)
     assert.equal(canonicalLiveDocs('zzz', zzzRes.docs).docs.length, 1)
     assert.equal(canonicalLiveDocs('wuwa', wuwaRes.docs).docs.length, 1)
+    assert.equal(canonicalLiveDocs('aniimo', aniimoRes.docs).docs.length, 1)
   } finally {
     if (payload) {
       try { await payload.destroy() } catch { /* ignore */ }

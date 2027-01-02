@@ -4,6 +4,7 @@ import { join, resolve } from 'node:path'
 import {
   isLiveUpdateGame,
   LIVE_PUBLICATION_BYTES,
+  LIVE_UPDATE_GAMES,
   parseLivePublication,
   type LiveUpdateGameId,
 } from '../src/vendor/live-cms/live-updates'
@@ -26,7 +27,7 @@ for (let i = 2; i < process.argv.length; i += 2) {
   const value = process.argv[i + 1]
   if (!key || !value || !ALLOWED_OPTIONS.has(key) || opts.has(key)) {
     throw new Error(
-      'Usage: live-publish.ts --game <zzz|wuwa|endfield|hi3> [--origin https://gachia.com] [--cms-origin http://127.0.0.1:3100] [--allow-empty true] [--require-live-diff true] [--apply true --pin <sha256> --receipt <new-abs-path>]',
+      `Usage: live-publish.ts --game <${LIVE_UPDATE_GAMES.join('|')}> [--origin https://gachia.com] [--cms-origin http://127.0.0.1:3100] [--allow-empty true] [--require-live-diff true] [--apply true --pin <sha256> --receipt <new-abs-path>]`,
     )
   }
   opts.set(key, value)
@@ -34,7 +35,7 @@ for (let i = 2; i < process.argv.length; i += 2) {
 
 const gameArg = opts.get('--game')
 if (!isLiveUpdateGame(gameArg)) {
-  throw new Error('Required --game must be one of: zzz, wuwa, endfield, hi3')
+  throw new Error(`Required --game must be one of: ${LIVE_UPDATE_GAMES.join(', ')}`)
 }
 const gameId: LiveUpdateGameId = gameArg
 

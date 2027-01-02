@@ -1,4 +1,16 @@
-export const LIVE_UPDATE_GAMES = ['zzz', 'wuwa', 'endfield', 'hi3'] as const;
+export const LIVE_UPDATE_GAMES = [
+  'zzz',
+  'wuwa',
+  'endfield',
+  'hi3',
+  'aniimo',
+  'ananta',
+  'guihuan',
+  'roco',
+  'roco-cn',
+  'sea',
+  'skjh',
+] as const;
 export const LIVE_UPDATE_LOCALES = ['zh', 'en', 'ja'] as const;
 export const LIVE_UPDATE_KINDS = ['version', 'banner', 'event', 'redeem-code'] as const;
 export const LIVE_CODE_STATUSES = ['active', 'expired', 'unverified'] as const;
@@ -62,6 +74,13 @@ const ALLOWED_HOSTS: Record<LiveUpdateGameId, readonly string[]> = {
   wuwa: ['mc.kurogames.com', 'wutheringwaves.kurogames.com'],
   endfield: ['endfield.hypergryph.com', 'endfield.gryphline.com'],
   hi3: ['bh3.mihoyo.com', 'honkaiimpact3.hoyoverse.com'],
+  aniimo: ['www.yimo.com', 'www.aniimo.com'],
+  ananta: ['ananta.163.com', 'www.anantagame.com'],
+  guihuan: ['gh.sarosgame.com', 'guihuan.qq.com'],
+  roco: ['rocokingdom.com', 'rocom.qq.com'],
+  'roco-cn': ['rocom.qq.com'],
+  sea: ['sea.163.com', 'www.seaofremnants.com'],
+  skjh: ['skjh.qq.com'],
 };
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>

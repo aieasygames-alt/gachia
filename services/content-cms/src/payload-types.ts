@@ -599,7 +599,7 @@ export interface StarrailUpdate {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * 阶段 2 通用 D1 动态更新集合（zzz / wuwa / endfield / hi3）。保存草稿和后台 Publish 均不会自动推送线上；运行 live:publish 或 cms:publish 并核对回执后才算上线。
+ * 阶段 2 通用 D1 动态更新集合（zzz / wuwa / endfield / hi3 / aniimo / ananta / guihuan / roco / roco-cn / sea / skjh）。保存草稿和后台 Publish 均不会自动推送线上；运行 live:publish 或 cms:publish 并核对回执后才算上线。
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "game-live-updates".
@@ -607,7 +607,7 @@ export interface StarrailUpdate {
 export interface GameLiveUpdate {
   id: number;
   contentKey?: string | null;
-  gameId: 'zzz' | 'wuwa' | 'endfield' | 'hi3';
+  gameId: 'zzz' | 'wuwa' | 'endfield' | 'hi3' | 'aniimo' | 'ananta' | 'guihuan' | 'roco' | 'roco-cn' | 'sea' | 'skjh';
   locale: 'zh' | 'en' | 'ja';
   slug: string;
   kind: 'version' | 'banner' | 'event' | 'redeem-code';

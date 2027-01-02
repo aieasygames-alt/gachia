@@ -13,8 +13,8 @@ export const GENSHIN_MIGRATION_ORDER = Object.freeze(['genshin', 'router', 'main
 const services = { genshin: 'gachia-game-genshin', main: 'gachia', router: 'gachia-router' };
 const configPins = {
   genshin: '71044abce9df463b547e471016b62f83715aba87c764d394bdd9336e0724add2',
-  main: 'b1693ed74f4428f9180e877643d3455c43aef29161dc03ed223c3f4c64b973ff',
-  router: '271086b3498a5fa24dd77e5be3f04da8211b0ef2bc0be158c67f137f51d2219a',
+  main: '62258021eb0addc09ba8a6946e794d8d364109b9bd1d5429e805ac0fa5beecf6',
+  router: '1359f8786ae1ffdab4b07e85782d56301d5001ec1000578b08289d1cbd951bde',
 };
 const SHA = /^[a-f0-9]{64}$/;
 const UUID = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/;
@@ -29,15 +29,16 @@ export function genshinMigrationConfig(owner, source) {
   const config = parseWrangler(source);
   assert.equal(config.name, services[owner]);
   if (owner === 'main') {
-    assert(!config.services.some(row => row.binding === 'GENSHIN_CONTENT'));
-    assert(!Object.hasOwn(config.vars, 'GENSHIN_CONTENT_ENABLED'));
-    config.services.push({ binding: 'GENSHIN_CONTENT', service: services.genshin });
-    config.vars.GENSHIN_CONTENT_ENABLED = 'true';
+    const existing = config.services.find(row => row.binding === 'GENSHIN_CONTENT');
+    if (existing) assert.equal(existing.service, services.genshin);
+    else config.services.push({ binding: 'GENSHIN_CONTENT', service: services.genshin });
+    if (Object.hasOwn(config.vars, 'GENSHIN_CONTENT_ENABLED')) assert.equal(config.vars.GENSHIN_CONTENT_ENABLED, 'true');
+    else config.vars.GENSHIN_CONTENT_ENABLED = 'true';
   } else if (owner === 'router') {
     assert.equal(config.vars.GENSHIN_ENABLED, 'true');
     assert.equal(config.vars.GENSHIN_FULL_CUTOVER, 'true');
-    assert(!Object.hasOwn(config.vars, 'GENSHIN_CONTENT_ENABLED'));
-    config.vars.GENSHIN_CONTENT_ENABLED = 'true';
+    if (Object.hasOwn(config.vars, 'GENSHIN_CONTENT_ENABLED')) assert.equal(config.vars.GENSHIN_CONTENT_ENABLED, 'true');
+    else config.vars.GENSHIN_CONTENT_ENABLED = 'true';
   }
   return config;
 }

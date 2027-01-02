@@ -7,12 +7,11 @@
     "gachia": {
       "role": "main",
       "sourcePath": "apps/web",
-      "versionId": "82ed83ac-bbb0-4ef7-8468-753e9314e2b5",
-      "previousVersionId": "72bb1cd4-ee8a-4b21-be63-0140f07b870a",
-      "deploymentId": "1ed6f321-6bac-4b55-a8ac-62edee03cb60",
+      "versionId": "03a76ae5-0561-451e-aaa2-8ec4fcfafd0e",
+      "previousVersionId": "82ed83ac-bbb0-4ef7-8468-753e9314e2b5",
       "trafficPercent": 100,
       "releaseDate": "2027-01-02",
-      "note": "Homepage home-feed aggregates Stage 2 D1 live-updates (zzz/wuwa/endfield/hi3) alongside starrail/petit-planet",
+      "note": "P2: D1 live-updates expanded to all 11 main-site games (zzz/wuwa/endfield/hi3/aniimo/ananta/guihuan/roco/roco-cn/sea/skjh)",
       "receiptPath": "reports/zzz-anniversary-guides-2026-12-04/release.json"
     },
     "gachia-router": {
@@ -120,6 +119,13 @@
       "publicEndpoint": "https://gachia.com/api/cms/live/hi3?locale=zh",
       "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
     },
+    "aniimo": {
+      "revision": 1798851903494,
+      "locales": ["zh"],
+      "recordCount": 1,
+      "publicEndpoint": "https://gachia.com/api/cms/live/aniimo?locale=zh",
+      "sourceCms": "services/content-cms (PostgreSQL 3100, game-live-updates collection)"
+    },
     "petit-planet": {
       "revision": 11,
       "locale": "zh",
@@ -141,7 +147,7 @@
       "port": 3100,
       "database": "postgresql",
       "sourcePath": "services/content-cms",
-      "installedRelease": "20270101-stage2-live-a6b14bb3",
+      "installedRelease": "20270102-p2-all-main-live",
       "games": 17,
       "totalRecords": 3019,
       "starrailUpdates": 84,
